@@ -40,17 +40,7 @@ export default function InterestCalculatorPage() {
         <span aria-current="page">Interest Calculator</span>
       </nav>
 
-      <header className="page-intro page-intro--tool">
-        <div>
-          <p className="eyebrow">FINANCE · INVESTMENT</p>
-          <h1>Interest Calculator</h1>
-          <p>
-            Estimate your ending investment balance, net interest after taxes, inflation-adjusted
-            purchasing power, and year-by-year accumulation schedule.
-          </p>
-        </div>
-        <span className="intro-mark" aria-hidden="true">$</span>
-      </header>
+      <h1 className="calculator-page__title">Interest Calculator</h1>
       <PageAdRailLayout categoryId="financial" currentPath="interest-calculator.html">
 
       <InterestCalculator />

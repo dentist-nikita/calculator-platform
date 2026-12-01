@@ -114,7 +114,7 @@ export function FractionCalculator() {
     return (
       <div className="field" key={field}>
         <label htmlFor={id}>{label}</label>
-        <span className="field__hint" id={`${id}-hint`}>
+        <span className="sr-only" id={`${id}-hint`}>
           {hint}
         </span>
         <div className={`number-input${error ? " has-error" : ""}`}>

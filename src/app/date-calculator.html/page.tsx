@@ -40,19 +40,7 @@ export default function DateCalculatorPage() {
         <span aria-current="page">Date Calculator</span>
       </nav>
 
-      <header className="page-intro page-intro--tool">
-        <div>
-          <p className="eyebrow">OTHERS · DATE &amp; TIME</p>
-          <h1>Date Calculator</h1>
-          <p>
-            Count the exact days, weeks, and weekdays between two dates, or add and subtract years,
-            months, weeks, and days to find a future or past date.
-          </p>
-        </div>
-        <span className="intro-mark" aria-hidden="true">
-          📅
-        </span>
-      </header>
+      <h1 className="calculator-page__title">Date Calculator</h1>
       <PageAdRailLayout categoryId="other" currentPath="date-calculator.html">
 
       <DateCalculator />

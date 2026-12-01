@@ -95,8 +95,8 @@ export function MortgageCalculator() {
         <div className="calculator-workbench__inputs">
           <div className="input-grid">
         <div className="field">
-          <label htmlFor="mortgage-homePrice">Home Price ($)</label>
-          <span className="field__hint" id="mortgage-homePrice-hint">Purchase price of the property.</span>
+          <label title="Purchase price of the property." htmlFor="mortgage-homePrice">Home Price ($)</label>
+          <span className="sr-only" id="mortgage-homePrice-hint">Purchase price of the property.</span>
           <div className={`number-input${fieldError("homePrice") ? " has-error" : ""}`}>
             <input
               id="mortgage-homePrice"
@@ -117,10 +117,10 @@ export function MortgageCalculator() {
 
         <div className="field">
           <div className="field__label-row">
-            <label htmlFor="mortgage-downPayment">Down Payment</label>
+            <label title="Whole years from 1 to 50 (common: 15 or 30)." htmlFor="mortgage-downPayment">Down Payment</label>
             {renderUnitToggle("downPaymentUnit", "Down payment unit")}
           </div>
-          <span className="field__hint" id="mortgage-downPayment-hint">
+          <span className="sr-only" id="mortgage-downPayment-hint">
             {form.downPaymentUnit === "percent" ? "Percentage of home price (< 100%)." : "Upfront dollar amount (< home price)."}
           </span>
           <div className={`number-input${fieldError("downPayment") ? " has-error" : ""}`}>
@@ -143,7 +143,7 @@ export function MortgageCalculator() {
 
         <div className="field">
           <label htmlFor="mortgage-loanTermYears">Loan Term (Years)</label>
-          <span className="field__hint" id="mortgage-loanTermYears-hint">Whole years from 1 to 50 (common: 15 or 30).</span>
+          <span className="sr-only" id="mortgage-loanTermYears-hint">Whole years from 1 to 50 (common: 15 or 30).</span>
           <div className={`number-input${fieldError("loanTermYears") ? " has-error" : ""}`}>
             <input
               id="mortgage-loanTermYears"
@@ -163,8 +163,8 @@ export function MortgageCalculator() {
         </div>
 
         <div className="field">
-          <label htmlFor="mortgage-interestRate">Interest Rate (APR %)</label>
-          <span className="field__hint" id="mortgage-interestRate-hint">Annual nominal interest rate (0% to 50%).</span>
+          <label title="Annual nominal interest rate (0% to 50%)." htmlFor="mortgage-interestRate">Interest Rate (APR %)</label>
+          <span className="sr-only" id="mortgage-interestRate-hint">Annual nominal interest rate (0% to 50%).</span>
           <div className={`number-input${fieldError("interestRate") ? " has-error" : ""}`}>
             <input
               id="mortgage-interestRate"

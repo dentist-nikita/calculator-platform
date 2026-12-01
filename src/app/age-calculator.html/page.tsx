@@ -40,19 +40,7 @@ export default function AgeCalculatorPage() {
         <span aria-current="page">Age Calculator</span>
       </nav>
 
-      <header className="page-intro page-intro--tool">
-        <div>
-          <p className="eyebrow">OTHERS · DATE &amp; TIME</p>
-          <h1>Age Calculator</h1>
-          <p>
-            Find your exact calendar age in years, months, and days between a birth date and any
-            target date, along with total weeks, days, hours, and your next birthday countdown.
-          </p>
-        </div>
-        <span className="intro-mark" aria-hidden="true">
-          ⏱
-        </span>
-      </header>
+      <h1 className="calculator-page__title">Age Calculator</h1>
       <PageAdRailLayout categoryId="other" currentPath="age-calculator.html">
 
       <AgeCalculator />

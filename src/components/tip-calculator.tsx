@@ -58,8 +58,8 @@ export function TipCalculator() {
         <div className="calculator-workbench__inputs">
           <div className="input-grid">
         <div className="field">
-          <label htmlFor="tip-billAmount">Bill Amount ($)</label>
-          <span className="field__hint" id="tip-billAmount-hint">
+          <label title="Total bill amount before tip ($0 to $1,000,000)." htmlFor="tip-billAmount">Bill Amount ($)</label>
+          <span className="sr-only" id="tip-billAmount-hint">
             Total bill amount before tip ($0 to $1,000,000).
           </span>
           <div className={`number-input${fieldError("billAmount") ? " has-error" : ""}`}>
@@ -86,7 +86,7 @@ export function TipCalculator() {
 
         <div className="field">
           <div className="field__label-row">
-            <label htmlFor="tip-tipPercent">Tip Percentage (%)</label>
+            <label title="Whole number of people (1 to 100)." htmlFor="tip-tipPercent">Tip Percentage (%)</label>
             <div className="unit-toggle" role="group" aria-label="Tip percentage presets">
               {TIP_PRESETS.map((preset) => (
                 <button
@@ -101,7 +101,7 @@ export function TipCalculator() {
               ))}
             </div>
           </div>
-          <span className="field__hint" id="tip-tipPercent-hint">
+          <span className="sr-only" id="tip-tipPercent-hint">
             Choose a preset or enter 0% to 100%.
           </span>
           <div className={`number-input${fieldError("tipPercent") ? " has-error" : ""}`}>
@@ -128,7 +128,7 @@ export function TipCalculator() {
 
         <div className="field">
           <label htmlFor="tip-splitCount">Split Between (People)</label>
-          <span className="field__hint" id="tip-splitCount-hint">
+          <span className="sr-only" id="tip-splitCount-hint">
             Whole number of people (1 to 100).
           </span>
           <div className={`number-input${fieldError("splitCount") ? " has-error" : ""}`}>
@@ -157,7 +157,7 @@ export function TipCalculator() {
       <details className="mortgage-disclosure">
         <summary>Pre-tax tipping option (exclude sales tax)</summary>
         <div className="mortgage-disclosure__body">
-          <label className="checkbox-row">
+          <label title="Tax already included in the bill amount above." className="checkbox-row">
             <input
               type="checkbox"
               checked={form.excludeTaxFromTip}
@@ -169,7 +169,7 @@ export function TipCalculator() {
             <div className="input-grid">
               <div className="field">
                 <label htmlFor="tip-taxAmount">Included Sales Tax ($)</label>
-                <span className="field__hint" id="tip-taxAmount-hint">
+                <span className="sr-only" id="tip-taxAmount-hint">
                   Tax already included in the bill amount above.
                 </span>
                 <div className={`number-input${fieldError("taxAmount") ? " has-error" : ""}`}>

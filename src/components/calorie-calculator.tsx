@@ -93,8 +93,8 @@ export function CalorieCalculator() {
         <div className="calculator-workbench__inputs">
           <div className="input-grid">
         <div className="field">
-          <label htmlFor="cal-age">Age (years)</label>
-          <span className="field__hint" id="cal-age-hint">
+          <label title="Validated adult range: 15–100 years." htmlFor="cal-age">Age (years)</label>
+          <span className="sr-only" id="cal-age-hint">
             Validated adult range: 15–100 years.
           </span>
           <div className={`number-input${fieldError("age") ? " has-error" : ""}`}>
@@ -124,7 +124,7 @@ export function CalorieCalculator() {
           >
             Biological sex
           </span>
-          <span className="field__hint">
+          <span className="sr-only">
             Used by Mifflin-St Jeor and Revised Harris-Benedict.
           </span>
           <div
@@ -155,8 +155,8 @@ export function CalorieCalculator() {
         {form.unitSystem === "us" ? (
           <>
             <div className="field">
-              <label htmlFor="cal-heightFeet">Height (feet)</label>
-              <span className="field__hint" id="cal-heightFeet-hint">
+              <label title="Feet portion (3–8 ft)." htmlFor="cal-heightFeet">Height (feet)</label>
+              <span className="sr-only" id="cal-heightFeet-hint">
                 Feet portion (3–8 ft).
               </span>
               <div className={`number-input${fieldError("heightFeet") ? " has-error" : ""}`}>
@@ -180,8 +180,8 @@ export function CalorieCalculator() {
             </div>
 
             <div className="field">
-              <label htmlFor="cal-heightInches">Height (inches)</label>
-              <span className="field__hint" id="cal-heightInches-hint">
+              <label title="Remaining inches (0–11.9 in)." htmlFor="cal-heightInches">Height (inches)</label>
+              <span className="sr-only" id="cal-heightInches-hint">
                 Remaining inches (0–11.9 in).
               </span>
               <div className={`number-input${fieldError("heightInches") ? " has-error" : ""}`}>
@@ -205,8 +205,8 @@ export function CalorieCalculator() {
             </div>
 
             <div className="field">
-              <label htmlFor="cal-weightLbs">Weight (lbs)</label>
-              <span className="field__hint" id="cal-weightLbs-hint">
+              <label title="Body weight in pounds (55–770 lbs)." htmlFor="cal-weightLbs">Weight (lbs)</label>
+              <span className="sr-only" id="cal-weightLbs-hint">
                 Body weight in pounds (55–770 lbs).
               </span>
               <div className={`number-input${fieldError("weightLbs") ? " has-error" : ""}`}>
@@ -232,8 +232,8 @@ export function CalorieCalculator() {
         ) : (
           <>
             <div className="field">
-              <label htmlFor="cal-heightCm">Height (cm)</label>
-              <span className="field__hint" id="cal-heightCm-hint">
+              <label title="Height in centimeters (90–250 cm)." htmlFor="cal-heightCm">Height (cm)</label>
+              <span className="sr-only" id="cal-heightCm-hint">
                 Height in centimeters (90–250 cm).
               </span>
               <div className={`number-input${fieldError("heightCm") ? " has-error" : ""}`}>
@@ -257,8 +257,8 @@ export function CalorieCalculator() {
             </div>
 
             <div className="field">
-              <label htmlFor="cal-weightKg">Weight (kg)</label>
-              <span className="field__hint" id="cal-weightKg-hint">
+              <label title="Body weight in kilograms (25–350 kg)." htmlFor="cal-weightKg">Weight (kg)</label>
+              <span className="sr-only" id="cal-weightKg-hint">
                 Body weight in kilograms (25–350 kg).
               </span>
               <div className={`number-input${fieldError("weightKg") ? " has-error" : ""}`}>
@@ -284,8 +284,8 @@ export function CalorieCalculator() {
         )}
 
         <div className="field">
-          <label htmlFor="cal-activityLevel">Activity level</label>
-          <span className="field__hint" id="cal-activityLevel-hint">
+          <label title="Multiplies BMR to estimate Total Daily Energy Expenditure." htmlFor="cal-activityLevel">Activity level</label>
+          <span className="sr-only" id="cal-activityLevel-hint">
             Multiplies BMR to estimate Total Daily Energy Expenditure.
           </span>
           <div className="number-input">
@@ -319,8 +319,8 @@ export function CalorieCalculator() {
         <div className="mortgage-disclosure__body">
           <div className="input-grid">
             <div className="field">
-              <label htmlFor="cal-formula">BMR equation</label>
-              <span className="field__hint" id="cal-formula-hint">
+              <label title="Mifflin-St Jeor is the standard default for healthy adults." htmlFor="cal-formula">BMR equation</label>
+              <span className="sr-only" id="cal-formula-hint">
                 Mifflin-St Jeor is the standard default for healthy adults.
               </span>
               <div className="number-input">
@@ -353,7 +353,7 @@ export function CalorieCalculator() {
               >
                 Result energy unit
               </span>
-              <span className="field__hint">1 kcal = 4.184 kJ</span>
+              <span className="sr-only">1 kcal = 4.184 kJ</span>
               <div
                 className="mode-picker"
                 role="group"
@@ -381,8 +381,8 @@ export function CalorieCalculator() {
 
             {form.formula === "katch" && (
               <div className="field">
-                <label htmlFor="cal-bodyFatPct">Body fat percentage (%)</label>
-                <span className="field__hint" id="cal-bodyFatPct-hint">
+                <label title="Required for Katch-McArdle (3%–70%)." htmlFor="cal-bodyFatPct">Body fat percentage (%)</label>
+                <span className="sr-only" id="cal-bodyFatPct-hint">
                   Required for Katch-McArdle (3%–70%).
                 </span>
                 <div className={`number-input${fieldError("bodyFatPct") ? " has-error" : ""}`}>

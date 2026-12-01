@@ -40,19 +40,7 @@ export default function TipCalculatorPage() {
         <span aria-current="page">Tip Calculator</span>
       </nav>
 
-      <header className="page-intro page-intro--tool">
-        <div>
-          <p className="eyebrow">OTHERS · EVERYDAY UTILITY</p>
-          <h1>Tip Calculator</h1>
-          <p>
-            Quickly calculate tip amount, total bill, and equal per-person shares for restaurants,
-            delivery, or group services.
-          </p>
-        </div>
-        <span className="intro-mark" aria-hidden="true">
-          $
-        </span>
-      </header>
+      <h1 className="calculator-page__title">Tip Calculator</h1>
       <PageAdRailLayout categoryId="other" currentPath="tip-calculator.html">
 
       <TipCalculator />

@@ -40,17 +40,7 @@ export default function CalorieCalculatorPage() {
         <span aria-current="page">Calorie Calculator</span>
       </nav>
 
-      <header className="page-intro page-intro--tool">
-        <div>
-          <p className="eyebrow">HEALTH &amp; FITNESS · DAILY ENERGY</p>
-          <h1>Calorie Calculator</h1>
-          <p>
-            Estimate your daily maintenance calories (Total Daily Energy Expenditure) and explore
-            mild or moderate weight-loss and weight-gain targets using US or metric units.
-          </p>
-        </div>
-        <span className="intro-mark" aria-hidden="true">♥</span>
-      </header>
+      <h1 className="calculator-page__title">Calorie Calculator</h1>
       <PageAdRailLayout categoryId="health" currentPath="calorie-calculator.html">
 
       <CalorieCalculator />

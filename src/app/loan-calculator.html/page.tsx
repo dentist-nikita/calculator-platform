@@ -40,17 +40,7 @@ export default function LoanCalculatorPage() {
         <span aria-current="page">Loan Calculator</span>
       </nav>
 
-      <header className="page-intro page-intro--tool">
-        <div>
-          <p className="eyebrow">FINANCE · LOANS &amp; COMPOUNDING</p>
-          <h1>Loan Calculator</h1>
-          <p>
-            Compare fixed-rate amortized loans, deferred lump-sum loans, and predetermined-maturity
-            bonds across custom compounding and payment schedules.
-          </p>
-        </div>
-        <span className="intro-mark" aria-hidden="true">$</span>
-      </header>
+      <h1 className="calculator-page__title">Loan Calculator</h1>
       <PageAdRailLayout categoryId="financial" currentPath="loan-calculator.html">
 
       <LoanCalculator />

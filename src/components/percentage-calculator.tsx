@@ -64,7 +64,7 @@ export function PercentageCalculator() {
           return (
             <div className="field" key={field}>
               <label htmlFor={id}>{labels[index].label}</label>
-              <span className="field__hint" id={`${id}-hint`}>{labels[index].hint}</span>
+              <span className="sr-only" id={`${id}-hint`}>{labels[index].hint}</span>
               <div className={`number-input${error ? " has-error" : ""}`}>
                 <input
                   id={id}

@@ -57,8 +57,8 @@ export function AmortizationCalculator() {
         <div className="calculator-workbench__inputs">
           <div className="input-grid">
         <div className="field">
-          <label htmlFor="amort-loanAmount">Loan Amount ($)</label>
-          <span className="field__hint" id="amort-loanAmount-hint">Total principal borrowed.</span>
+          <label title="Total principal borrowed." htmlFor="amort-loanAmount">Loan Amount ($)</label>
+          <span className="sr-only" id="amort-loanAmount-hint">Total principal borrowed.</span>
           <div className={`number-input${fieldError("loanAmount") ? " has-error" : ""}`}>
             <input
               id="amort-loanAmount"
@@ -78,8 +78,8 @@ export function AmortizationCalculator() {
         </div>
 
         <div className="field">
-          <label htmlFor="amort-interestRate">Interest Rate (% APR)</label>
-          <span className="field__hint" id="amort-interestRate-hint">Annual percentage rate (0% to 100%).</span>
+          <label title="Annual percentage rate (0% to 100%)." htmlFor="amort-interestRate">Interest Rate (% APR)</label>
+          <span className="sr-only" id="amort-interestRate-hint">Annual percentage rate (0% to 100%).</span>
           <div className={`number-input${fieldError("interestRate") ? " has-error" : ""}`}>
             <input
               id="amort-interestRate"
@@ -99,8 +99,8 @@ export function AmortizationCalculator() {
         </div>
 
         <div className="field">
-          <label htmlFor="amort-loanTermYears">Loan Term (Years)</label>
-          <span className="field__hint" id="amort-loanTermYears-hint">Whole years (0 to 50).</span>
+          <label title="Whole years (0 to 50)." htmlFor="amort-loanTermYears">Loan Term (Years)</label>
+          <span className="sr-only" id="amort-loanTermYears-hint">Whole years (0 to 50).</span>
           <div className={`number-input${fieldError("loanTermYears") ? " has-error" : ""}`}>
             <input
               id="amort-loanTermYears"
@@ -120,8 +120,8 @@ export function AmortizationCalculator() {
         </div>
 
         <div className="field">
-          <label htmlFor="amort-loanTermMonths">Additional Months</label>
-          <span className="field__hint" id="amort-loanTermMonths-hint">Extra months beyond whole years.</span>
+          <label title="Extra months beyond whole years." htmlFor="amort-loanTermMonths">Additional Months</label>
+          <span className="sr-only" id="amort-loanTermMonths-hint">Extra months beyond whole years.</span>
           <div className={`number-input${fieldError("loanTermMonths") ? " has-error" : ""}`}>
             <input
               id="amort-loanTermMonths"
@@ -146,8 +146,8 @@ export function AmortizationCalculator() {
         <div className="mortgage-disclosure__body">
           <div className="input-grid">
             <div className="field">
-              <label htmlFor="amort-extraMonthly">Extra Monthly ($)</label>
-              <span className="field__hint" id="amort-extraMonthly-hint">Added to every monthly payment.</span>
+              <label title="Added to every monthly payment." htmlFor="amort-extraMonthly">Extra Monthly ($)</label>
+              <span className="sr-only" id="amort-extraMonthly-hint">Added to every monthly payment.</span>
               <div className={`number-input${fieldError("extraMonthly") ? " has-error" : ""}`}>
                 <input
                   id="amort-extraMonthly"
@@ -167,8 +167,8 @@ export function AmortizationCalculator() {
             </div>
 
             <div className="field">
-              <label htmlFor="amort-extraYearly">Extra Yearly ($)</label>
-              <span className="field__hint" id="amort-extraYearly-hint">Applied every 12th month.</span>
+              <label title="Applied every 12th month." htmlFor="amort-extraYearly">Extra Yearly ($)</label>
+              <span className="sr-only" id="amort-extraYearly-hint">Applied every 12th month.</span>
               <div className={`number-input${fieldError("extraYearly") ? " has-error" : ""}`}>
                 <input
                   id="amort-extraYearly"
@@ -188,8 +188,8 @@ export function AmortizationCalculator() {
             </div>
 
             <div className="field">
-              <label htmlFor="amort-extraOneTime">One-Time Extra ($ in Month 1)</label>
-              <span className="field__hint" id="amort-extraOneTime-hint">Single lump-sum principal payment.</span>
+              <label title="Single lump-sum principal payment." htmlFor="amort-extraOneTime">One-Time Extra ($ in Month 1)</label>
+              <span className="sr-only" id="amort-extraOneTime-hint">Single lump-sum principal payment.</span>
               <div className={`number-input${fieldError("extraOneTime") ? " has-error" : ""}`}>
                 <input
                   id="amort-extraOneTime"

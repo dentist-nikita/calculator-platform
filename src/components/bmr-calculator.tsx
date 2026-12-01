@@ -84,8 +84,8 @@ export function BmrCalculator() {
         <div className="calculator-workbench__inputs">
           <div className="input-grid">
         <div className="field">
-          <label htmlFor="bmr-age">Age (years)</label>
-          <span className="field__hint" id="bmr-age-hint">
+          <label title="Validated adult range: 15–100 years." htmlFor="bmr-age">Age (years)</label>
+          <span className="sr-only" id="bmr-age-hint">
             Validated adult range: 15–100 years.
           </span>
           <div className={`number-input${fieldError("age") ? " has-error" : ""}`}>
@@ -115,7 +115,7 @@ export function BmrCalculator() {
           >
             Biological sex
           </span>
-          <span className="field__hint">
+          <span className="sr-only">
             Used by Mifflin-St Jeor and Revised Harris-Benedict.
           </span>
           <div className="mode-picker" role="group" aria-labelledby="bmr-sex-label" style={{ marginBottom: 0 }}>
@@ -141,8 +141,8 @@ export function BmrCalculator() {
         {form.unitSystem === "us" ? (
           <>
             <div className="field">
-              <label htmlFor="bmr-heightFeet">Height (feet)</label>
-              <span className="field__hint" id="bmr-heightFeet-hint">
+              <label title="Feet portion (3–8 ft)." htmlFor="bmr-heightFeet">Height (feet)</label>
+              <span className="sr-only" id="bmr-heightFeet-hint">
                 Feet portion (3–8 ft).
               </span>
               <div className={`number-input${fieldError("heightFeet") ? " has-error" : ""}`}>
@@ -166,8 +166,8 @@ export function BmrCalculator() {
             </div>
 
             <div className="field">
-              <label htmlFor="bmr-heightInches">Height (inches)</label>
-              <span className="field__hint" id="bmr-heightInches-hint">
+              <label title="Remaining inches (0–11.9 in)." htmlFor="bmr-heightInches">Height (inches)</label>
+              <span className="sr-only" id="bmr-heightInches-hint">
                 Remaining inches (0–11.9 in).
               </span>
               <div className={`number-input${fieldError("heightInches") ? " has-error" : ""}`}>
@@ -191,8 +191,8 @@ export function BmrCalculator() {
             </div>
 
             <div className="field">
-              <label htmlFor="bmr-weightLbs">Weight (lbs)</label>
-              <span className="field__hint" id="bmr-weightLbs-hint">
+              <label title="Body weight in pounds (55–770 lbs)." htmlFor="bmr-weightLbs">Weight (lbs)</label>
+              <span className="sr-only" id="bmr-weightLbs-hint">
                 Body weight in pounds (55–770 lbs).
               </span>
               <div className={`number-input${fieldError("weightLbs") ? " has-error" : ""}`}>
@@ -218,8 +218,8 @@ export function BmrCalculator() {
         ) : (
           <>
             <div className="field">
-              <label htmlFor="bmr-heightCm">Height (cm)</label>
-              <span className="field__hint" id="bmr-heightCm-hint">
+              <label title="Height in centimeters (90–250 cm)." htmlFor="bmr-heightCm">Height (cm)</label>
+              <span className="sr-only" id="bmr-heightCm-hint">
                 Height in centimeters (90–250 cm).
               </span>
               <div className={`number-input${fieldError("heightCm") ? " has-error" : ""}`}>
@@ -243,8 +243,8 @@ export function BmrCalculator() {
             </div>
 
             <div className="field">
-              <label htmlFor="bmr-weightKg">Weight (kg)</label>
-              <span className="field__hint" id="bmr-weightKg-hint">
+              <label title="Body weight in kilograms (25–350 kg)." htmlFor="bmr-weightKg">Weight (kg)</label>
+              <span className="sr-only" id="bmr-weightKg-hint">
                 Body weight in kilograms (25–350 kg).
               </span>
               <div className={`number-input${fieldError("weightKg") ? " has-error" : ""}`}>
@@ -275,8 +275,8 @@ export function BmrCalculator() {
         <div className="mortgage-disclosure__body">
           <div className="input-grid">
             <div className="field">
-              <label htmlFor="bmr-formula">BMR equation</label>
-              <span className="field__hint" id="bmr-formula-hint">
+              <label title="Mifflin-St Jeor is the standard default for healthy adults." htmlFor="bmr-formula">BMR equation</label>
+              <span className="sr-only" id="bmr-formula-hint">
                 Mifflin-St Jeor is the standard default for healthy adults.
               </span>
               <div className="number-input">
@@ -309,7 +309,7 @@ export function BmrCalculator() {
               >
                 Result energy unit
               </span>
-              <span className="field__hint">1 kcal = 4.184 kJ</span>
+              <span className="sr-only">1 kcal = 4.184 kJ</span>
               <div
                 className="mode-picker"
                 role="group"
@@ -337,8 +337,8 @@ export function BmrCalculator() {
 
             {form.formula === "katch" && (
               <div className="field">
-                <label htmlFor="bmr-bodyFatPct">Body fat percentage (%)</label>
-                <span className="field__hint" id="bmr-bodyFatPct-hint">
+                <label title="Required for Katch-McArdle (3%–70%)." htmlFor="bmr-bodyFatPct">Body fat percentage (%)</label>
+                <span className="sr-only" id="bmr-bodyFatPct-hint">
                   Required for Katch-McArdle (3%–70%).
                 </span>
                 <div className={`number-input${fieldError("bodyFatPct") ? " has-error" : ""}`}>

@@ -198,8 +198,8 @@ export function ScientificCalculator() {
         }}
       >
         <div className="field" style={{ marginBottom: "12px" }}>
-          <label htmlFor={inputId}>Expression</label>
-          <span className="field__hint" id={hintId}>
+          <label title="Type or tap keys. Supports +, −, *, /, %, ^, pi, e, ans, trig, log, ln, sqrt, cbrt, and fact()." htmlFor={inputId}>Expression</label>
+          <span className="sr-only" id={hintId}>
             Type or tap keys. Supports +, −, *, /, %, ^, pi, e, ans, trig, log, ln, sqrt, cbrt, and fact().
           </span>
           <input

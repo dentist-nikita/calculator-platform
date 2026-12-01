@@ -40,17 +40,7 @@ export default function AutoLoanCalculatorPage() {
         <span aria-current="page">Auto Loan Calculator</span>
       </nav>
 
-      <header className="page-intro page-intro--tool">
-        <div>
-          <p className="eyebrow">FINANCE · AUTO FINANCING</p>
-          <h1>Auto Loan Calculator</h1>
-          <p>
-            Estimate your monthly car payment, upfront cash due at signing, sales tax, and total
-            borrowing cost with optional trade-in and fee financing.
-          </p>
-        </div>
-        <span className="intro-mark" aria-hidden="true">$</span>
-      </header>
+      <h1 className="calculator-page__title">Auto Loan Calculator</h1>
       <PageAdRailLayout categoryId="financial" currentPath="auto-loan-calculator.html">
 
       <AutoLoanCalculator />

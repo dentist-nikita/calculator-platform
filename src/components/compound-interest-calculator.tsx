@@ -127,8 +127,8 @@ export function CompoundInterestCalculator() {
             <div className="calculator-workbench__inputs">
               <div className="input-grid">
             <div className="field">
-              <label htmlFor="ci-principal">Initial Principal ($)</label>
-              <span className="field__hint" id="ci-principal-hint">
+              <label title="Starting investment amount ($0 to $100,000,000)." htmlFor="ci-principal">Initial Principal ($)</label>
+              <span className="sr-only" id="ci-principal-hint">
                 Starting investment amount ($0 to $100,000,000).
               </span>
               <div className={`number-input${growthError("principal") ? " has-error" : ""}`}>
@@ -152,8 +152,8 @@ export function CompoundInterestCalculator() {
             </div>
 
             <div className="field">
-              <label htmlFor="ci-interestRate">Interest Rate (APR %)</label>
-              <span className="field__hint" id="ci-interestRate-hint">
+              <label title="Nominal annual interest rate (0% to 100%)." htmlFor="ci-interestRate">Interest Rate (APR %)</label>
+              <span className="sr-only" id="ci-interestRate-hint">
                 Nominal annual interest rate (0% to 100%).
               </span>
               <div className={`number-input${growthError("interestRate") ? " has-error" : ""}`}>
@@ -177,8 +177,8 @@ export function CompoundInterestCalculator() {
             </div>
 
             <div className="field">
-              <label htmlFor="ci-compoundingFrequency">Compounding Frequency</label>
-              <span className="field__hint" id="ci-compoundingFrequency-hint">
+              <label title="How often interest is compounded per year." htmlFor="ci-compoundingFrequency">Compounding Frequency</label>
+              <span className="sr-only" id="ci-compoundingFrequency-hint">
                 How often interest is compounded per year.
               </span>
               <div className="number-input">
@@ -201,8 +201,8 @@ export function CompoundInterestCalculator() {
             </div>
 
             <div className="field">
-              <label htmlFor="ci-years">Investment Length (Years)</label>
-              <span className="field__hint" id="ci-years-hint">
+              <label title="Duration in years (0 to 100)." htmlFor="ci-years">Investment Length (Years)</label>
+              <span className="sr-only" id="ci-years-hint">
                 Duration in years (0 to 100).
               </span>
               <div className={`number-input${growthError("years") ? " has-error" : ""}`}>
@@ -231,8 +231,8 @@ export function CompoundInterestCalculator() {
             <div className="mortgage-disclosure__body">
               <div className="input-grid">
                 <div className="field">
-                  <label htmlFor="ci-monthlyContribution">Monthly Contribution ($/mo)</label>
-                  <span className="field__hint" id="ci-monthlyContribution-hint">
+                  <label title="Optional recurring deposit at the end of each month." htmlFor="ci-monthlyContribution">Monthly Contribution ($/mo)</label>
+                  <span className="sr-only" id="ci-monthlyContribution-hint">
                     Optional recurring deposit at the end of each month.
                   </span>
                   <div
@@ -370,8 +370,8 @@ export function CompoundInterestCalculator() {
             <div className="calculator-workbench__inputs">
               <div className="input-grid">
             <div className="field">
-              <label htmlFor="ci-convert-rate">Input Interest Rate (%)</label>
-              <span className="field__hint" id="ci-convert-rate-hint">
+              <label title="Nominal interest rate to convert (0% to 100%)." htmlFor="ci-convert-rate">Input Interest Rate (%)</label>
+              <span className="sr-only" id="ci-convert-rate-hint">
                 Nominal interest rate to convert (0% to 100%).
               </span>
               <div className={`number-input${convertError("rate") ? " has-error" : ""}`}>
@@ -395,8 +395,8 @@ export function CompoundInterestCalculator() {
             </div>
 
             <div className="field">
-              <label htmlFor="ci-fromFrequency">Input Compounding Frequency</label>
-              <span className="field__hint" id="ci-fromFrequency-hint">
+              <label title="Compounding frequency of the rate you entered." htmlFor="ci-fromFrequency">Input Compounding Frequency</label>
+              <span className="sr-only" id="ci-fromFrequency-hint">
                 Compounding frequency of the rate you entered.
               </span>
               <div className="number-input">
@@ -419,8 +419,8 @@ export function CompoundInterestCalculator() {
             </div>
 
             <div className="field">
-              <label htmlFor="ci-toFrequency">Target Compounding Frequency</label>
-              <span className="field__hint" id="ci-toFrequency-hint">
+              <label title="Target frequency to express the equivalent rate." htmlFor="ci-toFrequency">Target Compounding Frequency</label>
+              <span className="sr-only" id="ci-toFrequency-hint">
                 Target frequency to express the equivalent rate.
               </span>
               <div className="number-input">

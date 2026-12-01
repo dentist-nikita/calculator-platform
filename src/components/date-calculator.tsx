@@ -91,8 +91,8 @@ export function DateCalculator() {
         <>
           <div className="input-grid">
             <div className="field">
-              <label htmlFor="date-startDate">Start Date</label>
-              <span className="field__hint" id="date-startDate-hint">
+              <label title="First date in the range (YYYY-MM-DD)." htmlFor="date-startDate">Start Date</label>
+              <span className="sr-only" id="date-startDate-hint">
                 First date in the range (YYYY-MM-DD).
               </span>
               <div className={`number-input${fieldError("startDate") ? " has-error" : ""}`}>
@@ -114,8 +114,8 @@ export function DateCalculator() {
             </div>
 
             <div className="field">
-              <label htmlFor="date-endDate">End Date</label>
-              <span className="field__hint" id="date-endDate-hint">
+              <label title="Second date in the range (YYYY-MM-DD)." htmlFor="date-endDate">End Date</label>
+              <span className="sr-only" id="date-endDate-hint">
                 Second date in the range (YYYY-MM-DD).
               </span>
               <div className={`number-input${fieldError("endDate") ? " has-error" : ""}`}>
@@ -137,7 +137,7 @@ export function DateCalculator() {
             </div>
           </div>
 
-          <label className="checkbox-row" style={{ marginTop: "16px", marginBottom: 0 }}>
+          <label title="Base date to offset from (YYYY-MM-DD)." className="checkbox-row" style={{ marginTop: "16px", marginBottom: 0 }}>
             <input
               type="checkbox"
               checked={between.includeEndDay}
@@ -150,7 +150,7 @@ export function DateCalculator() {
         <div className="input-grid">
           <div className="field">
             <label htmlFor="date-baseDate">Start Date</label>
-            <span className="field__hint" id="date-baseDate-hint">
+            <span className="sr-only" id="date-baseDate-hint">
               Base date to offset from (YYYY-MM-DD).
             </span>
             <div className={`number-input${fieldError("baseDate") ? " has-error" : ""}`}>
@@ -172,10 +172,10 @@ export function DateCalculator() {
           </div>
 
           <div className="field">
-            <span className="field__hint" style={{ marginBottom: "4px", fontWeight: 700, color: "#23332d" }}>
+            <span className="sr-only" style={{ marginBottom: "4px", fontWeight: 700, color: "#23332d" }}>
               Operation
             </span>
-            <span className="field__hint">Choose whether to move forward or backward.</span>
+            <span className="sr-only">Choose whether to move forward or backward.</span>
             <div className="unit-toggle" role="group" aria-label="Add or subtract">
               <button
                 type="button"
@@ -211,7 +211,7 @@ export function DateCalculator() {
             return (
               <div className="field" key={key}>
                 <label htmlFor={id}>{label}</label>
-                <span className="field__hint" id={`${id}-hint`}>
+                <span className="sr-only" id={`${id}-hint`}>
                   {hint}
                 </span>
                 <div className={`number-input${err ? " has-error" : ""}`}>

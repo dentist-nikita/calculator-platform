@@ -60,8 +60,8 @@ export function AutoLoanCalculator() {
         <div className="calculator-workbench__inputs">
           <div className="input-grid">
         <div className="field">
-          <label htmlFor="auto-vehiclePrice">Auto Price ($)</label>
-          <span className="field__hint" id="auto-vehiclePrice-hint">Negotiated vehicle purchase price.</span>
+          <label title="Negotiated vehicle purchase price." htmlFor="auto-vehiclePrice">Auto Price ($)</label>
+          <span className="sr-only" id="auto-vehiclePrice-hint">Negotiated vehicle purchase price.</span>
           <div className={`number-input${fieldError("vehiclePrice") ? " has-error" : ""}`}>
             <input
               id="auto-vehiclePrice"
@@ -81,8 +81,8 @@ export function AutoLoanCalculator() {
         </div>
 
         <div className="field">
-          <label htmlFor="auto-loanTermMonths">Loan Term (Months)</label>
-          <span className="field__hint" id="auto-loanTermMonths-hint">Whole months from 1 to 120 (e.g., 36, 48, 60, 72).</span>
+          <label title="Whole months from 1 to 120 (e.g., 36, 48, 60, 72)." htmlFor="auto-loanTermMonths">Loan Term (Months)</label>
+          <span className="sr-only" id="auto-loanTermMonths-hint">Whole months from 1 to 120 (e.g., 36, 48, 60, 72).</span>
           <div className={`number-input${fieldError("loanTermMonths") ? " has-error" : ""}`}>
             <input
               id="auto-loanTermMonths"
@@ -102,8 +102,8 @@ export function AutoLoanCalculator() {
         </div>
 
         <div className="field">
-          <label htmlFor="auto-interestRate">Interest Rate (% APR)</label>
-          <span className="field__hint" id="auto-interestRate-hint">Annual percentage rate (0% to 100%).</span>
+          <label title="Annual percentage rate (0% to 100%)." htmlFor="auto-interestRate">Interest Rate (% APR)</label>
+          <span className="sr-only" id="auto-interestRate-hint">Annual percentage rate (0% to 100%).</span>
           <div className={`number-input${fieldError("interestRate") ? " has-error" : ""}`}>
             <input
               id="auto-interestRate"
@@ -123,8 +123,8 @@ export function AutoLoanCalculator() {
         </div>
 
         <div className="field">
-          <label htmlFor="auto-downPayment">Down Payment ($)</label>
-          <span className="field__hint" id="auto-downPayment-hint">Cash paid upfront at signing.</span>
+          <label title="Cash paid upfront at signing." htmlFor="auto-downPayment">Down Payment ($)</label>
+          <span className="sr-only" id="auto-downPayment-hint">Cash paid upfront at signing.</span>
           <div className={`number-input${fieldError("downPayment") ? " has-error" : ""}`}>
             <input
               id="auto-downPayment"
@@ -144,8 +144,8 @@ export function AutoLoanCalculator() {
         </div>
 
         <div className="field">
-          <label htmlFor="auto-salesTaxRate">Sales Tax (%)</label>
-          <span className="field__hint" id="auto-salesTaxRate-hint">State &amp; local tax rate (0% to 25%).</span>
+          <label title="State &amp; local tax rate (0% to 25%)." htmlFor="auto-salesTaxRate">Sales Tax (%)</label>
+          <span className="sr-only" id="auto-salesTaxRate-hint">State &amp; local tax rate (0% to 25%).</span>
           <div className={`number-input${fieldError("salesTaxRate") ? " has-error" : ""}`}>
             <input
               id="auto-salesTaxRate"
@@ -165,8 +165,8 @@ export function AutoLoanCalculator() {
         </div>
 
         <div className="field">
-          <label htmlFor="auto-titleAndFees">Title, Registration &amp; Fees ($)</label>
-          <span className="field__hint" id="auto-titleAndFees-hint">Doc, title, and registration fees.</span>
+          <label title="Doc, title, and registration fees." htmlFor="auto-titleAndFees">Title, Registration &amp; Fees ($)</label>
+          <span className="sr-only" id="auto-titleAndFees-hint">Doc, title, and registration fees.</span>
           <div className={`number-input${fieldError("titleAndFees") ? " has-error" : ""}`}>
             <input
               id="auto-titleAndFees"
@@ -189,7 +189,7 @@ export function AutoLoanCalculator() {
       <details className="mortgage-disclosure">
         <summary>Trade-in, cash incentives &amp; tax financing options</summary>
         <div className="mortgage-disclosure__body">
-          <label className="checkbox-row" htmlFor="auto-includeTaxesAndFees">
+          <label title="Manufacturer or dealer cash rebate." className="checkbox-row" htmlFor="auto-includeTaxesAndFees">
             <input
               id="auto-includeTaxesAndFees"
               type="checkbox"
@@ -202,7 +202,7 @@ export function AutoLoanCalculator() {
           <div className="input-grid">
             <div className="field">
               <label htmlFor="auto-cashIncentives">Cash Incentives / Rebates ($)</label>
-              <span className="field__hint" id="auto-cashIncentives-hint">Manufacturer or dealer cash rebate.</span>
+              <span className="sr-only" id="auto-cashIncentives-hint">Manufacturer or dealer cash rebate.</span>
               <div className={`number-input${fieldError("cashIncentives") ? " has-error" : ""}`}>
                 <input
                   id="auto-cashIncentives"
@@ -222,8 +222,8 @@ export function AutoLoanCalculator() {
             </div>
 
             <div className="field">
-              <label htmlFor="auto-tradeInValue">Trade-in Value ($)</label>
-              <span className="field__hint" id="auto-tradeInValue-hint">Agreed allowance for your current vehicle.</span>
+              <label title="Agreed allowance for your current vehicle." htmlFor="auto-tradeInValue">Trade-in Value ($)</label>
+              <span className="sr-only" id="auto-tradeInValue-hint">Agreed allowance for your current vehicle.</span>
               <div className={`number-input${fieldError("tradeInValue") ? " has-error" : ""}`}>
                 <input
                   id="auto-tradeInValue"
@@ -243,8 +243,8 @@ export function AutoLoanCalculator() {
             </div>
 
             <div className="field">
-              <label htmlFor="auto-tradeInOwed">Amount Owed on Trade-in ($)</label>
-              <span className="field__hint" id="auto-tradeInOwed-hint">Remaining payoff balance on your trade-in.</span>
+              <label title="Remaining payoff balance on your trade-in." htmlFor="auto-tradeInOwed">Amount Owed on Trade-in ($)</label>
+              <span className="sr-only" id="auto-tradeInOwed-hint">Remaining payoff balance on your trade-in.</span>
               <div className={`number-input${fieldError("tradeInOwed") ? " has-error" : ""}`}>
                 <input
                   id="auto-tradeInOwed"

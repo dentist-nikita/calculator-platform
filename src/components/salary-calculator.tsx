@@ -66,8 +66,8 @@ export function SalaryCalculator() {
         <div className="calculator-workbench__inputs">
           <div className="input-grid">
         <div className="field">
-          <label htmlFor="salary-amount">Salary Amount ($)</label>
-          <span className="field__hint" id="salary-amount-hint">
+          <label title="Gross pay before taxes and deductions." htmlFor="salary-amount">Salary Amount ($)</label>
+          <span className="sr-only" id="salary-amount-hint">
             Gross pay before taxes and deductions.
           </span>
           <div className={`number-input${fieldError("amount") ? " has-error" : ""}`}>
@@ -93,8 +93,8 @@ export function SalaryCalculator() {
         </div>
 
         <div className="field">
-          <label htmlFor="salary-period">Pay Frequency</label>
-          <span className="field__hint" id="salary-period-hint">
+          <label title="Period for the entered salary amount." htmlFor="salary-period">Pay Frequency</label>
+          <span className="sr-only" id="salary-period-hint">
             Period for the entered salary amount.
           </span>
           <div className="number-input">
@@ -115,8 +115,8 @@ export function SalaryCalculator() {
         </div>
 
         <div className="field">
-          <label htmlFor="salary-hoursPerWeek">Hours per Week</label>
-          <span className="field__hint" id="salary-hoursPerWeek-hint">
+          <label title="Standard full-time is 40 hours/week." htmlFor="salary-hoursPerWeek">Hours per Week</label>
+          <span className="sr-only" id="salary-hoursPerWeek-hint">
             Standard full-time is 40 hours/week.
           </span>
           <div className={`number-input${fieldError("hoursPerWeek") ? " has-error" : ""}`}>
@@ -142,8 +142,8 @@ export function SalaryCalculator() {
         </div>
 
         <div className="field">
-          <label htmlFor="salary-daysPerWeek">Days per Week</label>
-          <span className="field__hint" id="salary-daysPerWeek-hint">
+          <label title="Standard workweek is 5 days/week." htmlFor="salary-daysPerWeek">Days per Week</label>
+          <span className="sr-only" id="salary-daysPerWeek-hint">
             Standard workweek is 5 days/week.
           </span>
           <div className={`number-input${fieldError("daysPerWeek") ? " has-error" : ""}`}>
@@ -169,8 +169,8 @@ export function SalaryCalculator() {
         </div>
 
         <div className="field">
-          <label htmlFor="salary-holidaysPerYear">Holidays per Year</label>
-          <span className="field__hint" id="salary-holidaysPerYear-hint">
+          <label title="Unpaid holidays or non-working holidays." htmlFor="salary-holidaysPerYear">Holidays per Year</label>
+          <span className="sr-only" id="salary-holidaysPerYear-hint">
             Unpaid holidays or non-working holidays.
           </span>
           <div className={`number-input${fieldError("holidaysPerYear") ? " has-error" : ""}`}>
@@ -196,8 +196,8 @@ export function SalaryCalculator() {
         </div>
 
         <div className="field">
-          <label htmlFor="salary-vacationDaysPerYear">Vacation Days per Year</label>
-          <span className="field__hint" id="salary-vacationDaysPerYear-hint">
+          <label title="Unpaid vacation or PTO days off per year." htmlFor="salary-vacationDaysPerYear">Vacation Days per Year</label>
+          <span className="sr-only" id="salary-vacationDaysPerYear-hint">
             Unpaid vacation or PTO days off per year.
           </span>
           <div className={`number-input${fieldError("vacationDaysPerYear") ? " has-error" : ""}`}>

@@ -40,17 +40,7 @@ export default function AmortizationCalculatorPage() {
         <span aria-current="page">Amortization Calculator</span>
       </nav>
 
-      <header className="page-intro page-intro--tool">
-        <div>
-          <p className="eyebrow">FINANCE · MORTGAGE &amp; REAL ESTATE</p>
-          <h1>Amortization Calculator</h1>
-          <p>
-            See how each monthly payment splits between principal and interest over time, and test
-            how extra principal payments reduce total interest and shorten payoff.
-          </p>
-        </div>
-        <span className="intro-mark" aria-hidden="true">$</span>
-      </header>
+      <h1 className="calculator-page__title">Amortization Calculator</h1>
       <PageAdRailLayout categoryId="financial" currentPath="amortization-calculator.html">
 
       <AmortizationCalculator />

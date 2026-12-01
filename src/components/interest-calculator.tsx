@@ -74,8 +74,8 @@ export function InterestCalculator() {
         <div className="calculator-workbench__inputs">
           <div className="input-grid">
         <div className="field">
-          <label htmlFor="int-initialInvestment">Initial Investment ($)</label>
-          <span className="field__hint" id="int-initialInvestment-hint">
+          <label title="Starting principal balance ($0 to $100,000,000)." htmlFor="int-initialInvestment">Initial Investment ($)</label>
+          <span className="sr-only" id="int-initialInvestment-hint">
             Starting principal balance ($0 to $100,000,000).
           </span>
           <div className={`number-input${fieldError("initialInvestment") ? " has-error" : ""}`}>
@@ -101,8 +101,8 @@ export function InterestCalculator() {
         </div>
 
         <div className="field">
-          <label htmlFor="int-annualContribution">Annual Contribution ($/yr)</label>
-          <span className="field__hint" id="int-annualContribution-hint">
+          <label title="Optional yearly addition ($0 to $10,000,000)." htmlFor="int-annualContribution">Annual Contribution ($/yr)</label>
+          <span className="sr-only" id="int-annualContribution-hint">
             Optional yearly addition ($0 to $10,000,000).
           </span>
           <div className={`number-input${fieldError("annualContribution") ? " has-error" : ""}`}>
@@ -128,8 +128,8 @@ export function InterestCalculator() {
         </div>
 
         <div className="field">
-          <label htmlFor="int-monthlyContribution">Monthly Contribution ($/mo)</label>
-          <span className="field__hint" id="int-monthlyContribution-hint">
+          <label title="Optional monthly addition ($0 to $10,000,000)." htmlFor="int-monthlyContribution">Monthly Contribution ($/mo)</label>
+          <span className="sr-only" id="int-monthlyContribution-hint">
             Optional monthly addition ($0 to $10,000,000).
           </span>
           <div className={`number-input${fieldError("monthlyContribution") ? " has-error" : ""}`}>
@@ -155,8 +155,8 @@ export function InterestCalculator() {
         </div>
 
         <div className="field">
-          <label htmlFor="int-interestRate">Interest Rate (APR %)</label>
-          <span className="field__hint" id="int-interestRate-hint">
+          <label title="Annual nominal interest rate (0% to 100%)." htmlFor="int-interestRate">Interest Rate (APR %)</label>
+          <span className="sr-only" id="int-interestRate-hint">
             Annual nominal interest rate (0% to 100%).
           </span>
           <div className={`number-input${fieldError("interestRate") ? " has-error" : ""}`}>
@@ -182,8 +182,8 @@ export function InterestCalculator() {
         </div>
 
         <div className="field">
-          <label htmlFor="int-compoundingFrequency">Compounding Frequency</label>
-          <span className="field__hint" id="int-compoundingFrequency-hint">
+          <label title="How often interest compounds per year." htmlFor="int-compoundingFrequency">Compounding Frequency</label>
+          <span className="sr-only" id="int-compoundingFrequency-hint">
             How often interest compounds per year.
           </span>
           <div className="number-input">
@@ -206,8 +206,8 @@ export function InterestCalculator() {
         </div>
 
         <div className="field">
-          <label htmlFor="int-years">Investment Length (Years)</label>
-          <span className="field__hint" id="int-years-hint">
+          <label title="Whole years from 0 to 100." htmlFor="int-years">Investment Length (Years)</label>
+          <span className="sr-only" id="int-years-hint">
             Whole years from 0 to 100.
           </span>
           <div className={`number-input${fieldError("years") ? " has-error" : ""}`}>
@@ -231,8 +231,8 @@ export function InterestCalculator() {
         </div>
 
         <div className="field">
-          <label htmlFor="int-months">Additional Months</label>
-          <span className="field__hint" id="int-months-hint">
+          <label title="Extra months (0 to 11)." htmlFor="int-months">Additional Months</label>
+          <span className="sr-only" id="int-months-hint">
             Extra months (0 to 11).
           </span>
           <div className={`number-input${fieldError("months") ? " has-error" : ""}`}>
@@ -257,7 +257,7 @@ export function InterestCalculator() {
 
         <div className="field">
           <span className="field__label">Contribution Timing</span>
-          <span className="field__hint" id="int-timing-hint">
+          <span className="sr-only" id="int-timing-hint">
             Contribute at the start or end of each period.
           </span>
           <div
@@ -289,8 +289,8 @@ export function InterestCalculator() {
         <div className="mortgage-disclosure__body">
           <div className="input-grid">
             <div className="field">
-              <label htmlFor="int-taxRate">Marginal Tax Rate (%)</label>
-              <span className="field__hint" id="int-taxRate-hint">
+              <label title="Tax applied to interest earned (0% to 99.99%)." htmlFor="int-taxRate">Marginal Tax Rate (%)</label>
+              <span className="sr-only" id="int-taxRate-hint">
                 Tax applied to interest earned (0% to 99.99%).
               </span>
               <div className={`number-input${fieldError("taxRate") ? " has-error" : ""}`}>
@@ -316,8 +316,8 @@ export function InterestCalculator() {
             </div>
 
             <div className="field">
-              <label htmlFor="int-inflationRate">Inflation Rate (%)</label>
-              <span className="field__hint" id="int-inflationRate-hint">
+              <label title="Annual inflation rate for purchasing power (0% to 50%)." htmlFor="int-inflationRate">Inflation Rate (%)</label>
+              <span className="sr-only" id="int-inflationRate-hint">
                 Annual inflation rate for purchasing power (0% to 50%).
               </span>
               <div className={`number-input${fieldError("inflationRate") ? " has-error" : ""}`}>

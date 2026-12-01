@@ -40,17 +40,7 @@ export default function MortgageCalculatorPage() {
         <span aria-current="page">Mortgage Calculator</span>
       </nav>
 
-      <header className="page-intro page-intro--tool">
-        <div>
-          <p className="eyebrow">FINANCE · MORTGAGE &amp; REAL ESTATE</p>
-          <h1>Mortgage Calculator</h1>
-          <p>
-            Estimate your monthly principal and interest payment, include optional property taxes,
-            insurance, PMI, and HOA costs, and explore how extra payments shorten your loan term.
-          </p>
-        </div>
-        <span className="intro-mark" aria-hidden="true">$</span>
-      </header>
+      <h1 className="calculator-page__title">Mortgage Calculator</h1>
       <PageAdRailLayout categoryId="financial" currentPath="mortgage-calculator.html">
 
       <MortgageCalculator />

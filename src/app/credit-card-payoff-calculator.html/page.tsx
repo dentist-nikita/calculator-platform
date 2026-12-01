@@ -40,17 +40,7 @@ export default function CreditCardPayoffCalculatorPage() {
         <span aria-current="page">Credit Cards Payoff Calculator</span>
       </nav>
 
-      <header className="page-intro page-intro--tool">
-        <div>
-          <p className="eyebrow">FINANCE · DEBT &amp; CREDIT</p>
-          <h1>Credit Cards Payoff Calculator</h1>
-          <p>
-            Compare the Debt Avalanche (highest APR first) and Debt Snowball (lowest balance first)
-            strategies across up to 5 credit cards to see your payoff timeline and total interest.
-          </p>
-        </div>
-        <span className="intro-mark" aria-hidden="true">$</span>
-      </header>
+      <h1 className="calculator-page__title">Credit Cards Payoff Calculator</h1>
       <PageAdRailLayout categoryId="financial" currentPath="credit-card-payoff-calculator.html">
 
       <CreditCardPayoffCalculator />

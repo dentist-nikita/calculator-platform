@@ -12,14 +12,7 @@ export default function PercentagePage() {
   return (
     <div className="page-shell inner-page calculator-page">
       <nav className="breadcrumbs" aria-label="Breadcrumb"><Link href="/">Home</Link><span aria-hidden="true">/</span><Link href="/math">Math</Link><span aria-hidden="true">/</span><span aria-current="page">Percentage Calculator</span></nav>
-      <header className="page-intro page-intro--tool">
-        <div>
-          <p className="eyebrow">MATH · PERCENTAGES</p>
-          <h1>Percentage Calculator</h1>
-          <p>Find a percent of a whole, calculate a change from an old value, or compare two values. Choose the question that matches what you need.</p>
-        </div>
-        <span className="intro-mark" aria-hidden="true">%</span>
-      </header>
+      <h1 className="calculator-page__title">Percentage Calculator</h1>
       <PageAdRailLayout categoryId="math" currentPath="percent-calculator.html">
       <PercentageCalculator />
       <div className="content-grid">

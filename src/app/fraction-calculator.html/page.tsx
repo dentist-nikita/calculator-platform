@@ -40,19 +40,7 @@ export default function FractionCalculatorPage() {
         <span aria-current="page">Fraction Calculator</span>
       </nav>
 
-      <header className="page-intro page-intro--tool">
-        <div>
-          <p className="eyebrow">MATH · BASIC MATH</p>
-          <h1>Fraction Calculator</h1>
-          <p>
-            Add, subtract, multiply, or divide fractions and mixed numbers, or simplify any
-            fraction to lowest terms with exact integer GCD reduction.
-          </p>
-        </div>
-        <span className="intro-mark" aria-hidden="true">
-          a/b
-        </span>
-      </header>
+      <h1 className="calculator-page__title">Fraction Calculator</h1>
       <PageAdRailLayout categoryId="math" currentPath="fraction-calculator.html">
 
       <FractionCalculator />

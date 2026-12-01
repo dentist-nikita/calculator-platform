@@ -69,8 +69,8 @@ export function AgeCalculator() {
         <div className="calculator-workbench__inputs">
           <div className="input-grid">
         <div className="field">
-          <label htmlFor="age-birthDate">Date of Birth</label>
-          <span className="field__hint" id="age-birthDate-hint">
+          <label title="Gregorian calendar date (YYYY-MM-DD, 1800–2200)." htmlFor="age-birthDate">Date of Birth</label>
+          <span className="sr-only" id="age-birthDate-hint">
             Gregorian calendar date (YYYY-MM-DD, 1800–2200).
           </span>
           <div className={`number-input${fieldError("birthDate") ? " has-error" : ""}`}>
@@ -102,7 +102,7 @@ export function AgeCalculator() {
               Today
             </button>
           </div>
-          <span className="field__hint" id="age-asOfDate-hint">
+          <span className="sr-only" id="age-asOfDate-hint">
             Must be on or after the date of birth.
           </span>
           <div className={`number-input${fieldError("asOfDate") ? " has-error" : ""}`}>

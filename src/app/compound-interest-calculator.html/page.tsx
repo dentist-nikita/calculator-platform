@@ -40,17 +40,7 @@ export default function CompoundInterestCalculatorPage() {
         <span aria-current="page">Compound Interest Calculator</span>
       </nav>
 
-      <header className="page-intro page-intro--tool">
-        <div>
-          <p className="eyebrow">FINANCE · INVESTMENT</p>
-          <h1>Compound Interest Calculator</h1>
-          <p>
-            Project investment growth with compound interest and optional monthly contributions, or
-            convert nominal interest rates (APR) between compounding frequencies and APY.
-          </p>
-        </div>
-        <span className="intro-mark" aria-hidden="true">%</span>
-      </header>
+      <h1 className="calculator-page__title">Compound Interest Calculator</h1>
       <PageAdRailLayout categoryId="financial" currentPath="compound-interest-calculator.html">
 
       <CompoundInterestCalculator />

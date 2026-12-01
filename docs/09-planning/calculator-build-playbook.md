@@ -33,7 +33,7 @@ Use this 7-step playbook whenever building a new calculator from the `191`-tool 
 - Create `src/components/<slug>.tsx` (`"use client"`):
   - **Above-the-fold result visibility (Split Workbench):** Users must see the primary result immediately without scrolling. For any calculator with >2 inputs, optional `<details>`, or schedules/tables, use `.calculator-workbench` (`calculator-workbench__inputs` on the left, sticky `calculator-workbench__result` containing `.answer-panel` + `.formula-caption` + compact key stats on the right; detailed breakdowns/schedules below). Keep optional `<details>` **collapsed by default** so core inputs stay compact.
   - **Maintain site UX coherence:** Reuse the exact design system in `src/app/globals.css` (`.calculator-card`, `.calculator-card__topline`, `.local-badge`, `.mode-picker`, `.calculator-workbench`, `.input-grid`, `.field`, `.number-input`, `.answer-panel` / `.answer-panel--success` with `CHECK YOUR INPUT` error fallback, `.formula-caption`, and `.mortgage-summary-grid` / `.schedule-table` for multi-stat/schedule tools). Preserve the green/white palette (`--green`, `--green-dark`), `tabular-nums`, and minimal styling.
-  - Every `<input>` has a semantic `<label htmlFor>`, `maxLength={32}`, `inputMode`, `aria-invalid`, and `aria-describedby` pointing to its error `<p id="..." role="alert">`.
+  - Every `<input>` has a semantic `<label htmlFor>` (with optional `title` tooltip for concise field help — never render visible `.field__hint` sublabels), an `<span className="sr-only" id="...-hint">` referenced by `aria-describedby` alongside its error `<p id="..." role="alert">`, `maxLength={32}`, `inputMode`, and `aria-invalid`.
   - Put `aria-live="polite"` on the `.answer-panel` / summary container only (never wrap large amortization/data tables in a live region).
   - Use `<details>` for optional/advanced sections and a scrollable `.table-scroll` wrapper for tables so mobile never scrolls horizontally.
   - Include a `Reset defaults` button and `Calculated on this device` badge.
@@ -43,7 +43,7 @@ Use this 7-step playbook whenever building a new calculator from the `191`-tool 
 - Create `src/app/<slug>.html/page.tsx`:
   - `export const metadata: Metadata` with exact `title: { absolute: "<Calculator Name>" }`, concise task-focused `description`, and `alternates: { canonical: "/<slug>.html" }`.
   - Include `WebApplication` JSON-LD (`applicationCategory`, `operatingSystem: "Any"`, free `Offer`).
-  - Render breadcrumbs (`Home / <Category> / <Calculator Name>`) and `<h1>` matching the exact calculator name.
+  - Render compact breadcrumbs (`Home / <Category> / <Calculator Name>`) and `<h1 className="calculator-page__title">` directly below them (no tall `.page-intro--tool` banner, eyebrow, or icon box).
   - Wrap the main calculator, server-rendered formula explanation (`HOW IT WORKS`), original **Domain Guide & FAQ** (`.seo-guide` covering input-connected rules, fees/tax nuances, decision trade-offs, contextual sibling-tool links, and common questions — never copying competitor text), worked example, assumptions/limits, related category link, and privacy note inside `<PageAdRailLayout categoryId="<financial|health|math|other>" currentPath="<slug>.html">` (`src/components/page-ad-rail-layout.tsx`). This places page content in the left ~2/3 area, reserves the `290px` right rail for `<AdPlaceholder />` at top-right (below any optional `railTop`), and renders the sibling calculators list for that section directly below the ad placeholder.
 
 ## 6. Register route & sitemap

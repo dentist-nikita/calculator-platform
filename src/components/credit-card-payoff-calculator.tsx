@@ -137,8 +137,8 @@ export function CreditCardPayoffCalculator() {
           {form.paymentMode === "budget" && (
         <div className="input-grid" style={{ marginTop: "1rem" }}>
           <div className="field">
-            <label htmlFor="cc-monthly-budget">Total Monthly Payment Budget ($)</label>
-            <span className="field__hint" id="cc-monthly-budget-hint">
+            <label title="Combined amount you can pay toward all cards each month (must cover minimums and first-month interest)." htmlFor="cc-monthly-budget">Total Monthly Payment Budget ($)</label>
+            <span className="sr-only" id="cc-monthly-budget-hint">
               Combined amount you can pay toward all cards each month (must cover minimums and first-month interest).
             </span>
             <div className={`number-input${fieldError("monthlyBudget") ? " has-error" : ""}`}>
@@ -199,8 +199,8 @@ export function CreditCardPayoffCalculator() {
 
               <div className="input-grid">
                 <div className="field">
-                  <label htmlFor={`cc-name-${index}`}>Card Name</label>
-                  <span className="field__hint" id={`cc-name-${index}-hint`}>
+                  <label title="Optional label to identify this card." htmlFor={`cc-name-${index}`}>Card Name</label>
+                  <span className="sr-only" id={`cc-name-${index}-hint`}>
                     Optional label to identify this card.
                   </span>
                   <div className={`number-input${nameErr ? " has-error" : ""}`}>
@@ -222,8 +222,8 @@ export function CreditCardPayoffCalculator() {
                 </div>
 
                 <div className="field">
-                  <label htmlFor={`cc-balance-${index}`}>Balance ($)</label>
-                  <span className="field__hint" id={`cc-balance-${index}-hint`}>
+                  <label title="Current balance owed." htmlFor={`cc-balance-${index}`}>Balance ($)</label>
+                  <span className="sr-only" id={`cc-balance-${index}-hint`}>
                     Current balance owed.
                   </span>
                   <div className={`number-input${balErr ? " has-error" : ""}`}>
@@ -249,8 +249,8 @@ export function CreditCardPayoffCalculator() {
                 </div>
 
                 <div className="field">
-                  <label htmlFor={`cc-apr-${index}`}>Interest Rate (APR %)</label>
-                  <span className="field__hint" id={`cc-apr-${index}-hint`}>
+                  <label title="Annual percentage rate (0–100%)." htmlFor={`cc-apr-${index}`}>Interest Rate (APR %)</label>
+                  <span className="sr-only" id={`cc-apr-${index}-hint`}>
                     Annual percentage rate (0–100%).
                   </span>
                   <div className={`number-input${aprErr ? " has-error" : ""}`}>
@@ -276,8 +276,8 @@ export function CreditCardPayoffCalculator() {
                 </div>
 
                 <div className="field">
-                  <label htmlFor={`cc-min-${index}`}>Minimum Payment ($)</label>
-                  <span className="field__hint" id={`cc-min-${index}-hint`}>
+                  <label title="Required monthly minimum payment." htmlFor={`cc-min-${index}`}>Minimum Payment ($)</label>
+                  <span className="sr-only" id={`cc-min-${index}-hint`}>
                     Required monthly minimum payment.
                   </span>
                   <div className={`number-input${minErr ? " has-error" : ""}`}>

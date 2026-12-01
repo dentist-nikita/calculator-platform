@@ -40,19 +40,7 @@ export default function ScientificCalculatorPage() {
         <span aria-current="page">Scientific Calculator</span>
       </nav>
 
-      <header className="page-intro page-intro--tool">
-        <div>
-          <p className="eyebrow">MATH · BASIC MATH</p>
-          <h1>Scientific Calculator</h1>
-          <p>
-            Calculate trigonometric, logarithmic, exponential, root, power, and factorial
-            expressions in degrees or radians using either the keypad or your keyboard.
-          </p>
-        </div>
-        <span className="intro-mark" aria-hidden="true">
-          f(x)
-        </span>
-      </header>
+      <h1 className="calculator-page__title">Scientific Calculator</h1>
       <PageAdRailLayout categoryId="math" currentPath="scientific-calculator.html">
 
       <ScientificCalculator />

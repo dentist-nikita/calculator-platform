@@ -40,17 +40,7 @@ export default function SalaryCalculatorPage() {
         <span aria-current="page">Salary Calculator</span>
       </nav>
 
-      <header className="page-intro page-intro--tool">
-        <div>
-          <p className="eyebrow">FINANCE · TAX &amp; SALARY</p>
-          <h1>Salary Calculator</h1>
-          <p>
-            Convert any hourly wage or periodic salary across eight pay frequencies, and compare
-            unadjusted full-year earnings against holiday- and vacation-adjusted equivalents.
-          </p>
-        </div>
-        <span className="intro-mark" aria-hidden="true">$</span>
-      </header>
+      <h1 className="calculator-page__title">Salary Calculator</h1>
       <PageAdRailLayout categoryId="financial" currentPath="salary-calculator.html">
 
       <SalaryCalculator />

@@ -40,17 +40,7 @@ export default function BmrCalculatorPage() {
         <span aria-current="page">BMR Calculator</span>
       </nav>
 
-      <header className="page-intro page-intro--tool">
-        <div>
-          <p className="eyebrow">HEALTH &amp; FITNESS · METABOLISM</p>
-          <h1>BMR Calculator</h1>
-          <p>
-            Estimate your Basal Metabolic Rate (BMR)—the energy your body expends at complete
-            rest—using US or metric measurements and compare daily calorie needs by activity level.
-          </p>
-        </div>
-        <span className="intro-mark" aria-hidden="true">♥</span>
-      </header>
+      <h1 className="calculator-page__title">BMR Calculator</h1>
       <PageAdRailLayout categoryId="health" currentPath="bmr-calculator.html">
 
       <BmrCalculator />

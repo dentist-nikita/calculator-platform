@@ -102,8 +102,8 @@ export function LoanCalculator() {
           <div className="input-grid">
         {form.mode === "bond" ? (
           <div className="field">
-            <label htmlFor="loan-dueAmount">Predetermined Amount Due ($)</label>
-            <span className="field__hint" id="loan-dueAmount-hint">Lump sum payable at maturity.</span>
+            <label title="Lump sum payable at maturity." htmlFor="loan-dueAmount">Predetermined Amount Due ($)</label>
+            <span className="sr-only" id="loan-dueAmount-hint">Lump sum payable at maturity.</span>
             <div className={`number-input${fieldError("dueAmount") ? " has-error" : ""}`}>
               <input
                 id="loan-dueAmount"
@@ -123,8 +123,8 @@ export function LoanCalculator() {
           </div>
         ) : (
           <div className="field">
-            <label htmlFor="loan-loanAmount">Loan Amount ($)</label>
-            <span className="field__hint" id="loan-loanAmount-hint">Principal borrowed at origination.</span>
+            <label title="Principal borrowed at origination." htmlFor="loan-loanAmount">Loan Amount ($)</label>
+            <span className="sr-only" id="loan-loanAmount-hint">Principal borrowed at origination.</span>
             <div className={`number-input${fieldError("loanAmount") ? " has-error" : ""}`}>
               <input
                 id="loan-loanAmount"
@@ -145,8 +145,8 @@ export function LoanCalculator() {
         )}
 
         <div className="field">
-          <label htmlFor="loan-interestRate">Interest Rate (% APR)</label>
-          <span className="field__hint" id="loan-interestRate-hint">Annual nominal rate (0% to 100%).</span>
+          <label title="Annual nominal rate (0% to 100%)." htmlFor="loan-interestRate">Interest Rate (% APR)</label>
+          <span className="sr-only" id="loan-interestRate-hint">Annual nominal rate (0% to 100%).</span>
           <div className={`number-input${fieldError("interestRate") ? " has-error" : ""}`}>
             <input
               id="loan-interestRate"
@@ -166,8 +166,8 @@ export function LoanCalculator() {
         </div>
 
         <div className="field">
-          <label htmlFor="loan-termYears">Loan Term (Years)</label>
-          <span className="field__hint" id="loan-termYears-hint">Whole years (0 to 100).</span>
+          <label title="Whole years (0 to 100)." htmlFor="loan-termYears">Loan Term (Years)</label>
+          <span className="sr-only" id="loan-termYears-hint">Whole years (0 to 100).</span>
           <div className={`number-input${fieldError("termYears") ? " has-error" : ""}`}>
             <input
               id="loan-termYears"
@@ -187,8 +187,8 @@ export function LoanCalculator() {
         </div>
 
         <div className="field">
-          <label htmlFor="loan-termMonths">Additional Months</label>
-          <span className="field__hint" id="loan-termMonths-hint">Extra months beyond whole years.</span>
+          <label title="Extra months beyond whole years." htmlFor="loan-termMonths">Additional Months</label>
+          <span className="sr-only" id="loan-termMonths-hint">Extra months beyond whole years.</span>
           <div className={`number-input${fieldError("termMonths") ? " has-error" : ""}`}>
             <input
               id="loan-termMonths"
@@ -208,8 +208,8 @@ export function LoanCalculator() {
         </div>
 
         <div className="field">
-          <label htmlFor="loan-compounding">Compounding Frequency</label>
-          <span className="field__hint" id="loan-compounding-hint">How often interest compounds per year.</span>
+          <label title="How often interest compounds per year." htmlFor="loan-compounding">Compounding Frequency</label>
+          <span className="sr-only" id="loan-compounding-hint">How often interest compounds per year.</span>
           <div className="number-input">
             <select
               id="loan-compounding"
@@ -229,8 +229,8 @@ export function LoanCalculator() {
 
         {form.mode === "amortized" && (
           <div className="field">
-            <label htmlFor="loan-payback">Pay Back Frequency</label>
-            <span className="field__hint" id="loan-payback-hint">How often you make scheduled payments.</span>
+            <label title="How often you make scheduled payments." htmlFor="loan-payback">Pay Back Frequency</label>
+            <span className="sr-only" id="loan-payback-hint">How often you make scheduled payments.</span>
             <div className="number-input">
               <select
                 id="loan-payback"
