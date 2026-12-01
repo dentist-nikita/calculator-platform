@@ -383,6 +383,18 @@ a.tool-card:hover { transform: translateY(-2px); border-color: #c5dcd1; box-shad
 .rail-category-card__list a.is-planned { color: #5f6c66; }
 .rail-category-card__more { font-size: 12px; font-weight: 700; color: #275c45; padding-top: 8px; border-top: 1px solid #edf0ed; }
 .rail-category-card__more:hover { color: var(--green-dark); text-decoration: underline; text-underline-offset: 3px; }
+.seo-guide { margin-top: 18px; padding: 24px; border: 1px solid #e7ece8; border-radius: 13px; background: #fff; display: grid; gap: 18px; }
+.seo-guide__header .eyebrow { margin-bottom: 6px; }
+.seo-guide__header h2 { margin: 0; font-size: 19px; letter-spacing: -.4px; }
+.seo-guide__section { padding-top: 16px; border-top: 1px solid #edf0ed; display: grid; gap: 8px; }
+.seo-guide__section h3 { margin: 0; font-size: 15px; color: #22352c; }
+.seo-guide__section p, .seo-guide__section li { margin: 0; color: #4f5d55; font-size: 13px; line-height: 1.7; }
+.seo-guide__section ul { margin: 0; padding-left: 18px; display: grid; gap: 6px; }
+.seo-guide__section a { color: var(--green-dark); font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
+.faq-list { display: grid; gap: 10px; }
+.faq-list details { border: 1px solid #e6ece7; border-radius: 10px; background: #fbfcfb; padding: 12px 14px; }
+.faq-list summary { font-size: 13px; font-weight: 700; color: #24392f; cursor: pointer; }
+.faq-list details p { margin: 8px 0 0; color: #4f5d55; font-size: 13px; line-height: 1.65; }
 @media (max-width: 900px) {
   .page-rail-layout { grid-template-columns: 1fr; }
 }

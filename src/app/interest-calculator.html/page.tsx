@@ -128,6 +128,107 @@ export default function InterestCalculatorPage() {
         </aside>
       </div>
 
+      <section className="seo-guide" aria-labelledby="interest-guide-heading">
+        <div className="seo-guide__header">
+          <p className="eyebrow">DOMAIN GUIDE &amp; FAQ</p>
+          <h2 id="interest-guide-heading">
+            Contribution timing, tax drag, and inflation-adjusted returns
+          </h2>
+        </div>
+
+        <div className="seo-guide__section">
+          <h3>Beginning vs. end-of-period contribution timing</h3>
+          <p>
+            The <strong>Contribution Timing</strong> selector controls when your{" "}
+            <strong>Annual Contribution ($/yr)</strong> and{" "}
+            <strong>Monthly Contribution ($/mo)</strong> enter the account:
+          </p>
+          <ul>
+            <li>
+              <strong>Beginning of period (annuity due):</strong> Deposits are credited at the start
+              of each month or year, so each contribution earns interest immediately during that
+              period.
+            </li>
+            <li>
+              <strong>End of period (ordinary annuity):</strong> Deposits are credited at the close
+              of each period and begin earning interest in the following period.
+            </li>
+          </ul>
+          <p>
+            Over multi-year horizons, beginning-of-period deposits produce a higher ending balance
+            even though your total principal contributed is identical.
+          </p>
+        </div>
+
+        <div className="seo-guide__section">
+          <h3>How marginal tax drag reduces compounding</h3>
+          <p>
+            Entering a <strong>Tax Rate (%)</strong> models a taxable account where interest earned
+            is taxed each period before it can be reinvested (
+            <code>Net Interest = Gross Interest × (1 − Tax Rate)</code>). Because less interest
+            stays in the balance to compound, tax drag reduces growth year after year rather than
+            only at withdrawal. Leaving the tax rate at <code>0</code> approximates a
+            tax-advantaged account such as a Roth IRA or 401(k).
+          </p>
+        </div>
+
+        <div className="seo-guide__section">
+          <h3>Nominal balance vs. inflation-adjusted purchasing power</h3>
+          <p>
+            Your ending balance shows future nominal dollars, while{" "}
+            <strong>Purchasing Power</strong> discounts that total by your{" "}
+            <strong>Inflation Rate (%)</strong> over the full time horizon (
+            <code>Real Value = Ending Balance ÷ (1 + Inflation)^Years</code>). Comparing both
+            numbers helps you see what your future savings can actually buy in today&apos;s
+            dollars.
+          </p>
+          <p>
+            To convert nominal interest rates between compounding frequencies and APY, use our{" "}
+            <Link href="/compound-interest-calculator.html">Compound Interest Calculator</Link>. To
+            measure how inflation affects specific dollar amounts over time, visit the{" "}
+            <Link href="/inflation-calculator.html">Inflation Calculator</Link>.
+          </p>
+        </div>
+
+        <div className="seo-guide__section">
+          <h3>Frequently asked questions</h3>
+          <div className="faq-list">
+            <details>
+              <summary>Can I combine annual and monthly contributions?</summary>
+              <p>
+                Yes. You can enter an Annual Contribution, a Monthly Contribution, or both at the
+                same time. Both contribution streams follow your selected Beginning or End timing
+                setting.
+              </p>
+            </details>
+            <details>
+              <summary>Why does tax drag have a larger impact over longer horizons?</summary>
+              <p>
+                Each year&apos;s tax reduces the interest reinvested into your principal, which
+                lowers the base earning interest in every future period. Over 15 to 30 years, that
+                lost compounding adds up substantially.
+              </p>
+            </details>
+            <details>
+              <summary>What inflation rate should I enter?</summary>
+              <p>
+                Long-term U.S. consumer inflation has historically averaged roughly 2.5% to 3% per
+                year. Entering <code>0</code> shows unadjusted nominal dollars, while <code>3</code>{" "}
+                provides a practical baseline for real purchasing power.
+              </p>
+            </details>
+            <details>
+              <summary>What if my interest rate is lower than the inflation rate?</summary>
+              <p>
+                Your nominal balance will still rise, but your inflation-adjusted purchasing power
+                will lag behind your total deposits—meaning the account loses real buying power over
+                time.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+
       <section className="related-section" aria-labelledby="related-heading">
         <div className="section-heading section-heading--simple">
           <div>

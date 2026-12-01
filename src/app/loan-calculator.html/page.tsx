@@ -128,6 +128,105 @@ export default function LoanCalculatorPage() {
         </aside>
       </div>
 
+      <section className="seo-guide" aria-labelledby="loan-guide-heading">
+        <div className="seo-guide__header">
+          <p className="eyebrow">LOAN STRUCTURE GUIDE</p>
+          <h2 id="loan-guide-heading">Choosing the right loan structure and frequency</h2>
+        </div>
+
+        <div className="seo-guide__section">
+          <h3>Amortized vs. Deferred Lump-Sum vs. Bond-style loans</h3>
+          <p>
+            Use the mode selector at the top of the calculator to match how your debt is repaid:
+          </p>
+          <ul>
+            <li>
+              <strong>Amortized Loan:</strong> Solves for the equal periodic payment on your{" "}
+              <strong>Loan Amount ($)</strong> across regular installments, covering accrued
+              interest first and retiring principal over time.
+            </li>
+            <li>
+              <strong>Deferred Lump Sum:</strong> Assumes zero periodic payments during the term;
+              interest compounds on the <strong>Loan Amount ($)</strong> until a single balloon
+              balance is due at maturity.
+            </li>
+            <li>
+              <strong>Bond (Due at Maturity):</strong> Works backward from a{" "}
+              <strong>Predetermined Amount Due ($)</strong> at maturity to find today&apos;s
+              present value (initial proceeds or bond price) given the rate and term.
+            </li>
+          </ul>
+        </div>
+
+        <div className="seo-guide__section">
+          <h3>Compounding vs. payment frequency effects</h3>
+          <p>
+            Changing <strong>Compounding Frequency</strong> alters how often unpaid interest is
+            capitalized into the balance—daily or monthly compounding yields a slightly higher
+            effective annual cost than annual compounding at the same rate. In{" "}
+            <strong>Amortized Loan</strong> mode, changing <strong>Pay Back Frequency</strong>{" "}
+            (for example, from monthly to bi-weekly or weekly) adjusts how often payments reduce
+            principal, which can trim total interest over the life of the loan.
+          </p>
+        </div>
+
+        <div className="seo-guide__section">
+          <h3>APR vs. nominal interest rate</h3>
+          <p>
+            The <strong>Interest Rate (% APR)</strong> field represents the nominal annual interest
+            rate before adjusting for <strong>Compounding Frequency</strong>. Keep in mind that a
+            lender&apos;s advertised Truth in Lending APR may also include origination fees or
+            points, making it slightly higher than the contract note rate. For specialized debt
+            scenarios, try our{" "}
+            <Link href="/mortgage-calculator.html">Mortgage Calculator</Link> for home loans with
+            escrow, <Link href="/auto-loan-calculator.html">Auto Loan Calculator</Link> for vehicle
+            financing with trade-in and sales tax, or{" "}
+            <Link href="/credit-card-payoff-calculator.html">
+              Credit Card Payoff Calculator
+            </Link>{" "}
+            for revolving balances.
+          </p>
+        </div>
+
+        <div className="seo-guide__section">
+          <h3>Frequently asked questions</h3>
+          <div className="faq-list">
+            <details>
+              <summary>When should I use Deferred Lump Sum instead of Amortized Loan?</summary>
+              <p>
+                Choose <strong>Deferred Lump Sum</strong> for short-term bridge notes, deferred
+                student or construction interest projections, or any loan where no payments are made
+                until the end of the term.
+              </p>
+            </details>
+            <details>
+              <summary>What does Bond (Due at Maturity) calculate?</summary>
+              <p>
+                It discounts a known future maturity obligation—entered in{" "}
+                <strong>Predetermined Amount Due ($)</strong>—back to today&apos;s present value,
+                showing how much a zero-coupon bond or single-payment note is worth upfront.
+              </p>
+            </details>
+            <details>
+              <summary>Why does changing Compounding Frequency change my periodic payment?</summary>
+              <p>
+                More frequent compounding increases the effective annual interest rate for the same
+                nominal rate, which slightly raises the periodic payment needed to pay off the loan
+                on schedule.
+              </p>
+            </details>
+            <details>
+              <summary>Which calculator is best for a mortgage, car loan, or credit card?</summary>
+              <p>
+                Use this tool for general installment loans or custom compounding/payback schedules,
+                and switch to our dedicated mortgage, auto loan, or credit card payoff calculators
+                when you need escrow, trade-in/tax, or minimum-payment modeling.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+
       <section className="related-section" aria-labelledby="related-heading">
         <div className="section-heading section-heading--simple">
           <div>

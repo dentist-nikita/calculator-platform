@@ -124,6 +124,90 @@ export default function CreditCardPayoffCalculatorPage() {
         </aside>
       </div>
 
+      <section className="seo-guide" aria-labelledby="cc-payoff-guide-heading">
+        <div className="seo-guide__header">
+          <p className="eyebrow">DEBT STRATEGY GUIDE</p>
+          <h2 id="cc-payoff-guide-heading">Choosing a credit card payoff plan that sticks</h2>
+        </div>
+
+        <div className="seo-guide__section">
+          <h3>Debt Avalanche vs. Debt Snowball</h3>
+          <p>
+            Both methods pay each card&apos;s <strong>Minimum Payment ($)</strong> every month and
+            funnel every remaining dollar from your <strong>Total Monthly Payment Budget ($)</strong>{" "}
+            toward one target card. <strong>Avalanche (Highest APR)</strong> targets the card with the
+            highest <strong>Interest Rate (APR %)</strong> first, which minimizes total interest paid.{" "}
+            <strong>Snowball (Lowest Balance)</strong> targets the smallest <strong>Balance ($)</strong>{" "}
+            first so you close accounts sooner and build momentum.
+          </p>
+        </div>
+
+        <div className="seo-guide__section">
+          <h3>Why minimum-only payments prolong payoff</h3>
+          <p>
+            Credit card minimums are typically set as a small percentage of your statement balance
+            (often 1% to 3%) plus monthly interest and fees. When you only pay the minimum, most of
+            each payment covers accruing interest while the principal shrinks by just a few dollars—and
+            as the balance drops, the required minimum drops with it, stretching repayment over many
+            years.
+          </p>
+        </div>
+
+        <div className="seo-guide__section">
+          <h3>How a fixed monthly budget accelerates debt freedom</h3>
+          <p>
+            Committing to a steady <strong>Total Monthly Payment Budget ($)</strong> above your
+            combined minimums breaks that cycle. As soon as your first target card reaches $0, its
+            former minimum payment stays in your budget and rolls directly into the next card—creating
+            a compounding payoff wave. If your weighted APR is high and your credit score qualifies,
+            you can also compare fixed-rate installment options with our{" "}
+            <Link href="/debt-consolidation-calculator.html">
+              Debt Consolidation Calculator
+            </Link>{" "}
+            or model a single fixed-term payoff using the{" "}
+            <Link href="/loan-calculator.html">Loan Calculator</Link>.
+          </p>
+        </div>
+
+        <div className="seo-guide__section">
+          <h3>Frequently asked questions</h3>
+          <div className="faq-list">
+            <details>
+              <summary>Which saves more money: Debt Avalanche or Debt Snowball?</summary>
+              <p>
+                Debt Avalanche always matches or beats Debt Snowball on total interest paid because it
+                eliminates your most expensive APR balance first. If your highest-APR card also
+                happens to have your smallest balance, both methods produce the exact same schedule.
+              </p>
+            </details>
+            <details>
+              <summary>Why must my monthly budget exceed combined minimums and first-month interest?</summary>
+              <p>
+                To pay down revolving debt, your monthly budget must cover every card&apos;s required
+                minimum payment and exceed the total monthly interest accruing across all cards;
+                otherwise balances stagnate or grow.
+              </p>
+            </details>
+            <details>
+              <summary>Should I keep using my credit cards while paying them off?</summary>
+              <p>
+                Adding new purchases increases your balances and can forfeit any grace period on new
+                charges. Most payoff plans work best when you pause spending on the cards being paid
+                down and use cash or a debit card for everyday expenses.
+              </p>
+            </details>
+            <details>
+              <summary>When is debt consolidation better than Avalanche or Snowball?</summary>
+              <p>
+                A consolidation loan or 0% balance transfer can lower your interest cost if the new
+                APR (including any origination or transfer fee) is meaningfully lower than your
+                current cards&apos; rates and you avoid running up new card balances afterward.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+
       <section className="related-section" aria-labelledby="related-heading">
         <div className="section-heading section-heading--simple">
           <div>

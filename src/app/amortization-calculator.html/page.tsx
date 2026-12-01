@@ -128,6 +128,98 @@ export default function AmortizationCalculatorPage() {
         </aside>
       </div>
 
+      <section className="seo-guide" aria-labelledby="amortization-guide-heading">
+        <div className="seo-guide__header">
+          <p className="eyebrow">AMORTIZATION GUIDE</p>
+          <h2 id="amortization-guide-heading">How loan amortization and extra principal work</h2>
+        </div>
+
+        <div className="seo-guide__section">
+          <h3>How early payments shift from interest-heavy to principal-heavy</h3>
+          <p>
+            Enter your <strong>Loan Amount ($)</strong>, <strong>Interest Rate (% APR)</strong>,{" "}
+            <strong>Loan Term (Years)</strong>, and <strong>Additional Months</strong> to see how a
+            fixed monthly payment behaves over time. Because each month&apos;s interest charge is
+            calculated on the remaining balance, early payments are heavily weighted toward
+            interest. As principal steadily declines, a larger share of the same monthly payment
+            goes toward principal each period—a progression you can inspect year by year or month by
+            month using the <strong>Annual</strong> and <strong>Monthly</strong> schedule toggle.
+          </p>
+        </div>
+
+        <div className="seo-guide__section">
+          <h3>How extra monthly, yearly, and one-time payments reduce total interest</h3>
+          <p>
+            Use the optional extra-payment inputs to test payoff acceleration strategies:
+          </p>
+          <ul>
+            <li>
+              <strong>Extra Monthly ($):</strong> Adds a recurring principal reduction to every
+              monthly installment, steadily shrinking the balance that generates future interest.
+            </li>
+            <li>
+              <strong>Extra Yearly ($):</strong> Applies an annual lump sum every 12th month—ideal
+              for modeling tax refunds or year-end bonuses.
+            </li>
+            <li>
+              <strong>One-Time Extra ($ in Month 1):</strong> Cuts your starting principal
+              immediately in the first month, compounding interest savings across the entire
+              remaining schedule.
+            </li>
+          </ul>
+        </div>
+
+        <div className="seo-guide__section">
+          <h3>Amortization vs. mortgage and general loan calculators</h3>
+          <p>
+            This tool focuses purely on fixed-rate monthly principal and interest amortization. If
+            you are buying a home and need to include down payment, property taxes, homeowners
+            insurance, PMI, and HOA dues, use our{" "}
+            <Link href="/mortgage-calculator.html">Mortgage Calculator</Link>. If you want to compare
+            non-monthly compounding or payback frequencies, deferred lump-sum notes, or bond-style
+            maturities, switch to our <Link href="/loan-calculator.html">Loan Calculator</Link>.
+          </p>
+        </div>
+
+        <div className="seo-guide__section">
+          <h3>Frequently asked questions</h3>
+          <div className="faq-list">
+            <details>
+              <summary>Do extra principal payments lower my required monthly payment?</summary>
+              <p>
+                No. Extra payments reduce your remaining principal balance and shorten your payoff
+                timeline, but your required scheduled monthly payment stays the same until the loan
+                is paid off early.
+              </p>
+            </details>
+            <details>
+              <summary>Which saves more interest: extra monthly or extra yearly payments?</summary>
+              <p>
+                For the same total annual amount, spreading it out as{" "}
+                <strong>Extra Monthly ($)</strong> saves slightly more interest because principal is
+                reduced earlier in the year rather than waiting until month 12.
+              </p>
+            </details>
+            <details>
+              <summary>Can I model a loan term with both years and months?</summary>
+              <p>
+                Yes. Combine <strong>Loan Term (Years)</strong> and{" "}
+                <strong>Additional Months</strong> to represent any term from 1 month up to 50
+                years (600 months), such as 4 years and 6 months.
+              </p>
+            </details>
+            <details>
+              <summary>What is the difference between the Annual and Monthly schedule views?</summary>
+              <p>
+                The <strong>Annual</strong> view summarizes total interest, scheduled principal,
+                extra principal, and ending balance for each year, while the{" "}
+                <strong>Monthly</strong> view shows every individual payment period.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+
       <section className="related-section" aria-labelledby="related-heading">
         <div className="section-heading section-heading--simple">
           <div>

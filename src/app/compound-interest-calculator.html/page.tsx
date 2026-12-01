@@ -128,6 +128,110 @@ export default function CompoundInterestCalculatorPage() {
         </aside>
       </div>
 
+      <section className="seo-guide" aria-labelledby="compound-guide-heading">
+        <div className="seo-guide__header">
+          <p className="eyebrow">DOMAIN GUIDE &amp; FAQ</p>
+          <h2 id="compound-guide-heading">
+            Understanding compound growth, APY, and compounding frequency
+          </h2>
+        </div>
+
+        <div className="seo-guide__section">
+          <h3>Growth Scenario vs. Equivalent Rate (APY)</h3>
+          <p>
+            Use <strong>Growth Scenario</strong> mode to project how an initial principal and
+            optional monthly contributions accumulate over time at a fixed nominal rate (APR).
+            Switch to <strong>Equivalent Rate (APY)</strong> mode when you need to translate a
+            quoted rate from one compounding schedule—such as Monthly (APR) or Daily—into an
+            equivalent rate on another schedule, including Annually (APY), so you can compare
+            savings accounts, CDs, and loans fairly.
+          </p>
+        </div>
+
+        <div className="seo-guide__section">
+          <h3>How compounding frequency changes effective annual yield</h3>
+          <p>
+            Compounding frequency determines how many times per year earned interest is added to
+            your principal so it can earn interest of its own. For a 6.00% nominal APR:
+          </p>
+          <ul>
+            <li>
+              <strong>Annually (1×/yr):</strong> 6.000% APY
+            </li>
+            <li>
+              <strong>Quarterly (4×/yr):</strong> 6.136% APY
+            </li>
+            <li>
+              <strong>Monthly (12×/yr):</strong> 6.168% APY
+            </li>
+            <li>
+              <strong>Daily (365×/yr):</strong> 6.183% APY
+            </li>
+            <li>
+              <strong>Continuously:</strong> 6.184% APY (<em>e^r − 1</em>)
+            </li>
+          </ul>
+          <p>
+            The biggest jump occurs when moving from annual to monthly compounding; moving from
+            daily to continuous compounding adds less than a hundredth of a percent.
+          </p>
+        </div>
+
+        <div className="seo-guide__section">
+          <h3>The Rule of 72 mental check &amp; related tools</h3>
+          <p>
+            For a quick estimate of how many years a lump sum takes to double without extra
+            deposits, divide 72 by your annual interest rate. At 6% APR, a balance doubles in
+            roughly 12 years (72 ÷ 6); at 8% APR, roughly 9 years.
+          </p>
+          <p>
+            Need to model beginning-of-period deposits, marginal tax drag, or inflation-adjusted
+            purchasing power? Try our{" "}
+            <Link href="/interest-calculator.html">Interest Calculator</Link>. For broader portfolio
+            projections or goal-based deposits, explore the{" "}
+            <Link href="/investment-calculator.html">Investment Calculator</Link> and{" "}
+            <Link href="/savings-calculator.html">Savings Calculator</Link>.
+          </p>
+        </div>
+
+        <div className="seo-guide__section">
+          <h3>Frequently asked questions</h3>
+          <div className="faq-list">
+            <details>
+              <summary>What is the difference between APR and APY?</summary>
+              <p>
+                APR (annual percentage rate) is the stated nominal rate before intra-year
+                compounding. APY (annual percentage yield) includes the effect of compounding over
+                one full year, making it the true measure of annual return.
+              </p>
+            </details>
+            <details>
+              <summary>Does daily compounding earn much more than monthly compounding?</summary>
+              <p>
+                Only slightly. On a $10,000 deposit at 6% APR over one year, monthly compounding
+                earns $616.78 while daily compounding earns $618.31—a difference of $1.53 per year.
+              </p>
+            </details>
+            <details>
+              <summary>When are monthly contributions added in Growth Scenario mode?</summary>
+              <p>
+                Optional monthly contributions are modeled at the end of each month. If you want to
+                compare beginning-of-period (annuity due) vs. end-of-period timing, use the Interest
+                Calculator.
+              </p>
+            </details>
+            <details>
+              <summary>How accurate is the Rule of 72?</summary>
+              <p>
+                The Rule of 72 is a fast mental check that is most accurate for annual rates between
+                4% and 12%. For exact multi-year balances—especially with ongoing monthly
+                contributions—rely on the Growth Scenario calculation above.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+
       <section className="related-section" aria-labelledby="related-heading">
         <div className="section-heading section-heading--simple">
           <div>
