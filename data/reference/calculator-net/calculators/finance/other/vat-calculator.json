@@ -1,0 +1,165 @@
+{
+  "path": "vat-calculator.html",
+  "url": "https://www.calculator.net/vat-calculator.html",
+  "status": 200,
+  "title": "VAT Calculator",
+  "meta_description": "Free VAT (value-added tax) calculator to find any value of the net before VAT tax amount, tax price, VAT tax rate, and final VAT inclusive price.",
+  "h1": "VAT Calculator",
+  "headings": [
+    "What is VAT?",
+    "Simplified Example of the Process of VAT",
+    "VAT vs. Sales Tax"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "taxrate",
+      "id": "",
+      "default": "12.5",
+      "checked": false,
+      "placeholder": "",
+      "label": "VAT rate"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "beforetax",
+      "id": "",
+      "default": "1200",
+      "checked": false,
+      "placeholder": "",
+      "label": "Net price"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "finalprice",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Gross price"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "taxamount",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Tax amount"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Tax amount"
+    }
+  ],
+  "related_links_count": 24,
+  "related_links": [
+    {
+      "href": "/financial-calculator.html",
+      "text": "financial"
+    },
+    {
+      "href": "/sales-tax-calculator.html",
+      "text": "Sales Tax Calculator"
+    },
+    {
+      "href": "/mortgage-calculator.html",
+      "text": "Mortgage"
+    },
+    {
+      "href": "/loan-calculator.html",
+      "text": "Loan"
+    },
+    {
+      "href": "/auto-loan-calculator.html",
+      "text": "Auto Loan"
+    },
+    {
+      "href": "/interest-calculator.html",
+      "text": "Interest"
+    },
+    {
+      "href": "/payment-calculator.html",
+      "text": "Payment"
+    },
+    {
+      "href": "/retirement-calculator.html",
+      "text": "Retirement"
+    },
+    {
+      "href": "/amortization-calculator.html",
+      "text": "Amortization"
+    },
+    {
+      "href": "/investment-calculator.html",
+      "text": "Investment"
+    },
+    {
+      "href": "/currency-calculator.html",
+      "text": "Currency"
+    },
+    {
+      "href": "/inflation-calculator.html",
+      "text": "Inflation"
+    },
+    {
+      "href": "/finance-calculator.html",
+      "text": "Finance"
+    },
+    {
+      "href": "/mortgage-payoff-calculator.html",
+      "text": "Mortgage Payoff"
+    },
+    {
+      "href": "/tax-calculator.html",
+      "text": "Income Tax"
+    },
+    {
+      "href": "/compound-interest-calculator.html",
+      "text": "Compound Interest"
+    },
+    {
+      "href": "/salary-calculator.html",
+      "text": "Salary"
+    },
+    {
+      "href": "/401k-calculator.html",
+      "text": "401K"
+    },
+    {
+      "href": "/interest-rate-calculator.html",
+      "text": "Interest Rate"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "VAT Calculator"
+}

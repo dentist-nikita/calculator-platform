@@ -1,0 +1,201 @@
+{
+  "path": "credit-card-calculator.html",
+  "url": "https://www.calculator.net/credit-card-calculator.html",
+  "status": 200,
+  "title": "Credit Card Calculator",
+  "meta_description": "Free credit card calculator to find the time it will take to pay off a balance, or the amount necessary to pay it off within a certain time frame.",
+  "h1": "Credit Card Calculator",
+  "headings": [
+    "Credit Cards",
+    "Advantages",
+    "Disadvantages",
+    "Types of Credit Cards",
+    "How to Calculate Interest Charges on Credit Cards"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "balance",
+      "id": "balance",
+      "default": "8000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Credit card balance"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "rate",
+      "id": "rate",
+      "default": "18",
+      "checked": false,
+      "placeholder": "",
+      "label": "Interest rate"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "payoffoption",
+      "id": "payoffoption2",
+      "default": "1",
+      "checked": true,
+      "placeholder": "",
+      "label": "Pay a certain amount"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "fixedpaymentamount",
+      "id": "fixedpaymentamount",
+      "default": "200",
+      "checked": false,
+      "placeholder": "",
+      "label": "Interest rate"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "payoffoption",
+      "id": "payoffoption1",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Pay off within a certain timeframe"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "year",
+      "id": "",
+      "default": "2",
+      "checked": false,
+      "placeholder": "",
+      "label": "pay off in"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "month",
+      "id": "",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "years"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "= $450"
+    }
+  ],
+  "related_links_count": 26,
+  "related_links": [
+    {
+      "href": "/financial-calculator.html",
+      "text": "financial"
+    },
+    {
+      "href": "/credit-card-payoff-calculator.html",
+      "text": "credit card payoff calculator"
+    },
+    {
+      "href": "/debt-consolidation-calculator.html",
+      "text": "Debt Consolidation Calculator"
+    },
+    {
+      "href": "/mortgage-calculator.html",
+      "text": "Mortgage"
+    },
+    {
+      "href": "/loan-calculator.html",
+      "text": "Loan"
+    },
+    {
+      "href": "/auto-loan-calculator.html",
+      "text": "Auto Loan"
+    },
+    {
+      "href": "/interest-calculator.html",
+      "text": "Interest"
+    },
+    {
+      "href": "/payment-calculator.html",
+      "text": "Payment"
+    },
+    {
+      "href": "/retirement-calculator.html",
+      "text": "Retirement"
+    },
+    {
+      "href": "/amortization-calculator.html",
+      "text": "Amortization"
+    },
+    {
+      "href": "/investment-calculator.html",
+      "text": "Investment"
+    },
+    {
+      "href": "/currency-calculator.html",
+      "text": "Currency"
+    },
+    {
+      "href": "/inflation-calculator.html",
+      "text": "Inflation"
+    },
+    {
+      "href": "/finance-calculator.html",
+      "text": "Finance"
+    },
+    {
+      "href": "/mortgage-payoff-calculator.html",
+      "text": "Mortgage Payoff"
+    },
+    {
+      "href": "/tax-calculator.html",
+      "text": "Income Tax"
+    },
+    {
+      "href": "/compound-interest-calculator.html",
+      "text": "Compound Interest"
+    },
+    {
+      "href": "/salary-calculator.html",
+      "text": "Salary"
+    },
+    {
+      "href": "/401k-calculator.html",
+      "text": "401K"
+    },
+    {
+      "href": "/interest-rate-calculator.html",
+      "text": "Interest Rate"
+    },
+    {
+      "href": "/sales-tax-calculator.html",
+      "text": "Sales Tax"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    }
+  ],
+  "catalog_name": "Credit Card Calculator"
+}

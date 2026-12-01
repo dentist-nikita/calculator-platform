@@ -1,0 +1,93 @@
+{
+  "path": "scientific-calculator.html",
+  "url": "https://www.calculator.net/scientific-calculator.html",
+  "status": 200,
+  "title": "Scientific Calculator",
+  "meta_description": "This is an online scientific calculator with double-digit precision that supports both button click and keyboard type.",
+  "h1": "Scientific Calculator",
+  "headings": [],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "scirdsetting",
+      "id": "scirdsettingd",
+      "default": "deg",
+      "checked": true,
+      "placeholder": "",
+      "label": "Deg"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "scirdsetting",
+      "id": "scirdsettingr",
+      "default": "rad",
+      "checked": false,
+      "placeholder": "",
+      "label": "Rad"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "0 sincostanDegRad sin-1cos-1tan-1\u03c0e xyx3x2ex10x y\u221ax3\u221ax\u221axlnlog ()1/x%n! 789+Back "
+    }
+  ],
+  "related_links_count": 12,
+  "related_links": [
+    {
+      "href": "/math-calculator.html",
+      "text": "math"
+    },
+    {
+      "href": "/fraction-calculator.html",
+      "text": "Fraction"
+    },
+    {
+      "href": "/percent-calculator.html",
+      "text": "Percentage"
+    },
+    {
+      "href": "/triangle-calculator.html",
+      "text": "Triangle"
+    },
+    {
+      "href": "/volume-calculator.html",
+      "text": "Volume"
+    },
+    {
+      "href": "/standard-deviation-calculator.html",
+      "text": "Standard Deviation"
+    },
+    {
+      "href": "/random-number-generator.html",
+      "text": "Random Number Generator"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Scientific Calculator"
+}

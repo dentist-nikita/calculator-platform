@@ -1,0 +1,248 @@
+{
+  "path": "estate-tax-calculator.html",
+  "url": "https://www.calculator.net/estate-tax-calculator.html",
+  "status": 200,
+  "title": "Estate Tax Calculator",
+  "meta_description": "Free estate tax calculator to estimate federal estate tax in the U.S. Also gain in-depth knowledge on estate tax and check the latest estate tax rate.",
+  "h1": "Estate Tax Calculator",
+  "headings": [
+    "U.S. Estate and Gift Tax Exemptions and Tax Rates",
+    "Estate Tax",
+    "Inheritance Tax",
+    "Determining Taxable Value of an Estate",
+    "Reducing Estate Tax",
+    "Estate Planning"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "residence",
+      "id": "residence",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Residence & Other Real Estate"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "stock",
+      "id": "stock",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Stocks, Bonds, and Other Investments"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "saving",
+      "id": "saving",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Savings, CDs, and Checking Account Balance"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "vehicle",
+      "id": "vehicle",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Vehicles, Boats, and Other Properties"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "retirement",
+      "id": "retirement",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Retirement Plans"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "lifeinsurance",
+      "id": "lifeinsurance",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Life Insurance Benefit"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "otherasset",
+      "id": "otherasset",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Other Assets"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "debt",
+      "id": "debt",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Debts (mortgages, loan, credit cards, etc)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "funeral",
+      "id": "funeral",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Funeral, Administration, and Claims Expenses"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "charitable",
+      "id": "charitable",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Charitable Contributions"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "statetax",
+      "id": "statetax",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "State Inheritance or Estate Taxes"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "lifetimegifted",
+      "id": "lifetimegifted",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Total amount you've gifted tax free in your lifetime"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "40%"
+    }
+  ],
+  "related_links_count": 24,
+  "related_links": [
+    {
+      "href": "/financial-calculator.html",
+      "text": "financial"
+    },
+    {
+      "href": "/mortgage-calculator.html",
+      "text": "Mortgage"
+    },
+    {
+      "href": "/loan-calculator.html",
+      "text": "Loan"
+    },
+    {
+      "href": "/auto-loan-calculator.html",
+      "text": "Auto Loan"
+    },
+    {
+      "href": "/interest-calculator.html",
+      "text": "Interest"
+    },
+    {
+      "href": "/payment-calculator.html",
+      "text": "Payment"
+    },
+    {
+      "href": "/retirement-calculator.html",
+      "text": "Retirement"
+    },
+    {
+      "href": "/amortization-calculator.html",
+      "text": "Amortization"
+    },
+    {
+      "href": "/investment-calculator.html",
+      "text": "Investment"
+    },
+    {
+      "href": "/currency-calculator.html",
+      "text": "Currency"
+    },
+    {
+      "href": "/inflation-calculator.html",
+      "text": "Inflation"
+    },
+    {
+      "href": "/finance-calculator.html",
+      "text": "Finance"
+    },
+    {
+      "href": "/mortgage-payoff-calculator.html",
+      "text": "Mortgage Payoff"
+    },
+    {
+      "href": "/tax-calculator.html",
+      "text": "Income Tax"
+    },
+    {
+      "href": "/compound-interest-calculator.html",
+      "text": "Compound Interest"
+    },
+    {
+      "href": "/salary-calculator.html",
+      "text": "Salary"
+    },
+    {
+      "href": "/401k-calculator.html",
+      "text": "401K"
+    },
+    {
+      "href": "/interest-rate-calculator.html",
+      "text": "Interest Rate"
+    },
+    {
+      "href": "/sales-tax-calculator.html",
+      "text": "Sales Tax"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Estate Tax Calculator"
+}

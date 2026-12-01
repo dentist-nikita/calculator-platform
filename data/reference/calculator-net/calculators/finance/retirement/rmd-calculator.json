@@ -1,0 +1,211 @@
+{
+  "path": "rmd-calculator.html",
+  "url": "https://www.calculator.net/rmd-calculator.html",
+  "status": 200,
+  "title": "RMD Calculator",
+  "meta_description": "This calculator computes the Required Minimum Distribution (RMD) of your retirement accounts. It also predicts future distributions which can be used to plan ahead.",
+  "h1": "RMD Calculator",
+  "headings": [
+    "Result",
+    "RMDs: Required Minimum Distributions",
+    "Important Dates for Taking RMDs",
+    "How RMDs are Calculated",
+    "What Retirement Accounts do RMDs Apply to?",
+    "Do I Have to Calculate My RMD for Every Account?",
+    "What Happens If You Don't Take RMDs?",
+    "RMDs and Taxes",
+    "Brokerage Reporting Requirements for RMDs",
+    "Inherited RMDs",
+    "Minimizing Taxes on RMDs"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "number",
+      "name": "birthdate",
+      "id": "",
+      "default": "1951",
+      "checked": false,
+      "placeholder": "",
+      "label": "Your year of birth"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "rmdyear",
+      "id": "",
+      "default": "2026",
+      "options": [
+        "2027",
+        "2026",
+        "2025",
+        "2024"
+      ],
+      "label": "Year of RMD"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "abalance",
+      "id": "abalance",
+      "default": "300000",
+      "checked": false,
+      "placeholder": "",
+      "label": "2027202620252024"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "spb",
+      "id": "spb1",
+      "default": "y",
+      "checked": true,
+      "placeholder": "",
+      "label": "Yes"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "spb",
+      "id": "spb2",
+      "default": "n",
+      "checked": false,
+      "placeholder": "",
+      "label": "No"
+    },
+    {
+      "tag": "input",
+      "type": "number",
+      "name": "spousedob",
+      "id": "",
+      "default": "1953",
+      "checked": false,
+      "placeholder": "",
+      "label": "2027202620252024"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "returnrate",
+      "id": "",
+      "default": "5",
+      "checked": false,
+      "placeholder": "",
+      "label": "2027202620252024"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "$406.06"
+    }
+  ],
+  "related_links_count": 25,
+  "related_links": [
+    {
+      "href": "/financial-calculator.html",
+      "text": "financial"
+    },
+    {
+      "href": "/retirement-calculator.html",
+      "text": "Retirement Calculator"
+    },
+    {
+      "href": "/401k-calculator.html",
+      "text": "401K Calculator"
+    },
+    {
+      "href": "/ira-calculator.html",
+      "text": "IRA Calculator"
+    },
+    {
+      "href": "/mortgage-calculator.html",
+      "text": "Mortgage"
+    },
+    {
+      "href": "/loan-calculator.html",
+      "text": "Loan"
+    },
+    {
+      "href": "/auto-loan-calculator.html",
+      "text": "Auto Loan"
+    },
+    {
+      "href": "/interest-calculator.html",
+      "text": "Interest"
+    },
+    {
+      "href": "/payment-calculator.html",
+      "text": "Payment"
+    },
+    {
+      "href": "/amortization-calculator.html",
+      "text": "Amortization"
+    },
+    {
+      "href": "/investment-calculator.html",
+      "text": "Investment"
+    },
+    {
+      "href": "/currency-calculator.html",
+      "text": "Currency"
+    },
+    {
+      "href": "/inflation-calculator.html",
+      "text": "Inflation"
+    },
+    {
+      "href": "/finance-calculator.html",
+      "text": "Finance"
+    },
+    {
+      "href": "/mortgage-payoff-calculator.html",
+      "text": "Mortgage Payoff"
+    },
+    {
+      "href": "/tax-calculator.html",
+      "text": "Income Tax"
+    },
+    {
+      "href": "/compound-interest-calculator.html",
+      "text": "Compound Interest"
+    },
+    {
+      "href": "/salary-calculator.html",
+      "text": "Salary"
+    },
+    {
+      "href": "/interest-rate-calculator.html",
+      "text": "Interest Rate"
+    },
+    {
+      "href": "/sales-tax-calculator.html",
+      "text": "Sales Tax"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "RMD Calculator"
+}

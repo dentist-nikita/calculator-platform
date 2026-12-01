@@ -1,0 +1,160 @@
+{
+  "path": "weight-calculator.html",
+  "url": "https://www.calculator.net/weight-calculator.html",
+  "status": 200,
+  "title": "Weight Calculator",
+  "meta_description": "This free weight calculator converts between common units of weight and mass. Also, learn more about the origins of different units of weight.",
+  "h1": "Weight Calculator",
+  "headings": [
+    "Common Weight",
+    "Why We Have Different Ways to Measure Weight?"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "fromnumber",
+      "id": "",
+      "default": "1",
+      "checked": false,
+      "placeholder": "",
+      "label": ""
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "unitFrom",
+      "id": "",
+      "default": "pound (lb)",
+      "options": [
+        "kilogram",
+        "gram",
+        "milligram",
+        "ton",
+        "pound (lb)",
+        "ounce",
+        "carat",
+        "atomic mass unit",
+        "grain",
+        "quarter [US]",
+        "quarter [UK]",
+        "stone [US]",
+        "stone [UK]"
+      ],
+      "label": ""
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "unitTo",
+      "id": "",
+      "default": "kilogram",
+      "options": [
+        "kilogram",
+        "gram",
+        "milligram",
+        "ton",
+        "pound (lb)",
+        "ounce",
+        "carat",
+        "atomic mass unit",
+        "grain",
+        "quarter [US]",
+        "quarter [UK]",
+        "stone [US]",
+        "stone [UK]"
+      ],
+      "label": "?"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "9.10938215(45) x 10-31 kg or 5.4857990943(23)x10-4 u"
+    }
+  ],
+  "related_links_count": 19,
+  "related_links": [
+    {
+      "href": "/other-calculator.html",
+      "text": "other"
+    },
+    {
+      "href": "/age-calculator.html",
+      "text": "Age"
+    },
+    {
+      "href": "/date-calculator.html",
+      "text": "Date"
+    },
+    {
+      "href": "/time-calculator.html",
+      "text": "Time"
+    },
+    {
+      "href": "/hours-calculator.html",
+      "text": "Hours"
+    },
+    {
+      "href": "/gpa-calculator.html",
+      "text": "GPA"
+    },
+    {
+      "href": "/grade-calculator.html",
+      "text": "Grade"
+    },
+    {
+      "href": "/height-calculator.html",
+      "text": "Height"
+    },
+    {
+      "href": "/concrete-calculator.html",
+      "text": "Concrete"
+    },
+    {
+      "href": "/ip-subnet-calculator.html",
+      "text": "IP Subnet"
+    },
+    {
+      "href": "/bra-size-calculator.html",
+      "text": "Bra Size"
+    },
+    {
+      "href": "/password-generator.html",
+      "text": "Password Generator"
+    },
+    {
+      "href": "/dice-roller.html",
+      "text": "Dice Roller"
+    },
+    {
+      "href": "/conversion-calculator.html",
+      "text": "Conversion"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Weight Calculator"
+}

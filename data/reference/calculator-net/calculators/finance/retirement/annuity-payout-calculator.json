@@ -1,0 +1,188 @@
+{
+  "path": "annuity-payout-calculator.html",
+  "url": "https://www.calculator.net/annuity-payout-calculator.html",
+  "status": 200,
+  "title": "Annuity Payout Calculator",
+  "meta_description": "Free annuity payout calculator to find the payout amount based on fixed-length or to find the length the fund can last based on a given payment amount.",
+  "h1": "Annuity Payout Calculator",
+  "headings": [
+    "Result",
+    "Annuity Balances",
+    "Qualified vs. Non-Qualified Annuities",
+    "Early Withdrawals",
+    "Phases of an Annuity",
+    "Payout Options"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cstartingprinciple",
+      "id": "cstartingprinciple",
+      "default": "500000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Starting principal"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cinterestrate",
+      "id": "cinterestrate",
+      "default": "6",
+      "checked": false,
+      "placeholder": "",
+      "label": "Interest/return rate"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cyearstopayout",
+      "id": "cyearstopayout",
+      "default": "10",
+      "checked": false,
+      "placeholder": "",
+      "label": "Years to payout"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "camounttopayout",
+      "id": "camounttopayout",
+      "default": "5000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Years to payout"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cpayfrequency",
+      "id": "",
+      "default": "Monthly",
+      "options": [
+        "Annually",
+        "Semiannually",
+        "Quarterly",
+        "Monthly",
+        "Semimonthly",
+        "Biweekly"
+      ],
+      "label": "Payout frequency"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "$0.00"
+    }
+  ],
+  "related_links_count": 25,
+  "related_links": [
+    {
+      "href": "/financial-calculator.html",
+      "text": "financial"
+    },
+    {
+      "href": "/annuity-calculator.html",
+      "text": "Annuity Calculator"
+    },
+    {
+      "href": "/retirement-calculator.html",
+      "text": "Retirement Calculator"
+    },
+    {
+      "href": "/mortgage-calculator.html",
+      "text": "Mortgage"
+    },
+    {
+      "href": "/loan-calculator.html",
+      "text": "Loan"
+    },
+    {
+      "href": "/auto-loan-calculator.html",
+      "text": "Auto Loan"
+    },
+    {
+      "href": "/interest-calculator.html",
+      "text": "Interest"
+    },
+    {
+      "href": "/payment-calculator.html",
+      "text": "Payment"
+    },
+    {
+      "href": "/amortization-calculator.html",
+      "text": "Amortization"
+    },
+    {
+      "href": "/investment-calculator.html",
+      "text": "Investment"
+    },
+    {
+      "href": "/currency-calculator.html",
+      "text": "Currency"
+    },
+    {
+      "href": "/inflation-calculator.html",
+      "text": "Inflation"
+    },
+    {
+      "href": "/finance-calculator.html",
+      "text": "Finance"
+    },
+    {
+      "href": "/mortgage-payoff-calculator.html",
+      "text": "Mortgage Payoff"
+    },
+    {
+      "href": "/tax-calculator.html",
+      "text": "Income Tax"
+    },
+    {
+      "href": "/compound-interest-calculator.html",
+      "text": "Compound Interest"
+    },
+    {
+      "href": "/salary-calculator.html",
+      "text": "Salary"
+    },
+    {
+      "href": "/401k-calculator.html",
+      "text": "401K"
+    },
+    {
+      "href": "/interest-rate-calculator.html",
+      "text": "Interest Rate"
+    },
+    {
+      "href": "/sales-tax-calculator.html",
+      "text": "Sales Tax"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Annuity Payout Calculator"
+}

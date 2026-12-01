@@ -1,0 +1,321 @@
+{
+  "path": "bond-calculator.html",
+  "url": "https://www.calculator.net/bond-calculator.html",
+  "status": 200,
+  "title": "Bond Calculator",
+  "meta_description": "Free calculator to compute various parameters of a bond. It also provides the price and accrued interest for bonds not traded at the coupon date.",
+  "h1": "Bond Calculator",
+  "headings": [
+    "Results",
+    "Bond pricing calculator",
+    "Results",
+    "What is a bond?",
+    "Bond structure",
+    "How to calculate the bond price?",
+    "Clean price and dirty price"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cprice",
+      "id": "cprice",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Price"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cface",
+      "id": "cface",
+      "default": "100",
+      "checked": false,
+      "placeholder": "",
+      "label": "Face value"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cyield",
+      "id": "cyield",
+      "default": "6",
+      "checked": false,
+      "placeholder": "",
+      "label": "Yield"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cyears",
+      "id": "cyears",
+      "default": "3",
+      "checked": false,
+      "placeholder": "",
+      "label": "Time to maturity"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ccoupon",
+      "id": "ccoupon",
+      "default": "5",
+      "checked": false,
+      "placeholder": "",
+      "label": "Annual coupon"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cunit",
+      "id": "",
+      "default": "%",
+      "options": [
+        "%",
+        "$"
+      ],
+      "label": "Annual coupon"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cfrequency",
+      "id": "cfrequency",
+      "default": "annually",
+      "options": [
+        "annually",
+        "semiannually",
+        "quarterly",
+        "monthly"
+      ],
+      "label": "Coupon frequency"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cface2",
+      "id": "cface2",
+      "default": "100",
+      "checked": false,
+      "placeholder": "",
+      "label": "Face value"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cyield2",
+      "id": "cyield2",
+      "default": "6",
+      "checked": false,
+      "placeholder": "",
+      "label": "Yield"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ccoupon2",
+      "id": "ccoupon2",
+      "default": "5",
+      "checked": false,
+      "placeholder": "",
+      "label": "Annual coupon"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cunit2",
+      "id": "",
+      "default": "%",
+      "options": [
+        "%",
+        "$"
+      ],
+      "label": "Annual coupon"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cfrequency2",
+      "id": "cfrequency2",
+      "default": "annually",
+      "options": [
+        "annually",
+        "semiannually",
+        "quarterly",
+        "monthly"
+      ],
+      "label": "Coupon frequency"
+    },
+    {
+      "tag": "input",
+      "type": "date",
+      "name": "cmdate",
+      "id": "",
+      "default": "2029-11-27",
+      "checked": false,
+      "placeholder": "",
+      "label": "Maturity date"
+    },
+    {
+      "tag": "input",
+      "type": "date",
+      "name": "csdate",
+      "id": "",
+      "default": "2026-12-01",
+      "checked": false,
+      "placeholder": "",
+      "label": "Settlement date"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "cset",
+      "id": "cset1",
+      "default": "b",
+      "checked": true,
+      "placeholder": "",
+      "label": "30/360"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "cset",
+      "id": "cset2",
+      "default": "c",
+      "checked": false,
+      "placeholder": "",
+      "label": "Actual/360"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "cset",
+      "id": "cset3",
+      "default": "n",
+      "checked": false,
+      "placeholder": "",
+      "label": "Actual/365"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "cset",
+      "id": "cset4",
+      "default": "a",
+      "checked": false,
+      "placeholder": "",
+      "label": "Actual/Actual"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "4"
+    }
+  ],
+  "related_links_count": 24,
+  "related_links": [
+    {
+      "href": "/financial-calculator.html",
+      "text": "financial"
+    },
+    {
+      "href": "/investment-calculator.html",
+      "text": "Investment Calculator"
+    },
+    {
+      "href": "/interest-calculator.html",
+      "text": "Interest Calculator"
+    },
+    {
+      "href": "/loan-calculator.html",
+      "text": "Loan Calculator"
+    },
+    {
+      "href": "/mortgage-calculator.html",
+      "text": "Mortgage"
+    },
+    {
+      "href": "/auto-loan-calculator.html",
+      "text": "Auto Loan"
+    },
+    {
+      "href": "/payment-calculator.html",
+      "text": "Payment"
+    },
+    {
+      "href": "/retirement-calculator.html",
+      "text": "Retirement"
+    },
+    {
+      "href": "/amortization-calculator.html",
+      "text": "Amortization"
+    },
+    {
+      "href": "/currency-calculator.html",
+      "text": "Currency"
+    },
+    {
+      "href": "/inflation-calculator.html",
+      "text": "Inflation"
+    },
+    {
+      "href": "/finance-calculator.html",
+      "text": "Finance"
+    },
+    {
+      "href": "/mortgage-payoff-calculator.html",
+      "text": "Mortgage Payoff"
+    },
+    {
+      "href": "/tax-calculator.html",
+      "text": "Income Tax"
+    },
+    {
+      "href": "/compound-interest-calculator.html",
+      "text": "Compound Interest"
+    },
+    {
+      "href": "/salary-calculator.html",
+      "text": "Salary"
+    },
+    {
+      "href": "/401k-calculator.html",
+      "text": "401K"
+    },
+    {
+      "href": "/interest-rate-calculator.html",
+      "text": "Interest Rate"
+    },
+    {
+      "href": "/sales-tax-calculator.html",
+      "text": "Sales Tax"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Bond Calculator"
+}

@@ -1,0 +1,168 @@
+{
+  "path": "dew-point-calculator.html",
+  "url": "https://www.calculator.net/dew-point-calculator.html",
+  "status": 200,
+  "title": "Dew Point Calculator",
+  "meta_description": "This free dew point calculator calculates dew point, relative humidity, or air temperature if given any of the other two values.",
+  "h1": "Dew Point Calculator",
+  "headings": [
+    "What is humidity?",
+    "What is dew point?"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "airtemperature",
+      "id": "",
+      "default": "20",
+      "checked": false,
+      "placeholder": "",
+      "label": "Air Temperature"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "airtemperatureunit",
+      "id": "",
+      "default": "Celsius \u00b0C",
+      "options": [
+        "Fahrenheit \u00b0F",
+        "Celsius \u00b0C",
+        "Kelvin"
+      ],
+      "label": "Air Temperature"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "humidity",
+      "id": "",
+      "default": "65",
+      "checked": false,
+      "placeholder": "",
+      "label": "Relative Humidity"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "dewpoint",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Dew Point Temperature"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "dewpointunit",
+      "id": "",
+      "default": "Celsius \u00b0C",
+      "options": [
+        "Fahrenheit \u00b0F",
+        "Celsius \u00b0C",
+        "Kelvin"
+      ],
+      "label": "Dew Point Temperature"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Fahrenheit \u00b0F Celsius \u00b0C Kelvin"
+    }
+  ],
+  "related_links_count": 21,
+  "related_links": [
+    {
+      "href": "/other-calculator.html",
+      "text": "other"
+    },
+    {
+      "href": "/wind-chill-calculator.html",
+      "text": "Wind Chill Calculator"
+    },
+    {
+      "href": "/heat-index-calculator.html",
+      "text": "Heat Index Calculator"
+    },
+    {
+      "href": "/age-calculator.html",
+      "text": "Age"
+    },
+    {
+      "href": "/date-calculator.html",
+      "text": "Date"
+    },
+    {
+      "href": "/time-calculator.html",
+      "text": "Time"
+    },
+    {
+      "href": "/hours-calculator.html",
+      "text": "Hours"
+    },
+    {
+      "href": "/gpa-calculator.html",
+      "text": "GPA"
+    },
+    {
+      "href": "/grade-calculator.html",
+      "text": "Grade"
+    },
+    {
+      "href": "/height-calculator.html",
+      "text": "Height"
+    },
+    {
+      "href": "/concrete-calculator.html",
+      "text": "Concrete"
+    },
+    {
+      "href": "/ip-subnet-calculator.html",
+      "text": "IP Subnet"
+    },
+    {
+      "href": "/bra-size-calculator.html",
+      "text": "Bra Size"
+    },
+    {
+      "href": "/password-generator.html",
+      "text": "Password Generator"
+    },
+    {
+      "href": "/dice-roller.html",
+      "text": "Dice Roller"
+    },
+    {
+      "href": "/conversion-calculator.html",
+      "text": "Conversion"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Dew Point Calculator"
+}

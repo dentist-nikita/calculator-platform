@@ -1,0 +1,134 @@
+{
+  "path": "other-calculator.html",
+  "url": "https://www.calculator.net/other-calculator.html",
+  "status": 200,
+  "title": "Other Calculators",
+  "meta_description": "This is a list of uncategorized free calculators at calculator.net. Also explore other calculators including math, finance, health, fitness, housing, and more.",
+  "h1": "Other Calculators",
+  "headings": [
+    "Date and Time",
+    "Housing/Building",
+    "Various Measurements/Units",
+    "Electronics/Circuits",
+    "Internet",
+    "Everyday Utility",
+    "Weather",
+    "Transportation",
+    "Entertainment/Anecdotes"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "InternetIP Subnet CalculatorPassword GeneratorBandwidth CalculatorBase64 Encode "
+    }
+  ],
+  "related_links_count": 59,
+  "related_links": [
+    {
+      "href": "/age-calculator.html",
+      "text": "Age Calculator"
+    },
+    {
+      "href": "/date-calculator.html",
+      "text": "Date Calculator"
+    },
+    {
+      "href": "/time-calculator.html",
+      "text": "Time Calculator"
+    },
+    {
+      "href": "/hours-calculator.html",
+      "text": "Hours Calculator"
+    },
+    {
+      "href": "/time-card-calculator.html",
+      "text": "Time Card Calculator"
+    },
+    {
+      "href": "/time-zone-calculator.html",
+      "text": "Time Zone Calculator"
+    },
+    {
+      "href": "/time-duration-calculator.html",
+      "text": "Time Duration Calculator"
+    },
+    {
+      "href": "/day-counter.html",
+      "text": "Day Counter"
+    },
+    {
+      "href": "/day-of-the-week-calculator.html",
+      "text": "Day of the Week Calculator"
+    },
+    {
+      "href": "/concrete-calculator.html",
+      "text": "Concrete Calculator"
+    },
+    {
+      "href": "/btu-calculator.html",
+      "text": "BTU Calculator"
+    },
+    {
+      "href": "/square-footage-calculator.html",
+      "text": "Square Footage Calculator"
+    },
+    {
+      "href": "/stair-calculator.html",
+      "text": "Stair Calculator"
+    },
+    {
+      "href": "/roofing-calculator.html",
+      "text": "Roofing Calculator"
+    },
+    {
+      "href": "/tile-calculator.html",
+      "text": "Tile Calculator"
+    },
+    {
+      "href": "/mulch-calculator.html",
+      "text": "Mulch Calculator"
+    },
+    {
+      "href": "/gravel-calculator.html",
+      "text": "Gravel Calculator"
+    },
+    {
+      "href": "/height-calculator.html",
+      "text": "Height Calculator"
+    },
+    {
+      "href": "/conversion-calculator.html",
+      "text": "Conversion Calculator"
+    },
+    {
+      "href": "/gdp-calculator.html",
+      "text": "GDP Calculator"
+    },
+    {
+      "href": "/density-calculator.html",
+      "text": "Density Calculator"
+    },
+    {
+      "href": "/mass-calculator.html",
+      "text": "Mass Calculator"
+    },
+    {
+      "href": "/weight-calculator.html",
+      "text": "Weight Calculator"
+    },
+    {
+      "href": "/speed-calculator.html",
+      "text": "Speed Calculator"
+    },
+    {
+      "href": "/molarity-calculator.html",
+      "text": "Molarity Calculator"
+    }
+  ]
+}

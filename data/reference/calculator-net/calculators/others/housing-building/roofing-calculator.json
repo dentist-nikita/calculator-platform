@@ -1,0 +1,253 @@
+{
+  "path": "roofing-calculator.html",
+  "url": "https://www.calculator.net/roofing-calculator.html",
+  "status": 200,
+  "title": "Roofing Calculator",
+  "meta_description": "This free roofing calculator estimates the area of a roof and the number of materials required to replace or build the said roof.",
+  "h1": "Roofing Calculator",
+  "headings": [
+    "Roofing Area Calculator",
+    "Roofing Material Calculator",
+    "Roof Pitch"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "acarea",
+      "id": "",
+      "default": "200",
+      "checked": false,
+      "placeholder": "",
+      "label": "House Base Area"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "acareaunit",
+      "id": "",
+      "default": "square meters",
+      "options": [
+        "square feet",
+        "square meters",
+        "square yards",
+        "square inches",
+        "square cm"
+      ],
+      "label": "House Base Area"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "roofpitch",
+      "id": "",
+      "default": "6/12",
+      "options": [
+        "1/12",
+        "2/12",
+        "3/12",
+        "4/12",
+        "5/12",
+        "6/12",
+        "7/12",
+        "8/12",
+        "9/12",
+        "10/12",
+        "11/12",
+        "12/12",
+        "13/12",
+        "14/12",
+        "15/12",
+        "16/12",
+        "17/12",
+        "18/12",
+        "19/12",
+        "20/12",
+        "21/12",
+        "22/12",
+        "23/12",
+        "24/12"
+      ],
+      "label": "Roof Pitch"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "angle",
+      "id": "",
+      "default": "25",
+      "checked": false,
+      "placeholder": "",
+      "label": "Roof Pitch"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "eaves",
+      "id": "",
+      "default": "0.5",
+      "checked": false,
+      "placeholder": "",
+      "label": "Eaves Stick Out"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "eavesunit",
+      "id": "",
+      "default": "meters",
+      "options": [
+        "feet",
+        "meters",
+        "yards",
+        "inches",
+        "centimeters"
+      ],
+      "label": "Eaves Stick Out"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "price",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Price (optional)"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "priceunit",
+      "id": "",
+      "default": "per square meter",
+      "options": [
+        "per square foot",
+        "per square meter",
+        "per square yard",
+        "per square inch",
+        "per square cm"
+      ],
+      "label": "Price (optional)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "mcarea",
+      "id": "",
+      "default": "200",
+      "checked": false,
+      "placeholder": "",
+      "label": "Roof Area"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "mcareaunit",
+      "id": "",
+      "default": "square meters",
+      "options": [
+        "square feet",
+        "square meters",
+        "square yards",
+        "square inches",
+        "square centimeters"
+      ],
+      "label": "Roof Area"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "2.236"
+    }
+  ],
+  "related_links_count": 20,
+  "related_links": [
+    {
+      "href": "/other-calculator.html",
+      "text": "other"
+    },
+    {
+      "href": "/area-calculator.html",
+      "text": "Area Calculator"
+    },
+    {
+      "href": "/age-calculator.html",
+      "text": "Age"
+    },
+    {
+      "href": "/date-calculator.html",
+      "text": "Date"
+    },
+    {
+      "href": "/time-calculator.html",
+      "text": "Time"
+    },
+    {
+      "href": "/hours-calculator.html",
+      "text": "Hours"
+    },
+    {
+      "href": "/gpa-calculator.html",
+      "text": "GPA"
+    },
+    {
+      "href": "/grade-calculator.html",
+      "text": "Grade"
+    },
+    {
+      "href": "/height-calculator.html",
+      "text": "Height"
+    },
+    {
+      "href": "/concrete-calculator.html",
+      "text": "Concrete"
+    },
+    {
+      "href": "/ip-subnet-calculator.html",
+      "text": "IP Subnet"
+    },
+    {
+      "href": "/bra-size-calculator.html",
+      "text": "Bra Size"
+    },
+    {
+      "href": "/password-generator.html",
+      "text": "Password Generator"
+    },
+    {
+      "href": "/dice-roller.html",
+      "text": "Dice Roller"
+    },
+    {
+      "href": "/conversion-calculator.html",
+      "text": "Conversion"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Roofing Calculator"
+}

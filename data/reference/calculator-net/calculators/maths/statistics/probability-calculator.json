@@ -1,0 +1,276 @@
+{
+  "path": "probability-calculator.html",
+  "url": "https://www.calculator.net/probability-calculator.html",
+  "status": 200,
+  "title": "Probability Calculator",
+  "meta_description": "This calculator can calculate the probability of two events, as well as that of a normal distribution. Also, learn more about different types of probabilities.",
+  "h1": "Probability Calculator",
+  "headings": [
+    "Probability of Two Events",
+    "Probability Solver for Two Events",
+    "Probability of a Series of Independent Events",
+    "Probability of a Normal Distribution",
+    "Probability of Two Events",
+    "Complement of A and B",
+    "Intersection of A and B",
+    "Union of A and B",
+    "Exclusive OR of A and B",
+    "Normal Distribution"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cal1pa",
+      "id": "",
+      "default": "0.5",
+      "checked": false,
+      "placeholder": "",
+      "label": "Probability of A: P(A)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cal1pb",
+      "id": "",
+      "default": "0.4",
+      "checked": false,
+      "placeholder": "",
+      "label": "Probability of B: P(B)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cal3pa",
+      "id": "",
+      "default": "0.5",
+      "checked": false,
+      "placeholder": "",
+      "label": "Probability of A: P(A)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cal3pb",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Probability of B: P(B)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cal3na",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Probability of A NOT occuring: P(A')"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cal3nb",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Probability of B NOT occuring: P(B')"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cal3and",
+      "id": "",
+      "default": "0.4",
+      "checked": false,
+      "placeholder": "",
+      "label": "Probability of A and B both occuring: P(A\u2229B)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cal3or",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Probability that A or B or both occur: P(A\u222aB)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cal3xor",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Probability that A or B occurs but NOT both: P(A\u0394B)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cal3nab",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Probability of neither A nor B occuring: P((A\u222aB)')"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cal4pa",
+      "id": "",
+      "default": "0.6",
+      "checked": false,
+      "placeholder": "",
+      "label": "Event A"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cal4par",
+      "id": "",
+      "default": "5",
+      "checked": false,
+      "placeholder": "",
+      "label": "Event A"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cal4pb",
+      "id": "",
+      "default": "0.3",
+      "checked": false,
+      "placeholder": "",
+      "label": "Event B"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cal4pbr",
+      "id": "",
+      "default": "3",
+      "checked": false,
+      "placeholder": "",
+      "label": "Event B"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "val2mean",
+      "id": "",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Mean: (\u00b5)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "val2deviation",
+      "id": "",
+      "default": "1",
+      "checked": false,
+      "placeholder": "",
+      "label": "Standard Deviation (\u03c3):"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "val2lb",
+      "id": "",
+      "default": "-1",
+      "checked": false,
+      "placeholder": "",
+      "label": "Left Bound (Lb):"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "val2rb",
+      "id": "",
+      "default": "1",
+      "checked": false,
+      "placeholder": "",
+      "label": "Right Bound (Rb):"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "0.49998"
+    }
+  ],
+  "related_links_count": 15,
+  "related_links": [
+    {
+      "href": "/math-calculator.html",
+      "text": "math"
+    },
+    {
+      "href": "/standard-deviation-calculator.html",
+      "text": "Standard Deviation Calculator"
+    },
+    {
+      "href": "/sample-size-calculator.html",
+      "text": "Sample Size Calculator"
+    },
+    {
+      "href": "/statistics-calculator.html",
+      "text": "Statistics Calculator"
+    },
+    {
+      "href": "/scientific-calculator.html",
+      "text": "Scientific"
+    },
+    {
+      "href": "/fraction-calculator.html",
+      "text": "Fraction"
+    },
+    {
+      "href": "/percent-calculator.html",
+      "text": "Percentage"
+    },
+    {
+      "href": "/triangle-calculator.html",
+      "text": "Triangle"
+    },
+    {
+      "href": "/volume-calculator.html",
+      "text": "Volume"
+    },
+    {
+      "href": "/random-number-generator.html",
+      "text": "Random Number Generator"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Probability Calculator"
+}

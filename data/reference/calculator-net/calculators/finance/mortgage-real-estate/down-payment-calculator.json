@@ -1,0 +1,353 @@
+{
+  "path": "down-payment-calculator.html",
+  "url": "https://www.calculator.net/down-payment-calculator.html",
+  "status": 200,
+  "title": "Down Payment Calculator",
+  "meta_description": "Free down payment calculator to find the amount of upfront cash needed, down payment percentage, or an affordable home price based on 3 potential situations.",
+  "h1": "Down Payment Calculator",
+  "headings": [
+    "Use the Upfront Cash Available",
+    "Home Price: $434,783",
+    "Use the Home Price",
+    "Cash Needed: $115,000",
+    "Use the Home Price and Upfront Cash Available",
+    "Down Payment: 17.0%",
+    "What is a Down Payment?",
+    "Closing Costs",
+    "Different Loans, Different Down Payment Requirements",
+    "Large vs. Small Down Payment",
+    "Where to Get Down Payment Funds"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ccashamount1",
+      "id": "ccashamount1",
+      "default": "100000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Upfront Cash Available"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cdownpaypct1",
+      "id": "cdownpaypct1",
+      "default": "20",
+      "checked": false,
+      "placeholder": "",
+      "label": "Down Payment"
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "name": "cincludeclosingcost1",
+      "id": "cincludeclosingcost1",
+      "default": "1",
+      "checked": true,
+      "placeholder": "",
+      "label": "Include Closing Costs"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cclosingcost1",
+      "id": "cclosingcost1",
+      "default": "3",
+      "checked": false,
+      "placeholder": "",
+      "label": "Down Payment"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cclosingcostunit1",
+      "id": "",
+      "default": "%",
+      "options": [
+        "%",
+        "$"
+      ],
+      "label": "Down Payment"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cinterest1",
+      "id": "cinterest1",
+      "default": "7.125",
+      "checked": false,
+      "placeholder": "",
+      "label": "Interest Rate"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cloanterm1",
+      "id": "cloanterm1",
+      "default": "30",
+      "checked": false,
+      "placeholder": "",
+      "label": "Loan Term"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c2homeprice",
+      "id": "c2homeprice",
+      "default": "500000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Home Price"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c2downpaypct",
+      "id": "c2downpaypct",
+      "default": "20",
+      "checked": false,
+      "placeholder": "",
+      "label": "Down Payment"
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "name": "c2includeclosingcost",
+      "id": "c2includeclosingcost",
+      "default": "1",
+      "checked": true,
+      "placeholder": "",
+      "label": "Include Closing Costs"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c2closingcost",
+      "id": "c2closingcost",
+      "default": "3",
+      "checked": false,
+      "placeholder": "",
+      "label": "Down Payment"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "c2closingcostunit",
+      "id": "",
+      "default": "%",
+      "options": [
+        "%",
+        "$"
+      ],
+      "label": "Down Payment"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c2interest",
+      "id": "c2interest",
+      "default": "7.125",
+      "checked": false,
+      "placeholder": "",
+      "label": "Interest Rate"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c2loanterm",
+      "id": "c2loanterm",
+      "default": "30",
+      "checked": false,
+      "placeholder": "",
+      "label": "Loan Term"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c3homeprice",
+      "id": "c3homeprice",
+      "default": "500000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Home Price"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c3downpaypct",
+      "id": "c3downpaypct",
+      "default": "100000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Upfront Cash Available"
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "name": "c3includeclosingcost",
+      "id": "c3includeclosingcost",
+      "default": "1",
+      "checked": true,
+      "placeholder": "",
+      "label": "Include Closing Costs"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c3closingcost",
+      "id": "c3closingcost",
+      "default": "3",
+      "checked": false,
+      "placeholder": "",
+      "label": "Upfront Cash Available"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "c3closingcostunit",
+      "id": "",
+      "default": "%",
+      "options": [
+        "%",
+        "$"
+      ],
+      "label": "Upfront Cash Available"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c3interest",
+      "id": "c3interest",
+      "default": "7.125",
+      "checked": false,
+      "placeholder": "",
+      "label": "Interest Rate"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c3loanterm",
+      "id": "c3loanterm",
+      "default": "30",
+      "checked": false,
+      "placeholder": "",
+      "label": "Loan Term"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "$2,796"
+    }
+  ],
+  "related_links_count": 29,
+  "related_links": [
+    {
+      "href": "/financial-calculator.html",
+      "text": "financial"
+    },
+    {
+      "href": "/mortgage-calculator.html",
+      "text": "Mortgage Calculator"
+    },
+    {
+      "href": "/house-affordability-calculator.html",
+      "text": "House Affordability Calculator"
+    },
+    {
+      "href": "/fha-loan-calculator.html",
+      "text": "FHA Loan Calculator"
+    },
+    {
+      "href": "/va-mortgage-calculator.html",
+      "text": "VA Mortgage Calculator"
+    },
+    {
+      "href": "/savings-calculator.html",
+      "text": "Savings Calculator"
+    },
+    {
+      "href": "/cd-calculator.html",
+      "text": "CD Calculator"
+    },
+    {
+      "href": "/loan-calculator.html",
+      "text": "Loan"
+    },
+    {
+      "href": "/auto-loan-calculator.html",
+      "text": "Auto Loan"
+    },
+    {
+      "href": "/interest-calculator.html",
+      "text": "Interest"
+    },
+    {
+      "href": "/payment-calculator.html",
+      "text": "Payment"
+    },
+    {
+      "href": "/retirement-calculator.html",
+      "text": "Retirement"
+    },
+    {
+      "href": "/amortization-calculator.html",
+      "text": "Amortization"
+    },
+    {
+      "href": "/investment-calculator.html",
+      "text": "Investment"
+    },
+    {
+      "href": "/currency-calculator.html",
+      "text": "Currency"
+    },
+    {
+      "href": "/inflation-calculator.html",
+      "text": "Inflation"
+    },
+    {
+      "href": "/finance-calculator.html",
+      "text": "Finance"
+    },
+    {
+      "href": "/mortgage-payoff-calculator.html",
+      "text": "Mortgage Payoff"
+    },
+    {
+      "href": "/tax-calculator.html",
+      "text": "Income Tax"
+    },
+    {
+      "href": "/compound-interest-calculator.html",
+      "text": "Compound Interest"
+    },
+    {
+      "href": "/salary-calculator.html",
+      "text": "Salary"
+    },
+    {
+      "href": "/401k-calculator.html",
+      "text": "401K"
+    },
+    {
+      "href": "/interest-rate-calculator.html",
+      "text": "Interest Rate"
+    },
+    {
+      "href": "/sales-tax-calculator.html",
+      "text": "Sales Tax"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    }
+  ],
+  "catalog_name": "Down Payment Calculator"
+}

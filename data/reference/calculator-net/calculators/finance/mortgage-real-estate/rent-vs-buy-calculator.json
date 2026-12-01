@@ -1,0 +1,355 @@
+{
+  "path": "rent-vs-buy-calculator.html",
+  "url": "https://www.calculator.net/rent-vs-buy-calculator.html",
+  "status": 200,
+  "title": "Rent vs. Buy Calculator",
+  "meta_description": "Free calculator to compare the financial aspects of renting vs. buying a house. The calculator accounts for interest, tax, fees, and many other factors.",
+  "h1": "Rent vs. Buy Calculator",
+  "headings": [
+    "Result",
+    "What to Expect When Buying a Home",
+    "What to Know When Renting",
+    "Should I Consider Buying or Renting?"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "chomeprice",
+      "id": "chomeprice",
+      "default": "500000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Home price"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cdownpay",
+      "id": "cdownpay",
+      "default": "20",
+      "checked": false,
+      "placeholder": "",
+      "label": "Down payment"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cinterest",
+      "id": "cinterest",
+      "default": "7.125",
+      "checked": false,
+      "placeholder": "",
+      "label": "Interest rate"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cloanterm",
+      "id": "cloanterm",
+      "default": "30",
+      "checked": false,
+      "placeholder": "",
+      "label": "Loan term"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cbuyclosing",
+      "id": "cbuyclosing",
+      "default": "2",
+      "checked": false,
+      "placeholder": "",
+      "label": "Buying closing costs"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cpropertytax",
+      "id": "cpropertytax",
+      "default": "1.5",
+      "checked": false,
+      "placeholder": "",
+      "label": "Property tax"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cpropertytaxincrease",
+      "id": "cpropertytaxincrease",
+      "default": "3",
+      "checked": false,
+      "placeholder": "",
+      "label": "Property tax increase"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "chomeinsurance",
+      "id": "chomeinsurance",
+      "default": "2500",
+      "checked": false,
+      "placeholder": "",
+      "label": "Home insurance"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "choa",
+      "id": "choa",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "HOA fee"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cmaintenance",
+      "id": "cmaintenance",
+      "default": "1.5",
+      "checked": false,
+      "placeholder": "",
+      "label": "Maintenance cost"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cvalueincrease",
+      "id": "cvalueincrease",
+      "default": "3",
+      "checked": false,
+      "placeholder": "",
+      "label": "Home value appreciation"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ccostinsuranceincrease",
+      "id": "ccostinsuranceincrease",
+      "default": "3",
+      "checked": false,
+      "placeholder": "",
+      "label": "Cost/insurance increase"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "csellclosing",
+      "id": "csellclosing",
+      "default": "7",
+      "checked": false,
+      "placeholder": "",
+      "label": "Selling closing costs"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "crental",
+      "id": "crental",
+      "default": "3000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Monthly rental fee"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "crentalincrease",
+      "id": "crentalincrease",
+      "default": "3",
+      "checked": false,
+      "placeholder": "",
+      "label": "Rental fee increase"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "crentinsurance",
+      "id": "crentinsurance",
+      "default": "15",
+      "checked": false,
+      "placeholder": "",
+      "label": "Renter's insurance"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cdeposit",
+      "id": "cdeposit",
+      "default": "3000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Security deposit"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cupfront",
+      "id": "cupfront",
+      "default": "100",
+      "checked": false,
+      "placeholder": "",
+      "label": "Upfront cost"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cinvestreturn",
+      "id": "cinvestreturn",
+      "default": "5",
+      "checked": false,
+      "placeholder": "",
+      "label": "Average investment return"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cfedtax",
+      "id": "cfedtax",
+      "default": "25",
+      "checked": false,
+      "placeholder": "",
+      "label": "Marginal federal tax rate"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cstatetax",
+      "id": "cstatetax",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Marginal state tax rate"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cfilestatus",
+      "id": "",
+      "default": "married filing jointly",
+      "options": [
+        "single",
+        "married filing jointly",
+        "married filing separately",
+        "head of household",
+        "qualified widow"
+      ],
+      "label": "Marginal state tax rate"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "$97,965"
+    }
+  ],
+  "related_links_count": 30,
+  "related_links": [
+    {
+      "href": "/financial-calculator.html",
+      "text": "financial"
+    },
+    {
+      "href": "/mortgage-calculator.html",
+      "text": "Mortgage Calculator"
+    },
+    {
+      "href": "/house-affordability-calculator.html",
+      "text": "House Affordability Calculator"
+    },
+    {
+      "href": "/mortgage-payoff-calculator.html",
+      "text": "Mortgage Payoff Calculator"
+    },
+    {
+      "href": "/down-payment-calculator.html",
+      "text": "Down Payment Calculator"
+    },
+    {
+      "href": "/fha-loan-calculator.html",
+      "text": "FHA Loan Calculator"
+    },
+    {
+      "href": "/va-mortgage-calculator.html",
+      "text": "VA Mortgage Calculator"
+    },
+    {
+      "href": "/apr-calculator.html",
+      "text": "APR Calculator"
+    },
+    {
+      "href": "/rent-calculator.html",
+      "text": "Rent Calculator"
+    },
+    {
+      "href": "/loan-calculator.html",
+      "text": "Loan"
+    },
+    {
+      "href": "/auto-loan-calculator.html",
+      "text": "Auto Loan"
+    },
+    {
+      "href": "/interest-calculator.html",
+      "text": "Interest"
+    },
+    {
+      "href": "/payment-calculator.html",
+      "text": "Payment"
+    },
+    {
+      "href": "/retirement-calculator.html",
+      "text": "Retirement"
+    },
+    {
+      "href": "/amortization-calculator.html",
+      "text": "Amortization"
+    },
+    {
+      "href": "/investment-calculator.html",
+      "text": "Investment"
+    },
+    {
+      "href": "/currency-calculator.html",
+      "text": "Currency"
+    },
+    {
+      "href": "/inflation-calculator.html",
+      "text": "Inflation"
+    },
+    {
+      "href": "/finance-calculator.html",
+      "text": "Finance"
+    },
+    {
+      "href": "/tax-calculator.html",
+      "text": "Income Tax"
+    },
+    {
+      "href": "/compound-interest-calculator.html",
+      "text": "Compound Interest"
+    },
+    {
+      "href": "/salary-calculator.html",
+      "text": "Salary"
+    },
+    {
+      "href": "/401k-calculator.html",
+      "text": "401K"
+    },
+    {
+      "href": "/interest-rate-calculator.html",
+      "text": "Interest Rate"
+    },
+    {
+      "href": "/sales-tax-calculator.html",
+      "text": "Sales Tax"
+    }
+  ],
+  "catalog_name": "Rent vs. Buy Calculator"
+}

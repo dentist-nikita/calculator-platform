@@ -1,0 +1,166 @@
+{
+  "path": "rounding-calculator.html",
+  "url": "https://www.calculator.net/rounding-calculator.html",
+  "status": 200,
+  "title": "Rounding Calculator",
+  "meta_description": "Free tool to round numbers to thousands, hundreds, tens, tenths, hundredths, fractions, or many other levels of precision using the popular rounding methods.",
+  "h1": "Rounding Calculator",
+  "headings": [
+    "Rounding Methods",
+    "Rounding to fractions"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cnum",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Number"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cpre",
+      "id": "",
+      "default": "Ones (0)",
+      "options": [
+        "Tenths (1)",
+        "Hundredths (2)",
+        "Thousandths (3)",
+        "Ten Thousandths (4)",
+        "Hundred Thousandths (5)",
+        "Millionths (6)",
+        "Ones (0)",
+        "Tens (-1)",
+        "Hundreds (-2)",
+        "Thousands (-3)",
+        "Millions (-6)",
+        "1/2",
+        "1/4",
+        "1/8",
+        "1/16",
+        "1/32",
+        "1/64"
+      ],
+      "label": "Precision"
+    },
+    {
+      "tag": "input",
+      "type": "number",
+      "name": "cpren",
+      "id": "",
+      "default": "2",
+      "checked": false,
+      "placeholder": "",
+      "label": "Precision"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cmode",
+      "id": "",
+      "default": "Round to the nearest (default)",
+      "options": [
+        "Round to the nearest (default)",
+        "Round half up",
+        "Round half down",
+        "Round up (ceiling)",
+        "Round down (floor)",
+        "Round half to even",
+        "Round half to odd",
+        "Round half away from zero",
+        "Round half towards zero"
+      ],
+      "label": "Settings"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "sp",
+      "id": "srp1",
+      "default": "0",
+      "checked": true,
+      "placeholder": "",
+      "label": "Select a precision level"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "sp",
+      "id": "srp2",
+      "default": "1",
+      "checked": false,
+      "placeholder": "",
+      "label": "Input a precision level"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "=15.75"
+    }
+  ],
+  "related_links_count": 13,
+  "related_links": [
+    {
+      "href": "/math-calculator.html",
+      "text": "math"
+    },
+    {
+      "href": "/scientific-calculator.html",
+      "text": "Scientific"
+    },
+    {
+      "href": "/fraction-calculator.html",
+      "text": "Fraction"
+    },
+    {
+      "href": "/percent-calculator.html",
+      "text": "Percentage"
+    },
+    {
+      "href": "/triangle-calculator.html",
+      "text": "Triangle"
+    },
+    {
+      "href": "/volume-calculator.html",
+      "text": "Volume"
+    },
+    {
+      "href": "/standard-deviation-calculator.html",
+      "text": "Standard Deviation"
+    },
+    {
+      "href": "/random-number-generator.html",
+      "text": "Random Number Generator"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Rounding Calculator"
+}

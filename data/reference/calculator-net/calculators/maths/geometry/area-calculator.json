@@ -1,0 +1,501 @@
+{
+  "path": "area-calculator.html",
+  "url": "https://www.calculator.net/area-calculator.html",
+  "status": 200,
+  "title": "Area Calculator",
+  "meta_description": "This area calculator determines the area of a number of common shapes, including rectangle, triangle, trapezoid, circle, sector, ellipse, and parallelogram.",
+  "h1": "Area Calculator",
+  "headings": [
+    "Rectangle",
+    "Triangle",
+    "Trapezoid",
+    "Circle",
+    "Sector",
+    "Ellipse",
+    "Parallelogram",
+    "Rectangle",
+    "Triangle",
+    "Trapezoid",
+    "Circle",
+    "Sector",
+    "Ellipse",
+    "Parallelogram",
+    "Common Area Units"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "reclength",
+      "id": "",
+      "default": "30",
+      "checked": false,
+      "placeholder": "",
+      "label": "Length (l)"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "reclengthunit",
+      "id": "",
+      "default": "meters",
+      "options": [
+        "feet",
+        "yards",
+        "inches",
+        "miles",
+        "meters",
+        "kilometers",
+        "centimeters"
+      ],
+      "label": "Length (l)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "recheight",
+      "id": "",
+      "default": "20",
+      "checked": false,
+      "placeholder": "",
+      "label": "Width (w)"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "recheightunit",
+      "id": "",
+      "default": "meters",
+      "options": [
+        "feet",
+        "yards",
+        "inches",
+        "miles",
+        "meters",
+        "kilometers",
+        "centimeters"
+      ],
+      "label": "Width (w)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "triedge1",
+      "id": "",
+      "default": "30",
+      "checked": false,
+      "placeholder": "",
+      "label": "Edge 1 (a)"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "triedge1unit",
+      "id": "",
+      "default": "meters",
+      "options": [
+        "feet",
+        "yards",
+        "inches",
+        "miles",
+        "meters",
+        "kilometers",
+        "centimeters"
+      ],
+      "label": "Edge 1 (a)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "triedge2",
+      "id": "",
+      "default": "45",
+      "checked": false,
+      "placeholder": "",
+      "label": "Edge 2 (b)"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "triedge2unit",
+      "id": "",
+      "default": "meters",
+      "options": [
+        "feet",
+        "yards",
+        "inches",
+        "miles",
+        "meters",
+        "kilometers",
+        "centimeters"
+      ],
+      "label": "Edge 2 (b)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "triedge3",
+      "id": "",
+      "default": "50",
+      "checked": false,
+      "placeholder": "",
+      "label": "Edge 3 (c)"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "triedge3unit",
+      "id": "",
+      "default": "meters",
+      "options": [
+        "feet",
+        "yards",
+        "inches",
+        "miles",
+        "meters",
+        "kilometers",
+        "centimeters"
+      ],
+      "label": "Edge 3 (c)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "tratop",
+      "id": "",
+      "default": "30",
+      "checked": false,
+      "placeholder": "",
+      "label": "Base 1 (b1)"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "tratopunit",
+      "id": "",
+      "default": "meters",
+      "options": [
+        "feet",
+        "yards",
+        "inches",
+        "miles",
+        "meters",
+        "kilometers",
+        "centimeters"
+      ],
+      "label": "Base 1 (b1)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "trabottom",
+      "id": "",
+      "default": "45",
+      "checked": false,
+      "placeholder": "",
+      "label": "Base 2 (b2)"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "trabottomunit",
+      "id": "",
+      "default": "meters",
+      "options": [
+        "feet",
+        "yards",
+        "inches",
+        "miles",
+        "meters",
+        "kilometers",
+        "centimeters"
+      ],
+      "label": "Base 2 (b2)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "traheight",
+      "id": "",
+      "default": "20",
+      "checked": false,
+      "placeholder": "",
+      "label": "Height (h)"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "traheightunit",
+      "id": "",
+      "default": "meters",
+      "options": [
+        "feet",
+        "yards",
+        "inches",
+        "miles",
+        "meters",
+        "kilometers",
+        "centimeters"
+      ],
+      "label": "Height (h)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "circleradius",
+      "id": "",
+      "default": "30",
+      "checked": false,
+      "placeholder": "",
+      "label": "Radius (r)"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "circleradiusunit",
+      "id": "",
+      "default": "meters",
+      "options": [
+        "feet",
+        "yards",
+        "inches",
+        "miles",
+        "meters",
+        "kilometers",
+        "centimeters"
+      ],
+      "label": "Radius (r)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "sectorradius",
+      "id": "",
+      "default": "30",
+      "checked": false,
+      "placeholder": "",
+      "label": "Radius (r)"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "sectorradiusunit",
+      "id": "",
+      "default": "meters",
+      "options": [
+        "feet",
+        "yards",
+        "inches",
+        "miles",
+        "meters",
+        "kilometers",
+        "centimeters"
+      ],
+      "label": "Radius (r)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "sectorangle",
+      "id": "",
+      "default": "90",
+      "checked": false,
+      "placeholder": "",
+      "label": "Angle (A)"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "sectorangleunit",
+      "id": "",
+      "default": "degree \u00b0",
+      "options": [
+        "degree \u00b0",
+        "radian"
+      ],
+      "label": "Angle (A)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "majoraxes",
+      "id": "",
+      "default": "30",
+      "checked": false,
+      "placeholder": "",
+      "label": "Semi-major Axes (a)"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "majoraxesunit",
+      "id": "",
+      "default": "meters",
+      "options": [
+        "feet",
+        "yards",
+        "inches",
+        "miles",
+        "meters",
+        "kilometers",
+        "centimeters"
+      ],
+      "label": "Semi-major Axes (a)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "minoraxes",
+      "id": "",
+      "default": "20",
+      "checked": false,
+      "placeholder": "",
+      "label": "Semi-minor Axes (b)"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "minoraxesunit",
+      "id": "",
+      "default": "meters",
+      "options": [
+        "feet",
+        "yards",
+        "inches",
+        "miles",
+        "meters",
+        "kilometers",
+        "centimeters"
+      ],
+      "label": "Semi-minor Axes (b)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "parbase",
+      "id": "",
+      "default": "30",
+      "checked": false,
+      "placeholder": "",
+      "label": "Base (b)"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "parbaseunit",
+      "id": "",
+      "default": "meters",
+      "options": [
+        "feet",
+        "yards",
+        "inches",
+        "miles",
+        "meters",
+        "kilometers",
+        "centimeters"
+      ],
+      "label": "Base (b)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "parheight",
+      "id": "",
+      "default": "20",
+      "checked": false,
+      "placeholder": "",
+      "label": "Height (h)"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "parheightunit",
+      "id": "",
+      "default": "meters",
+      "options": [
+        "feet",
+        "yards",
+        "inches",
+        "miles",
+        "meters",
+        "kilometers",
+        "centimeters"
+      ],
+      "label": "Height (h)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "2,589,988 (640 acres)"
+    }
+  ],
+  "related_links_count": 15,
+  "related_links": [
+    {
+      "href": "/math-calculator.html",
+      "text": "math"
+    },
+    {
+      "href": "/triangle-calculator.html",
+      "text": "Triangle Calculator"
+    },
+    {
+      "href": "/surface-area-calculator.html",
+      "text": "Surface Area Calculator"
+    },
+    {
+      "href": "/volume-calculator.html",
+      "text": "Volume Calculator"
+    },
+    {
+      "href": "/circle-calculator.html",
+      "text": "Circle Calculator"
+    },
+    {
+      "href": "/scientific-calculator.html",
+      "text": "Scientific"
+    },
+    {
+      "href": "/fraction-calculator.html",
+      "text": "Fraction"
+    },
+    {
+      "href": "/percent-calculator.html",
+      "text": "Percentage"
+    },
+    {
+      "href": "/standard-deviation-calculator.html",
+      "text": "Standard Deviation"
+    },
+    {
+      "href": "/random-number-generator.html",
+      "text": "Random Number Generator"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Area Calculator"
+}

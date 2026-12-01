@@ -1,0 +1,153 @@
+{
+  "path": "molecular-weight-calculator.html",
+  "url": "https://www.calculator.net/molecular-weight-calculator.html",
+  "status": 200,
+  "title": "Molecular Weight Calculator (Molar Mass)",
+  "meta_description": "This molecular weight calculator can determine the molecular weight or molar mass of a molecule based on its formula and also provides the percentage of the atoms.",
+  "h1": "Molecular Weight Calculator (Molar Mass)",
+  "headings": [
+    "Term Definitions",
+    "Atomic Weight",
+    "Molecular Weight (relative molecular mass)",
+    "Molar Mass",
+    "Molecular Mass",
+    "Calculate Molecular Weight and Molar Mass",
+    "Table of abridged standard atomic weights"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cmf",
+      "id": "cmf",
+      "default": "H2O",
+      "checked": false,
+      "placeholder": "",
+      "label": "Molecular Formula"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "ccc",
+      "id": "",
+      "default": "-- Select --",
+      "options": [
+        "-- Select --",
+        "H2O (Water)",
+        "CO2 (Carbon Dioxide)",
+        "NH3 (Ammonia)",
+        "NaCl (Table Salt (Sodium Chloride))",
+        "H2SO4 (Sulfuric Acid)",
+        "HCl (Hydrochloric Acid)",
+        "HNO3 (Nitric Acid)",
+        "NaHCO3 (Sodium Bicarbonate (Baking Soda))",
+        "CaCO3 (Calcium Carbonate)",
+        "KCl (Potassium Chloride)",
+        "[Co(NH3)6]Cl3 (Hexaamminecobalt(III) chloride)",
+        "KMnO4 (Potassium permanganate)",
+        "CuSO4.5H2O (Copper(II) sulfate pentahydrate)",
+        "CH4 (Methane)",
+        "C2H5OH (Ethanol)",
+        "C2H4O2 (Acetic Acid)",
+        "C6H12O6 (Glucose)",
+        "C6H6 (Benzene)",
+        "C8H18 (Octane)",
+        "C12H22O11 (Sucrose)",
+        "C9H8O4 (Aspirin)",
+        "C6H8O7 (Citric Acid)",
+        "CH4N2O (Urea)"
+      ],
+      "label": "Common Chemicals"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "NA"
+    }
+  ],
+  "related_links_count": 19,
+  "related_links": [
+    {
+      "href": "/other-calculator.html",
+      "text": "other"
+    },
+    {
+      "href": "/age-calculator.html",
+      "text": "Age"
+    },
+    {
+      "href": "/date-calculator.html",
+      "text": "Date"
+    },
+    {
+      "href": "/time-calculator.html",
+      "text": "Time"
+    },
+    {
+      "href": "/hours-calculator.html",
+      "text": "Hours"
+    },
+    {
+      "href": "/gpa-calculator.html",
+      "text": "GPA"
+    },
+    {
+      "href": "/grade-calculator.html",
+      "text": "Grade"
+    },
+    {
+      "href": "/height-calculator.html",
+      "text": "Height"
+    },
+    {
+      "href": "/concrete-calculator.html",
+      "text": "Concrete"
+    },
+    {
+      "href": "/ip-subnet-calculator.html",
+      "text": "IP Subnet"
+    },
+    {
+      "href": "/bra-size-calculator.html",
+      "text": "Bra Size"
+    },
+    {
+      "href": "/password-generator.html",
+      "text": "Password Generator"
+    },
+    {
+      "href": "/dice-roller.html",
+      "text": "Dice Roller"
+    },
+    {
+      "href": "/conversion-calculator.html",
+      "text": "Conversion"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Molecular Weight Calculator"
+}

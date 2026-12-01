@@ -1,0 +1,324 @@
+{
+  "path": "tile-calculator.html",
+  "url": "https://www.calculator.net/tile-calculator.html",
+  "status": 200,
+  "title": "Tile Calculator",
+  "meta_description": "This calculator estimates the number of tiles needed to cover an area such as a floor, wall, or roof. It can also account for the gap or overlap between tiles.",
+  "h1": "Tile Calculator",
+  "headings": [
+    "Gap Size",
+    "Tile Installation Options"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "tilelength",
+      "id": "",
+      "default": "12",
+      "checked": false,
+      "placeholder": "",
+      "label": "Length"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "tilelengthunit",
+      "id": "",
+      "default": "cm",
+      "options": [
+        "inches",
+        "feet",
+        "meters",
+        "cm",
+        "yards"
+      ],
+      "label": "Length"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "tilewidth",
+      "id": "",
+      "default": "12",
+      "checked": false,
+      "placeholder": "",
+      "label": "Width"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "tilewidthunit",
+      "id": "",
+      "default": "cm",
+      "options": [
+        "inches",
+        "feet",
+        "meters",
+        "cm",
+        "yards"
+      ],
+      "label": "Width"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "areasetting",
+      "id": "areasetting2",
+      "default": "d",
+      "checked": true,
+      "placeholder": "",
+      "label": "Use Dimensions"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "areasetting",
+      "id": "areasetting1",
+      "default": "a",
+      "checked": false,
+      "placeholder": "",
+      "label": "Use Total Area"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "totalarea",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Area to Cover:"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "totalareaunit",
+      "id": "",
+      "default": "square meters",
+      "options": [
+        "square feet",
+        "square meters",
+        "square yards",
+        "square inches",
+        "square centimeters"
+      ],
+      "label": "Area to Cover:"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "totallength",
+      "id": "",
+      "default": "20",
+      "checked": false,
+      "placeholder": "",
+      "label": "Length"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "totallengthunit",
+      "id": "",
+      "default": "meters",
+      "options": [
+        "feet",
+        "meters",
+        "inches",
+        "cm",
+        "yards"
+      ],
+      "label": "Length"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "totalwidth",
+      "id": "",
+      "default": "15",
+      "checked": false,
+      "placeholder": "",
+      "label": "Width"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "totalwidthunit",
+      "id": "",
+      "default": "meters",
+      "options": [
+        "feet",
+        "meters",
+        "inches",
+        "cm",
+        "yards"
+      ],
+      "label": "Width"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "gapsize",
+      "id": "",
+      "default": "0.25",
+      "checked": false,
+      "placeholder": "",
+      "label": "Gap Size:"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "gapsizeunit",
+      "id": "",
+      "default": "cm",
+      "options": [
+        "inches",
+        "cm",
+        "mm",
+        "feet",
+        "meters",
+        "yards"
+      ],
+      "label": "Gap Size:"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "boxsize",
+      "id": "",
+      "default": "12",
+      "checked": false,
+      "placeholder": "",
+      "label": "Box Size (optional):"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "price",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Price (optional):"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "priceunit",
+      "id": "",
+      "default": "per tile",
+      "options": [
+        "per tile",
+        "per box",
+        "per square foot",
+        "per square inch",
+        "per square yard",
+        "per square meter",
+        "per square cm"
+      ],
+      "label": "Price (optional):"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "per tile per box per square foot per square inch per square yard per square mete"
+    }
+  ],
+  "related_links_count": 22,
+  "related_links": [
+    {
+      "href": "/other-calculator.html",
+      "text": "other"
+    },
+    {
+      "href": "/square-footage-calculator.html",
+      "text": "Square Footage Calculator"
+    },
+    {
+      "href": "/area-calculator.html",
+      "text": "Area Calculator"
+    },
+    {
+      "href": "/roofing-calculator.html",
+      "text": "Roofing Calculator"
+    },
+    {
+      "href": "/age-calculator.html",
+      "text": "Age"
+    },
+    {
+      "href": "/date-calculator.html",
+      "text": "Date"
+    },
+    {
+      "href": "/time-calculator.html",
+      "text": "Time"
+    },
+    {
+      "href": "/hours-calculator.html",
+      "text": "Hours"
+    },
+    {
+      "href": "/gpa-calculator.html",
+      "text": "GPA"
+    },
+    {
+      "href": "/grade-calculator.html",
+      "text": "Grade"
+    },
+    {
+      "href": "/height-calculator.html",
+      "text": "Height"
+    },
+    {
+      "href": "/concrete-calculator.html",
+      "text": "Concrete"
+    },
+    {
+      "href": "/ip-subnet-calculator.html",
+      "text": "IP Subnet"
+    },
+    {
+      "href": "/bra-size-calculator.html",
+      "text": "Bra Size"
+    },
+    {
+      "href": "/password-generator.html",
+      "text": "Password Generator"
+    },
+    {
+      "href": "/dice-roller.html",
+      "text": "Dice Roller"
+    },
+    {
+      "href": "/conversion-calculator.html",
+      "text": "Conversion"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Tile Calculator"
+}

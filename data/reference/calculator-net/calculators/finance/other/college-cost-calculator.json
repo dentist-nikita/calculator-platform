@@ -1,0 +1,229 @@
+{
+  "path": "college-cost-calculator.html",
+  "url": "https://www.calculator.net/college-cost-calculator.html",
+  "status": 200,
+  "title": "College Cost Calculator",
+  "meta_description": "Free calculator to estimate how much college will cost in the U.S. using either the latest average college cost data or self-defined data.",
+  "h1": "College Cost Calculator",
+  "headings": [
+    "How Much Does College Cost?",
+    "Reference:",
+    "College-Specific Net Price Calculators",
+    "Higher Education in the U.S.",
+    "How Much Does College Cost?",
+    "Financial Aid",
+    "The 529 Savings Plan",
+    "529 Prepaid Plan"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "todaycost",
+      "id": "todaycost",
+      "default": "30990",
+      "checked": false,
+      "placeholder": "",
+      "label": "Today's annual college costs:"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "useaverage",
+      "id": "",
+      "default": "4-year in-state public: $30,990",
+      "options": [
+        "Select an Average",
+        "4-year private: $65,470",
+        "4-year in-state public: $30,990",
+        "4-year out-of-state public: $50,920",
+        "2-year public: $21,320"
+      ],
+      "label": "Today's annual college costs:"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "costincrease",
+      "id": "",
+      "default": "5",
+      "checked": false,
+      "placeholder": "",
+      "label": "College cost increase rate:"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "collegelength",
+      "id": "",
+      "default": "4",
+      "checked": false,
+      "placeholder": "",
+      "label": "Expected college attendance duration:"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "savingpercent",
+      "id": "",
+      "default": "35",
+      "checked": false,
+      "placeholder": "",
+      "label": "Percent of costs from savings:"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "balancenow",
+      "id": "balancenow",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "College savings balance now:"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "returnrate",
+      "id": "",
+      "default": "5",
+      "checked": false,
+      "placeholder": "",
+      "label": "Interest or investment return rate:"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "interesttaxrate",
+      "id": "",
+      "default": "25",
+      "checked": false,
+      "placeholder": "",
+      "label": "Tax rate on interest or investment return:"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "startin",
+      "id": "",
+      "default": "3",
+      "checked": false,
+      "placeholder": "",
+      "label": "College will start in:"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "$21,320"
+    }
+  ],
+  "related_links_count": 26,
+  "related_links": [
+    {
+      "href": "/financial-calculator.html",
+      "text": "financial"
+    },
+    {
+      "href": "/student-loan-calculator.html",
+      "text": "Student Loan Calculator"
+    },
+    {
+      "href": "/budget-calculator.html",
+      "text": "Budget Calculator"
+    },
+    {
+      "href": "/mortgage-calculator.html",
+      "text": "Mortgage"
+    },
+    {
+      "href": "/loan-calculator.html",
+      "text": "Loan"
+    },
+    {
+      "href": "/auto-loan-calculator.html",
+      "text": "Auto Loan"
+    },
+    {
+      "href": "/interest-calculator.html",
+      "text": "Interest"
+    },
+    {
+      "href": "/payment-calculator.html",
+      "text": "Payment"
+    },
+    {
+      "href": "/retirement-calculator.html",
+      "text": "Retirement"
+    },
+    {
+      "href": "/amortization-calculator.html",
+      "text": "Amortization"
+    },
+    {
+      "href": "/investment-calculator.html",
+      "text": "Investment"
+    },
+    {
+      "href": "/currency-calculator.html",
+      "text": "Currency"
+    },
+    {
+      "href": "/inflation-calculator.html",
+      "text": "Inflation"
+    },
+    {
+      "href": "/finance-calculator.html",
+      "text": "Finance"
+    },
+    {
+      "href": "/mortgage-payoff-calculator.html",
+      "text": "Mortgage Payoff"
+    },
+    {
+      "href": "/tax-calculator.html",
+      "text": "Income Tax"
+    },
+    {
+      "href": "/compound-interest-calculator.html",
+      "text": "Compound Interest"
+    },
+    {
+      "href": "/salary-calculator.html",
+      "text": "Salary"
+    },
+    {
+      "href": "/401k-calculator.html",
+      "text": "401K"
+    },
+    {
+      "href": "/interest-rate-calculator.html",
+      "text": "Interest Rate"
+    },
+    {
+      "href": "/sales-tax-calculator.html",
+      "text": "Sales Tax"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    }
+  ],
+  "catalog_name": "College Cost Calculator"
+}

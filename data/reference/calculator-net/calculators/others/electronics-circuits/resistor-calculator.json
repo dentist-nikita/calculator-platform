@@ -1,0 +1,508 @@
+{
+  "path": "resistor-calculator.html",
+  "url": "https://www.calculator.net/resistor-calculator.html",
+  "status": 200,
+  "title": "Resistor Calculator",
+  "meta_description": "This resistor calculator converts the ohm value and tolerance based on resistor color codes and determines the resistances of resistors in parallel or series.",
+  "h1": "Resistor Calculator",
+  "headings": [
+    "Resistor color code calculator",
+    "Parallel resistor calculator",
+    "Resistors in series calculator",
+    "Resistance of a Conductor",
+    "Resistor Color Code",
+    "Resistors in parallel:",
+    "Resistors in series:",
+    "Resistance of a conductor:"
+  ],
+  "inputs": [
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "bandnum",
+      "id": "",
+      "default": "4 Band",
+      "options": [
+        "3 Band",
+        "4 Band",
+        "5 Band",
+        "6 Band"
+      ],
+      "label": ""
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "band1",
+      "id": "band11",
+      "default": "black",
+      "checked": false,
+      "placeholder": "",
+      "label": "black"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "band1",
+      "id": "band12",
+      "default": "brown",
+      "checked": false,
+      "placeholder": "",
+      "label": "brown"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "band1",
+      "id": "band13",
+      "default": "red",
+      "checked": false,
+      "placeholder": "",
+      "label": "red"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "band1",
+      "id": "band14",
+      "default": "orange",
+      "checked": false,
+      "placeholder": "",
+      "label": "orange"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "band1",
+      "id": "band15",
+      "default": "yellow",
+      "checked": false,
+      "placeholder": "",
+      "label": "yellow"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "band1",
+      "id": "band16",
+      "default": "green",
+      "checked": true,
+      "placeholder": "",
+      "label": "green"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "band1",
+      "id": "band17",
+      "default": "blue",
+      "checked": false,
+      "placeholder": "",
+      "label": "blue"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "band1",
+      "id": "band18",
+      "default": "violet",
+      "checked": false,
+      "placeholder": "",
+      "label": "violet"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "band1",
+      "id": "band19",
+      "default": "grey",
+      "checked": false,
+      "placeholder": "",
+      "label": "grey"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "band1",
+      "id": "band110",
+      "default": "white",
+      "checked": false,
+      "placeholder": "",
+      "label": "white"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "band2",
+      "id": "band21",
+      "default": "black",
+      "checked": false,
+      "placeholder": "",
+      "label": "black"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "band2",
+      "id": "band22",
+      "default": "brown",
+      "checked": false,
+      "placeholder": "",
+      "label": "brown"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "band2",
+      "id": "band23",
+      "default": "red",
+      "checked": true,
+      "placeholder": "",
+      "label": "red"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "band2",
+      "id": "band24",
+      "default": "orange",
+      "checked": false,
+      "placeholder": "",
+      "label": "orange"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "band2",
+      "id": "band25",
+      "default": "yellow",
+      "checked": false,
+      "placeholder": "",
+      "label": "yellow"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "band2",
+      "id": "band26",
+      "default": "green",
+      "checked": false,
+      "placeholder": "",
+      "label": "green"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "band2",
+      "id": "band27",
+      "default": "blue",
+      "checked": false,
+      "placeholder": "",
+      "label": "blue"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "band2",
+      "id": "band28",
+      "default": "violet",
+      "checked": false,
+      "placeholder": "",
+      "label": "violet"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "band2",
+      "id": "band29",
+      "default": "grey",
+      "checked": false,
+      "placeholder": "",
+      "label": "grey"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "band2",
+      "id": "band210",
+      "default": "white",
+      "checked": false,
+      "placeholder": "",
+      "label": "white"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "band3",
+      "id": "band31",
+      "default": "black",
+      "checked": false,
+      "placeholder": "",
+      "label": "black"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "band3",
+      "id": "band32",
+      "default": "brown",
+      "checked": false,
+      "placeholder": "",
+      "label": "brown"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "band3",
+      "id": "band33",
+      "default": "red",
+      "checked": false,
+      "placeholder": "",
+      "label": "red"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "band3",
+      "id": "band34",
+      "default": "orange",
+      "checked": false,
+      "placeholder": "",
+      "label": "orange"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "band3",
+      "id": "band35",
+      "default": "yellow",
+      "checked": false,
+      "placeholder": "",
+      "label": "yellow"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "band3",
+      "id": "band36",
+      "default": "green",
+      "checked": false,
+      "placeholder": "",
+      "label": "green"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "band3",
+      "id": "band37",
+      "default": "blue",
+      "checked": true,
+      "placeholder": "",
+      "label": "blue"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "band3",
+      "id": "band38",
+      "default": "violet",
+      "checked": false,
+      "placeholder": "",
+      "label": "violet"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "band3",
+      "id": "band39",
+      "default": "grey",
+      "checked": false,
+      "placeholder": "",
+      "label": "grey"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "band3",
+      "id": "band310",
+      "default": "white",
+      "checked": false,
+      "placeholder": "",
+      "label": "white"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "multiplier",
+      "id": "multiplier1",
+      "default": "black",
+      "checked": false,
+      "placeholder": "",
+      "label": "black"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "multiplier",
+      "id": "multiplier2",
+      "default": "brown",
+      "checked": false,
+      "placeholder": "",
+      "label": "brown"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "multiplier",
+      "id": "multiplier3",
+      "default": "red",
+      "checked": false,
+      "placeholder": "",
+      "label": "red"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "multiplier",
+      "id": "multiplier4",
+      "default": "orange",
+      "checked": false,
+      "placeholder": "",
+      "label": "orange"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "multiplier",
+      "id": "multiplier5",
+      "default": "yellow",
+      "checked": false,
+      "placeholder": "",
+      "label": "yellow"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "multiplier",
+      "id": "multiplier6",
+      "default": "green",
+      "checked": false,
+      "placeholder": "",
+      "label": "green"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "multiplier",
+      "id": "multiplier7",
+      "default": "blue",
+      "checked": true,
+      "placeholder": "",
+      "label": "blue"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "multiplier",
+      "id": "multiplier8",
+      "default": "violet",
+      "checked": false,
+      "placeholder": "",
+      "label": "violet"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "multiplier",
+      "id": "multiplier9",
+      "default": "grey",
+      "checked": false,
+      "placeholder": "",
+      "label": "grey"
+    }
+  ],
+  "related_links_count": 20,
+  "related_links": [
+    {
+      "href": "/other-calculator.html",
+      "text": "other"
+    },
+    {
+      "href": "/ohms-law-calculator.html",
+      "text": "Ohms Law Calculator"
+    },
+    {
+      "href": "/age-calculator.html",
+      "text": "Age"
+    },
+    {
+      "href": "/date-calculator.html",
+      "text": "Date"
+    },
+    {
+      "href": "/time-calculator.html",
+      "text": "Time"
+    },
+    {
+      "href": "/hours-calculator.html",
+      "text": "Hours"
+    },
+    {
+      "href": "/gpa-calculator.html",
+      "text": "GPA"
+    },
+    {
+      "href": "/grade-calculator.html",
+      "text": "Grade"
+    },
+    {
+      "href": "/height-calculator.html",
+      "text": "Height"
+    },
+    {
+      "href": "/concrete-calculator.html",
+      "text": "Concrete"
+    },
+    {
+      "href": "/ip-subnet-calculator.html",
+      "text": "IP Subnet"
+    },
+    {
+      "href": "/bra-size-calculator.html",
+      "text": "Bra Size"
+    },
+    {
+      "href": "/password-generator.html",
+      "text": "Password Generator"
+    },
+    {
+      "href": "/dice-roller.html",
+      "text": "Dice Roller"
+    },
+    {
+      "href": "/conversion-calculator.html",
+      "text": "Conversion"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Resistor Calculator"
+}

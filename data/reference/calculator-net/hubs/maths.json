@@ -1,0 +1,127 @@
+{
+  "path": "math-calculator.html",
+  "url": "https://www.calculator.net/math-calculator.html",
+  "status": 200,
+  "title": "Math Calculators",
+  "meta_description": "This is a free online math calculator together with a variety of other free math calculators that compute standard deviation, percentage, fractions, and more.",
+  "h1": "Math Calculators",
+  "headings": [
+    "Statistics",
+    "Geometry"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Triangle CalculatorVolume CalculatorSlope CalculatorArea CalculatorDistance Calc"
+    }
+  ],
+  "related_links_count": 43,
+  "related_links": [
+    {
+      "href": "/scientific-calculator.html",
+      "text": "Scientific Calculator"
+    },
+    {
+      "href": "/fraction-calculator.html",
+      "text": "Fraction Calculator"
+    },
+    {
+      "href": "/percent-calculator.html",
+      "text": "Percentage Calculator"
+    },
+    {
+      "href": "/random-number-generator.html",
+      "text": "Random Number Generator"
+    },
+    {
+      "href": "/percent-error-calculator.html",
+      "text": "Percent Error Calculator"
+    },
+    {
+      "href": "/exponent-calculator.html",
+      "text": "Exponent Calculator"
+    },
+    {
+      "href": "/binary-calculator.html",
+      "text": "Binary Calculator"
+    },
+    {
+      "href": "/hex-calculator.html",
+      "text": "Hex Calculator"
+    },
+    {
+      "href": "/half-life-calculator.html",
+      "text": "Half-Life Calculator"
+    },
+    {
+      "href": "/quadratic-formula-calculator.html",
+      "text": "Quadratic Formula Calculator"
+    },
+    {
+      "href": "/log-calculator.html",
+      "text": "Log Calculator"
+    },
+    {
+      "href": "/ratio-calculator.html",
+      "text": "Ratio Calculator"
+    },
+    {
+      "href": "/root-calculator.html",
+      "text": "Root Calculator"
+    },
+    {
+      "href": "/lcm-calculator.html",
+      "text": "Least Common Multiple Calculator"
+    },
+    {
+      "href": "/gcf-calculator.html",
+      "text": "Greatest Common Factor Calculator"
+    },
+    {
+      "href": "/factor-calculator.html",
+      "text": "Factor Calculator"
+    },
+    {
+      "href": "/rounding-calculator.html",
+      "text": "Rounding Calculator"
+    },
+    {
+      "href": "/matrix-calculator.html",
+      "text": "Matrix Calculator"
+    },
+    {
+      "href": "/scientific-notation-calculator.html",
+      "text": "Scientific Notation Calculator"
+    },
+    {
+      "href": "/big-number-calculator.html",
+      "text": "Big Number Calculator"
+    },
+    {
+      "href": "/standard-deviation-calculator.html",
+      "text": "Standard Deviation Calculator"
+    },
+    {
+      "href": "/number-sequence-calculator.html",
+      "text": "Number Sequence Calculator"
+    },
+    {
+      "href": "/sample-size-calculator.html",
+      "text": "Sample Size Calculator"
+    },
+    {
+      "href": "/probability-calculator.html",
+      "text": "Probability Calculator"
+    },
+    {
+      "href": "/statistics-calculator.html",
+      "text": "Statistics Calculator"
+    }
+  ]
+}

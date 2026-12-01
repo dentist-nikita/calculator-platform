@@ -1,0 +1,250 @@
+{
+  "path": "home-equity-loan-calculator.html",
+  "url": "https://www.calculator.net/home-equity-loan-calculator.html",
+  "status": 200,
+  "title": "Home Equity Loan Calculator",
+  "meta_description": "Free calculator that finds the home equity loan amount you can borrow, along with the monthly payment, interest, total cost, and APR after factoring in closing costs.",
+  "h1": "Home Equity Loan Calculator",
+  "headings": [
+    "Monthly pay: $1,433.48",
+    "Amortization schedule",
+    "The loan amount you can borrow",
+    "What is a home equity loan?",
+    "Costs associated with a home equity loan",
+    "Usage and alternatives to home equity loans"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cloanamount",
+      "id": "cloanamount",
+      "default": "150000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Loan amount"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cinterestrate",
+      "id": "cinterestrate",
+      "default": "8",
+      "checked": false,
+      "placeholder": "",
+      "label": "Interest rate"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cyears",
+      "id": "cyears",
+      "default": "15",
+      "checked": false,
+      "placeholder": "",
+      "label": "Loan term"
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "name": "caddoptional",
+      "id": "caddoptional",
+      "default": "1",
+      "checked": false,
+      "placeholder": "",
+      "label": "Include closing costs"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "corigamount",
+      "id": "corigamount",
+      "default": "7500",
+      "checked": false,
+      "placeholder": "",
+      "label": "Amount"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "corigisa",
+      "id": "",
+      "default": "$",
+      "options": [
+        "%",
+        "$"
+      ],
+      "label": "Amount"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "corigpaid",
+      "id": "corigpaid2",
+      "default": "deduct",
+      "checked": true,
+      "placeholder": "",
+      "label": "deducted from loan"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "corigpaid",
+      "id": "corigpaid1",
+      "default": "upfront",
+      "checked": false,
+      "placeholder": "",
+      "label": "paid upfront"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "chousevalue",
+      "id": "chousevalue",
+      "default": "600,000",
+      "checked": false,
+      "placeholder": "",
+      "label": "$0.00"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cmbalance",
+      "id": "cmbalance",
+      "default": "250,000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Current value of your house"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "ltv",
+      "id": "ltv",
+      "default": "80%",
+      "options": [
+        "90%",
+        "85%",
+        "80%",
+        "75%",
+        "70%",
+        "60%"
+      ],
+      "label": "Outstanding balance of your mortgage"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "LTV ratio acceptable by the lender 90% 85% 80% 75% 70% 60%"
+    }
+  ],
+  "related_links_count": 25,
+  "related_links": [
+    {
+      "href": "/financial-calculator.html",
+      "text": "financial"
+    },
+    {
+      "href": "/heloc-calculator.html",
+      "text": "HELOC Calculator"
+    },
+    {
+      "href": "/mortgage-calculator.html",
+      "text": "Mortgage"
+    },
+    {
+      "href": "/loan-calculator.html",
+      "text": "Loan"
+    },
+    {
+      "href": "/auto-loan-calculator.html",
+      "text": "Auto Loan"
+    },
+    {
+      "href": "/interest-calculator.html",
+      "text": "Interest"
+    },
+    {
+      "href": "/payment-calculator.html",
+      "text": "Payment"
+    },
+    {
+      "href": "/retirement-calculator.html",
+      "text": "Retirement"
+    },
+    {
+      "href": "/amortization-calculator.html",
+      "text": "Amortization"
+    },
+    {
+      "href": "/investment-calculator.html",
+      "text": "Investment"
+    },
+    {
+      "href": "/currency-calculator.html",
+      "text": "Currency"
+    },
+    {
+      "href": "/inflation-calculator.html",
+      "text": "Inflation"
+    },
+    {
+      "href": "/finance-calculator.html",
+      "text": "Finance"
+    },
+    {
+      "href": "/mortgage-payoff-calculator.html",
+      "text": "Mortgage Payoff"
+    },
+    {
+      "href": "/tax-calculator.html",
+      "text": "Income Tax"
+    },
+    {
+      "href": "/compound-interest-calculator.html",
+      "text": "Compound Interest"
+    },
+    {
+      "href": "/salary-calculator.html",
+      "text": "Salary"
+    },
+    {
+      "href": "/401k-calculator.html",
+      "text": "401K"
+    },
+    {
+      "href": "/interest-rate-calculator.html",
+      "text": "Interest Rate"
+    },
+    {
+      "href": "/sales-tax-calculator.html",
+      "text": "Sales Tax"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Home Equity Loan Calculator"
+}

@@ -1,0 +1,333 @@
+{
+  "path": "height-calculator.html",
+  "url": "https://www.calculator.net/height-calculator.html",
+  "status": 200,
+  "title": "Height Calculator",
+  "meta_description": "This free height calculator predicts a child's adult height based on linear regression analysis. It can also convert between different units of height.",
+  "h1": "Height Calculator",
+  "headings": [
+    "Predicting Based on the Parents' Heights Only",
+    "Height Converter",
+    "How tall will I be?",
+    "Predicting a child's adult height",
+    "How to get taller?"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cage",
+      "id": "cage",
+      "default": "5.2",
+      "checked": false,
+      "placeholder": "",
+      "label": "Child's Age"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "csex",
+      "id": "csex1",
+      "default": "m",
+      "checked": true,
+      "placeholder": "",
+      "label": "male"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "csex",
+      "id": "csex2",
+      "default": "f",
+      "checked": false,
+      "placeholder": "",
+      "label": "female"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cheightfeet",
+      "id": "cheightfeet",
+      "default": "3",
+      "checked": false,
+      "placeholder": "",
+      "label": "Child's Height"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cheightinch",
+      "id": "cheightinch",
+      "default": "8",
+      "checked": false,
+      "placeholder": "",
+      "label": "feet"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cpound",
+      "id": "cpound",
+      "default": "40",
+      "checked": false,
+      "placeholder": "",
+      "label": "Child's Weight"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "mcheightfeet",
+      "id": "mcheightfeet",
+      "default": "5",
+      "checked": false,
+      "placeholder": "",
+      "label": "Mother's Height"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "mcheightinch",
+      "id": "mcheightinch",
+      "default": "5",
+      "checked": false,
+      "placeholder": "",
+      "label": "feet"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "fcheightfeet",
+      "id": "fcheightfeet",
+      "default": "5",
+      "checked": false,
+      "placeholder": "",
+      "label": "Father's Height"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "fcheightinch",
+      "id": "fcheightinch",
+      "default": "10",
+      "checked": false,
+      "placeholder": "",
+      "label": "feet"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cheightmeter",
+      "id": "cheightmeter",
+      "default": "112",
+      "checked": false,
+      "placeholder": "",
+      "label": "Child's Height"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ckg",
+      "id": "ckg",
+      "default": "18",
+      "checked": false,
+      "placeholder": "",
+      "label": "Child's Weight"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "mcheightmeter",
+      "id": "mcheightmeter",
+      "default": "164",
+      "checked": false,
+      "placeholder": "",
+      "label": "Mother's Height"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "fcheightmeter",
+      "id": "fcheightmeter",
+      "default": "178",
+      "checked": false,
+      "placeholder": "",
+      "label": "Father's Height"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "mcheightfeet2",
+      "id": "",
+      "default": "5",
+      "checked": false,
+      "placeholder": "",
+      "label": "Mother's Height"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "mcheightinch2",
+      "id": "",
+      "default": "2",
+      "checked": false,
+      "placeholder": "",
+      "label": "feet"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "fcheightfeet2",
+      "id": "",
+      "default": "5",
+      "checked": false,
+      "placeholder": "",
+      "label": "Father's Height"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "fcheightinch2",
+      "id": "",
+      "default": "10",
+      "checked": false,
+      "placeholder": "",
+      "label": "feet"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "mcheightmeter2",
+      "id": "",
+      "default": "164",
+      "checked": false,
+      "placeholder": "",
+      "label": "Mother's Height"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "fcheightmeter2",
+      "id": "",
+      "default": "178",
+      "checked": false,
+      "placeholder": "",
+      "label": "Father's Height"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "convertfeet",
+      "id": "convertfeet",
+      "default": "5",
+      "checked": false,
+      "placeholder": "",
+      "label": "US unit convert to metric unit:"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "convertinch",
+      "id": "convertinch",
+      "default": "5",
+      "checked": false,
+      "placeholder": "",
+      "label": "feet"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "convertcm",
+      "id": "convertcm",
+      "default": "178",
+      "checked": false,
+      "placeholder": "",
+      "label": "Metric unit convert to US unit:"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "cm"
+    }
+  ],
+  "related_links_count": 18,
+  "related_links": [
+    {
+      "href": "/other-calculator.html",
+      "text": "other"
+    },
+    {
+      "href": "/age-calculator.html",
+      "text": "Age"
+    },
+    {
+      "href": "/date-calculator.html",
+      "text": "Date"
+    },
+    {
+      "href": "/time-calculator.html",
+      "text": "Time"
+    },
+    {
+      "href": "/hours-calculator.html",
+      "text": "Hours"
+    },
+    {
+      "href": "/gpa-calculator.html",
+      "text": "GPA"
+    },
+    {
+      "href": "/grade-calculator.html",
+      "text": "Grade"
+    },
+    {
+      "href": "/concrete-calculator.html",
+      "text": "Concrete"
+    },
+    {
+      "href": "/ip-subnet-calculator.html",
+      "text": "IP Subnet"
+    },
+    {
+      "href": "/bra-size-calculator.html",
+      "text": "Bra Size"
+    },
+    {
+      "href": "/password-generator.html",
+      "text": "Password Generator"
+    },
+    {
+      "href": "/dice-roller.html",
+      "text": "Dice Roller"
+    },
+    {
+      "href": "/conversion-calculator.html",
+      "text": "Conversion"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Height Calculator"
+}

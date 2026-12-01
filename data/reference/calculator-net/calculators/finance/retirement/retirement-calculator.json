@@ -1,0 +1,435 @@
+{
+  "path": "retirement-calculator.html",
+  "url": "https://www.calculator.net/retirement-calculator.html",
+  "status": 200,
+  "title": "Retirement Calculator",
+  "meta_description": "Free calculators that help with retirement planning with inflation, social security, life expectancy, and many more factors being taken into account.",
+  "h1": "Retirement Calculator",
+  "headings": [
+    "How much do you need to retire?",
+    "How can you save for retirement?",
+    "How much can you withdraw after retirement?",
+    "How long can your money last?",
+    "What is Retirement?",
+    "Why Retire?",
+    "How Much to Save for Retirement",
+    "10% Rule",
+    "80% Rule",
+    "4% Rule",
+    "Impact of Inflation on Retirement Savings",
+    "Common Sources of Retirement Funds",
+    "Social Security",
+    "Pensions, 401(k)s, Individual Retirement Accounts (IRA), and Other Savings Plans",
+    "Other Sources of Retirement Income"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cagenow",
+      "id": "",
+      "default": "35",
+      "checked": false,
+      "placeholder": "",
+      "label": "Your current age"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cretireage",
+      "id": "",
+      "default": "67",
+      "checked": false,
+      "placeholder": "",
+      "label": "Your planned retirement age"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "clifeexp",
+      "id": "",
+      "default": "85",
+      "checked": false,
+      "placeholder": "",
+      "label": "Your life expectancy"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cincomenow",
+      "id": "cincomenow",
+      "default": "70000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Your current pre-tax income"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cincomeinc",
+      "id": "cincomeinc",
+      "default": "3",
+      "checked": false,
+      "placeholder": "",
+      "label": "Your current income increase"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cretinclevel",
+      "id": "cretinclevel",
+      "default": "75",
+      "checked": false,
+      "placeholder": "",
+      "label": "Income needed after retirement"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "crilunit",
+      "id": "",
+      "default": "%",
+      "options": [
+        "%",
+        "$"
+      ],
+      "label": "Income needed after retirement"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cinvreturn",
+      "id": "",
+      "default": "6",
+      "checked": false,
+      "placeholder": "",
+      "label": "Average investment return"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cinflation",
+      "id": "",
+      "default": "3",
+      "checked": false,
+      "placeholder": "",
+      "label": "Inflation rate"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cotherincome",
+      "id": "cotherincome",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Other income after retirement"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "csavingnow",
+      "id": "csavingnow",
+      "default": "30000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Your current retirement savings"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cannualsave",
+      "id": "cannualsave",
+      "default": "10",
+      "checked": false,
+      "placeholder": "",
+      "label": "Future retirement savings"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "csaveunit",
+      "id": "",
+      "default": "%",
+      "options": [
+        "%",
+        "$"
+      ],
+      "label": "Future retirement savings"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cagenow",
+      "id": "",
+      "default": "35",
+      "checked": false,
+      "placeholder": "",
+      "label": "Your age now"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cretireage",
+      "id": "",
+      "default": "67",
+      "checked": false,
+      "placeholder": "",
+      "label": "Your planned retirement age"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cneededamount",
+      "id": "cneededamount2",
+      "default": "600000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Amount needed at the retirement age"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "csavingnow",
+      "id": "csavingnow2",
+      "default": "30000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Your retirement savings now"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cinvreturn",
+      "id": "",
+      "default": "6",
+      "checked": false,
+      "placeholder": "",
+      "label": "Average investment return"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cagenow",
+      "id": "",
+      "default": "35",
+      "checked": false,
+      "placeholder": "",
+      "label": "Your age now"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cretireage",
+      "id": "",
+      "default": "67",
+      "checked": false,
+      "placeholder": "",
+      "label": "Your planned retirement age"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "clifeexp",
+      "id": "",
+      "default": "85",
+      "checked": false,
+      "placeholder": "",
+      "label": "Your life expectancy"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "csavingnow",
+      "id": "csavingnow3",
+      "default": "30000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Your retirement savings today"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cannualaddition",
+      "id": "cannualaddition",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Annual contribution"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cmonthlyaddition",
+      "id": "cmonthlyaddition",
+      "default": "500",
+      "checked": false,
+      "placeholder": "",
+      "label": "Monthly contribution"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cinvreturn",
+      "id": "",
+      "default": "6",
+      "checked": false,
+      "placeholder": "",
+      "label": "Average investment return"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cinflation",
+      "id": "",
+      "default": "3",
+      "checked": false,
+      "placeholder": "",
+      "label": "Inflation rate (annual)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cneededamount",
+      "id": "cneededamount",
+      "default": "600000",
+      "checked": false,
+      "placeholder": "",
+      "label": "The amount you have"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cmonthlywithdraw",
+      "id": "cmonthlywithdraw",
+      "default": "5000",
+      "checked": false,
+      "placeholder": "",
+      "label": "You plan to withdraw"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cinvreturn",
+      "id": "",
+      "default": "6",
+      "checked": false,
+      "placeholder": "",
+      "label": "Average investment return"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Average investment return"
+    }
+  ],
+  "related_links_count": 31,
+  "related_links": [
+    {
+      "href": "/financial-calculator.html",
+      "text": "financial"
+    },
+    {
+      "href": "/401k-calculator.html",
+      "text": "401K Calculator"
+    },
+    {
+      "href": "/roth-ira-calculator.html",
+      "text": "Roth IRA Calculator"
+    },
+    {
+      "href": "/investment-calculator.html",
+      "text": "Investment Calculator"
+    },
+    {
+      "href": "/inflation-calculator.html",
+      "text": "Inflation Calculator"
+    },
+    {
+      "href": "/social-security-calculator.html",
+      "text": "Social Security Calculator"
+    },
+    {
+      "href": "/ira-calculator.html",
+      "text": "IRA Calculator"
+    },
+    {
+      "href": "/pension-calculator.html",
+      "text": "Pension Calculator"
+    },
+    {
+      "href": "/annuity-calculator.html",
+      "text": "Annuity Calculator"
+    },
+    {
+      "href": "/annuity-payout-calculator.html",
+      "text": "Annuity Payout Calculator"
+    },
+    {
+      "href": "/rental-property-calculator.html",
+      "text": "Rental Property Calculator"
+    },
+    {
+      "href": "/estate-tax-calculator.html",
+      "text": "Estate Tax Calculator"
+    },
+    {
+      "href": "/mortgage-calculator.html",
+      "text": "Mortgage"
+    },
+    {
+      "href": "/loan-calculator.html",
+      "text": "Loan"
+    },
+    {
+      "href": "/auto-loan-calculator.html",
+      "text": "Auto Loan"
+    },
+    {
+      "href": "/interest-calculator.html",
+      "text": "Interest"
+    },
+    {
+      "href": "/payment-calculator.html",
+      "text": "Payment"
+    },
+    {
+      "href": "/amortization-calculator.html",
+      "text": "Amortization"
+    },
+    {
+      "href": "/currency-calculator.html",
+      "text": "Currency"
+    },
+    {
+      "href": "/finance-calculator.html",
+      "text": "Finance"
+    },
+    {
+      "href": "/mortgage-payoff-calculator.html",
+      "text": "Mortgage Payoff"
+    },
+    {
+      "href": "/tax-calculator.html",
+      "text": "Income Tax"
+    },
+    {
+      "href": "/compound-interest-calculator.html",
+      "text": "Compound Interest"
+    },
+    {
+      "href": "/salary-calculator.html",
+      "text": "Salary"
+    },
+    {
+      "href": "/interest-rate-calculator.html",
+      "text": "Interest Rate"
+    }
+  ],
+  "catalog_name": "Retirement Calculator"
+}

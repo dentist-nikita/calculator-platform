@@ -1,0 +1,615 @@
+{
+  "path": "mortgage-calculator.html",
+  "url": "https://www.calculator.net/mortgage-calculator.html",
+  "status": 200,
+  "title": "Mortgage Calculator",
+  "meta_description": "Free mortgage calculator to find monthly payment, total home ownership cost, and amortization schedule with options for taxes, PMI, HOA, and early payoff.",
+  "h1": "Mortgage Calculator",
+  "headings": [
+    "Monthly Pay: $2,155.90",
+    "Amortization schedule",
+    "Mortgages",
+    "Mortgage Calculator Components",
+    "Costs Associated with Home Ownership and Mortgages",
+    "Early Repayment and Extra Payments",
+    "Brief History of Mortgages in the U.S."
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "chouseprice",
+      "id": "chouseprice",
+      "default": "400000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Home Price"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cdownpayment",
+      "id": "cdownpayment",
+      "default": "20",
+      "checked": false,
+      "placeholder": "",
+      "label": "Down Payment"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cdownpaymentunit",
+      "id": "",
+      "default": "%",
+      "options": [
+        "%",
+        "$"
+      ],
+      "label": "Down Payment"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cloanterm",
+      "id": "cloanterm",
+      "default": "30",
+      "checked": false,
+      "placeholder": "",
+      "label": "Loan Term"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cinterestrate",
+      "id": "cinterestrate",
+      "default": "7.125",
+      "checked": false,
+      "placeholder": "",
+      "label": "Interest Rate"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cstartmonth",
+      "id": "cstartmonth",
+      "default": "Dec",
+      "options": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+      ],
+      "label": "Start Date"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cstartyear",
+      "id": "cstartyear",
+      "default": "2026",
+      "checked": false,
+      "placeholder": "",
+      "label": "Start Date"
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "name": "caddoptional",
+      "id": "caddoptional",
+      "default": "1",
+      "checked": true,
+      "placeholder": "",
+      "label": "Include Taxes & Costs Below"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cpropertytaxes",
+      "id": "cpropertytaxes",
+      "default": "1.2",
+      "checked": false,
+      "placeholder": "",
+      "label": "Property Taxes"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cpropertytaxesunit",
+      "id": "",
+      "default": "%",
+      "options": [
+        "%",
+        "$"
+      ],
+      "label": "Property Taxes"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "chomeins",
+      "id": "chomeins",
+      "default": "1500",
+      "checked": false,
+      "placeholder": "",
+      "label": "Home Insurance"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "chomeinsunit",
+      "id": "",
+      "default": "$",
+      "options": [
+        "%",
+        "$"
+      ],
+      "label": "Home Insurance"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cpmi",
+      "id": "cpmi",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "PMI Insurance"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cpmiunit",
+      "id": "",
+      "default": "$",
+      "options": [
+        "%",
+        "$"
+      ],
+      "label": "PMI Insurance"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "choa",
+      "id": "choa",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "HOA Fee"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "choaunit",
+      "id": "",
+      "default": "$",
+      "options": [
+        "%",
+        "$"
+      ],
+      "label": "HOA Fee"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cothercost",
+      "id": "cothercost",
+      "default": "4000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Other Costs"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cothercostunit",
+      "id": "",
+      "default": "$",
+      "options": [
+        "%",
+        "$"
+      ],
+      "label": "Other Costs"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cptinc",
+      "id": "",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Property Taxes Increase"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "chiinc",
+      "id": "",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Home Insurance Increase"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "choainc",
+      "id": "",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "HOA Fee Increase"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cocinc",
+      "id": "",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Other Costs Increase"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cexma",
+      "id": "cexma",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Extra Payments"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cexmsm",
+      "id": "",
+      "default": "Dec",
+      "options": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+      ],
+      "label": "Extra Payments"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cexmsy",
+      "id": "",
+      "default": "2026",
+      "checked": false,
+      "placeholder": "",
+      "label": "Extra Payments"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cexya",
+      "id": "cexya",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Extra Monthly Pay from JanFebMarAprMayJunJulAugSepOctNovDec"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cexysm",
+      "id": "",
+      "default": "Dec",
+      "options": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+      ],
+      "label": "Extra Monthly Pay from JanFebMarAprMayJunJulAugSepOctNovDec"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cexysy",
+      "id": "",
+      "default": "2026",
+      "checked": false,
+      "placeholder": "",
+      "label": "Extra Monthly Pay from JanFebMarAprMayJunJulAugSepOctNovDec"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cexoa",
+      "id": "cexoa",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Extra Yearly Pay from JanFebMarAprMayJunJulAugSepOctNovDec"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cexosm",
+      "id": "",
+      "default": "Dec",
+      "options": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+      ],
+      "label": "Extra Yearly Pay from JanFebMarAprMayJunJulAugSepOctNovDec"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cexosy",
+      "id": "",
+      "default": "2026",
+      "checked": false,
+      "placeholder": "",
+      "label": "Extra Yearly Pay from JanFebMarAprMayJunJulAugSepOctNovDec"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "xa1",
+      "id": "xa1",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Extra Yearly Pay from JanFebMarAprMayJunJulAugSepOctNovDec"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "xm1",
+      "id": "",
+      "default": "Dec",
+      "options": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+      ],
+      "label": "Extra Yearly Pay from JanFebMarAprMayJunJulAugSepOctNovDec"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "xy1",
+      "id": "",
+      "default": "2026",
+      "checked": false,
+      "placeholder": "",
+      "label": "Extra Yearly Pay from JanFebMarAprMayJunJulAugSepOctNovDec"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "xa2",
+      "id": "xa2",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Extra Yearly Pay from JanFebMarAprMayJunJulAugSepOctNovDec"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "xm2",
+      "id": "",
+      "default": "Dec",
+      "options": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+      ],
+      "label": "Extra Yearly Pay from JanFebMarAprMayJunJulAugSepOctNovDec"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "xy2",
+      "id": "",
+      "default": "2026",
+      "checked": false,
+      "placeholder": "",
+      "label": "Extra Yearly Pay from JanFebMarAprMayJunJulAugSepOctNovDec"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "xa3",
+      "id": "xa3",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Extra Yearly Pay from JanFebMarAprMayJunJulAugSepOctNovDec"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "xm3",
+      "id": "",
+      "default": "Dec",
+      "options": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+      ],
+      "label": "Extra Yearly Pay from JanFebMarAprMayJunJulAugSepOctNovDec"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "xy3",
+      "id": "",
+      "default": "2026",
+      "checked": false,
+      "placeholder": "",
+      "label": "Extra Yearly Pay from JanFebMarAprMayJunJulAugSepOctNovDec"
+    }
+  ],
+  "related_links_count": 24,
+  "related_links": [
+    {
+      "href": "/financial-calculator.html",
+      "text": "financial"
+    },
+    {
+      "href": "/house-affordability-calculator.html",
+      "text": "House Affordability Calculator"
+    },
+    {
+      "href": "/loan-calculator.html",
+      "text": "Loan"
+    },
+    {
+      "href": "/auto-loan-calculator.html",
+      "text": "Auto Loan"
+    },
+    {
+      "href": "/interest-calculator.html",
+      "text": "Interest"
+    },
+    {
+      "href": "/payment-calculator.html",
+      "text": "Payment"
+    },
+    {
+      "href": "/retirement-calculator.html",
+      "text": "Retirement"
+    },
+    {
+      "href": "/amortization-calculator.html",
+      "text": "Amortization"
+    },
+    {
+      "href": "/investment-calculator.html",
+      "text": "Investment"
+    },
+    {
+      "href": "/currency-calculator.html",
+      "text": "Currency"
+    },
+    {
+      "href": "/inflation-calculator.html",
+      "text": "Inflation"
+    },
+    {
+      "href": "/finance-calculator.html",
+      "text": "Finance"
+    },
+    {
+      "href": "/mortgage-payoff-calculator.html",
+      "text": "Mortgage Payoff"
+    },
+    {
+      "href": "/tax-calculator.html",
+      "text": "Income Tax"
+    },
+    {
+      "href": "/compound-interest-calculator.html",
+      "text": "Compound Interest"
+    },
+    {
+      "href": "/salary-calculator.html",
+      "text": "Salary"
+    },
+    {
+      "href": "/401k-calculator.html",
+      "text": "401K"
+    },
+    {
+      "href": "/interest-rate-calculator.html",
+      "text": "Interest Rate"
+    },
+    {
+      "href": "/sales-tax-calculator.html",
+      "text": "Sales Tax"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Mortgage Calculator"
+}

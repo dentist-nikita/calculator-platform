@@ -1,0 +1,416 @@
+{
+  "path": "debt-ratio-calculator.html",
+  "url": "https://www.calculator.net/debt-ratio-calculator.html",
+  "status": 200,
+  "title": "Debt-to-Income (DTI) Ratio Calculator",
+  "meta_description": "Free calculator to find both the front end and back end Debt-to-Income (DTI) ratio for personal finance use. It can also estimate house affordability.",
+  "h1": "Debt-to-Income (DTI) Ratio Calculator",
+  "headings": [
+    "What is a Debt-to-Income Ratio?",
+    "House Affordability",
+    "Financial Health",
+    "How to Lower Debt-to-Income Ratio"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "salary",
+      "id": "salary",
+      "default": "60000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Salary & Earned Income"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "lgsalary",
+      "id": "",
+      "default": "Year",
+      "options": [
+        "Month",
+        "Year"
+      ],
+      "label": "Salary & Earned Income"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "pension",
+      "id": "pension",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Pension & Social Security"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "lgpension",
+      "id": "",
+      "default": "Year",
+      "options": [
+        "Month",
+        "Year"
+      ],
+      "label": "Pension & Social Security"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "investment",
+      "id": "investment",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Investment & Savings"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "lginvestment",
+      "id": "",
+      "default": "Year",
+      "options": [
+        "Month",
+        "Year"
+      ],
+      "label": "Investment & Savings"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "otherincome",
+      "id": "otherincome",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Other Income"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "lgotherincome",
+      "id": "",
+      "default": "Year",
+      "options": [
+        "Month",
+        "Year"
+      ],
+      "label": "Other Income"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "rental",
+      "id": "rental",
+      "default": "1200",
+      "checked": false,
+      "placeholder": "",
+      "label": "Rental Cost"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "lgrental",
+      "id": "",
+      "default": "Month",
+      "options": [
+        "Month",
+        "Year"
+      ],
+      "label": "Rental Cost"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "mortgage",
+      "id": "mortgage",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Mortgage"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "lgmortgage",
+      "id": "",
+      "default": "Month",
+      "options": [
+        "Month",
+        "Year"
+      ],
+      "label": "Mortgage"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "propertytax",
+      "id": "propertytax",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Property Tax"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "lgpropertytax",
+      "id": "",
+      "default": "Year",
+      "options": [
+        "Month",
+        "Year"
+      ],
+      "label": "Property Tax"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "hoa",
+      "id": "hoa",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "HOA Fees"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "lghoa",
+      "id": "",
+      "default": "Month",
+      "options": [
+        "Month",
+        "Year"
+      ],
+      "label": "HOA Fees"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "insurance",
+      "id": "insurance",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Homeowner Insurance"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "lginsurance",
+      "id": "",
+      "default": "Year",
+      "options": [
+        "Month",
+        "Year"
+      ],
+      "label": "Homeowner Insurance"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "creditcards",
+      "id": "creditcards",
+      "default": "200",
+      "checked": false,
+      "placeholder": "",
+      "label": "Credit Cards"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "lgcreditcards",
+      "id": "",
+      "default": "Month",
+      "options": [
+        "Month",
+        "Year"
+      ],
+      "label": "Credit Cards"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "studentloan",
+      "id": "studentloan",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Student Loan"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "lgstudentloan",
+      "id": "",
+      "default": "Month",
+      "options": [
+        "Month",
+        "Year"
+      ],
+      "label": "Student Loan"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "autoloan",
+      "id": "autoloan",
+      "default": "250",
+      "checked": false,
+      "placeholder": "",
+      "label": "Auto Loan"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "lgautoloan",
+      "id": "",
+      "default": "Month",
+      "options": [
+        "Month",
+        "Year"
+      ],
+      "label": "Auto Loan"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "otherloan",
+      "id": "otherloan",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Other Loans and Liabilities"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "lgotherloan",
+      "id": "",
+      "default": "Month",
+      "options": [
+        "Month",
+        "Year"
+      ],
+      "label": "Other Loans and Liabilities"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "/ MonthYear personal loan, child support. alimony, etc."
+    }
+  ],
+  "related_links_count": 28,
+  "related_links": [
+    {
+      "href": "/financial-calculator.html",
+      "text": "financial"
+    },
+    {
+      "href": "/budget-calculator.html",
+      "text": "Budget Calculator"
+    },
+    {
+      "href": "/house-affordability-calculator.html",
+      "text": "House Affordability Calculator"
+    },
+    {
+      "href": "/credit-card-calculator.html",
+      "text": "Credit Card Calculator"
+    },
+    {
+      "href": "/debt-consolidation-calculator.html",
+      "text": "Debt Consolidation Calculator"
+    },
+    {
+      "href": "/mortgage-calculator.html",
+      "text": "Mortgage"
+    },
+    {
+      "href": "/loan-calculator.html",
+      "text": "Loan"
+    },
+    {
+      "href": "/auto-loan-calculator.html",
+      "text": "Auto Loan"
+    },
+    {
+      "href": "/interest-calculator.html",
+      "text": "Interest"
+    },
+    {
+      "href": "/payment-calculator.html",
+      "text": "Payment"
+    },
+    {
+      "href": "/retirement-calculator.html",
+      "text": "Retirement"
+    },
+    {
+      "href": "/amortization-calculator.html",
+      "text": "Amortization"
+    },
+    {
+      "href": "/investment-calculator.html",
+      "text": "Investment"
+    },
+    {
+      "href": "/currency-calculator.html",
+      "text": "Currency"
+    },
+    {
+      "href": "/inflation-calculator.html",
+      "text": "Inflation"
+    },
+    {
+      "href": "/finance-calculator.html",
+      "text": "Finance"
+    },
+    {
+      "href": "/mortgage-payoff-calculator.html",
+      "text": "Mortgage Payoff"
+    },
+    {
+      "href": "/tax-calculator.html",
+      "text": "Income Tax"
+    },
+    {
+      "href": "/compound-interest-calculator.html",
+      "text": "Compound Interest"
+    },
+    {
+      "href": "/salary-calculator.html",
+      "text": "Salary"
+    },
+    {
+      "href": "/401k-calculator.html",
+      "text": "401K"
+    },
+    {
+      "href": "/interest-rate-calculator.html",
+      "text": "Interest Rate"
+    },
+    {
+      "href": "/sales-tax-calculator.html",
+      "text": "Sales Tax"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    }
+  ],
+  "catalog_name": "Debt-to-Income Ratio Calculator"
+}

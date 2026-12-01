@@ -1,0 +1,315 @@
+{
+  "path": "ip-subnet-calculator.html",
+  "url": "https://www.calculator.net/ip-subnet-calculator.html",
+  "status": 200,
+  "title": "IP Subnet Calculator",
+  "meta_description": "This IP subnet calculator covers both IPv4 and IPv6 protocols, providing information such as IP address, network address, subnet mask, IP range, and more.",
+  "h1": "IP Subnet Calculator",
+  "headings": [
+    "IPv4 Subnet Calculator",
+    "IPv6 Subnet Calculator"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "cclass",
+      "id": "cclass0",
+      "default": "any",
+      "checked": true,
+      "placeholder": "",
+      "label": "Any"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "cclass",
+      "id": "cclass1",
+      "default": "a",
+      "checked": false,
+      "placeholder": "",
+      "label": "A"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "cclass",
+      "id": "cclass2",
+      "default": "b",
+      "checked": false,
+      "placeholder": "",
+      "label": "B"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "cclass",
+      "id": "cclass3",
+      "default": "c",
+      "checked": false,
+      "placeholder": "",
+      "label": "C"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "csubnet",
+      "id": "csubnet",
+      "default": "",
+      "options": [],
+      "label": "Subnet"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cip",
+      "id": "cip",
+      "default": "223.185.133.238",
+      "checked": false,
+      "placeholder": "",
+      "label": "IP Address"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "c6subnet",
+      "id": "",
+      "default": "/64",
+      "options": [
+        "/1",
+        "/2",
+        "/3",
+        "/4",
+        "/5",
+        "/6",
+        "/7",
+        "/8",
+        "/9",
+        "/10",
+        "/11",
+        "/12",
+        "/13",
+        "/14",
+        "/15",
+        "/16",
+        "/17",
+        "/18",
+        "/19",
+        "/20",
+        "/21",
+        "/22",
+        "/23",
+        "/24",
+        "/25",
+        "/26",
+        "/27",
+        "/28",
+        "/29",
+        "/30",
+        "/31",
+        "/32",
+        "/33",
+        "/34",
+        "/35",
+        "/36",
+        "/37",
+        "/38",
+        "/39",
+        "/40",
+        "/41",
+        "/42",
+        "/43",
+        "/44",
+        "/45",
+        "/46",
+        "/47",
+        "/48",
+        "/49",
+        "/50",
+        "/51",
+        "/52",
+        "/53",
+        "/54",
+        "/55",
+        "/56",
+        "/57",
+        "/58",
+        "/59",
+        "/60",
+        "/61",
+        "/62",
+        "/63",
+        "/64",
+        "/65",
+        "/66",
+        "/67",
+        "/68",
+        "/69",
+        "/70",
+        "/71",
+        "/72",
+        "/73",
+        "/74",
+        "/75",
+        "/76",
+        "/77",
+        "/78",
+        "/79",
+        "/80",
+        "/81",
+        "/82",
+        "/83",
+        "/84",
+        "/85",
+        "/86",
+        "/87",
+        "/88",
+        "/89",
+        "/90",
+        "/91",
+        "/92",
+        "/93",
+        "/94",
+        "/95",
+        "/96",
+        "/97",
+        "/98",
+        "/99",
+        "/100",
+        "/101",
+        "/102",
+        "/103",
+        "/104",
+        "/105",
+        "/106",
+        "/107",
+        "/108",
+        "/109",
+        "/110",
+        "/111",
+        "/112",
+        "/113",
+        "/114",
+        "/115",
+        "/116",
+        "/117",
+        "/118",
+        "/119",
+        "/120",
+        "/121",
+        "/122",
+        "/123",
+        "/124",
+        "/125",
+        "/126",
+        "/127",
+        "/128"
+      ],
+      "label": "Prefix Length:"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c6ip",
+      "id": "",
+      "default": "2001:db8:85a3::8a2e:370:7334",
+      "checked": false,
+      "placeholder": "",
+      "label": "IP Address:"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "0"
+    }
+  ],
+  "related_links_count": 20,
+  "related_links": [
+    {
+      "href": "/other-calculator.html",
+      "text": "other"
+    },
+    {
+      "href": "/bandwidth-calculator.html",
+      "text": "Bandwidth Calculator"
+    },
+    {
+      "href": "/binary-calculator.html",
+      "text": "Binary Calculator"
+    },
+    {
+      "href": "/age-calculator.html",
+      "text": "Age"
+    },
+    {
+      "href": "/date-calculator.html",
+      "text": "Date"
+    },
+    {
+      "href": "/time-calculator.html",
+      "text": "Time"
+    },
+    {
+      "href": "/hours-calculator.html",
+      "text": "Hours"
+    },
+    {
+      "href": "/gpa-calculator.html",
+      "text": "GPA"
+    },
+    {
+      "href": "/grade-calculator.html",
+      "text": "Grade"
+    },
+    {
+      "href": "/height-calculator.html",
+      "text": "Height"
+    },
+    {
+      "href": "/concrete-calculator.html",
+      "text": "Concrete"
+    },
+    {
+      "href": "/bra-size-calculator.html",
+      "text": "Bra Size"
+    },
+    {
+      "href": "/password-generator.html",
+      "text": "Password Generator"
+    },
+    {
+      "href": "/dice-roller.html",
+      "text": "Dice Roller"
+    },
+    {
+      "href": "/conversion-calculator.html",
+      "text": "Conversion"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "IP Subnet Calculator"
+}

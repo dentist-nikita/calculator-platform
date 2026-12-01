@@ -1,0 +1,105 @@
+{
+  "path": "percent-error-calculator.html",
+  "url": "https://www.calculator.net/percent-error-calculator.html",
+  "status": 200,
+  "title": "Percent Error Calculator",
+  "meta_description": "This free percent error calculator computes the percentage error between an observed value and the true value of a measurement.",
+  "h1": "Percent Error Calculator",
+  "headings": [
+    "Percentage Error",
+    "Computing percentage error",
+    "Negative percentage error"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "observedvalue",
+      "id": "observedvalue",
+      "default": "10",
+      "checked": false,
+      "placeholder": "",
+      "label": "Observed Value"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "truevalue",
+      "id": "truevalue",
+      "default": "11",
+      "checked": false,
+      "placeholder": "",
+      "label": "True Value"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "-22.222%"
+    }
+  ],
+  "related_links_count": 14,
+  "related_links": [
+    {
+      "href": "/math-calculator.html",
+      "text": "math"
+    },
+    {
+      "href": "/percent-calculator.html",
+      "text": "Percentage Calculator"
+    },
+    {
+      "href": "/scientific-calculator.html",
+      "text": "Scientific Calculator"
+    },
+    {
+      "href": "/statistics-calculator.html",
+      "text": "Statistics Calculator"
+    },
+    {
+      "href": "/standard-deviation-calculator.html",
+      "text": "standard deviation calculator"
+    },
+    {
+      "href": "/fraction-calculator.html",
+      "text": "Fraction"
+    },
+    {
+      "href": "/triangle-calculator.html",
+      "text": "Triangle"
+    },
+    {
+      "href": "/volume-calculator.html",
+      "text": "Volume"
+    },
+    {
+      "href": "/random-number-generator.html",
+      "text": "Random Number Generator"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Percent Error Calculator"
+}

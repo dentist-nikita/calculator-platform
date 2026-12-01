@@ -1,0 +1,176 @@
+{
+  "path": "body-surface-area-calculator.html",
+  "url": "https://www.calculator.net/body-surface-area-calculator.html",
+  "status": 200,
+  "title": "Body Surface Area Calculator",
+  "meta_description": "This body surface area calculator estimates the surface area of a person's body based on body weight and height. It compares the results of several formulas.",
+  "h1": "Body Surface Area Calculator",
+  "headings": [
+    "Table of average BSAs"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "csex",
+      "id": "csex1",
+      "default": "m",
+      "checked": true,
+      "placeholder": "",
+      "label": "male"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "csex",
+      "id": "csex2",
+      "default": "f",
+      "checked": false,
+      "placeholder": "",
+      "label": "female"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "bodyweight",
+      "id": "",
+      "default": "155",
+      "checked": false,
+      "placeholder": "",
+      "label": "Body Weight"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "bodyweightunit",
+      "id": "",
+      "default": "pounds",
+      "options": [
+        "pounds",
+        "kilograms",
+        "grams"
+      ],
+      "label": "Body Weight"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "bodyheightfeet",
+      "id": "",
+      "default": "5",
+      "checked": false,
+      "placeholder": "",
+      "label": "Body Height"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "bodyheightinch",
+      "id": "",
+      "default": "9",
+      "checked": false,
+      "placeholder": "",
+      "label": "feet"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "bodyheight",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "inches"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "1.9"
+    }
+  ],
+  "related_links_count": 19,
+  "related_links": [
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "fitness & health"
+    },
+    {
+      "href": "/area-calculator.html",
+      "text": "Area Calculator"
+    },
+    {
+      "href": "/surface-area-calculator.html",
+      "text": "Surface Area Calculator"
+    },
+    {
+      "href": "/bmi-calculator.html",
+      "text": "body mass index"
+    },
+    {
+      "href": "/calorie-calculator.html",
+      "text": "Calorie"
+    },
+    {
+      "href": "/body-fat-calculator.html",
+      "text": "Body Fat"
+    },
+    {
+      "href": "/bmr-calculator.html",
+      "text": "BMR"
+    },
+    {
+      "href": "/macro-calculator.html",
+      "text": "Macro"
+    },
+    {
+      "href": "/ideal-weight-calculator.html",
+      "text": "Ideal Weight"
+    },
+    {
+      "href": "/pregnancy-calculator.html",
+      "text": "Pregnancy"
+    },
+    {
+      "href": "/pregnancy-weight-gain-calculator.html",
+      "text": "Pregnancy Weight Gain"
+    },
+    {
+      "href": "/pregnancy-conception-calculator.html",
+      "text": "Pregnancy Conception"
+    },
+    {
+      "href": "/due-date-calculator.html",
+      "text": "Due Date"
+    },
+    {
+      "href": "/pace-calculator.html",
+      "text": "Pace"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Body Surface Area Calculator"
+}

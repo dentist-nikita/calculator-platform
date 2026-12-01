@@ -1,0 +1,88 @@
+{
+  "path": "statistics-calculator.html",
+  "url": "https://www.calculator.net/statistics-calculator.html",
+  "status": 200,
+  "title": "Statistics Calculator",
+  "meta_description": "This statistics calculator computes a number of common statistical values including standard deviation, mean, sum, geometric mean, and more, given a data set.",
+  "h1": "Statistics Calculator",
+  "headings": [
+    "or Provide Values Separated by Comma Below",
+    "Geometric Mean"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "10, 2, 38, 23, 38, 23, 21, 23"
+    }
+  ],
+  "related_links_count": 15,
+  "related_links": [
+    {
+      "href": "/math-calculator.html",
+      "text": "math"
+    },
+    {
+      "href": "/mean-median-mode-range-calculator.html",
+      "text": "mean"
+    },
+    {
+      "href": "/standard-deviation-calculator.html",
+      "text": "standard deviation"
+    },
+    {
+      "href": "/root-calculator.html",
+      "text": "root calculator"
+    },
+    {
+      "href": "/scientific-calculator.html",
+      "text": "Scientific"
+    },
+    {
+      "href": "/fraction-calculator.html",
+      "text": "Fraction"
+    },
+    {
+      "href": "/percent-calculator.html",
+      "text": "Percentage"
+    },
+    {
+      "href": "/triangle-calculator.html",
+      "text": "Triangle"
+    },
+    {
+      "href": "/volume-calculator.html",
+      "text": "Volume"
+    },
+    {
+      "href": "/random-number-generator.html",
+      "text": "Random Number Generator"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Statistics Calculator"
+}

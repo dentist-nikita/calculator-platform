@@ -1,0 +1,125 @@
+{
+  "path": "love-calculator.html",
+  "url": "https://www.calculator.net/love-calculator.html",
+  "status": 200,
+  "title": "Love Calculator",
+  "meta_description": "This free calculator evaluates compatibility based on two names, returning a score from 0% to 100%, with a higher score indicating a better match.",
+  "h1": "Love Calculator",
+  "headings": [
+    "How accurate is this love calculator? see the examples:",
+    "Definitions of Love",
+    "Approaching Love"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cnameone",
+      "id": "cnameone",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Name of Person 2"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cnametwo",
+      "id": "cnametwo",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Name of Person 2"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "96%"
+    }
+  ],
+  "related_links_count": 19,
+  "related_links": [
+    {
+      "href": "/other-calculator.html",
+      "text": "other"
+    },
+    {
+      "href": "/age-calculator.html",
+      "text": "Age"
+    },
+    {
+      "href": "/date-calculator.html",
+      "text": "Date"
+    },
+    {
+      "href": "/time-calculator.html",
+      "text": "Time"
+    },
+    {
+      "href": "/hours-calculator.html",
+      "text": "Hours"
+    },
+    {
+      "href": "/gpa-calculator.html",
+      "text": "GPA"
+    },
+    {
+      "href": "/grade-calculator.html",
+      "text": "Grade"
+    },
+    {
+      "href": "/height-calculator.html",
+      "text": "Height"
+    },
+    {
+      "href": "/concrete-calculator.html",
+      "text": "Concrete"
+    },
+    {
+      "href": "/ip-subnet-calculator.html",
+      "text": "IP Subnet"
+    },
+    {
+      "href": "/bra-size-calculator.html",
+      "text": "Bra Size"
+    },
+    {
+      "href": "/password-generator.html",
+      "text": "Password Generator"
+    },
+    {
+      "href": "/dice-roller.html",
+      "text": "Dice Roller"
+    },
+    {
+      "href": "/conversion-calculator.html",
+      "text": "Conversion"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Love Calculator"
+}

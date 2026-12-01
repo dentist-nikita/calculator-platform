@@ -1,0 +1,205 @@
+{
+  "path": "random-number-generator.html",
+  "url": "https://www.calculator.net/random-number-generator.html",
+  "status": 200,
+  "title": "Random Number Generator",
+  "meta_description": "Two free random number generators that work in user-defined min and max range. Both random integers and decimal numbers can be generated with high precision.",
+  "h1": "Random Number Generator",
+  "headings": [
+    "Comprehensive Version"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "number",
+      "name": "slower",
+      "id": "",
+      "default": "1",
+      "checked": false,
+      "placeholder": "",
+      "label": "Lower Limit"
+    },
+    {
+      "tag": "input",
+      "type": "number",
+      "name": "supper",
+      "id": "",
+      "default": "100",
+      "checked": false,
+      "placeholder": "",
+      "label": "Upper Limit"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "clower",
+      "id": "",
+      "default": "0.2",
+      "checked": false,
+      "placeholder": "",
+      "label": "Lower Limit"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cupper",
+      "id": "",
+      "default": "112.5",
+      "checked": false,
+      "placeholder": "",
+      "label": "Upper Limit"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cnums",
+      "id": "",
+      "default": "1",
+      "checked": false,
+      "placeholder": "",
+      "label": "Generate"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "cdup",
+      "id": "cdup1",
+      "default": "y",
+      "checked": true,
+      "placeholder": "",
+      "label": "Yes"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "cdup",
+      "id": "cdup2",
+      "default": "n",
+      "checked": false,
+      "placeholder": "",
+      "label": "No"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "csort",
+      "id": "csort1",
+      "default": "a",
+      "checked": false,
+      "placeholder": "",
+      "label": "Ascend"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "csort",
+      "id": "csort2",
+      "default": "d",
+      "checked": false,
+      "placeholder": "",
+      "label": "Descend"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "csort",
+      "id": "csort3",
+      "default": "n",
+      "checked": true,
+      "placeholder": "",
+      "label": "No"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "cnumt",
+      "id": "cnumt1",
+      "default": "i",
+      "checked": false,
+      "placeholder": "",
+      "label": "Integer"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "cnumt",
+      "id": "cnumt2",
+      "default": "d",
+      "checked": true,
+      "placeholder": "",
+      "label": "Decimal"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cprec",
+      "id": "",
+      "default": "50",
+      "checked": false,
+      "placeholder": "",
+      "label": "Integer Decimal"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Precision: digits"
+    }
+  ],
+  "related_links_count": 12,
+  "related_links": [
+    {
+      "href": "/math-calculator.html",
+      "text": "math"
+    },
+    {
+      "href": "/scientific-calculator.html",
+      "text": "Scientific"
+    },
+    {
+      "href": "/fraction-calculator.html",
+      "text": "Fraction"
+    },
+    {
+      "href": "/percent-calculator.html",
+      "text": "Percentage"
+    },
+    {
+      "href": "/triangle-calculator.html",
+      "text": "Triangle"
+    },
+    {
+      "href": "/volume-calculator.html",
+      "text": "Volume"
+    },
+    {
+      "href": "/standard-deviation-calculator.html",
+      "text": "Standard Deviation"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Random Number Generator"
+}

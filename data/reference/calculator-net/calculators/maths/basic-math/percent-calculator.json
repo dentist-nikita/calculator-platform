@@ -1,0 +1,233 @@
+{
+  "path": "percent-calculator.html",
+  "url": "https://www.calculator.net/percent-calculator.html",
+  "status": 200,
+  "title": "Percentage Calculator",
+  "meta_description": "This free percentage calculator computes a number of values involving percentages, including the percentage difference between two given values.",
+  "h1": "Percentage Calculator",
+  "headings": [
+    "Percentage Calculator in Common Phrases",
+    "Percentage Difference Calculator",
+    "Percentage Change Calculator",
+    "What is a percentage?",
+    "Percentage formula",
+    "Percentage difference formula",
+    "Percentage change formula"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cpar1",
+      "id": "cpar1",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": ""
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cpar2",
+      "id": "cpar2",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": ""
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cpar3",
+      "id": "cpar3",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": ""
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c21par1",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "of ="
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c21par2",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "of ="
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c22par1",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "what is of"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c22par2",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "what is of"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c23par1",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "is what % of"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c23par2",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "is what % of"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c3par1",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Value 1"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c3par2",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Value 2"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c2par1",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Value 2"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "c2type",
+      "id": "",
+      "default": "Increase",
+      "options": [
+        "Increase",
+        "Decrease"
+      ],
+      "label": "Value 2"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c2par2",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Value 2"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c2par3",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Value 2"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "= 0.5 = 50%"
+    }
+  ],
+  "related_links_count": 12,
+  "related_links": [
+    {
+      "href": "/math-calculator.html",
+      "text": "math"
+    },
+    {
+      "href": "/scientific-calculator.html",
+      "text": "Scientific"
+    },
+    {
+      "href": "/fraction-calculator.html",
+      "text": "Fraction"
+    },
+    {
+      "href": "/triangle-calculator.html",
+      "text": "Triangle"
+    },
+    {
+      "href": "/volume-calculator.html",
+      "text": "Volume"
+    },
+    {
+      "href": "/standard-deviation-calculator.html",
+      "text": "Standard Deviation"
+    },
+    {
+      "href": "/random-number-generator.html",
+      "text": "Random Number Generator"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Percentage Calculator"
+}

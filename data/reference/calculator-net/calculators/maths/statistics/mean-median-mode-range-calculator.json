@@ -1,0 +1,90 @@
+{
+  "path": "mean-median-mode-range-calculator.html",
+  "url": "https://www.calculator.net/mean-median-mode-range-calculator.html",
+  "status": 200,
+  "title": "Mean, Median, Mode, Range Calculator",
+  "meta_description": "This calculator determines the mean, median, mode, and range of a given data set. Also, learn more about these statistical values and when each should be used.",
+  "h1": "Mean, Median, Mode, Range Calculator",
+  "headings": [
+    "Mean",
+    "Median",
+    "Mode",
+    "Range"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "= 22.143"
+    }
+  ],
+  "related_links_count": 15,
+  "related_links": [
+    {
+      "href": "/math-calculator.html",
+      "text": "math"
+    },
+    {
+      "href": "/statistics-calculator.html",
+      "text": "Statistics Calculator"
+    },
+    {
+      "href": "/standard-deviation-calculator.html",
+      "text": "Standard Deviation Calculator"
+    },
+    {
+      "href": "/sample-size-calculator.html",
+      "text": "Sample Size Calculator"
+    },
+    {
+      "href": "/scientific-calculator.html",
+      "text": "Scientific"
+    },
+    {
+      "href": "/fraction-calculator.html",
+      "text": "Fraction"
+    },
+    {
+      "href": "/percent-calculator.html",
+      "text": "Percentage"
+    },
+    {
+      "href": "/triangle-calculator.html",
+      "text": "Triangle"
+    },
+    {
+      "href": "/volume-calculator.html",
+      "text": "Volume"
+    },
+    {
+      "href": "/random-number-generator.html",
+      "text": "Random Number Generator"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Mean, Median, Mode, Range Calculator"
+}

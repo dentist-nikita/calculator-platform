@@ -1,0 +1,163 @@
+{
+  "path": "ratio-calculator.html",
+  "url": "https://www.calculator.net/ratio-calculator.html",
+  "status": 200,
+  "title": "Ratio Calculator",
+  "meta_description": "This ratio calculator solves ratios, scales ratios, or finds the missing value in a set of ratios. It can also give out ratio visual representation samples.",
+  "h1": "Ratio Calculator",
+  "headings": [
+    "Ratio Scaling Calculator",
+    "What is Ratio?",
+    "Typical Aspect Ratios and Sizes of Screens and Videos"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "t1",
+      "id": "t1",
+      "default": "3",
+      "checked": false,
+      "placeholder": "",
+      "label": "D"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "b1",
+      "id": "b1",
+      "default": "4",
+      "checked": false,
+      "placeholder": "",
+      "label": ":"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "t2",
+      "id": "t2",
+      "default": "600",
+      "checked": false,
+      "placeholder": "",
+      "label": "="
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "b2",
+      "id": "b2",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": ":"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c2t1",
+      "id": "c2t1",
+      "default": "250",
+      "checked": false,
+      "placeholder": "",
+      "label": ":"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c2b1",
+      "id": "c2b1",
+      "default": "280",
+      "checked": false,
+      "placeholder": "",
+      "label": ":"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "c2type",
+      "id": "",
+      "default": "Shrink",
+      "options": [
+        "Enlarge",
+        "Shrink"
+      ],
+      "label": ":"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c2time",
+      "id": "c2time",
+      "default": "2.5",
+      "checked": false,
+      "placeholder": "",
+      "label": ":"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "1600"
+    }
+  ],
+  "related_links_count": 13,
+  "related_links": [
+    {
+      "href": "/math-calculator.html",
+      "text": "math"
+    },
+    {
+      "href": "/fraction-calculator.html",
+      "text": "Fraction Calculator"
+    },
+    {
+      "href": "/scientific-calculator.html",
+      "text": "Scientific"
+    },
+    {
+      "href": "/percent-calculator.html",
+      "text": "Percentage"
+    },
+    {
+      "href": "/triangle-calculator.html",
+      "text": "Triangle"
+    },
+    {
+      "href": "/volume-calculator.html",
+      "text": "Volume"
+    },
+    {
+      "href": "/standard-deviation-calculator.html",
+      "text": "Standard Deviation"
+    },
+    {
+      "href": "/random-number-generator.html",
+      "text": "Random Number Generator"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Ratio Calculator"
+}

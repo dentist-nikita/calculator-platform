@@ -1,0 +1,141 @@
+{
+  "path": "dice-roller.html",
+  "url": "https://www.calculator.net/dice-roller.html",
+  "status": 200,
+  "title": "Dice Roller",
+  "meta_description": "Online virtual dice roller that is capable of simultaneously rolling up to 100 dice randomly. A virtual dice roller with any number of sides is also provided.",
+  "h1": "Virtual Dice Roller",
+  "headings": [
+    "Non-Conventional Dice Roller",
+    "Dice shapes",
+    "How random is a dice?"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "number",
+      "name": "lennumber",
+      "id": "",
+      "default": "2",
+      "checked": false,
+      "placeholder": "",
+      "label": "Number of Dice:"
+    },
+    {
+      "tag": "input",
+      "type": "range",
+      "name": "lenrange",
+      "id": "",
+      "default": "2",
+      "checked": false,
+      "placeholder": "",
+      "label": "Number of Dice:"
+    },
+    {
+      "tag": "input",
+      "type": "number",
+      "name": "diceside",
+      "id": "",
+      "default": "8",
+      "checked": false,
+      "placeholder": "",
+      "label": "Sides on a Dice:"
+    },
+    {
+      "tag": "input",
+      "type": "number",
+      "name": "dicenum",
+      "id": "",
+      "default": "2",
+      "checked": false,
+      "placeholder": "",
+      "label": "Number of Dice:"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Number of Dice:"
+    }
+  ],
+  "related_links_count": 18,
+  "related_links": [
+    {
+      "href": "/other-calculator.html",
+      "text": "other"
+    },
+    {
+      "href": "/age-calculator.html",
+      "text": "Age"
+    },
+    {
+      "href": "/date-calculator.html",
+      "text": "Date"
+    },
+    {
+      "href": "/time-calculator.html",
+      "text": "Time"
+    },
+    {
+      "href": "/hours-calculator.html",
+      "text": "Hours"
+    },
+    {
+      "href": "/gpa-calculator.html",
+      "text": "GPA"
+    },
+    {
+      "href": "/grade-calculator.html",
+      "text": "Grade"
+    },
+    {
+      "href": "/height-calculator.html",
+      "text": "Height"
+    },
+    {
+      "href": "/concrete-calculator.html",
+      "text": "Concrete"
+    },
+    {
+      "href": "/ip-subnet-calculator.html",
+      "text": "IP Subnet"
+    },
+    {
+      "href": "/bra-size-calculator.html",
+      "text": "Bra Size"
+    },
+    {
+      "href": "/password-generator.html",
+      "text": "Password Generator"
+    },
+    {
+      "href": "/conversion-calculator.html",
+      "text": "Conversion"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Dice Roller"
+}

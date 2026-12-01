@@ -1,0 +1,128 @@
+{
+  "path": "real-estate-calculator.html",
+  "url": "https://www.calculator.net/real-estate-calculator.html",
+  "status": 200,
+  "title": "Real Estate Calculator",
+  "meta_description": "A collection of calculators associated with real estates, such as mortgage, house affordability, refinance, FHA / VA loans, rental property, roofing, and more.",
+  "h1": "Real Estate Calculator",
+  "headings": [
+    "Financial",
+    "Other"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": ""
+    }
+  ],
+  "related_links_count": 42,
+  "related_links": [
+    {
+      "href": "/financial-calculator.html",
+      "text": "financial"
+    },
+    {
+      "href": "/mortgage-calculator.html",
+      "text": "Mortgage Calculator"
+    },
+    {
+      "href": "/house-affordability-calculator.html",
+      "text": "House Affordability Calculator"
+    },
+    {
+      "href": "/mortgage-payoff-calculator.html",
+      "text": "Mortgage Payoff Calculator"
+    },
+    {
+      "href": "/refinance-calculator.html",
+      "text": "Refinance Calculator"
+    },
+    {
+      "href": "/fha-loan-calculator.html",
+      "text": "FHA Loan Calculator"
+    },
+    {
+      "href": "/va-mortgage-calculator.html",
+      "text": "VA Mortgage Calculator"
+    },
+    {
+      "href": "/down-payment-calculator.html",
+      "text": "Down Payment Calculator"
+    },
+    {
+      "href": "/apr-calculator.html",
+      "text": "APR Calculator"
+    },
+    {
+      "href": "/home-equity-loan-calculator.html",
+      "text": "Home Equity Loan Calculator"
+    },
+    {
+      "href": "/heloc-calculator.html",
+      "text": "HELOC Calculator"
+    },
+    {
+      "href": "/rental-property-calculator.html",
+      "text": "Rental Property Calculator"
+    },
+    {
+      "href": "/rent-calculator.html",
+      "text": "Rent Calculator"
+    },
+    {
+      "href": "/rent-vs-buy-calculator.html",
+      "text": "Rent vs. Buy Calculator"
+    },
+    {
+      "href": "/area-calculator.html",
+      "text": "Area Calculator"
+    },
+    {
+      "href": "/concrete-calculator.html",
+      "text": "Concrete Calculator"
+    },
+    {
+      "href": "/btu-calculator.html",
+      "text": "BTU Calculator"
+    },
+    {
+      "href": "/stair-calculator.html",
+      "text": "Stair Calculator"
+    },
+    {
+      "href": "/tile-calculator.html",
+      "text": "Tile Calculator"
+    },
+    {
+      "href": "/square-footage-calculator.html",
+      "text": "Square Footage Calculator"
+    },
+    {
+      "href": "/roofing-calculator.html",
+      "text": "Roofing Calculator"
+    },
+    {
+      "href": "/loan-calculator.html",
+      "text": "Loan"
+    },
+    {
+      "href": "/auto-loan-calculator.html",
+      "text": "Auto Loan"
+    },
+    {
+      "href": "/interest-calculator.html",
+      "text": "Interest"
+    },
+    {
+      "href": "/payment-calculator.html",
+      "text": "Payment"
+    }
+  ],
+  "catalog_name": "Real Estate Calculator"
+}

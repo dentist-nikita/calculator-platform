@@ -1,0 +1,463 @@
+{
+  "path": "rental-property-calculator.html",
+  "url": "https://www.calculator.net/rental-property-calculator.html",
+  "status": 200,
+  "title": "Rental Property Calculator",
+  "meta_description": "Free rental property calculator estimates IRR, capitalization rate, cash flow, and other financial indicators of a rental or investment property.",
+  "h1": "Rental Property Calculator",
+  "headings": [
+    "Rental Property Investments",
+    "General Guidelines",
+    "Internal Rate of Return",
+    "Capitalization Rate",
+    "Cash Flow Return on Investment",
+    "Things to Keep in Mind",
+    "Other Types of Real Estate Investments"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cprice",
+      "id": "cprice",
+      "default": "200000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Purchase Price"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "cuseloan",
+      "id": "cuseloan1",
+      "default": "yes",
+      "checked": true,
+      "placeholder": "",
+      "label": "Yes"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "cuseloan",
+      "id": "cuseloan2",
+      "default": "no",
+      "checked": false,
+      "placeholder": "",
+      "label": "No"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cdownpayment",
+      "id": "cdownpayment",
+      "default": "20",
+      "checked": false,
+      "placeholder": "",
+      "label": "Down Payment"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cinterest",
+      "id": "cinterest",
+      "default": "6",
+      "checked": false,
+      "placeholder": "",
+      "label": "Interest Rate"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cloanterm",
+      "id": "cloanterm",
+      "default": "30",
+      "checked": false,
+      "placeholder": "",
+      "label": "Loan Term"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cothercost",
+      "id": "cothercost",
+      "default": "6000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Closing Cost"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "cneedrepair",
+      "id": "cneedrepair1",
+      "default": "yes",
+      "checked": false,
+      "placeholder": "",
+      "label": "Yes"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "cneedrepair",
+      "id": "cneedrepair2",
+      "default": "no",
+      "checked": true,
+      "placeholder": "",
+      "label": "No"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "crepaircost",
+      "id": "crepaircost",
+      "default": "20000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Repair Cost"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cafterrepairvalue",
+      "id": "cafterrepairvalue",
+      "default": "260000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Value after Repairs"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ctax",
+      "id": "ctax",
+      "default": "3000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Property Tax"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ctaxincrease",
+      "id": "ctaxincrease",
+      "default": "3",
+      "checked": false,
+      "placeholder": "",
+      "label": "Property Tax"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cinsurance",
+      "id": "cinsurance",
+      "default": "1200",
+      "checked": false,
+      "placeholder": "",
+      "label": "Total Insurance"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cinsuranceincrease",
+      "id": "cinsuranceincrease",
+      "default": "3",
+      "checked": false,
+      "placeholder": "",
+      "label": "Total Insurance"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "choa",
+      "id": "choa",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "HOA Fee"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "choaincrease",
+      "id": "choaincrease",
+      "default": "3",
+      "checked": false,
+      "placeholder": "",
+      "label": "HOA Fee"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cmaintenance",
+      "id": "cmaintenance",
+      "default": "2000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Maintenance"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cmaintenanceincrease",
+      "id": "cmaintenanceincrease",
+      "default": "3",
+      "checked": false,
+      "placeholder": "",
+      "label": "Maintenance"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cother",
+      "id": "cother",
+      "default": "500",
+      "checked": false,
+      "placeholder": "",
+      "label": "Other Costs"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cotherincrease",
+      "id": "cotherincrease",
+      "default": "3",
+      "checked": false,
+      "placeholder": "",
+      "label": "Other Costs"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "crent",
+      "id": "crent",
+      "default": "2000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Monthly Rent"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "crentincrease",
+      "id": "crentincrease",
+      "default": "3",
+      "checked": false,
+      "placeholder": "",
+      "label": "Monthly Rent"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cotherincome",
+      "id": "cotherincome",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Other Monthly Income"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cotherincomeincrease",
+      "id": "cotherincomeincrease",
+      "default": "3",
+      "checked": false,
+      "placeholder": "",
+      "label": "Other Monthly Income"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cvacancy",
+      "id": "cvacancy",
+      "default": "5",
+      "checked": false,
+      "placeholder": "",
+      "label": "Vacancy Rate"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cmanagement",
+      "id": "cmanagement",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Management Fee"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "cknowsellprice",
+      "id": "cknowsellprice1",
+      "default": "yes",
+      "checked": false,
+      "placeholder": "",
+      "label": "Yes"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "cknowsellprice",
+      "id": "cknowsellprice2",
+      "default": "no",
+      "checked": true,
+      "placeholder": "",
+      "label": "No"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cappreciation",
+      "id": "cappreciation",
+      "default": "3",
+      "checked": false,
+      "placeholder": "",
+      "label": "Value Appreciation"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "csellprice",
+      "id": "csellprice",
+      "default": "400000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Sell Price"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cholding",
+      "id": "cholding",
+      "default": "20",
+      "checked": false,
+      "placeholder": "",
+      "label": "Holding Length"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "csellcost",
+      "id": "csellcost",
+      "default": "8",
+      "checked": false,
+      "placeholder": "",
+      "label": "Cost to Sell"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Price"
+    }
+  ],
+  "related_links_count": 25,
+  "related_links": [
+    {
+      "href": "/financial-calculator.html",
+      "text": "financial"
+    },
+    {
+      "href": "/investment-calculator.html",
+      "text": "Investment Calculator"
+    },
+    {
+      "href": "/average-return-calculator.html",
+      "text": "Average Return Calculator"
+    },
+    {
+      "href": "/mortgage-calculator.html",
+      "text": "Mortgage Calculator"
+    },
+    {
+      "href": "/loan-calculator.html",
+      "text": "Loan"
+    },
+    {
+      "href": "/auto-loan-calculator.html",
+      "text": "Auto Loan"
+    },
+    {
+      "href": "/interest-calculator.html",
+      "text": "Interest"
+    },
+    {
+      "href": "/payment-calculator.html",
+      "text": "Payment"
+    },
+    {
+      "href": "/retirement-calculator.html",
+      "text": "Retirement"
+    },
+    {
+      "href": "/amortization-calculator.html",
+      "text": "Amortization"
+    },
+    {
+      "href": "/currency-calculator.html",
+      "text": "Currency"
+    },
+    {
+      "href": "/inflation-calculator.html",
+      "text": "Inflation"
+    },
+    {
+      "href": "/finance-calculator.html",
+      "text": "Finance"
+    },
+    {
+      "href": "/mortgage-payoff-calculator.html",
+      "text": "Mortgage Payoff"
+    },
+    {
+      "href": "/tax-calculator.html",
+      "text": "Income Tax"
+    },
+    {
+      "href": "/compound-interest-calculator.html",
+      "text": "Compound Interest"
+    },
+    {
+      "href": "/salary-calculator.html",
+      "text": "Salary"
+    },
+    {
+      "href": "/401k-calculator.html",
+      "text": "401K"
+    },
+    {
+      "href": "/interest-rate-calculator.html",
+      "text": "Interest Rate"
+    },
+    {
+      "href": "/sales-tax-calculator.html",
+      "text": "Sales Tax"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Rental Property Calculator"
+}

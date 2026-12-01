@@ -1,0 +1,941 @@
+[
+  {
+    "section": "maths",
+    "code_id": "math",
+    "title": "Math Calculators",
+    "subsections": [
+      {
+        "subsection": "basic-math",
+        "code_id": "basic-math",
+        "title": "Basic Math",
+        "calculators": [
+          {
+            "name": "Scientific Calculator",
+            "file": "maths/basic-math/scientific-calculator.json"
+          },
+          {
+            "name": "Fraction Calculator",
+            "file": "maths/basic-math/fraction-calculator.json"
+          },
+          {
+            "name": "Percentage Calculator",
+            "file": "maths/basic-math/percent-calculator.json"
+          },
+          {
+            "name": "Random Number Generator",
+            "file": "maths/basic-math/random-number-generator.json"
+          },
+          {
+            "name": "Percent Error Calculator",
+            "file": "maths/basic-math/percent-error-calculator.json"
+          },
+          {
+            "name": "Exponent Calculator",
+            "file": "maths/basic-math/exponent-calculator.json"
+          },
+          {
+            "name": "Binary Calculator",
+            "file": "maths/basic-math/binary-calculator.json"
+          },
+          {
+            "name": "Hex Calculator",
+            "file": "maths/basic-math/hex-calculator.json"
+          },
+          {
+            "name": "Half-Life Calculator",
+            "file": "maths/basic-math/half-life-calculator.json"
+          },
+          {
+            "name": "Quadratic Formula Calculator",
+            "file": "maths/basic-math/quadratic-formula-calculator.json"
+          },
+          {
+            "name": "Log Calculator",
+            "file": "maths/basic-math/log-calculator.json"
+          },
+          {
+            "name": "Ratio Calculator",
+            "file": "maths/basic-math/ratio-calculator.json"
+          },
+          {
+            "name": "Root Calculator",
+            "file": "maths/basic-math/root-calculator.json"
+          },
+          {
+            "name": "Least Common Multiple Calculator",
+            "file": "maths/basic-math/lcm-calculator.json"
+          },
+          {
+            "name": "Greatest Common Factor Calculator",
+            "file": "maths/basic-math/gcf-calculator.json"
+          },
+          {
+            "name": "Factor Calculator",
+            "file": "maths/basic-math/factor-calculator.json"
+          },
+          {
+            "name": "Rounding Calculator",
+            "file": "maths/basic-math/rounding-calculator.json"
+          },
+          {
+            "name": "Matrix Calculator",
+            "file": "maths/basic-math/matrix-calculator.json"
+          },
+          {
+            "name": "Scientific Notation Calculator",
+            "file": "maths/basic-math/scientific-notation-calculator.json"
+          },
+          {
+            "name": "Big Number Calculator",
+            "file": "maths/basic-math/big-number-calculator.json"
+          }
+        ]
+      },
+      {
+        "subsection": "statistics",
+        "code_id": "statistics",
+        "title": "Statistics",
+        "calculators": [
+          {
+            "name": "Standard Deviation Calculator",
+            "file": "maths/statistics/standard-deviation-calculator.json"
+          },
+          {
+            "name": "Number Sequence Calculator",
+            "file": "maths/statistics/number-sequence-calculator.json"
+          },
+          {
+            "name": "Sample Size Calculator",
+            "file": "maths/statistics/sample-size-calculator.json"
+          },
+          {
+            "name": "Probability Calculator",
+            "file": "maths/statistics/probability-calculator.json"
+          },
+          {
+            "name": "Statistics Calculator",
+            "file": "maths/statistics/statistics-calculator.json"
+          },
+          {
+            "name": "Mean, Median, Mode, Range Calculator",
+            "file": "maths/statistics/mean-median-mode-range-calculator.json"
+          },
+          {
+            "name": "Permutation and Combination Calculator",
+            "file": "maths/statistics/permutation-and-combination-calculator.json"
+          },
+          {
+            "name": "Z-score Calculator",
+            "file": "maths/statistics/z-score-calculator.json"
+          },
+          {
+            "name": "Confidence Interval Calculator",
+            "file": "maths/statistics/confidence-interval-calculator.json"
+          }
+        ]
+      },
+      {
+        "subsection": "geometry",
+        "code_id": "geometry",
+        "title": "Geometry",
+        "calculators": [
+          {
+            "name": "Triangle Calculator",
+            "file": "maths/geometry/triangle-calculator.json"
+          },
+          {
+            "name": "Volume Calculator",
+            "file": "maths/geometry/volume-calculator.json"
+          },
+          {
+            "name": "Slope Calculator",
+            "file": "maths/geometry/slope-calculator.json"
+          },
+          {
+            "name": "Area Calculator",
+            "file": "maths/geometry/area-calculator.json"
+          },
+          {
+            "name": "Distance Calculator",
+            "file": "maths/geometry/distance-calculator.json"
+          },
+          {
+            "name": "Circle Calculator",
+            "file": "maths/geometry/circle-calculator.json"
+          },
+          {
+            "name": "Surface Area Calculator",
+            "file": "maths/geometry/surface-area-calculator.json"
+          },
+          {
+            "name": "Pythagorean Theorem Calculator",
+            "file": "maths/geometry/pythagorean-theorem-calculator.json"
+          },
+          {
+            "name": "Right Triangle Calculator",
+            "file": "maths/geometry/right-triangle-calculator.json"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "section": "finance",
+    "code_id": "financial",
+    "title": "Financial Calculators",
+    "subsections": [
+      {
+        "subsection": "mortgage-real-estate",
+        "code_id": "mortgage-real-estate",
+        "title": "Mortgage and Real Estate",
+        "calculators": [
+          {
+            "name": "Mortgage Calculator",
+            "file": "finance/mortgage-real-estate/mortgage-calculator.json"
+          },
+          {
+            "name": "Amortization Calculator",
+            "file": "finance/mortgage-real-estate/amortization-calculator.json"
+          },
+          {
+            "name": "Mortgage Payoff Calculator",
+            "file": "finance/mortgage-real-estate/mortgage-payoff-calculator.json"
+          },
+          {
+            "name": "House Affordability Calculator",
+            "file": "finance/mortgage-real-estate/house-affordability-calculator.json"
+          },
+          {
+            "name": "Rent Calculator",
+            "file": "finance/mortgage-real-estate/rent-calculator.json"
+          },
+          {
+            "name": "Debt-to-Income Ratio Calculator",
+            "file": "finance/mortgage-real-estate/debt-ratio-calculator.json"
+          },
+          {
+            "name": "Real Estate Calculator",
+            "file": "finance/mortgage-real-estate/real-estate-calculator.json"
+          },
+          {
+            "name": "Refinance Calculator",
+            "file": "finance/mortgage-real-estate/refinance-calculator.json"
+          },
+          {
+            "name": "Rental Property Calculator",
+            "file": "finance/mortgage-real-estate/rental-property-calculator.json"
+          },
+          {
+            "name": "APR Calculator",
+            "file": "finance/mortgage-real-estate/apr-calculator.json"
+          },
+          {
+            "name": "FHA Loan Calculator",
+            "file": "finance/mortgage-real-estate/fha-loan-calculator.json"
+          },
+          {
+            "name": "VA Mortgage Calculator",
+            "file": "finance/mortgage-real-estate/va-mortgage-calculator.json"
+          },
+          {
+            "name": "Home Equity Loan Calculator",
+            "file": "finance/mortgage-real-estate/home-equity-loan-calculator.json"
+          },
+          {
+            "name": "HELOC Calculator",
+            "file": "finance/mortgage-real-estate/heloc-calculator.json"
+          },
+          {
+            "name": "Down Payment Calculator",
+            "file": "finance/mortgage-real-estate/down-payment-calculator.json"
+          },
+          {
+            "name": "Rent vs. Buy Calculator",
+            "file": "finance/mortgage-real-estate/rent-vs-buy-calculator.json"
+          }
+        ]
+      },
+      {
+        "subsection": "auto",
+        "code_id": "auto",
+        "title": "Auto",
+        "calculators": [
+          {
+            "name": "Auto Loan Calculator",
+            "file": "finance/auto/auto-loan-calculator.json"
+          },
+          {
+            "name": "Cash Back or Low Interest Calculator",
+            "file": "finance/auto/cash-back-or-low-interest-calculator.json"
+          },
+          {
+            "name": "Auto Lease Calculator",
+            "file": "finance/auto/auto-lease-calculator.json"
+          }
+        ]
+      },
+      {
+        "subsection": "investment",
+        "code_id": "investment",
+        "title": "Investment",
+        "calculators": [
+          {
+            "name": "Interest Calculator",
+            "file": "finance/investment/interest-calculator.json"
+          },
+          {
+            "name": "Investment Calculator",
+            "file": "finance/investment/investment-calculator.json"
+          },
+          {
+            "name": "Finance Calculator",
+            "file": "finance/investment/finance-calculator.json"
+          },
+          {
+            "name": "Compound Interest Calculator",
+            "file": "finance/investment/compound-interest-calculator.json"
+          },
+          {
+            "name": "Interest Rate Calculator",
+            "file": "finance/investment/interest-rate-calculator.json"
+          },
+          {
+            "name": "Savings Calculator",
+            "file": "finance/investment/savings-calculator.json"
+          },
+          {
+            "name": "Simple Interest Calculator",
+            "file": "finance/investment/simple-interest-calculator.json"
+          },
+          {
+            "name": "CD Calculator",
+            "file": "finance/investment/cd-calculator.json"
+          },
+          {
+            "name": "Bond Calculator",
+            "file": "finance/investment/bond-calculator.json"
+          },
+          {
+            "name": "Mutual Fund Calculator",
+            "file": "finance/investment/mutual-fund-calculator.json"
+          },
+          {
+            "name": "Average Return Calculator",
+            "file": "finance/investment/average-return-calculator.json"
+          },
+          {
+            "name": "IRR Calculator",
+            "file": "finance/investment/irr-calculator.json"
+          },
+          {
+            "name": "ROI Calculator",
+            "file": "finance/investment/roi-calculator.json"
+          },
+          {
+            "name": "Payback Period Calculator",
+            "file": "finance/investment/payback-period-calculator.json"
+          },
+          {
+            "name": "Present Value Calculator",
+            "file": "finance/investment/present-value-calculator.json"
+          },
+          {
+            "name": "Future Value Calculator",
+            "file": "finance/investment/future-value-calculator.json"
+          }
+        ]
+      },
+      {
+        "subsection": "retirement",
+        "code_id": "retirement",
+        "title": "Retirement",
+        "calculators": [
+          {
+            "name": "Retirement Calculator",
+            "file": "finance/retirement/retirement-calculator.json"
+          },
+          {
+            "name": "401K Calculator",
+            "file": "finance/retirement/401k-calculator.json"
+          },
+          {
+            "name": "Pension Calculator",
+            "file": "finance/retirement/pension-calculator.json"
+          },
+          {
+            "name": "Social Security Calculator",
+            "file": "finance/retirement/social-security-calculator.json"
+          },
+          {
+            "name": "Annuity Calculator",
+            "file": "finance/retirement/annuity-calculator.json"
+          },
+          {
+            "name": "Annuity Payout Calculator",
+            "file": "finance/retirement/annuity-payout-calculator.json"
+          },
+          {
+            "name": "Roth IRA Calculator",
+            "file": "finance/retirement/roth-ira-calculator.json"
+          },
+          {
+            "name": "IRA Calculator",
+            "file": "finance/retirement/ira-calculator.json"
+          },
+          {
+            "name": "RMD Calculator",
+            "file": "finance/retirement/rmd-calculator.json"
+          }
+        ]
+      },
+      {
+        "subsection": "tax-salary",
+        "code_id": "tax-salary",
+        "title": "Tax and Salary",
+        "calculators": [
+          {
+            "name": "Income Tax Calculator",
+            "file": "finance/tax-salary/tax-calculator.json"
+          },
+          {
+            "name": "Salary Calculator",
+            "file": "finance/tax-salary/salary-calculator.json"
+          },
+          {
+            "name": "Marriage Tax Calculator",
+            "file": "finance/tax-salary/marriage-calculator.json"
+          },
+          {
+            "name": "Estate Tax Calculator",
+            "file": "finance/tax-salary/estate-tax-calculator.json"
+          },
+          {
+            "name": "Take-Home-Paycheck Calculator",
+            "file": "finance/tax-salary/take-home-pay-calculator.json"
+          }
+        ]
+      },
+      {
+        "subsection": "other",
+        "code_id": "financial-other",
+        "title": "Other",
+        "calculators": [
+          {
+            "name": "Loan Calculator",
+            "file": "finance/other/loan-calculator.json"
+          },
+          {
+            "name": "Payment Calculator",
+            "file": "finance/other/payment-calculator.json"
+          },
+          {
+            "name": "Currency Calculator",
+            "file": "finance/other/currency-calculator.json"
+          },
+          {
+            "name": "Inflation Calculator",
+            "file": "finance/other/inflation-calculator.json"
+          },
+          {
+            "name": "Sales Tax Calculator",
+            "file": "finance/other/sales-tax-calculator.json"
+          },
+          {
+            "name": "Credit Card Calculator",
+            "file": "finance/other/credit-card-calculator.json"
+          },
+          {
+            "name": "Credit Cards Payoff Calculator",
+            "file": "finance/other/credit-card-payoff-calculator.json"
+          },
+          {
+            "name": "Debt Payoff Calculator",
+            "file": "finance/other/debt-payoff-calculator.json"
+          },
+          {
+            "name": "Debt Consolidation Calculator",
+            "file": "finance/other/debt-consolidation-calculator.json"
+          },
+          {
+            "name": "Repayment Calculator",
+            "file": "finance/other/repayment-calculator.json"
+          },
+          {
+            "name": "Student Loan Calculator",
+            "file": "finance/other/student-loan-calculator.json"
+          },
+          {
+            "name": "College Cost Calculator",
+            "file": "finance/other/college-cost-calculator.json"
+          },
+          {
+            "name": "VAT Calculator",
+            "file": "finance/other/vat-calculator.json"
+          },
+          {
+            "name": "Depreciation Calculator",
+            "file": "finance/other/depreciation-calculator.json"
+          },
+          {
+            "name": "Margin Calculator",
+            "file": "finance/other/margin-calculator.json"
+          },
+          {
+            "name": "Discount Calculator",
+            "file": "finance/other/discount-calculator.json"
+          },
+          {
+            "name": "Business Loan Calculator",
+            "file": "finance/other/business-loan-calculator.json"
+          },
+          {
+            "name": "Personal Loan Calculator",
+            "file": "finance/other/personal-loan-calculator.json"
+          },
+          {
+            "name": "Boat Loan Calculator",
+            "file": "finance/other/boat-loan-calculator.json"
+          },
+          {
+            "name": "Lease Calculator",
+            "file": "finance/other/lease-calculator.json"
+          },
+          {
+            "name": "Budget Calculator",
+            "file": "finance/other/budget-calculator.json"
+          },
+          {
+            "name": "Commission Calculator",
+            "file": "finance/other/commission-calculator.json"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "section": "health-and-fitness",
+    "code_id": "health",
+    "title": "Fitness & Health Calculators",
+    "subsections": [
+      {
+        "subsection": "fitness",
+        "code_id": "fitness",
+        "title": "Fitness",
+        "calculators": [
+          {
+            "name": "BMI Calculator",
+            "file": "health-and-fitness/fitness/bmi-calculator.json"
+          },
+          {
+            "name": "Calorie Calculator",
+            "file": "health-and-fitness/fitness/calorie-calculator.json"
+          },
+          {
+            "name": "Body Fat Calculator",
+            "file": "health-and-fitness/fitness/body-fat-calculator.json"
+          },
+          {
+            "name": "BMR Calculator",
+            "file": "health-and-fitness/fitness/bmr-calculator.json"
+          },
+          {
+            "name": "Ideal Weight Calculator",
+            "file": "health-and-fitness/fitness/ideal-weight-calculator.json"
+          },
+          {
+            "name": "Pace Calculator",
+            "file": "health-and-fitness/fitness/pace-calculator.json"
+          },
+          {
+            "name": "Army Body Fat Calculator",
+            "file": "health-and-fitness/fitness/army-body-fat-calculator.json"
+          },
+          {
+            "name": "Lean Body Mass Calculator",
+            "file": "health-and-fitness/fitness/lean-body-mass-calculator.json"
+          },
+          {
+            "name": "Healthy Weight Calculator",
+            "file": "health-and-fitness/fitness/healthy-weight-calculator.json"
+          },
+          {
+            "name": "Calories Burned Calculator",
+            "file": "health-and-fitness/fitness/calories-burned-calculator.json"
+          },
+          {
+            "name": "One Rep Max Calculator",
+            "file": "health-and-fitness/fitness/one-rep-max-calculator.json"
+          },
+          {
+            "name": "Target Heart Rate Calculator",
+            "file": "health-and-fitness/fitness/target-heart-rate-calculator.json"
+          }
+        ]
+      },
+      {
+        "subsection": "pregnancy",
+        "code_id": "pregnancy",
+        "title": "Pregnancy",
+        "calculators": [
+          {
+            "name": "Pregnancy Calculator",
+            "file": "health-and-fitness/pregnancy/pregnancy-calculator.json"
+          },
+          {
+            "name": "Pregnancy Weight Gain Calculator",
+            "file": "health-and-fitness/pregnancy/pregnancy-weight-gain-calculator.json"
+          },
+          {
+            "name": "Pregnancy Conception Calculator",
+            "file": "health-and-fitness/pregnancy/pregnancy-conception-calculator.json"
+          },
+          {
+            "name": "Due Date Calculator",
+            "file": "health-and-fitness/pregnancy/due-date-calculator.json"
+          },
+          {
+            "name": "Ovulation Calculator",
+            "file": "health-and-fitness/pregnancy/ovulation-calculator.json"
+          },
+          {
+            "name": "Conception Calculator",
+            "file": "health-and-fitness/pregnancy/conception-calculator.json"
+          },
+          {
+            "name": "Period Calculator",
+            "file": "health-and-fitness/pregnancy/period-calculator.json"
+          }
+        ]
+      },
+      {
+        "subsection": "other",
+        "code_id": "health-other",
+        "title": "Other",
+        "calculators": [
+          {
+            "name": "Macro Calculator",
+            "file": "health-and-fitness/other/macro-calculator.json"
+          },
+          {
+            "name": "Carbohydrate Calculator",
+            "file": "health-and-fitness/other/carbohydrate-calculator.json"
+          },
+          {
+            "name": "Protein Calculator",
+            "file": "health-and-fitness/other/protein-calculator.json"
+          },
+          {
+            "name": "Fat Intake Calculator",
+            "file": "health-and-fitness/other/fat-intake-calculator.json"
+          },
+          {
+            "name": "TDEE Calculator",
+            "file": "health-and-fitness/other/tdee-calculator.json"
+          },
+          {
+            "name": "GFR Calculator",
+            "file": "health-and-fitness/other/gfr-calculator.json"
+          },
+          {
+            "name": "Body Type Calculator",
+            "file": "health-and-fitness/other/body-type-calculator.json"
+          },
+          {
+            "name": "Body Surface Area Calculator",
+            "file": "health-and-fitness/other/body-surface-area-calculator.json"
+          },
+          {
+            "name": "BAC Calculator",
+            "file": "health-and-fitness/other/bac-calculator.json"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "section": "others",
+    "code_id": "other",
+    "title": "Other Calculators",
+    "subsections": [
+      {
+        "subsection": "date-time",
+        "code_id": "date-time",
+        "title": "Date and Time",
+        "calculators": [
+          {
+            "name": "Age Calculator",
+            "file": "others/date-time/age-calculator.json"
+          },
+          {
+            "name": "Date Calculator",
+            "file": "others/date-time/date-calculator.json"
+          },
+          {
+            "name": "Time Calculator",
+            "file": "others/date-time/time-calculator.json"
+          },
+          {
+            "name": "Hours Calculator",
+            "file": "others/date-time/hours-calculator.json"
+          },
+          {
+            "name": "Time Card Calculator",
+            "file": "others/date-time/time-card-calculator.json"
+          },
+          {
+            "name": "Time Zone Calculator",
+            "file": "others/date-time/time-zone-calculator.json"
+          },
+          {
+            "name": "Time Duration Calculator",
+            "file": "others/date-time/time-duration-calculator.json"
+          },
+          {
+            "name": "Day Counter",
+            "file": "others/date-time/day-counter.json"
+          },
+          {
+            "name": "Day of the Week Calculator",
+            "file": "others/date-time/day-of-the-week-calculator.json"
+          }
+        ]
+      },
+      {
+        "subsection": "housing-building",
+        "code_id": "housing-building",
+        "title": "Housing/Building",
+        "calculators": [
+          {
+            "name": "Concrete Calculator",
+            "file": "others/housing-building/concrete-calculator.json"
+          },
+          {
+            "name": "BTU Calculator",
+            "file": "others/housing-building/btu-calculator.json"
+          },
+          {
+            "name": "Square Footage Calculator",
+            "file": "others/housing-building/square-footage-calculator.json"
+          },
+          {
+            "name": "Stair Calculator",
+            "file": "others/housing-building/stair-calculator.json"
+          },
+          {
+            "name": "Roofing Calculator",
+            "file": "others/housing-building/roofing-calculator.json"
+          },
+          {
+            "name": "Tile Calculator",
+            "file": "others/housing-building/tile-calculator.json"
+          },
+          {
+            "name": "Mulch Calculator",
+            "file": "others/housing-building/mulch-calculator.json"
+          },
+          {
+            "name": "Gravel Calculator",
+            "file": "others/housing-building/gravel-calculator.json"
+          }
+        ]
+      },
+      {
+        "subsection": "measurements-units",
+        "code_id": "measurements-units",
+        "title": "Various Measurements/Units",
+        "calculators": [
+          {
+            "name": "Height Calculator",
+            "file": "others/measurements-units/height-calculator.json"
+          },
+          {
+            "name": "Conversion Calculator",
+            "file": "others/measurements-units/conversion-calculator.json"
+          },
+          {
+            "name": "GDP Calculator",
+            "file": "others/measurements-units/gdp-calculator.json"
+          },
+          {
+            "name": "Density Calculator",
+            "file": "others/measurements-units/density-calculator.json"
+          },
+          {
+            "name": "Mass Calculator",
+            "file": "others/measurements-units/mass-calculator.json"
+          },
+          {
+            "name": "Weight Calculator",
+            "file": "others/measurements-units/weight-calculator.json"
+          },
+          {
+            "name": "Speed Calculator",
+            "file": "others/measurements-units/speed-calculator.json"
+          },
+          {
+            "name": "Molarity Calculator",
+            "file": "others/measurements-units/molarity-calculator.json"
+          },
+          {
+            "name": "Molecular Weight Calculator",
+            "file": "others/measurements-units/molecular-weight-calculator.json"
+          },
+          {
+            "name": "Roman Numeral Converter",
+            "file": "others/measurements-units/roman-numeral-converter.json"
+          }
+        ]
+      },
+      {
+        "subsection": "electronics-circuits",
+        "code_id": "electronics-circuits",
+        "title": "Electronics/Circuits",
+        "calculators": [
+          {
+            "name": "Voltage Drop Calculator",
+            "file": "others/electronics-circuits/voltage-drop-calculator.json"
+          },
+          {
+            "name": "Resistor Calculator",
+            "file": "others/electronics-circuits/resistor-calculator.json"
+          },
+          {
+            "name": "Ohms Law Calculator",
+            "file": "others/electronics-circuits/ohms-law-calculator.json"
+          },
+          {
+            "name": "Electricity Calculator",
+            "file": "others/electronics-circuits/electricity-calculator.json"
+          }
+        ]
+      },
+      {
+        "subsection": "internet",
+        "code_id": "internet",
+        "title": "Internet",
+        "calculators": [
+          {
+            "name": "IP Subnet Calculator",
+            "file": "others/internet/ip-subnet-calculator.json"
+          },
+          {
+            "name": "Password Generator",
+            "file": "others/internet/password-generator.json"
+          },
+          {
+            "name": "Bandwidth Calculator",
+            "file": "others/internet/bandwidth-calculator.json"
+          },
+          {
+            "name": "Base64 Encode / Decode",
+            "file": "others/internet/base64-encode-decode.json"
+          },
+          {
+            "name": "URL Encode / Decode",
+            "file": "others/internet/url-encode-decode.json"
+          }
+        ]
+      },
+      {
+        "subsection": "everyday-utility",
+        "code_id": "everyday-utility",
+        "title": "Everyday Utility",
+        "calculators": [
+          {
+            "name": "GPA Calculator",
+            "file": "others/everyday-utility/gpa-calculator.json"
+          },
+          {
+            "name": "Grade Calculator",
+            "file": "others/everyday-utility/grade-calculator.json"
+          },
+          {
+            "name": "Bra Size Calculator",
+            "file": "others/everyday-utility/bra-size-calculator.json"
+          },
+          {
+            "name": "Shoe Size Conversion",
+            "file": "others/everyday-utility/shoe-size-conversion.json"
+          },
+          {
+            "name": "Tip Calculator",
+            "file": "others/everyday-utility/tip-calculator.json"
+          },
+          {
+            "name": "Golf Handicap Calculator",
+            "file": "others/everyday-utility/golf-handicap-calculator.json"
+          },
+          {
+            "name": "Sleep Calculator",
+            "file": "others/everyday-utility/sleep-calculator.json"
+          }
+        ]
+      },
+      {
+        "subsection": "weather",
+        "code_id": "weather",
+        "title": "Weather",
+        "calculators": [
+          {
+            "name": "Wind Chill Calculator",
+            "file": "others/weather/wind-chill-calculator.json"
+          },
+          {
+            "name": "Heat Index Calculator",
+            "file": "others/weather/heat-index-calculator.json"
+          },
+          {
+            "name": "Dew Point Calculator",
+            "file": "others/weather/dew-point-calculator.json"
+          }
+        ]
+      },
+      {
+        "subsection": "transportation",
+        "code_id": "transportation",
+        "title": "Transportation",
+        "calculators": [
+          {
+            "name": "Fuel Cost Calculator",
+            "file": "others/transportation/fuel-cost-calculator.json"
+          },
+          {
+            "name": "Gas Mileage Calculator",
+            "file": "others/transportation/gas-mileage-calculator.json"
+          },
+          {
+            "name": "Horsepower Calculator",
+            "file": "others/transportation/horsepower-calculator.json"
+          },
+          {
+            "name": "Engine Horsepower Calculator",
+            "file": "others/transportation/engine-horsepower-calculator.json"
+          },
+          {
+            "name": "Mileage Calculator",
+            "file": "others/transportation/mileage-calculator.json"
+          },
+          {
+            "name": "Tire Size Calculator",
+            "file": "others/transportation/tire-size-calculator.json"
+          }
+        ]
+      },
+      {
+        "subsection": "entertainment",
+        "code_id": "entertainment",
+        "title": "Entertainment/Anecdotes",
+        "calculators": [
+          {
+            "name": "Dice Roller",
+            "file": "others/entertainment/dice-roller.json"
+          },
+          {
+            "name": "Love Calculator",
+            "file": "others/entertainment/love-calculator.json"
+          }
+        ]
+      }
+    ]
+  }
+]

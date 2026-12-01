@@ -1,0 +1,87 @@
+{
+  "path": "big-number-calculator.html",
+  "url": "https://www.calculator.net/big-number-calculator.html",
+  "status": 200,
+  "title": "Big Number Calculator",
+  "meta_description": "This free big number calculator can perform calculations involving very large integers or decimals at a high level of precision.",
+  "h1": "Big Number Calculator",
+  "headings": [],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cp",
+      "id": "",
+      "default": "20",
+      "checked": false,
+      "placeholder": "",
+      "label": "Precision:"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Googolplex"
+    }
+  ],
+  "related_links_count": 13,
+  "related_links": [
+    {
+      "href": "/math-calculator.html",
+      "text": "math"
+    },
+    {
+      "href": "/scientific-calculator.html",
+      "text": "Scientific"
+    },
+    {
+      "href": "/fraction-calculator.html",
+      "text": "Fraction"
+    },
+    {
+      "href": "/percent-calculator.html",
+      "text": "Percentage"
+    },
+    {
+      "href": "/triangle-calculator.html",
+      "text": "Triangle"
+    },
+    {
+      "href": "/volume-calculator.html",
+      "text": "Volume"
+    },
+    {
+      "href": "/standard-deviation-calculator.html",
+      "text": "Standard Deviation"
+    },
+    {
+      "href": "/random-number-generator.html",
+      "text": "Random Number Generator"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Big Number Calculator"
+}

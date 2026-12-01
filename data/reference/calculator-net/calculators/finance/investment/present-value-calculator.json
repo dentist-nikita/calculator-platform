@@ -1,0 +1,213 @@
+{
+  "path": "present-value-calculator.html",
+  "url": "https://www.calculator.net/present-value-calculator.html",
+  "status": 200,
+  "title": "Present Value Calculator",
+  "meta_description": "Free financial calculator to find the present value of a future amount or a stream of annuity payments.",
+  "h1": "Present Value Calculator",
+  "headings": [
+    "Present Value of Future Money",
+    "Results",
+    "Present Value of Periodical Deposits",
+    "Results",
+    "Present Value",
+    "Net Present Value",
+    "The Time Value of Money"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c1futurevalue",
+      "id": "c1futurevalue",
+      "default": "1000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Future Value (FV)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c1yearsv",
+      "id": "",
+      "default": "10",
+      "checked": false,
+      "placeholder": "",
+      "label": "Number of Periods (N)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c1interestratev",
+      "id": "",
+      "default": "6",
+      "checked": false,
+      "placeholder": "",
+      "label": "Interest Rate (I/Y)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cyearsv",
+      "id": "cyearsv",
+      "default": "10",
+      "checked": false,
+      "placeholder": "",
+      "label": "Number of Periods (N)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cinterestratev",
+      "id": "cinterestratev",
+      "default": "6",
+      "checked": false,
+      "placeholder": "",
+      "label": "Interest Rate (I/Y)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ccontributeamountv",
+      "id": "ccontributeamountv",
+      "default": "100",
+      "checked": false,
+      "placeholder": "",
+      "label": "Periodic Deposit (PMT)"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "ciadditionat1",
+      "id": "ciadditionat1",
+      "default": "beginning",
+      "checked": false,
+      "placeholder": "",
+      "label": "beginning"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "ciadditionat1",
+      "id": "ciadditionat2",
+      "default": "end",
+      "checked": true,
+      "placeholder": "",
+      "label": "end"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "$1,318.08"
+    }
+  ],
+  "related_links_count": 26,
+  "related_links": [
+    {
+      "href": "/financial-calculator.html",
+      "text": "financial"
+    },
+    {
+      "href": "/investment-calculator.html",
+      "text": "Investment Calculator"
+    },
+    {
+      "href": "/future-value-calculator.html",
+      "text": "Future Value Calculator"
+    },
+    {
+      "href": "/mortgage-calculator.html",
+      "text": "mortgages"
+    },
+    {
+      "href": "/auto-loan-calculator.html",
+      "text": "auto loans"
+    },
+    {
+      "href": "/credit-card-calculator.html",
+      "text": "credit cards"
+    },
+    {
+      "href": "/finance-calculator.html",
+      "text": "Finance Calculator"
+    },
+    {
+      "href": "/loan-calculator.html",
+      "text": "Loan"
+    },
+    {
+      "href": "/interest-calculator.html",
+      "text": "Interest"
+    },
+    {
+      "href": "/payment-calculator.html",
+      "text": "Payment"
+    },
+    {
+      "href": "/retirement-calculator.html",
+      "text": "Retirement"
+    },
+    {
+      "href": "/amortization-calculator.html",
+      "text": "Amortization"
+    },
+    {
+      "href": "/currency-calculator.html",
+      "text": "Currency"
+    },
+    {
+      "href": "/inflation-calculator.html",
+      "text": "Inflation"
+    },
+    {
+      "href": "/mortgage-payoff-calculator.html",
+      "text": "Mortgage Payoff"
+    },
+    {
+      "href": "/tax-calculator.html",
+      "text": "Income Tax"
+    },
+    {
+      "href": "/compound-interest-calculator.html",
+      "text": "Compound Interest"
+    },
+    {
+      "href": "/salary-calculator.html",
+      "text": "Salary"
+    },
+    {
+      "href": "/401k-calculator.html",
+      "text": "401K"
+    },
+    {
+      "href": "/interest-rate-calculator.html",
+      "text": "Interest Rate"
+    },
+    {
+      "href": "/sales-tax-calculator.html",
+      "text": "Sales Tax"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    }
+  ],
+  "catalog_name": "Present Value Calculator"
+}

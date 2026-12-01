@@ -1,0 +1,162 @@
+{
+  "path": "wind-chill-calculator.html",
+  "url": "https://www.calculator.net/wind-chill-calculator.html",
+  "status": 200,
+  "title": "Wind Chill Calculator",
+  "meta_description": "This calculator estimates wind chill temperature based on air temperature and wind speed. It also estimates the exposure time that will cause frostbite.",
+  "h1": "Wind Chill Calculator",
+  "headings": [
+    "What is wind chill?",
+    "How to calculate wind chill",
+    "Frostbite",
+    "Hypothermia",
+    "Dress Warmly for Winter"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "windspeed",
+      "id": "",
+      "default": "15",
+      "checked": false,
+      "placeholder": "",
+      "label": "Wind Speed"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "windspeedunit",
+      "id": "",
+      "default": "km/h",
+      "options": [
+        "mph",
+        "km/h",
+        "m/s",
+        "knots"
+      ],
+      "label": "Wind Speed"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "airtemperature",
+      "id": "",
+      "default": "10",
+      "checked": false,
+      "placeholder": "",
+      "label": "Air Temperature"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "airtemperatureunit",
+      "id": "",
+      "default": "Celsius \u00b0C",
+      "options": [
+        "Fahrenheit \u00b0F",
+        "Celsius \u00b0C",
+        "Kelvin"
+      ],
+      "label": "Air Temperature"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Fahrenheit \u00b0F Celsius \u00b0C Kelvin"
+    }
+  ],
+  "related_links_count": 21,
+  "related_links": [
+    {
+      "href": "/other-calculator.html",
+      "text": "other"
+    },
+    {
+      "href": "/heat-index-calculator.html",
+      "text": "Heat Index Calculator"
+    },
+    {
+      "href": "/dew-point-calculator.html",
+      "text": "Dew Point Calculator"
+    },
+    {
+      "href": "/age-calculator.html",
+      "text": "Age"
+    },
+    {
+      "href": "/date-calculator.html",
+      "text": "Date"
+    },
+    {
+      "href": "/time-calculator.html",
+      "text": "Time"
+    },
+    {
+      "href": "/hours-calculator.html",
+      "text": "Hours"
+    },
+    {
+      "href": "/gpa-calculator.html",
+      "text": "GPA"
+    },
+    {
+      "href": "/grade-calculator.html",
+      "text": "Grade"
+    },
+    {
+      "href": "/height-calculator.html",
+      "text": "Height"
+    },
+    {
+      "href": "/concrete-calculator.html",
+      "text": "Concrete"
+    },
+    {
+      "href": "/ip-subnet-calculator.html",
+      "text": "IP Subnet"
+    },
+    {
+      "href": "/bra-size-calculator.html",
+      "text": "Bra Size"
+    },
+    {
+      "href": "/password-generator.html",
+      "text": "Password Generator"
+    },
+    {
+      "href": "/dice-roller.html",
+      "text": "Dice Roller"
+    },
+    {
+      "href": "/conversion-calculator.html",
+      "text": "Conversion"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Wind Chill Calculator"
+}

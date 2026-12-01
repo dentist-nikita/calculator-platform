@@ -1,0 +1,139 @@
+{
+  "path": "conversion-calculator.html",
+  "url": "https://www.calculator.net/conversion-calculator.html",
+  "status": 200,
+  "title": "Conversion Calculator",
+  "meta_description": "This free conversion calculator converts between common units of length, temperature, area, volume, weight, and time.",
+  "h1": "Conversion Calculator",
+  "headings": [
+    "Different Systems of Units",
+    "History of the Pound",
+    "Brief History of the Metric System"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "fromVal",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "To:"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "toVal",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "To:"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "calFrom",
+      "id": "calFrom",
+      "default": "",
+      "options": [],
+      "label": "To:"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "calTo",
+      "id": "calTo",
+      "default": "",
+      "options": [],
+      "label": "To:"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "To:"
+    }
+  ],
+  "related_links_count": 18,
+  "related_links": [
+    {
+      "href": "/other-calculator.html",
+      "text": "other"
+    },
+    {
+      "href": "/age-calculator.html",
+      "text": "Age"
+    },
+    {
+      "href": "/date-calculator.html",
+      "text": "Date"
+    },
+    {
+      "href": "/time-calculator.html",
+      "text": "Time"
+    },
+    {
+      "href": "/hours-calculator.html",
+      "text": "Hours"
+    },
+    {
+      "href": "/gpa-calculator.html",
+      "text": "GPA"
+    },
+    {
+      "href": "/grade-calculator.html",
+      "text": "Grade"
+    },
+    {
+      "href": "/height-calculator.html",
+      "text": "Height"
+    },
+    {
+      "href": "/concrete-calculator.html",
+      "text": "Concrete"
+    },
+    {
+      "href": "/ip-subnet-calculator.html",
+      "text": "IP Subnet"
+    },
+    {
+      "href": "/bra-size-calculator.html",
+      "text": "Bra Size"
+    },
+    {
+      "href": "/password-generator.html",
+      "text": "Password Generator"
+    },
+    {
+      "href": "/dice-roller.html",
+      "text": "Dice Roller"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Conversion Calculator"
+}

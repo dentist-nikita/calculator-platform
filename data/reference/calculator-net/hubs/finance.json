@@ -1,0 +1,131 @@
+{
+  "path": "financial-calculator.html",
+  "url": "https://www.calculator.net/financial-calculator.html",
+  "status": 200,
+  "title": "Financial Calculators",
+  "meta_description": "A compilation of free financial calculators involving mortgages, loans, investments, debt, retirement, and more, each with related in-depth information.",
+  "h1": "Financial Calculators",
+  "headings": [
+    "Mortgage and Real Estate",
+    "Auto",
+    "Investment",
+    "Retirement",
+    "Tax and Salary",
+    "Other"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "RetirementRetirement Calculator401K CalculatorPension CalculatorSocial Security "
+    }
+  ],
+  "related_links_count": 76,
+  "related_links": [
+    {
+      "href": "/mortgage-calculator.html",
+      "text": "Mortgage Calculator"
+    },
+    {
+      "href": "/amortization-calculator.html",
+      "text": "Amortization Calculator"
+    },
+    {
+      "href": "/mortgage-payoff-calculator.html",
+      "text": "Mortgage Payoff Calculator"
+    },
+    {
+      "href": "/house-affordability-calculator.html",
+      "text": "House Affordability Calculator"
+    },
+    {
+      "href": "/rent-calculator.html",
+      "text": "Rent Calculator"
+    },
+    {
+      "href": "/debt-ratio-calculator.html",
+      "text": "Debt-to-Income Ratio Calculator"
+    },
+    {
+      "href": "/real-estate-calculator.html",
+      "text": "Real Estate Calculator"
+    },
+    {
+      "href": "/refinance-calculator.html",
+      "text": "Refinance Calculator"
+    },
+    {
+      "href": "/rental-property-calculator.html",
+      "text": "Rental Property Calculator"
+    },
+    {
+      "href": "/apr-calculator.html",
+      "text": "APR Calculator"
+    },
+    {
+      "href": "/fha-loan-calculator.html",
+      "text": "FHA Loan Calculator"
+    },
+    {
+      "href": "/va-mortgage-calculator.html",
+      "text": "VA Mortgage Calculator"
+    },
+    {
+      "href": "/home-equity-loan-calculator.html",
+      "text": "Home Equity Loan Calculator"
+    },
+    {
+      "href": "/heloc-calculator.html",
+      "text": "HELOC Calculator"
+    },
+    {
+      "href": "/down-payment-calculator.html",
+      "text": "Down Payment Calculator"
+    },
+    {
+      "href": "/rent-vs-buy-calculator.html",
+      "text": "Rent vs. Buy Calculator"
+    },
+    {
+      "href": "/auto-loan-calculator.html",
+      "text": "Auto Loan Calculator"
+    },
+    {
+      "href": "/cash-back-or-low-interest-calculator.html",
+      "text": "Cash Back or Low Interest Calculator"
+    },
+    {
+      "href": "/auto-lease-calculator.html",
+      "text": "Auto Lease Calculator"
+    },
+    {
+      "href": "/interest-calculator.html",
+      "text": "Interest Calculator"
+    },
+    {
+      "href": "/investment-calculator.html",
+      "text": "Investment Calculator"
+    },
+    {
+      "href": "/finance-calculator.html",
+      "text": "Finance Calculator"
+    },
+    {
+      "href": "/compound-interest-calculator.html",
+      "text": "Compound Interest Calculator"
+    },
+    {
+      "href": "/interest-rate-calculator.html",
+      "text": "Interest Rate Calculator"
+    },
+    {
+      "href": "/savings-calculator.html",
+      "text": "Savings Calculator"
+    }
+  ]
+}

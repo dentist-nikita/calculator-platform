@@ -1,0 +1,615 @@
+{
+  "path": "square-footage-calculator.html",
+  "url": "https://www.calculator.net/square-footage-calculator.html",
+  "status": 200,
+  "title": "Square Footage Calculator",
+  "meta_description": "This free calculator estimates the square footage of a property and can account for various common lot shapes.",
+  "h1": "Square Footage Calculator",
+  "headings": [
+    "Rectangle",
+    "Rectangle Border",
+    "Circle",
+    "Ring",
+    "Triangle with Edge Lengths",
+    "Triangle with Base & Height",
+    "Trapezoid",
+    "Sector",
+    "Parallelogram",
+    "Reference:",
+    "Calculating Cost Per Square Foot",
+    "Painting a house:",
+    "Flooring installation:",
+    "Building a home:"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "reclength",
+      "id": "",
+      "default": "30",
+      "checked": false,
+      "placeholder": "",
+      "label": "Length"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "reclengthunit",
+      "id": "",
+      "default": "meters",
+      "options": [
+        "feet",
+        "yards",
+        "inches",
+        "miles",
+        "meters",
+        "kilometers",
+        "centimeters"
+      ],
+      "label": "Length"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "recheight",
+      "id": "",
+      "default": "20",
+      "checked": false,
+      "placeholder": "",
+      "label": "Width"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "recheightunit",
+      "id": "",
+      "default": "meters",
+      "options": [
+        "feet",
+        "yards",
+        "inches",
+        "miles",
+        "meters",
+        "kilometers",
+        "centimeters"
+      ],
+      "label": "Width"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "recquantity",
+      "id": "",
+      "default": "1",
+      "checked": false,
+      "placeholder": "",
+      "label": "Quantity"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "recprice",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Price (optional)"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "recpriceunit",
+      "id": "",
+      "default": "per square meters",
+      "options": [
+        "per square feet",
+        "per square yards",
+        "per square inches",
+        "per square meters",
+        "per square cm"
+      ],
+      "label": "Price (optional)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "recblength",
+      "id": "",
+      "default": "30",
+      "checked": false,
+      "placeholder": "",
+      "label": "Length"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "recblengthunit",
+      "id": "",
+      "default": "meters",
+      "options": [
+        "feet",
+        "yards",
+        "inches",
+        "miles",
+        "meters",
+        "kilometers",
+        "centimeters"
+      ],
+      "label": "Length"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "recbheight",
+      "id": "",
+      "default": "20",
+      "checked": false,
+      "placeholder": "",
+      "label": "Width"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "recbheightunit",
+      "id": "",
+      "default": "meters",
+      "options": [
+        "feet",
+        "yards",
+        "inches",
+        "miles",
+        "meters",
+        "kilometers",
+        "centimeters"
+      ],
+      "label": "Width"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "recborder",
+      "id": "",
+      "default": "2",
+      "checked": false,
+      "placeholder": "",
+      "label": "Border Width"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "recborderunit",
+      "id": "",
+      "default": "meters",
+      "options": [
+        "feet",
+        "yards",
+        "inches",
+        "miles",
+        "meters",
+        "kilometers",
+        "centimeters"
+      ],
+      "label": "Border Width"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "recbquantity",
+      "id": "",
+      "default": "1",
+      "checked": false,
+      "placeholder": "",
+      "label": "Quantity"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "recbprice",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Price (optional)"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "recbpriceunit",
+      "id": "",
+      "default": "per square meters",
+      "options": [
+        "per square feet",
+        "per square yards",
+        "per square inches",
+        "per square meters",
+        "per square cm"
+      ],
+      "label": "Price (optional)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "circleradius",
+      "id": "",
+      "default": "30",
+      "checked": false,
+      "placeholder": "",
+      "label": "Diameter"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "circleradiusunit",
+      "id": "",
+      "default": "meters",
+      "options": [
+        "feet",
+        "yards",
+        "inches",
+        "miles",
+        "meters",
+        "kilometers",
+        "centimeters"
+      ],
+      "label": "Diameter"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "circlequantity",
+      "id": "",
+      "default": "1",
+      "checked": false,
+      "placeholder": "",
+      "label": "Quantity"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "circleprice",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Price (optional)"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "circlepriceunit",
+      "id": "",
+      "default": "per square meters",
+      "options": [
+        "per square feet",
+        "per square yards",
+        "per square inches",
+        "per square meters",
+        "per square cm"
+      ],
+      "label": "Price (optional)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ringradius",
+      "id": "",
+      "default": "30",
+      "checked": false,
+      "placeholder": "",
+      "label": "Outer Diameter"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "ringradiusunit",
+      "id": "",
+      "default": "meters",
+      "options": [
+        "feet",
+        "yards",
+        "inches",
+        "miles",
+        "meters",
+        "kilometers",
+        "centimeters"
+      ],
+      "label": "Outer Diameter"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ringborder",
+      "id": "",
+      "default": "2",
+      "checked": false,
+      "placeholder": "",
+      "label": "Border Width"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "ringborderunit",
+      "id": "",
+      "default": "meters",
+      "options": [
+        "feet",
+        "yards",
+        "inches",
+        "miles",
+        "meters",
+        "kilometers",
+        "centimeters"
+      ],
+      "label": "Border Width"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ringquantity",
+      "id": "",
+      "default": "1",
+      "checked": false,
+      "placeholder": "",
+      "label": "Quantity"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ringprice",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Price (optional)"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "ringpriceunit",
+      "id": "",
+      "default": "per square meters",
+      "options": [
+        "per square feet",
+        "per square yards",
+        "per square inches",
+        "per square meters",
+        "per square cm"
+      ],
+      "label": "Price (optional)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "triedge1",
+      "id": "",
+      "default": "30",
+      "checked": false,
+      "placeholder": "",
+      "label": "Edge 1 (a)"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "triedge1unit",
+      "id": "",
+      "default": "meters",
+      "options": [
+        "feet",
+        "yards",
+        "inches",
+        "miles",
+        "meters",
+        "kilometers",
+        "centimeters"
+      ],
+      "label": "Edge 1 (a)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "triedge2",
+      "id": "",
+      "default": "45",
+      "checked": false,
+      "placeholder": "",
+      "label": "Edge 2 (b)"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "triedge2unit",
+      "id": "",
+      "default": "meters",
+      "options": [
+        "feet",
+        "yards",
+        "inches",
+        "miles",
+        "meters",
+        "kilometers",
+        "centimeters"
+      ],
+      "label": "Edge 2 (b)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "triedge3",
+      "id": "",
+      "default": "50",
+      "checked": false,
+      "placeholder": "",
+      "label": "Edge 3 (c)"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "triedge3unit",
+      "id": "",
+      "default": "meters",
+      "options": [
+        "feet",
+        "yards",
+        "inches",
+        "miles",
+        "meters",
+        "kilometers",
+        "centimeters"
+      ],
+      "label": "Edge 3 (c)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "trianglequantity",
+      "id": "",
+      "default": "1",
+      "checked": false,
+      "placeholder": "",
+      "label": "Quantity"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "triangleprice",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Price (optional)"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "trianglepriceunit",
+      "id": "",
+      "default": "per square meters",
+      "options": [
+        "per square feet",
+        "per square yards",
+        "per square inches",
+        "per square meters",
+        "per square cm"
+      ],
+      "label": "Price (optional)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "tribhrbase",
+      "id": "",
+      "default": "30",
+      "checked": false,
+      "placeholder": "",
+      "label": "Base"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "tribhrbaseunit",
+      "id": "",
+      "default": "meters",
+      "options": [
+        "feet",
+        "yards",
+        "inches",
+        "miles",
+        "meters",
+        "kilometers",
+        "centimeters"
+      ],
+      "label": "Base"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "tribhrheight",
+      "id": "",
+      "default": "20",
+      "checked": false,
+      "placeholder": "",
+      "label": "Height"
+    }
+  ],
+  "related_links_count": 19,
+  "related_links": [
+    {
+      "href": "/other-calculator.html",
+      "text": "other"
+    },
+    {
+      "href": "/age-calculator.html",
+      "text": "Age"
+    },
+    {
+      "href": "/date-calculator.html",
+      "text": "Date"
+    },
+    {
+      "href": "/time-calculator.html",
+      "text": "Time"
+    },
+    {
+      "href": "/hours-calculator.html",
+      "text": "Hours"
+    },
+    {
+      "href": "/gpa-calculator.html",
+      "text": "GPA"
+    },
+    {
+      "href": "/grade-calculator.html",
+      "text": "Grade"
+    },
+    {
+      "href": "/height-calculator.html",
+      "text": "Height"
+    },
+    {
+      "href": "/concrete-calculator.html",
+      "text": "Concrete"
+    },
+    {
+      "href": "/ip-subnet-calculator.html",
+      "text": "IP Subnet"
+    },
+    {
+      "href": "/bra-size-calculator.html",
+      "text": "Bra Size"
+    },
+    {
+      "href": "/password-generator.html",
+      "text": "Password Generator"
+    },
+    {
+      "href": "/dice-roller.html",
+      "text": "Dice Roller"
+    },
+    {
+      "href": "/conversion-calculator.html",
+      "text": "Conversion"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Square Footage Calculator"
+}

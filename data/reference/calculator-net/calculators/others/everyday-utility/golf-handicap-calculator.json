@@ -1,0 +1,496 @@
+{
+  "path": "golf-handicap-calculator.html",
+  "url": "https://www.calculator.net/golf-handicap-calculator.html",
+  "status": 200,
+  "title": "Golf Handicap Calculator",
+  "meta_description": "Two free calculators for computing a golf player's course handicap and the player's World Handicap System (WHS) handicap index based on their past scores.",
+  "h1": "Golf Handicap Calculator",
+  "headings": [
+    "Handicap of Course Calculator",
+    "Index of Handicap Calculator",
+    "Rating of course, rating of slope, and handicap of course",
+    "Playing condition adjustment"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "hindex",
+      "id": "",
+      "default": "10",
+      "checked": false,
+      "placeholder": "",
+      "label": "Index of Your Handicap"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ccourse",
+      "id": "",
+      "default": "70",
+      "checked": false,
+      "placeholder": "",
+      "label": "Rating of Course"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cslope",
+      "id": "",
+      "default": "121",
+      "checked": false,
+      "placeholder": "",
+      "label": "Rating of Course Slope"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cpar",
+      "id": "",
+      "default": "72",
+      "checked": false,
+      "placeholder": "",
+      "label": "Course Par Score"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "r1",
+      "id": "",
+      "default": "70.3",
+      "checked": false,
+      "placeholder": "",
+      "label": "Round #1"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "l1",
+      "id": "",
+      "default": "126",
+      "checked": false,
+      "placeholder": "",
+      "label": "Round #1"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c1",
+      "id": "",
+      "default": "85",
+      "checked": false,
+      "placeholder": "",
+      "label": "Round #1"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "n1",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Round #1"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "a1",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Round #1"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "r2",
+      "id": "",
+      "default": "35.3",
+      "checked": false,
+      "placeholder": "",
+      "label": "Round #2"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "l2",
+      "id": "",
+      "default": "122",
+      "checked": false,
+      "placeholder": "",
+      "label": "Round #2"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c2",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Round #2"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "n2",
+      "id": "",
+      "default": "41",
+      "checked": false,
+      "placeholder": "",
+      "label": "Round #2"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "a2",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Round #2"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "r3",
+      "id": "",
+      "default": "66.8",
+      "checked": false,
+      "placeholder": "",
+      "label": "Round #3"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "l3",
+      "id": "",
+      "default": "120",
+      "checked": false,
+      "placeholder": "",
+      "label": "Round #3"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c3",
+      "id": "",
+      "default": "82",
+      "checked": false,
+      "placeholder": "",
+      "label": "Round #3"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "n3",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Round #3"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "a3",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Round #3"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "r4",
+      "id": "",
+      "default": "65.9",
+      "checked": false,
+      "placeholder": "",
+      "label": "Round #4"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "l4",
+      "id": "",
+      "default": "118",
+      "checked": false,
+      "placeholder": "",
+      "label": "Round #4"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c4",
+      "id": "",
+      "default": "85",
+      "checked": false,
+      "placeholder": "",
+      "label": "Round #4"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "n4",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Round #4"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "a4",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Round #4"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "r5",
+      "id": "",
+      "default": "74.3",
+      "checked": false,
+      "placeholder": "",
+      "label": "Round #5"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "l5",
+      "id": "",
+      "default": "137",
+      "checked": false,
+      "placeholder": "",
+      "label": "Round #5"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c5",
+      "id": "",
+      "default": "88",
+      "checked": false,
+      "placeholder": "",
+      "label": "Round #5"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "n5",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Round #5"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "a5",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Round #5"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "r6",
+      "id": "",
+      "default": "71.1",
+      "checked": false,
+      "placeholder": "",
+      "label": "Round #6"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "l6",
+      "id": "",
+      "default": "126",
+      "checked": false,
+      "placeholder": "",
+      "label": "Round #6"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c6",
+      "id": "",
+      "default": "90",
+      "checked": false,
+      "placeholder": "",
+      "label": "Round #6"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "n6",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Round #6"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "a6",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Round #6"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "r7",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Round #7"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "l7",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Round #7"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c7",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Round #7"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "n7",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Round #7"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "a7",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Round #7"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "r8",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Round #8"
+    }
+  ],
+  "related_links_count": 19,
+  "related_links": [
+    {
+      "href": "/other-calculator.html",
+      "text": "other"
+    },
+    {
+      "href": "/age-calculator.html",
+      "text": "Age"
+    },
+    {
+      "href": "/date-calculator.html",
+      "text": "Date"
+    },
+    {
+      "href": "/time-calculator.html",
+      "text": "Time"
+    },
+    {
+      "href": "/hours-calculator.html",
+      "text": "Hours"
+    },
+    {
+      "href": "/gpa-calculator.html",
+      "text": "GPA"
+    },
+    {
+      "href": "/grade-calculator.html",
+      "text": "Grade"
+    },
+    {
+      "href": "/height-calculator.html",
+      "text": "Height"
+    },
+    {
+      "href": "/concrete-calculator.html",
+      "text": "Concrete"
+    },
+    {
+      "href": "/ip-subnet-calculator.html",
+      "text": "IP Subnet"
+    },
+    {
+      "href": "/bra-size-calculator.html",
+      "text": "Bra Size"
+    },
+    {
+      "href": "/password-generator.html",
+      "text": "Password Generator"
+    },
+    {
+      "href": "/dice-roller.html",
+      "text": "Dice Roller"
+    },
+    {
+      "href": "/conversion-calculator.html",
+      "text": "Conversion"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Golf Handicap Calculator"
+}

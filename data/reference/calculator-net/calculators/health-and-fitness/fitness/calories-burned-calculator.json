@@ -1,0 +1,493 @@
+{
+  "path": "calories-burned-calculator.html",
+  "url": "https://www.calculator.net/calories-burned-calculator.html",
+  "status": 200,
+  "title": "Calories Burned Calculator",
+  "meta_description": "Free calculator to estimate the number of calories burned during routine daily activities or a workout based on activity duration.",
+  "h1": "Calories Burned Calculator",
+  "headings": [
+    "Calorie Burned by Distance Calculator",
+    "Factors affecting calories burned",
+    "Calculating calories burned"
+  ],
+  "inputs": [
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "activity",
+      "id": "",
+      "default": "--- Select One ---",
+      "options": [
+        "--- Select One ---",
+        "Walking, Running, Cycling, Swimming",
+        "Gym Activities",
+        "Training and Sports Activities",
+        "Outdoor Activities",
+        "Home & Daily Life Activities"
+      ],
+      "label": "Activity:"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "activity2",
+      "id": "ty1",
+      "default": "Walking: slow",
+      "checked": true,
+      "placeholder": "",
+      "label": "Walking: slow"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "activity2",
+      "id": "ty3",
+      "default": "Walking: fast",
+      "checked": false,
+      "placeholder": "",
+      "label": "Walking: fast"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "activity2",
+      "id": "ty5",
+      "default": "Hiking: cross-country",
+      "checked": false,
+      "placeholder": "",
+      "label": "Hiking: cross-country"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "activity2",
+      "id": "ty7",
+      "default": "Running: moderate",
+      "checked": false,
+      "placeholder": "",
+      "label": "Running: moderate"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "activity2",
+      "id": "ty9",
+      "default": "Running: very fast",
+      "checked": false,
+      "placeholder": "",
+      "label": "Running: very fast"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "activity2",
+      "id": "ty11",
+      "default": "Cycling: slow",
+      "checked": false,
+      "placeholder": "",
+      "label": "Cycling: slow"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "activity2",
+      "id": "ty13",
+      "default": "Cycling: fast",
+      "checked": false,
+      "placeholder": "",
+      "label": "Cycling: fast"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "activity2",
+      "id": "ty15",
+      "default": "Cycling: BMX or mountain",
+      "checked": false,
+      "placeholder": "",
+      "label": "Cycling: BMX or mountain"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "activity2",
+      "id": "ty17",
+      "default": "Swimming: laps, vigorous",
+      "checked": false,
+      "placeholder": "",
+      "label": "Swimming: laps, vigorous"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "activity2",
+      "id": "ty2",
+      "default": "Walking: moderate",
+      "checked": false,
+      "placeholder": "",
+      "label": "Walking: moderate"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "activity2",
+      "id": "ty4",
+      "default": "Walking: very fast",
+      "checked": false,
+      "placeholder": "",
+      "label": "Walking: very fast"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "activity2",
+      "id": "ty6",
+      "default": "Running: slow",
+      "checked": false,
+      "placeholder": "",
+      "label": "Running: slow"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "activity2",
+      "id": "ty8",
+      "default": "Running: fast",
+      "checked": false,
+      "placeholder": "",
+      "label": "Running: fast"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "activity2",
+      "id": "ty10",
+      "default": "Running: cross-country",
+      "checked": false,
+      "placeholder": "",
+      "label": "Running: cross-country"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "activity2",
+      "id": "ty12",
+      "default": "Cycling: moderate",
+      "checked": false,
+      "placeholder": "",
+      "label": "Cycling: moderate"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "activity2",
+      "id": "ty14",
+      "default": "Cycling: very fast",
+      "checked": false,
+      "placeholder": "",
+      "label": "Cycling: very fast"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "activity2",
+      "id": "ty16",
+      "default": "Swimming: moderate",
+      "checked": false,
+      "placeholder": "",
+      "label": "Swimming: moderate"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "activity2",
+      "id": "ty19",
+      "default": "Aerobics, Step: high impact",
+      "checked": false,
+      "placeholder": "",
+      "label": "Aerobics, Step: high impact"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "activity2",
+      "id": "ty21",
+      "default": "Aerobics: high impact",
+      "checked": false,
+      "placeholder": "",
+      "label": "Aerobics: high impact"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "activity2",
+      "id": "ty23",
+      "default": "Aerobics: water",
+      "checked": false,
+      "placeholder": "",
+      "label": "Aerobics: water"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "activity2",
+      "id": "ty25",
+      "default": "Cycling, Stationary: vigorous",
+      "checked": false,
+      "placeholder": "",
+      "label": "Cycling, Stationary: vigorous"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "activity2",
+      "id": "ty27",
+      "default": "Calisthenics: vigorous",
+      "checked": false,
+      "placeholder": "",
+      "label": "Calisthenics: vigorous"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "activity2",
+      "id": "ty29",
+      "default": "Elliptical Trainer: general",
+      "checked": false,
+      "placeholder": "",
+      "label": "Elliptical Trainer: general"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "activity2",
+      "id": "ty31",
+      "default": "Rowing, Stationary: vigorous",
+      "checked": false,
+      "placeholder": "",
+      "label": "Rowing, Stationary: vigorous"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "activity2",
+      "id": "ty33",
+      "default": "Stair Step Machine: general",
+      "checked": false,
+      "placeholder": "",
+      "label": "Stair Step Machine: general"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "activity2",
+      "id": "ty35",
+      "default": "Weight Lifting: general",
+      "checked": false,
+      "placeholder": "",
+      "label": "Weight Lifting: general"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "activity2",
+      "id": "ty20",
+      "default": "Aerobics, Step: low impact",
+      "checked": false,
+      "placeholder": "",
+      "label": "Aerobics, Step: low impact"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "activity2",
+      "id": "ty22",
+      "default": "Aerobics: low impact",
+      "checked": false,
+      "placeholder": "",
+      "label": "Aerobics: low impact"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "activity2",
+      "id": "ty24",
+      "default": "Cycling, Stationary: moderate",
+      "checked": false,
+      "placeholder": "",
+      "label": "Cycling, Stationary: moderate"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "activity2",
+      "id": "ty26",
+      "default": "Calisthenics: moderate",
+      "checked": false,
+      "placeholder": "",
+      "label": "Calisthenics: moderate"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "activity2",
+      "id": "ty28",
+      "default": "Circuit Training: general",
+      "checked": false,
+      "placeholder": "",
+      "label": "Circuit Training: general"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "activity2",
+      "id": "ty30",
+      "default": "Rowing, Stationary: moderate",
+      "checked": false,
+      "placeholder": "",
+      "label": "Rowing, Stationary: moderate"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "activity2",
+      "id": "ty32",
+      "default": "Ski Machine: general",
+      "checked": false,
+      "placeholder": "",
+      "label": "Ski Machine: general"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "activity2",
+      "id": "ty34",
+      "default": "Stretching, Hatha Yoga",
+      "checked": false,
+      "placeholder": "",
+      "label": "Stretching, Hatha Yoga"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "activity2",
+      "id": "ty36",
+      "default": "Weight Lifting: vigorous",
+      "checked": false,
+      "placeholder": "",
+      "label": "Weight Lifting: vigorous"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "activity2",
+      "id": "ty37",
+      "default": "Badminton: general",
+      "checked": false,
+      "placeholder": "",
+      "label": "Badminton: general"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "activity2",
+      "id": "ty39",
+      "default": "Basketball: wheelchair",
+      "checked": false,
+      "placeholder": "",
+      "label": "Basketball: wheelchair"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "activity2",
+      "id": "ty41",
+      "default": "Bowling",
+      "checked": false,
+      "placeholder": "",
+      "label": "Bowling"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "activity2",
+      "id": "ty43",
+      "default": "Dancing: disco, ballroom, square",
+      "checked": false,
+      "placeholder": "",
+      "label": "Dancing: disco, ballroom, square"
+    }
+  ],
+  "related_links_count": 17,
+  "related_links": [
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "fitness & health"
+    },
+    {
+      "href": "/calorie-calculator.html",
+      "text": "Calorie Calculator"
+    },
+    {
+      "href": "/bmr-calculator.html",
+      "text": "BMR calculator"
+    },
+    {
+      "href": "/bmi-calculator.html",
+      "text": "BMI"
+    },
+    {
+      "href": "/body-fat-calculator.html",
+      "text": "Body Fat"
+    },
+    {
+      "href": "/macro-calculator.html",
+      "text": "Macro"
+    },
+    {
+      "href": "/ideal-weight-calculator.html",
+      "text": "Ideal Weight"
+    },
+    {
+      "href": "/pregnancy-calculator.html",
+      "text": "Pregnancy"
+    },
+    {
+      "href": "/pregnancy-weight-gain-calculator.html",
+      "text": "Pregnancy Weight Gain"
+    },
+    {
+      "href": "/pregnancy-conception-calculator.html",
+      "text": "Pregnancy Conception"
+    },
+    {
+      "href": "/due-date-calculator.html",
+      "text": "Due Date"
+    },
+    {
+      "href": "/pace-calculator.html",
+      "text": "Pace"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Calories Burned Calculator"
+}

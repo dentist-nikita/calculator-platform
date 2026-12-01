@@ -1,0 +1,336 @@
+{
+  "path": "loan-calculator.html",
+  "url": "https://www.calculator.net/loan-calculator.html",
+  "status": 200,
+  "title": "Loan Calculator",
+  "meta_description": "Free loan calculator to find the repayment plan, interest cost, and amortization schedule of conventional amortized loans, deferred payment loans, and bonds.",
+  "h1": "Loan Calculator",
+  "headings": [
+    "Amortized Loan: Paying Back a Fixed Amount Periodically",
+    "Results:",
+    "Deferred Payment Loan: Paying Back a Lump Sum Due at Maturity",
+    "Results:",
+    "Bond: Paying Back a Predetermined Amount Due at Loan Maturity",
+    "Results:",
+    "Amortized Loan: Fixed Amount Paid Periodically",
+    "Deferred Payment Loan: Single Lump Sum Due at Loan Maturity",
+    "Bond: Predetermined Lump Sum Paid at Loan Maturity",
+    "Loan Basics for Borrowers",
+    "Interest Rate",
+    "Compounding Frequency",
+    "Loan Term",
+    "Consumer Loans",
+    "Secured Loans"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cloanamount",
+      "id": "cloanamount",
+      "default": "100000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Loan Amount"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cloanterm",
+      "id": "cloanterm",
+      "default": "10",
+      "checked": false,
+      "placeholder": "",
+      "label": "Loan Term"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cloantermmonth",
+      "id": "cloantermmonth",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Loan Term"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cinterestrate",
+      "id": "cinterestrate",
+      "default": "6",
+      "checked": false,
+      "placeholder": "",
+      "label": "Interest Rate"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "ccompound",
+      "id": "",
+      "default": "Monthly (APR)",
+      "options": [
+        "Annually (APY)",
+        "Semi-annually",
+        "Quarterly",
+        "Monthly (APR)",
+        "Semi-monthly",
+        "Biweekly",
+        "Weekly",
+        "Daily",
+        "Continuously"
+      ],
+      "label": "Compound"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cpayback",
+      "id": "",
+      "default": "Every Month",
+      "options": [
+        "Every Day",
+        "Every Week",
+        "Every 2 Weeks",
+        "Every Half Month",
+        "Every Month",
+        "Every Quarter",
+        "Every 6 Months",
+        "Every Year"
+      ],
+      "label": "Pay Back"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c2loanamount",
+      "id": "c2loanamount",
+      "default": "100000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Loan Amount"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c2loanterm",
+      "id": "",
+      "default": "10",
+      "checked": false,
+      "placeholder": "",
+      "label": "Loan Term"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c2loantermmonth",
+      "id": "c2loantermmonth",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Loan Term"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c2interestrate",
+      "id": "",
+      "default": "6",
+      "checked": false,
+      "placeholder": "",
+      "label": "Interest Rate"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "c2compound",
+      "id": "c2compound",
+      "default": "Annually (APY)",
+      "options": [
+        "Annually (APY)",
+        "Semi-annually",
+        "Quarterly",
+        "Monthly (APR)",
+        "Semi-monthly",
+        "Biweekly",
+        "Weekly",
+        "Daily",
+        "Continuously"
+      ],
+      "label": "Compound"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c3loanamount",
+      "id": "c3loanamount",
+      "default": "100000",
+      "checked": false,
+      "placeholder": "",
+      "label": "PredeterminedDue Amount"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c3loanterm",
+      "id": "",
+      "default": "10",
+      "checked": false,
+      "placeholder": "",
+      "label": "Loan Term"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c3loantermmonth",
+      "id": "c3loantermmonth",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Loan Term"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c3interestrate",
+      "id": "",
+      "default": "6",
+      "checked": false,
+      "placeholder": "",
+      "label": "Interest Rate"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "c3compound",
+      "id": "c3compound",
+      "default": "Annually (APY)",
+      "options": [
+        "Annually (APY)",
+        "Semi-annually",
+        "Quarterly",
+        "Monthly (APR)",
+        "Semi-monthly",
+        "Biweekly",
+        "Weekly",
+        "Daily",
+        "Continuously"
+      ],
+      "label": "Compound"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Personal Loan Calculator"
+    }
+  ],
+  "related_links_count": 30,
+  "related_links": [
+    {
+      "href": "/financial-calculator.html",
+      "text": "financial"
+    },
+    {
+      "href": "/mortgage-calculator.html",
+      "text": "mortgages"
+    },
+    {
+      "href": "/auto-loan-calculator.html",
+      "text": "auto loans"
+    },
+    {
+      "href": "/student-loan-calculator.html",
+      "text": "student loans"
+    },
+    {
+      "href": "/personal-loan-calculator.html",
+      "text": "personal loans"
+    },
+    {
+      "href": "/fha-loan-calculator.html",
+      "text": "FHA Loan Calculator"
+    },
+    {
+      "href": "/va-mortgage-calculator.html",
+      "text": "VA Mortgage Calculator"
+    },
+    {
+      "href": "/investment-calculator.html",
+      "text": "Investment Calculator"
+    },
+    {
+      "href": "/business-loan-calculator.html",
+      "text": "Business Loan Calculator"
+    },
+    {
+      "href": "/interest-calculator.html",
+      "text": "Interest Calculator"
+    },
+    {
+      "href": "/apr-calculator.html",
+      "text": "APR Calculator"
+    },
+    {
+      "href": "/compound-interest-calculator.html",
+      "text": "Compound Interest Calculator"
+    },
+    {
+      "href": "/credit-card-calculator.html",
+      "text": "Credit Card Calculator"
+    },
+    {
+      "href": "/payment-calculator.html",
+      "text": "Payment"
+    },
+    {
+      "href": "/retirement-calculator.html",
+      "text": "Retirement"
+    },
+    {
+      "href": "/amortization-calculator.html",
+      "text": "Amortization"
+    },
+    {
+      "href": "/currency-calculator.html",
+      "text": "Currency"
+    },
+    {
+      "href": "/inflation-calculator.html",
+      "text": "Inflation"
+    },
+    {
+      "href": "/finance-calculator.html",
+      "text": "Finance"
+    },
+    {
+      "href": "/mortgage-payoff-calculator.html",
+      "text": "Mortgage Payoff"
+    },
+    {
+      "href": "/tax-calculator.html",
+      "text": "Income Tax"
+    },
+    {
+      "href": "/salary-calculator.html",
+      "text": "Salary"
+    },
+    {
+      "href": "/401k-calculator.html",
+      "text": "401K"
+    },
+    {
+      "href": "/interest-rate-calculator.html",
+      "text": "Interest Rate"
+    },
+    {
+      "href": "/sales-tax-calculator.html",
+      "text": "Sales Tax"
+    }
+  ],
+  "catalog_name": "Loan Calculator"
+}

@@ -1,0 +1,149 @@
+{
+  "path": "triangle-calculator.html",
+  "url": "https://www.calculator.net/triangle-calculator.html",
+  "status": 200,
+  "title": "Triangle Calculator",
+  "meta_description": "This free triangle calculator computes the edges, angles, area, height, perimeter, median, as well as other values and a diagram of the resulting triangle.",
+  "h1": "Triangle Calculator",
+  "headings": [
+    "Triangle facts, theorems, and laws",
+    "Area of a Triangle",
+    "Median, inradius, and circumradius"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "vc",
+      "id": "",
+      "default": "60",
+      "checked": false,
+      "placeholder": "",
+      "label": ""
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "vx",
+      "id": "",
+      "default": "1",
+      "checked": false,
+      "placeholder": "",
+      "label": ""
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "vy",
+      "id": "",
+      "default": "1",
+      "checked": false,
+      "placeholder": "",
+      "label": ""
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "va",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": ""
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "vz",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": ""
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "vb",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": ""
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "angleunits",
+      "id": "",
+      "default": "degree \u00b0",
+      "options": [
+        "degree \u00b0",
+        "radian"
+      ],
+      "label": ""
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "2sin(A)"
+    }
+  ],
+  "related_links_count": 12,
+  "related_links": [
+    {
+      "href": "/math-calculator.html",
+      "text": "math"
+    },
+    {
+      "href": "/scientific-calculator.html",
+      "text": "Scientific"
+    },
+    {
+      "href": "/fraction-calculator.html",
+      "text": "Fraction"
+    },
+    {
+      "href": "/percent-calculator.html",
+      "text": "Percentage"
+    },
+    {
+      "href": "/volume-calculator.html",
+      "text": "Volume"
+    },
+    {
+      "href": "/standard-deviation-calculator.html",
+      "text": "Standard Deviation"
+    },
+    {
+      "href": "/random-number-generator.html",
+      "text": "Random Number Generator"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Triangle Calculator"
+}

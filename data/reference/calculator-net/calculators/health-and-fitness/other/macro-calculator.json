@@ -1,0 +1,249 @@
+{
+  "path": "macro-calculator.html",
+  "url": "https://www.calculator.net/macro-calculator.html",
+  "status": 200,
+  "title": "Macro Calculator",
+  "meta_description": "This macro calculator estimates the macronutrient needs of a person based on their age, physical characteristics, activity level, and bodyweight goals.",
+  "h1": "Macro Calculator",
+  "headings": [
+    "What are Macronutrients (Macros)?",
+    "Daily Calorie Needs",
+    "Macronutrients in Common Foods"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cage",
+      "id": "cage",
+      "default": "25",
+      "checked": false,
+      "placeholder": "",
+      "label": "Age"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "csex",
+      "id": "csex1",
+      "default": "m",
+      "checked": true,
+      "placeholder": "",
+      "label": "male"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "csex",
+      "id": "csex2",
+      "default": "f",
+      "checked": false,
+      "placeholder": "",
+      "label": "female"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cheightfeet",
+      "id": "cheightfeet",
+      "default": "5",
+      "checked": false,
+      "placeholder": "",
+      "label": "Height"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cheightinch",
+      "id": "cheightinch",
+      "default": "10",
+      "checked": false,
+      "placeholder": "",
+      "label": "feet"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cpound",
+      "id": "cpound",
+      "default": "165",
+      "checked": false,
+      "placeholder": "",
+      "label": "Weight"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cheightmeter",
+      "id": "cheightmeter",
+      "default": "180",
+      "checked": false,
+      "placeholder": "",
+      "label": "Height"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ckg",
+      "id": "ckg",
+      "default": "65",
+      "checked": false,
+      "placeholder": "",
+      "label": "Weight"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cactivity",
+      "id": "cactivity",
+      "default": "Moderate: exercise 4-5 times/week",
+      "options": [
+        "Basal Metabolic Rate (BMR)",
+        "Sedentary: little or no exercise",
+        "Light: exercise 1-3 times/week",
+        "Moderate: exercise 4-5 times/week",
+        "Active: daily exercise or intense exercise 3-4 times/week",
+        "Very Active: intense exercise 6-7 times/week",
+        "Extra Active: very intense exercise daily, or physical job"
+      ],
+      "label": "Activity"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cgoal",
+      "id": "cgoal",
+      "default": "Maintain weight",
+      "options": [
+        "Maintain weight",
+        "Mild weight loss of 0.5 lb (0.25 kg) per week",
+        "Weight loss of 1 lb (0.5 kg) per week",
+        "Extreme weight loss of 2 lb (1 kg) per week",
+        "Mild weight gain of 0.5 lb (0.25 kg) per week",
+        "Weight gain of 1 lb (0.5 kg) per week",
+        "Extreme weight gain of 2 lb (1 kg) per week"
+      ],
+      "label": "Your Goal"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "cformula",
+      "id": "cformula1",
+      "default": "m",
+      "checked": true,
+      "placeholder": "",
+      "label": "Mifflin St Jeor"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "cformula",
+      "id": "cformula2",
+      "default": "k",
+      "checked": false,
+      "placeholder": "",
+      "label": "Katch-McArdle"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cfatpct",
+      "id": "",
+      "default": "20",
+      "checked": false,
+      "placeholder": "",
+      "label": "Maintain weight Mild weight loss of 0.5 lb (0.25 kg) per week Weight loss of 1 l"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "0.41g"
+    }
+  ],
+  "related_links_count": 19,
+  "related_links": [
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "fitness & health"
+    },
+    {
+      "href": "/body-fat-calculator.html",
+      "text": "Body Fat:"
+    },
+    {
+      "href": "/carbohydrate-calculator.html",
+      "text": "Carbs Calculator"
+    },
+    {
+      "href": "/protein-calculator.html",
+      "text": "Protein Calculator"
+    },
+    {
+      "href": "/fat-intake-calculator.html",
+      "text": "Fat Intake Calculator"
+    },
+    {
+      "href": "/bmi-calculator.html",
+      "text": "BMI"
+    },
+    {
+      "href": "/calorie-calculator.html",
+      "text": "Calorie"
+    },
+    {
+      "href": "/bmr-calculator.html",
+      "text": "BMR"
+    },
+    {
+      "href": "/ideal-weight-calculator.html",
+      "text": "Ideal Weight"
+    },
+    {
+      "href": "/pregnancy-calculator.html",
+      "text": "Pregnancy"
+    },
+    {
+      "href": "/pregnancy-weight-gain-calculator.html",
+      "text": "Pregnancy Weight Gain"
+    },
+    {
+      "href": "/pregnancy-conception-calculator.html",
+      "text": "Pregnancy Conception"
+    },
+    {
+      "href": "/due-date-calculator.html",
+      "text": "Due Date"
+    },
+    {
+      "href": "/pace-calculator.html",
+      "text": "Pace"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Macro Calculator"
+}

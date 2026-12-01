@@ -1,0 +1,144 @@
+{
+  "path": "",
+  "url": "https://www.calculator.net/",
+  "status": 200,
+  "title": "Calculator.net: Free Online Calculators - Math, Fitness, Finance, Science",
+  "meta_description": "Online calculator for quick calculations, along with a large collection of calculators on math, finance, fitness, and more, each with in-depth information.",
+  "h1": "Free Online Calculators",
+  "headings": [],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "scirdsetting",
+      "id": "scirdsettingd",
+      "default": "deg",
+      "checked": true,
+      "placeholder": "",
+      "label": "Deg"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "scirdsetting",
+      "id": "scirdsettingr",
+      "default": "rad",
+      "checked": false,
+      "placeholder": "",
+      "label": "Rad"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "789+Back 456\u2013Ans 123\u00d7M+ 0.EXP/M- \u00b1RNDAC=MR"
+    }
+  ],
+  "related_links_count": 46,
+  "related_links": [
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial Calculators"
+    },
+    {
+      "href": "/mortgage-calculator.html",
+      "text": "Mortgage Calculator"
+    },
+    {
+      "href": "/loan-calculator.html",
+      "text": "Loan Calculator"
+    },
+    {
+      "href": "/auto-loan-calculator.html",
+      "text": "Auto Loan Calculator"
+    },
+    {
+      "href": "/interest-calculator.html",
+      "text": "Interest Calculator"
+    },
+    {
+      "href": "/payment-calculator.html",
+      "text": "Payment Calculator"
+    },
+    {
+      "href": "/retirement-calculator.html",
+      "text": "Retirement Calculator"
+    },
+    {
+      "href": "/amortization-calculator.html",
+      "text": "Amortization Calculator"
+    },
+    {
+      "href": "/investment-calculator.html",
+      "text": "Investment Calculator"
+    },
+    {
+      "href": "/inflation-calculator.html",
+      "text": "Inflation Calculator"
+    },
+    {
+      "href": "/finance-calculator.html",
+      "text": "Finance Calculator"
+    },
+    {
+      "href": "/tax-calculator.html",
+      "text": "Income Tax Calculator"
+    },
+    {
+      "href": "/compound-interest-calculator.html",
+      "text": "Compound Interest Calculator"
+    },
+    {
+      "href": "/salary-calculator.html",
+      "text": "Salary Calculator"
+    },
+    {
+      "href": "/interest-rate-calculator.html",
+      "text": "Interest Rate Calculator"
+    },
+    {
+      "href": "/sales-tax-calculator.html",
+      "text": "Sales Tax Calculator"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness & Health Calculators"
+    },
+    {
+      "href": "/bmi-calculator.html",
+      "text": "BMI Calculator"
+    },
+    {
+      "href": "/calorie-calculator.html",
+      "text": "Calorie Calculator"
+    },
+    {
+      "href": "/body-fat-calculator.html",
+      "text": "Body Fat Calculator"
+    },
+    {
+      "href": "/bmr-calculator.html",
+      "text": "BMR Calculator"
+    },
+    {
+      "href": "/ideal-weight-calculator.html",
+      "text": "Ideal Weight Calculator"
+    },
+    {
+      "href": "/pace-calculator.html",
+      "text": "Pace Calculator"
+    },
+    {
+      "href": "/pregnancy-calculator.html",
+      "text": "Pregnancy Calculator"
+    },
+    {
+      "href": "/pregnancy-conception-calculator.html",
+      "text": "Pregnancy Conception Calculator"
+    }
+  ]
+}

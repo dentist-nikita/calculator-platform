@@ -1,0 +1,154 @@
+{
+  "path": "ideal-weight-calculator.html",
+  "url": "https://www.calculator.net/ideal-weight-calculator.html",
+  "status": 200,
+  "title": "Ideal Weight Calculator",
+  "meta_description": "This free ideal weight calculator estimates ideal healthy bodyweight based on age, gender, and height based on several popular formulas.",
+  "h1": "Ideal Weight Calculator",
+  "headings": [
+    "Result",
+    "How Much Should I Weigh?",
+    "Formulas for Finding the Ideal Weight",
+    "Limitations of our IBW calculator"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cage",
+      "id": "cage",
+      "default": "25",
+      "checked": false,
+      "placeholder": "",
+      "label": "Age"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "csex",
+      "id": "csex1",
+      "default": "m",
+      "checked": true,
+      "placeholder": "",
+      "label": "male"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "csex",
+      "id": "csex2",
+      "default": "f",
+      "checked": false,
+      "placeholder": "",
+      "label": "female"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cheightfeet",
+      "id": "cheightfeet",
+      "default": "5",
+      "checked": false,
+      "placeholder": "",
+      "label": "Height"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cheightinch",
+      "id": "cheightinch",
+      "default": "10",
+      "checked": false,
+      "placeholder": "",
+      "label": "feet"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cheightmeter",
+      "id": "cheightmeter",
+      "default": "180",
+      "checked": false,
+      "placeholder": "",
+      "label": "Height"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "53.1 kg + 1.36 kg per inch over 5 feet"
+    }
+  ],
+  "related_links_count": 16,
+  "related_links": [
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "fitness & health"
+    },
+    {
+      "href": "/bmi-calculator.html",
+      "text": "BMI Calculator"
+    },
+    {
+      "href": "/body-fat-calculator.html",
+      "text": "Body Fat Calculator"
+    },
+    {
+      "href": "/calorie-calculator.html",
+      "text": "Calorie Calculator"
+    },
+    {
+      "href": "/bmr-calculator.html",
+      "text": "BMR"
+    },
+    {
+      "href": "/macro-calculator.html",
+      "text": "Macro"
+    },
+    {
+      "href": "/pregnancy-calculator.html",
+      "text": "Pregnancy"
+    },
+    {
+      "href": "/pregnancy-weight-gain-calculator.html",
+      "text": "Pregnancy Weight Gain"
+    },
+    {
+      "href": "/pregnancy-conception-calculator.html",
+      "text": "Pregnancy Conception"
+    },
+    {
+      "href": "/due-date-calculator.html",
+      "text": "Due Date"
+    },
+    {
+      "href": "/pace-calculator.html",
+      "text": "Pace"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Ideal Weight Calculator"
+}

@@ -1,0 +1,326 @@
+{
+  "path": "pension-calculator.html",
+  "url": "https://www.calculator.net/pension-calculator.html",
+  "status": 200,
+  "title": "Pension Calculator",
+  "meta_description": "Free calculator to help optimize pension payout or planning. Considers the effects of a lump sum or monthly payouts, single-life or joint and survivor payouts.",
+  "h1": "Pension Calculator",
+  "headings": [
+    "Lump sum payout or monthly pension income?",
+    "Single-life or joint-and-survivor pension payout?",
+    "Should you work longer for a better pension?",
+    "Pensions",
+    "Defined-Benefit Plan",
+    "Defined-Contribution Plan",
+    "The Fall of Defined-Benefit Plans and the Rise of Defined-Contribution Plans",
+    "Lump Sum vs. Monthly Benefit Payout",
+    "Single-Life or Joint-and-Survivor Plans?",
+    "1. Cost-of-Living Adjustment"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cretirementage",
+      "id": "",
+      "default": "65",
+      "checked": false,
+      "placeholder": "",
+      "label": "Your retirement age"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "clumpsumamount",
+      "id": "clumpsumamount",
+      "default": "800000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Lump sum payment amount"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "creturn",
+      "id": "",
+      "default": "5",
+      "checked": false,
+      "placeholder": "",
+      "label": "Your investment return"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cmonthlyincome",
+      "id": "cmonthlyincome",
+      "default": "5000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Monthly pension income"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ccola",
+      "id": "",
+      "default": "3.5",
+      "checked": false,
+      "placeholder": "",
+      "label": "Cost-of-living adjustment1"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cretirementage",
+      "id": "",
+      "default": "65",
+      "checked": false,
+      "placeholder": "",
+      "label": "Your retirement age"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "clifeexpectancy",
+      "id": "",
+      "default": "77",
+      "checked": false,
+      "placeholder": "",
+      "label": "Your life expectancy"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cspousesage",
+      "id": "",
+      "default": "62",
+      "checked": false,
+      "placeholder": "",
+      "label": "Spouse's age when you retire"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cSpouseslifeexpectancy",
+      "id": "",
+      "default": "82",
+      "checked": false,
+      "placeholder": "",
+      "label": "Spouse's life expectancy"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "csinglelifepension",
+      "id": "csinglelifepension",
+      "default": "5000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Single life pension"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cjointsurvivorpension",
+      "id": "cjointsurvivorpension",
+      "default": "3000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Joint survivor pension"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "creturn",
+      "id": "",
+      "default": "5",
+      "checked": false,
+      "placeholder": "",
+      "label": "Your investment return"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ccola",
+      "id": "",
+      "default": "3.5",
+      "checked": false,
+      "placeholder": "",
+      "label": "Cost-of-living adjustment1"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cretirementage1",
+      "id": "",
+      "default": "60",
+      "checked": false,
+      "placeholder": "",
+      "label": "Retirement age"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cmonthlyincome1",
+      "id": "cmonthlyincome1",
+      "default": "2500",
+      "checked": false,
+      "placeholder": "",
+      "label": "Monthly pension income"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cretirementage2",
+      "id": "",
+      "default": "65",
+      "checked": false,
+      "placeholder": "",
+      "label": "Retirement age"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cmonthlyincome2",
+      "id": "cmonthlyincome2",
+      "default": "3800",
+      "checked": false,
+      "placeholder": "",
+      "label": "Monthly pension income"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "creturn",
+      "id": "",
+      "default": "5",
+      "checked": false,
+      "placeholder": "",
+      "label": "Your investment return"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ccola",
+      "id": "",
+      "default": "3.5",
+      "checked": false,
+      "placeholder": "",
+      "label": "Cost-of-living adjustment1"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "per year"
+    }
+  ],
+  "related_links_count": 29,
+  "related_links": [
+    {
+      "href": "/financial-calculator.html",
+      "text": "financial"
+    },
+    {
+      "href": "/401k-calculator.html",
+      "text": "401K Calculator"
+    },
+    {
+      "href": "/roth-ira-calculator.html",
+      "text": "Roth IRA Calculator"
+    },
+    {
+      "href": "/retirement-calculator.html",
+      "text": "Retirement Calculator"
+    },
+    {
+      "href": "/annuity-calculator.html",
+      "text": "Annuity Calculator"
+    },
+    {
+      "href": "/annuity-payout-calculator.html",
+      "text": "Annuity Payout Calculator"
+    },
+    {
+      "href": "/social-security-calculator.html",
+      "text": "Social Security Calculator"
+    },
+    {
+      "href": "/ira-calculator.html",
+      "text": "IRA Calculator"
+    },
+    {
+      "href": "/mortgage-calculator.html",
+      "text": "Mortgage"
+    },
+    {
+      "href": "/loan-calculator.html",
+      "text": "Loan"
+    },
+    {
+      "href": "/auto-loan-calculator.html",
+      "text": "Auto Loan"
+    },
+    {
+      "href": "/interest-calculator.html",
+      "text": "Interest"
+    },
+    {
+      "href": "/payment-calculator.html",
+      "text": "Payment"
+    },
+    {
+      "href": "/amortization-calculator.html",
+      "text": "Amortization"
+    },
+    {
+      "href": "/investment-calculator.html",
+      "text": "Investment"
+    },
+    {
+      "href": "/currency-calculator.html",
+      "text": "Currency"
+    },
+    {
+      "href": "/inflation-calculator.html",
+      "text": "Inflation"
+    },
+    {
+      "href": "/finance-calculator.html",
+      "text": "Finance"
+    },
+    {
+      "href": "/mortgage-payoff-calculator.html",
+      "text": "Mortgage Payoff"
+    },
+    {
+      "href": "/tax-calculator.html",
+      "text": "Income Tax"
+    },
+    {
+      "href": "/compound-interest-calculator.html",
+      "text": "Compound Interest"
+    },
+    {
+      "href": "/salary-calculator.html",
+      "text": "Salary"
+    },
+    {
+      "href": "/interest-rate-calculator.html",
+      "text": "Interest Rate"
+    },
+    {
+      "href": "/sales-tax-calculator.html",
+      "text": "Sales Tax"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    }
+  ],
+  "catalog_name": "Pension Calculator"
+}

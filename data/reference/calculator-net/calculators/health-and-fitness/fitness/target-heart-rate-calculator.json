@@ -1,0 +1,209 @@
+{
+  "path": "target-heart-rate-calculator.html",
+  "url": "https://www.calculator.net/target-heart-rate-calculator.html",
+  "status": 200,
+  "title": "Target Heart Rate Calculator",
+  "meta_description": "This free calculator calculates the target heart rate range for maximizing exercise benefit based on age and resting heart rate.",
+  "h1": "Target Heart Rate Calculator",
+  "headings": [
+    "What is heart rate",
+    "Resting heart rate",
+    "Heart rate reserve",
+    "Target heart rate zones",
+    "Methods for measuring intensity"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "mm",
+      "id": "mm1",
+      "default": "a",
+      "checked": true,
+      "placeholder": "",
+      "label": "Estimate from age"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "mm",
+      "id": "mm2",
+      "default": "t",
+      "checked": false,
+      "placeholder": "",
+      "label": "Test result"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "age",
+      "id": "",
+      "default": "30",
+      "checked": false,
+      "placeholder": "",
+      "label": "Age"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "mhr",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Tested Max Heart Rate"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "rhr",
+      "id": "",
+      "default": "70",
+      "checked": false,
+      "placeholder": "",
+      "label": "Resting Heart Rate"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "cformula",
+      "id": "cformula1",
+      "default": "h",
+      "checked": true,
+      "placeholder": "",
+      "label": "Haskell & Fox (1971)"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "cformula",
+      "id": "cformula2",
+      "default": "t",
+      "checked": false,
+      "placeholder": "",
+      "label": "Tanaka, Monahan, & Seals (2001)"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "cformula",
+      "id": "cformula3",
+      "default": "n",
+      "checked": false,
+      "placeholder": "",
+      "label": "Nes, Janszky, Wisloff, Stoylen, Karlsen (2013)"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "cintensity",
+      "id": "cintensity1",
+      "default": "k",
+      "checked": true,
+      "placeholder": "",
+      "label": "The Karvonen Formula"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "cintensity",
+      "id": "cintensity2",
+      "default": "b",
+      "checked": false,
+      "placeholder": "",
+      "label": "Rating of perceived exertion with Borg scale"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "cintensity",
+      "id": "cintensity3",
+      "default": "m",
+      "checked": false,
+      "placeholder": "",
+      "label": "Rating of perceived exertion with modified Borg CR10 scale"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Maximal"
+    }
+  ],
+  "related_links_count": 17,
+  "related_links": [
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "fitness & health"
+    },
+    {
+      "href": "/bmi-calculator.html",
+      "text": "BMI"
+    },
+    {
+      "href": "/calorie-calculator.html",
+      "text": "Calorie"
+    },
+    {
+      "href": "/body-fat-calculator.html",
+      "text": "Body Fat"
+    },
+    {
+      "href": "/bmr-calculator.html",
+      "text": "BMR"
+    },
+    {
+      "href": "/macro-calculator.html",
+      "text": "Macro"
+    },
+    {
+      "href": "/ideal-weight-calculator.html",
+      "text": "Ideal Weight"
+    },
+    {
+      "href": "/pregnancy-calculator.html",
+      "text": "Pregnancy"
+    },
+    {
+      "href": "/pregnancy-weight-gain-calculator.html",
+      "text": "Pregnancy Weight Gain"
+    },
+    {
+      "href": "/pregnancy-conception-calculator.html",
+      "text": "Pregnancy Conception"
+    },
+    {
+      "href": "/due-date-calculator.html",
+      "text": "Due Date"
+    },
+    {
+      "href": "/pace-calculator.html",
+      "text": "Pace"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Target Heart Rate Calculator"
+}

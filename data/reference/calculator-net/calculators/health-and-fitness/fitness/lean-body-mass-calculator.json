@@ -1,0 +1,192 @@
+{
+  "path": "lean-body-mass-calculator.html",
+  "url": "https://www.calculator.net/lean-body-mass-calculator.html",
+  "status": 200,
+  "title": "Lean Body Mass Calculator",
+  "meta_description": "This free lean body mass (LBM) calculator estimates LBM based on body weight, height, age, and gender. It compares the results of several popular formulas.",
+  "h1": "Lean Body Mass Calculator",
+  "headings": [
+    "Result",
+    "Lean Body Mass Formulas for Adults",
+    "Lean Body Mass Formula for Children",
+    "Lean Body Mass vs. Fat Free Mass"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "csex",
+      "id": "csex1",
+      "default": "m",
+      "checked": true,
+      "placeholder": "",
+      "label": "male"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "csex",
+      "id": "csex2",
+      "default": "f",
+      "checked": false,
+      "placeholder": "",
+      "label": "female"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "cage",
+      "id": "cage1",
+      "default": "y",
+      "checked": false,
+      "placeholder": "",
+      "label": "yes"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "cage",
+      "id": "cage2",
+      "default": "n",
+      "checked": true,
+      "placeholder": "",
+      "label": "no"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cheightfeet",
+      "id": "cheightfeet",
+      "default": "5",
+      "checked": false,
+      "placeholder": "",
+      "label": "Height"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cheightinch",
+      "id": "cheightinch",
+      "default": "10",
+      "checked": false,
+      "placeholder": "",
+      "label": "feet"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cpound",
+      "id": "cpound",
+      "default": "160",
+      "checked": false,
+      "placeholder": "",
+      "label": "Weight"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cheightmeter",
+      "id": "cheightmeter",
+      "default": "180",
+      "checked": false,
+      "placeholder": "",
+      "label": "Height"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ckg",
+      "id": "ckg",
+      "default": "60",
+      "checked": false,
+      "placeholder": "",
+      "label": "Weight"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "eLBM = 3.8\u00b7eECV"
+    }
+  ],
+  "related_links_count": 18,
+  "related_links": [
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "fitness & health"
+    },
+    {
+      "href": "/body-fat-calculator.html",
+      "text": "Body Fat Calculator"
+    },
+    {
+      "href": "/army-body-fat-calculator.html",
+      "text": "Army Body Fat Calculator"
+    },
+    {
+      "href": "/bmi-calculator.html",
+      "text": "BMI Calculator"
+    },
+    {
+      "href": "/ideal-weight-calculator.html",
+      "text": "ideal weight calculator"
+    },
+    {
+      "href": "/calorie-calculator.html",
+      "text": "Calorie"
+    },
+    {
+      "href": "/bmr-calculator.html",
+      "text": "BMR"
+    },
+    {
+      "href": "/macro-calculator.html",
+      "text": "Macro"
+    },
+    {
+      "href": "/pregnancy-calculator.html",
+      "text": "Pregnancy"
+    },
+    {
+      "href": "/pregnancy-weight-gain-calculator.html",
+      "text": "Pregnancy Weight Gain"
+    },
+    {
+      "href": "/pregnancy-conception-calculator.html",
+      "text": "Pregnancy Conception"
+    },
+    {
+      "href": "/due-date-calculator.html",
+      "text": "Due Date"
+    },
+    {
+      "href": "/pace-calculator.html",
+      "text": "Pace"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Lean Body Mass Calculator"
+}

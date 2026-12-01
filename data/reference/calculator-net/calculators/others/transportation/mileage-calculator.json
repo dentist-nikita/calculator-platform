@@ -1,0 +1,129 @@
+{
+  "path": "mileage-calculator.html",
+  "url": "https://www.calculator.net/mileage-calculator.html",
+  "status": 200,
+  "title": "Mileage Calculator",
+  "meta_description": "This mileage calculator estimates the number of driving miles between two locations in the United States.",
+  "h1": "Mileage Calculator",
+  "headings": [],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "from",
+      "id": "fromAddress",
+      "default": "New York",
+      "checked": false,
+      "placeholder": "",
+      "label": "From:"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "to",
+      "id": "toAddress",
+      "default": "Boston",
+      "checked": false,
+      "placeholder": "",
+      "label": "To:"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "To:"
+    }
+  ],
+  "related_links_count": 21,
+  "related_links": [
+    {
+      "href": "/other-calculator.html",
+      "text": "other"
+    },
+    {
+      "href": "/gas-mileage-calculator.html",
+      "text": "Gas Mileage Calculator"
+    },
+    {
+      "href": "/fuel-cost-calculator.html",
+      "text": "Fuel Cost Calculator"
+    },
+    {
+      "href": "/age-calculator.html",
+      "text": "Age"
+    },
+    {
+      "href": "/date-calculator.html",
+      "text": "Date"
+    },
+    {
+      "href": "/time-calculator.html",
+      "text": "Time"
+    },
+    {
+      "href": "/hours-calculator.html",
+      "text": "Hours"
+    },
+    {
+      "href": "/gpa-calculator.html",
+      "text": "GPA"
+    },
+    {
+      "href": "/grade-calculator.html",
+      "text": "Grade"
+    },
+    {
+      "href": "/height-calculator.html",
+      "text": "Height"
+    },
+    {
+      "href": "/concrete-calculator.html",
+      "text": "Concrete"
+    },
+    {
+      "href": "/ip-subnet-calculator.html",
+      "text": "IP Subnet"
+    },
+    {
+      "href": "/bra-size-calculator.html",
+      "text": "Bra Size"
+    },
+    {
+      "href": "/password-generator.html",
+      "text": "Password Generator"
+    },
+    {
+      "href": "/dice-roller.html",
+      "text": "Dice Roller"
+    },
+    {
+      "href": "/conversion-calculator.html",
+      "text": "Conversion"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Mileage Calculator"
+}

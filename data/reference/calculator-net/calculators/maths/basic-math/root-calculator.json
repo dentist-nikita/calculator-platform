@@ -1,0 +1,131 @@
+{
+  "path": "root-calculator.html",
+  "url": "https://www.calculator.net/root-calculator.html",
+  "status": 200,
+  "title": "Root Calculator",
+  "meta_description": "This free root calculator determines the roots of numbers, including common roots such as a square root or a cubed root.",
+  "h1": "Root Calculator",
+  "headings": [
+    "Square Root Calculator",
+    "Cube Root Calculator",
+    "General Root Calculator",
+    "Estimating a Root",
+    "Estimating an nth Root"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cvar1",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "\u221a"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cvar2",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "\u221b"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cvar3",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "= ?"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cvar4",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "\u221a"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Guess: 1.432 15 \u00f7 1.4327 = 1.405 (1.432 \u00d7 7 + 1.405)/8 = 1.388 15 \u00f7 1.3887 = 1.4"
+    }
+  ],
+  "related_links_count": 15,
+  "related_links": [
+    {
+      "href": "/math-calculator.html",
+      "text": "math"
+    },
+    {
+      "href": "/exponent-calculator.html",
+      "text": "Exponent Calculator"
+    },
+    {
+      "href": "/scientific-calculator.html",
+      "text": "Scientific Calculator"
+    },
+    {
+      "href": "/log-calculator.html",
+      "text": "Log Calculator"
+    },
+    {
+      "href": "/fraction-calculator.html",
+      "text": "Fraction"
+    },
+    {
+      "href": "/percent-calculator.html",
+      "text": "Percentage"
+    },
+    {
+      "href": "/triangle-calculator.html",
+      "text": "Triangle"
+    },
+    {
+      "href": "/volume-calculator.html",
+      "text": "Volume"
+    },
+    {
+      "href": "/standard-deviation-calculator.html",
+      "text": "Standard Deviation"
+    },
+    {
+      "href": "/random-number-generator.html",
+      "text": "Random Number Generator"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Root Calculator"
+}

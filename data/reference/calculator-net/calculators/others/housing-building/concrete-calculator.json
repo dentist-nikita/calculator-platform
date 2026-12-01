@@ -1,0 +1,582 @@
+{
+  "path": "concrete-calculator.html",
+  "url": "https://www.calculator.net/concrete-calculator.html",
+  "status": 200,
+  "title": "Concrete Calculator",
+  "meta_description": "This free concrete calculator estimates the amount of concrete necessary for a project and can account for different shapes and quantities.",
+  "h1": "Concrete Calculator",
+  "headings": [
+    "Slabs, Square Footings, or Walls",
+    "Hole, Column, or Round Footings",
+    "Circular Slab or Tube",
+    "Curb and Gutter Barrier",
+    "Stairs"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "slablength",
+      "id": "slablength",
+      "default": "5",
+      "checked": false,
+      "placeholder": "",
+      "label": "Length (l)"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "slablengthunit",
+      "id": "slablengthunit",
+      "default": "meters",
+      "options": [
+        "feet",
+        "inches",
+        "yards",
+        "meters",
+        "centimeters"
+      ],
+      "label": "Length (l)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "slabwidth",
+      "id": "slabwidth",
+      "default": "2.5",
+      "checked": false,
+      "placeholder": "",
+      "label": "Width (w)"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "slabwidthunit",
+      "id": "slabwidthunit",
+      "default": "meters",
+      "options": [
+        "feet",
+        "inches",
+        "yards",
+        "meters",
+        "centimeters"
+      ],
+      "label": "Width (w)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "slabthick",
+      "id": "slabthick",
+      "default": "5",
+      "checked": false,
+      "placeholder": "",
+      "label": "Thickness or Height (h)"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "slabthickunit",
+      "id": "slabthickunit",
+      "default": "centimeters",
+      "options": [
+        "feet",
+        "inches",
+        "yards",
+        "meters",
+        "centimeters"
+      ],
+      "label": "Thickness or Height (h)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "slabquantity",
+      "id": "slabquantity",
+      "default": "1",
+      "checked": false,
+      "placeholder": "",
+      "label": "Quantity"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "holediameter",
+      "id": "holediameter",
+      "default": "2.5",
+      "checked": false,
+      "placeholder": "",
+      "label": "Diameter (d)"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "holediameterunit",
+      "id": "holediameterunit",
+      "default": "meters",
+      "options": [
+        "feet",
+        "inches",
+        "yards",
+        "meters",
+        "centimeters"
+      ],
+      "label": "Diameter (d)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "holedepth",
+      "id": "holedepth",
+      "default": "6",
+      "checked": false,
+      "placeholder": "",
+      "label": "Depth or Height (h)"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "holedepthunit",
+      "id": "holedepthunit",
+      "default": "meters",
+      "options": [
+        "feet",
+        "inches",
+        "yards",
+        "meters",
+        "centimeters"
+      ],
+      "label": "Depth or Height (h)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "holequantity",
+      "id": "holequantity",
+      "default": "1",
+      "checked": false,
+      "placeholder": "",
+      "label": "Quantity"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "tubediameter",
+      "id": "tubediameter",
+      "default": "5",
+      "checked": false,
+      "placeholder": "",
+      "label": "Outer Diameter (d1)"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "tubediameterunit",
+      "id": "tubediameterunit",
+      "default": "meters",
+      "options": [
+        "feet",
+        "inches",
+        "yards",
+        "meters",
+        "centimeters"
+      ],
+      "label": "Outer Diameter (d1)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "tubeindiameter",
+      "id": "tubeindiameter",
+      "default": "4",
+      "checked": false,
+      "placeholder": "",
+      "label": "Inner Diameter (d2)"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "tubeindiameterunit",
+      "id": "tubeindiameterunit",
+      "default": "meters",
+      "options": [
+        "feet",
+        "inches",
+        "yards",
+        "meters",
+        "centimeters"
+      ],
+      "label": "Inner Diameter (d2)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "tubedepth",
+      "id": "tubedepth",
+      "default": "6",
+      "checked": false,
+      "placeholder": "",
+      "label": "Length or Height (h)"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "tubedepthunit",
+      "id": "tubedepthunit",
+      "default": "centimeters",
+      "options": [
+        "feet",
+        "inches",
+        "yards",
+        "meters",
+        "centimeters"
+      ],
+      "label": "Length or Height (h)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "tubequantity",
+      "id": "tubequantity",
+      "default": "1",
+      "checked": false,
+      "placeholder": "",
+      "label": "Quantity"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "curbdepth",
+      "id": "",
+      "default": "4",
+      "checked": false,
+      "placeholder": "",
+      "label": "Curb Depth"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "curbdepthunit",
+      "id": "",
+      "default": "centimeters",
+      "options": [
+        "feet",
+        "inches",
+        "yards",
+        "meters",
+        "centimeters"
+      ],
+      "label": "Curb Depth"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "curbgwidth",
+      "id": "",
+      "default": "10",
+      "checked": false,
+      "placeholder": "",
+      "label": "Gutter Width"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "curbgwidthunit",
+      "id": "",
+      "default": "centimeters",
+      "options": [
+        "feet",
+        "inches",
+        "yards",
+        "meters",
+        "centimeters"
+      ],
+      "label": "Gutter Width"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "curbheight",
+      "id": "",
+      "default": "4",
+      "checked": false,
+      "placeholder": "",
+      "label": "Curb Height"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "curbheightunit",
+      "id": "",
+      "default": "centimeters",
+      "options": [
+        "feet",
+        "inches",
+        "yards",
+        "meters",
+        "centimeters"
+      ],
+      "label": "Curb Height"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "curbfthick",
+      "id": "",
+      "default": "5",
+      "checked": false,
+      "placeholder": "",
+      "label": "Flag Thickness"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "curbfthickunit",
+      "id": "",
+      "default": "centimeters",
+      "options": [
+        "feet",
+        "inches",
+        "yards",
+        "meters",
+        "centimeters"
+      ],
+      "label": "Flag Thickness"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "curblength",
+      "id": "",
+      "default": "10",
+      "checked": false,
+      "placeholder": "",
+      "label": "Length"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "curblengthunit",
+      "id": "",
+      "default": "meters",
+      "options": [
+        "feet",
+        "inches",
+        "yards",
+        "meters",
+        "centimeters"
+      ],
+      "label": "Length"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "curbquantity",
+      "id": "",
+      "default": "1",
+      "checked": false,
+      "placeholder": "",
+      "label": "Quantity"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "stairrun",
+      "id": "",
+      "default": "12",
+      "checked": false,
+      "placeholder": "",
+      "label": "Run"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "stairrununit",
+      "id": "",
+      "default": "centimeters",
+      "options": [
+        "feet",
+        "inches",
+        "yards",
+        "meters",
+        "centimeters"
+      ],
+      "label": "Run"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "stairrise",
+      "id": "",
+      "default": "6",
+      "checked": false,
+      "placeholder": "",
+      "label": "Rise"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "stairriseunit",
+      "id": "",
+      "default": "centimeters",
+      "options": [
+        "feet",
+        "inches",
+        "yards",
+        "meters",
+        "centimeters"
+      ],
+      "label": "Rise"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "stairwidth",
+      "id": "",
+      "default": "50",
+      "checked": false,
+      "placeholder": "",
+      "label": "Width"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "stairwidthunit",
+      "id": "",
+      "default": "centimeters",
+      "options": [
+        "feet",
+        "inches",
+        "yards",
+        "meters",
+        "centimeters"
+      ],
+      "label": "Width"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "stairpdepth",
+      "id": "",
+      "default": "5",
+      "checked": false,
+      "placeholder": "",
+      "label": "Platform Depth"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "stairpdepthunit",
+      "id": "",
+      "default": "centimeters",
+      "options": [
+        "feet",
+        "inches",
+        "yards",
+        "meters",
+        "centimeters"
+      ],
+      "label": "Platform Depth"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "stairquantity",
+      "id": "",
+      "default": "5",
+      "checked": false,
+      "placeholder": "",
+      "label": "Number of Risers"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Number of Risers"
+    }
+  ],
+  "related_links_count": 19,
+  "related_links": [
+    {
+      "href": "/other-calculator.html",
+      "text": "other"
+    },
+    {
+      "href": "/volume-calculator.html",
+      "text": "Volume Calculator"
+    },
+    {
+      "href": "/age-calculator.html",
+      "text": "Age"
+    },
+    {
+      "href": "/date-calculator.html",
+      "text": "Date"
+    },
+    {
+      "href": "/time-calculator.html",
+      "text": "Time"
+    },
+    {
+      "href": "/hours-calculator.html",
+      "text": "Hours"
+    },
+    {
+      "href": "/gpa-calculator.html",
+      "text": "GPA"
+    },
+    {
+      "href": "/grade-calculator.html",
+      "text": "Grade"
+    },
+    {
+      "href": "/height-calculator.html",
+      "text": "Height"
+    },
+    {
+      "href": "/ip-subnet-calculator.html",
+      "text": "IP Subnet"
+    },
+    {
+      "href": "/bra-size-calculator.html",
+      "text": "Bra Size"
+    },
+    {
+      "href": "/password-generator.html",
+      "text": "Password Generator"
+    },
+    {
+      "href": "/dice-roller.html",
+      "text": "Dice Roller"
+    },
+    {
+      "href": "/conversion-calculator.html",
+      "text": "Conversion"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Concrete Calculator"
+}

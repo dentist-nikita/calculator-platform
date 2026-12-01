@@ -1,0 +1,165 @@
+{
+  "path": "matrix-calculator.html",
+  "url": "https://www.calculator.net/matrix-calculator.html",
+  "status": 200,
+  "title": "Matrix Calculator",
+  "meta_description": "Free calculator to perform matrix operations on one or two matrices, including addition, subtraction, multiplication, determinant, inverse, or transpose.",
+  "h1": "Matrix Calculator",
+  "headings": [
+    "Matrix addition",
+    "Matrix subtraction",
+    "Matrix multiplication",
+    "Power of a matrix",
+    "Transpose of a matrix",
+    "Determinant of a matrix",
+    "Inverse of a matrix"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "number",
+      "name": "arow",
+      "id": "",
+      "default": "4",
+      "checked": false,
+      "placeholder": "",
+      "label": "column"
+    },
+    {
+      "tag": "input",
+      "type": "number",
+      "name": "acolumn",
+      "id": "",
+      "default": "4",
+      "checked": false,
+      "placeholder": "",
+      "label": "\u00d7"
+    },
+    {
+      "tag": "input",
+      "type": "number",
+      "name": "pa",
+      "id": "",
+      "default": "2",
+      "checked": false,
+      "placeholder": "",
+      "label": "\u00d7"
+    },
+    {
+      "tag": "input",
+      "type": "number",
+      "name": "ta",
+      "id": "",
+      "default": "3",
+      "checked": false,
+      "placeholder": "",
+      "label": "\u00d7"
+    },
+    {
+      "tag": "input",
+      "type": "number",
+      "name": "brow",
+      "id": "",
+      "default": "4",
+      "checked": false,
+      "placeholder": "",
+      "label": "column"
+    },
+    {
+      "tag": "input",
+      "type": "number",
+      "name": "bcolumn",
+      "id": "",
+      "default": "4",
+      "checked": false,
+      "placeholder": "",
+      "label": "\u00d7"
+    },
+    {
+      "tag": "input",
+      "type": "number",
+      "name": "pb",
+      "id": "",
+      "default": "2",
+      "checked": false,
+      "placeholder": "",
+      "label": "\u00d7"
+    },
+    {
+      "tag": "input",
+      "type": "number",
+      "name": "tb",
+      "id": "",
+      "default": "3",
+      "checked": false,
+      "placeholder": "",
+      "label": "\u00d7"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "I"
+    }
+  ],
+  "related_links_count": 13,
+  "related_links": [
+    {
+      "href": "/math-calculator.html",
+      "text": "math"
+    },
+    {
+      "href": "/scientific-calculator.html",
+      "text": "Scientific"
+    },
+    {
+      "href": "/fraction-calculator.html",
+      "text": "Fraction"
+    },
+    {
+      "href": "/percent-calculator.html",
+      "text": "Percentage"
+    },
+    {
+      "href": "/triangle-calculator.html",
+      "text": "Triangle"
+    },
+    {
+      "href": "/volume-calculator.html",
+      "text": "Volume"
+    },
+    {
+      "href": "/standard-deviation-calculator.html",
+      "text": "Standard Deviation"
+    },
+    {
+      "href": "/random-number-generator.html",
+      "text": "Random Number Generator"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Matrix Calculator"
+}

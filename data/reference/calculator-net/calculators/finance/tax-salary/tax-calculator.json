@@ -1,0 +1,524 @@
+{
+  "path": "tax-calculator.html",
+  "url": "https://www.calculator.net/tax-calculator.html",
+  "status": 200,
+  "title": "Income Tax Calculator",
+  "meta_description": "Free online income tax calculator to estimate U.S federal tax refund or owed amount for both salary earners and independent contractors.",
+  "h1": "Income Tax Calculator",
+  "headings": [
+    "Taxable Income",
+    "Other Taxable Income",
+    "Exemptions",
+    "Tax Deductions",
+    "Standard vs. Itemized Deductions",
+    "Tax Credits",
+    "Income",
+    "Children",
+    "Education & Retirement",
+    "Environmental",
+    "Alternative Minimum Tax (AMT)"
+  ],
+  "inputs": [
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cfilestatus",
+      "id": "",
+      "default": "Single",
+      "options": [
+        "Single",
+        "Married Filing Jointly",
+        "Married Filing Separately",
+        "Head of Household",
+        "Qualified Widow"
+      ],
+      "label": "File Status"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "callowance",
+      "id": "callowance",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "No. of Young Dependents"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "callowanceold",
+      "id": "callowanceold",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "No. of Other Dependents"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "ctaxyear",
+      "id": "ctaxyeara",
+      "default": "2026",
+      "checked": false,
+      "placeholder": "",
+      "label": "2026 (return filed in 2027)"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "ctaxyear",
+      "id": "ctaxyearb",
+      "default": "2025",
+      "checked": true,
+      "placeholder": "",
+      "label": "2025 (return filed in 2026)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cage",
+      "id": "cage",
+      "default": "30",
+      "checked": false,
+      "placeholder": "",
+      "label": "Age"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "csalaryincome",
+      "id": "csalaryincome",
+      "default": "80000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Wages, Tips, Other Compensation"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cwithheld",
+      "id": "cwithheld",
+      "default": "9000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Federal Income Tax Withheld"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "csalarystate",
+      "id": "csalarystate",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "State Income Tax Withheld"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "csalarylocal",
+      "id": "csalarylocal",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Local Income Tax Withheld"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "chasbusiness",
+      "id": "chasbusinessa",
+      "default": "yes",
+      "checked": false,
+      "placeholder": "",
+      "label": "yes"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "chasbusiness",
+      "id": "chasbusinessb",
+      "default": "no",
+      "checked": true,
+      "placeholder": "",
+      "label": "no"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cbusinessincome",
+      "id": "cbusinessincome",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Business Income"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cestimatedtax",
+      "id": "cestimatedtax",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Estimated Tax Paid"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cmedicarewage",
+      "id": "cmedicarewage",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Medicare Wages"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cage2",
+      "id": "cage2",
+      "default": "30",
+      "checked": false,
+      "placeholder": "",
+      "label": "Age"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "csalaryincome2",
+      "id": "csalaryincome2",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Wages, Tips, Other Compensation"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cwithheld2",
+      "id": "cwithheld2",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Federal Income Tax Withheld"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "csalarystate2",
+      "id": "csalarystate2",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "State Income Tax Withheld"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "csalarylocal2",
+      "id": "csalarylocal2",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Local Income Tax Withheld"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "chasbusiness2",
+      "id": "chasbusiness2a",
+      "default": "yes",
+      "checked": false,
+      "placeholder": "",
+      "label": "yes"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "chasbusiness2",
+      "id": "chasbusiness2b",
+      "default": "no",
+      "checked": true,
+      "placeholder": "",
+      "label": "no"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cbusinessincome2",
+      "id": "cbusinessincome2",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Business Income"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cestimatedtax2",
+      "id": "cestimatedtax2",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Estimated Tax Paid"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cmedicarewage2",
+      "id": "cmedicarewage2",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Medicare Wages"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cssincome",
+      "id": "cssincome",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Social Security Income"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cinterestincome",
+      "id": "cinterestincome",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Interest Income"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cordinarydividends",
+      "id": "cordinarydividends",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Ordinary Dividends"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cqualifieddividends",
+      "id": "cqualifieddividends",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Qualified Dividends"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "crentalincome",
+      "id": "crentalincome",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Passive Incomes"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cshortcapitalgain",
+      "id": "cshortcapitalgain",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Short-term Capital Gains"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "clongcapitalgain",
+      "id": "clongcapitalgain",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Long-term Capital Gains"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cotherincome",
+      "id": "cotherincome",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Other Income"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cstatetaxrate",
+      "id": "cstatetaxrate",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "State+Local Tax Rate"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ctips",
+      "id": "ctips",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Tips Income"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "covertime",
+      "id": "covertime",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Overtime Income"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ccar",
+      "id": "ccar",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Car Loan Interest"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cira",
+      "id": "cira",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "IRA Contributions"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "csalestax",
+      "id": "csalestax",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Real Estate Tax"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cmortgage",
+      "id": "cmortgage",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Mortgage Interest"
+    }
+  ],
+  "related_links_count": 23,
+  "related_links": [
+    {
+      "href": "/financial-calculator.html",
+      "text": "financial"
+    },
+    {
+      "href": "/mortgage-calculator.html",
+      "text": "Mortgage"
+    },
+    {
+      "href": "/loan-calculator.html",
+      "text": "Loan"
+    },
+    {
+      "href": "/auto-loan-calculator.html",
+      "text": "Auto Loan"
+    },
+    {
+      "href": "/interest-calculator.html",
+      "text": "Interest"
+    },
+    {
+      "href": "/payment-calculator.html",
+      "text": "Payment"
+    },
+    {
+      "href": "/retirement-calculator.html",
+      "text": "Retirement"
+    },
+    {
+      "href": "/amortization-calculator.html",
+      "text": "Amortization"
+    },
+    {
+      "href": "/investment-calculator.html",
+      "text": "Investment"
+    },
+    {
+      "href": "/currency-calculator.html",
+      "text": "Currency"
+    },
+    {
+      "href": "/inflation-calculator.html",
+      "text": "Inflation"
+    },
+    {
+      "href": "/finance-calculator.html",
+      "text": "Finance"
+    },
+    {
+      "href": "/mortgage-payoff-calculator.html",
+      "text": "Mortgage Payoff"
+    },
+    {
+      "href": "/compound-interest-calculator.html",
+      "text": "Compound Interest"
+    },
+    {
+      "href": "/salary-calculator.html",
+      "text": "Salary"
+    },
+    {
+      "href": "/401k-calculator.html",
+      "text": "401K"
+    },
+    {
+      "href": "/interest-rate-calculator.html",
+      "text": "Interest Rate"
+    },
+    {
+      "href": "/sales-tax-calculator.html",
+      "text": "Sales Tax"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Income Tax Calculator"
+}

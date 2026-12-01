@@ -1,0 +1,296 @@
+{
+  "path": "apr-calculator.html",
+  "url": "https://www.calculator.net/apr-calculator.html",
+  "status": 200,
+  "title": "APR Calculator",
+  "meta_description": "Free calculator to find out the real APR of a loan, considering all the fees and extra charges. There is also a version specially designed for mortgage loans.",
+  "h1": "APR Calculator",
+  "headings": [
+    "General APR Calculator",
+    "Real APR: 6.563%",
+    "Mortgage APR Calculator",
+    "Real APR: 6.367%",
+    "Limitations of the APR",
+    "Types of APRs",
+    "APR vs. APY"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cloanamount",
+      "id": "cloanamount",
+      "default": "100000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Loan Amount"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cloanterm",
+      "id": "cloanterm",
+      "default": "10",
+      "checked": false,
+      "placeholder": "",
+      "label": "Loan Term"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cloantermmonth",
+      "id": "cloantermmonth",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "years"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cinterestrate",
+      "id": "cinterestrate",
+      "default": "6",
+      "checked": false,
+      "placeholder": "",
+      "label": "Interest Rate"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "ccompound",
+      "id": "ccompound",
+      "default": "Monthly",
+      "options": [
+        "Annually",
+        "Semi-annually",
+        "Quarterly",
+        "Monthly",
+        "Semi-monthly",
+        "Biweekly",
+        "Weekly",
+        "Daily",
+        "Continuously"
+      ],
+      "label": "Compound"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cpayback",
+      "id": "cpayback",
+      "default": "Every Month",
+      "options": [
+        "Every Day",
+        "Every Week",
+        "Every 2 Weeks",
+        "Every Half Month",
+        "Every Month",
+        "Every Quarter",
+        "Every 6 Months",
+        "Every Year"
+      ],
+      "label": "Pay Back"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cloanedfees",
+      "id": "cloanedfees",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Loaned Fees"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cfrontfees",
+      "id": "cfrontfees",
+      "default": "2500",
+      "checked": false,
+      "placeholder": "",
+      "label": "Upfront Fees"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c2housevalue",
+      "id": "c2housevalue",
+      "default": "350000",
+      "checked": false,
+      "placeholder": "",
+      "label": "House Value"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c2downpayment",
+      "id": "",
+      "default": "20",
+      "checked": false,
+      "placeholder": "",
+      "label": "Down Payment"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c2loanterm",
+      "id": "",
+      "default": "30",
+      "checked": false,
+      "placeholder": "",
+      "label": "Loan Term"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c2interestrate",
+      "id": "",
+      "default": "6.2",
+      "checked": false,
+      "placeholder": "",
+      "label": "Interest Rate"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c2loanfees",
+      "id": "c2loanfees",
+      "default": "3500",
+      "checked": false,
+      "placeholder": "",
+      "label": "Loan Fees"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c2points",
+      "id": "",
+      "default": "0.5",
+      "checked": false,
+      "placeholder": "",
+      "label": "Points"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c2pmi",
+      "id": "c2pmi",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "PMI Insurance"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": ")12 - 1) = $10.47"
+    }
+  ],
+  "related_links_count": 24,
+  "related_links": [
+    {
+      "href": "/financial-calculator.html",
+      "text": "financial"
+    },
+    {
+      "href": "/interest-calculator.html",
+      "text": "Interest Calculator"
+    },
+    {
+      "href": "/loan-calculator.html",
+      "text": "Loan Calculator"
+    },
+    {
+      "href": "/mortgage-calculator.html",
+      "text": "Mortgage Calculator"
+    },
+    {
+      "href": "/compound-interest-calculator.html",
+      "text": "Compound Interest Calculator"
+    },
+    {
+      "href": "/auto-loan-calculator.html",
+      "text": "Auto Loan"
+    },
+    {
+      "href": "/payment-calculator.html",
+      "text": "Payment"
+    },
+    {
+      "href": "/retirement-calculator.html",
+      "text": "Retirement"
+    },
+    {
+      "href": "/amortization-calculator.html",
+      "text": "Amortization"
+    },
+    {
+      "href": "/investment-calculator.html",
+      "text": "Investment"
+    },
+    {
+      "href": "/currency-calculator.html",
+      "text": "Currency"
+    },
+    {
+      "href": "/inflation-calculator.html",
+      "text": "Inflation"
+    },
+    {
+      "href": "/finance-calculator.html",
+      "text": "Finance"
+    },
+    {
+      "href": "/mortgage-payoff-calculator.html",
+      "text": "Mortgage Payoff"
+    },
+    {
+      "href": "/tax-calculator.html",
+      "text": "Income Tax"
+    },
+    {
+      "href": "/salary-calculator.html",
+      "text": "Salary"
+    },
+    {
+      "href": "/401k-calculator.html",
+      "text": "401K"
+    },
+    {
+      "href": "/interest-rate-calculator.html",
+      "text": "Interest Rate"
+    },
+    {
+      "href": "/sales-tax-calculator.html",
+      "text": "Sales Tax"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "APR Calculator"
+}

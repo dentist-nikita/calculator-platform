@@ -1,0 +1,194 @@
+{
+  "path": "simple-interest-calculator.html",
+  "url": "https://www.calculator.net/simple-interest-calculator.html",
+  "status": 200,
+  "title": "Simple Interest Calculator",
+  "meta_description": "This calculator computes the simple interest and end balance of a savings or investment account. It also calculates the other parameters of the simple interest formula.",
+  "h1": "Simple Interest Calculator",
+  "headings": [
+    "Results",
+    "Schedule",
+    "What is Simple Interest?",
+    "Simple Interest Formula",
+    "What Financial Instruments Use Simple Interest?",
+    "Simple Interest Versus Compound Interest",
+    "Compound Interest Formula",
+    "Which is Better for You: Simple or Compound Interest?"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "balance",
+      "id": "balance",
+      "default": "30000",
+      "checked": false,
+      "placeholder": "",
+      "label": "End balance"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "principal",
+      "id": "principal",
+      "default": "20000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Principal"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "rate",
+      "id": "",
+      "default": "3",
+      "checked": false,
+      "placeholder": "",
+      "label": "Interest rate"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "ratebase",
+      "id": "ratebase",
+      "default": "per year",
+      "options": [
+        "per year",
+        "per month"
+      ],
+      "label": "Interest rate"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "term",
+      "id": "",
+      "default": "10",
+      "checked": false,
+      "placeholder": "",
+      "label": "Term"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "termbase",
+      "id": "termbase",
+      "default": "years",
+      "options": [
+        "years",
+        "months"
+      ],
+      "label": "Term"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": ")nt"
+    }
+  ],
+  "related_links_count": 24,
+  "related_links": [
+    {
+      "href": "/financial-calculator.html",
+      "text": "financial"
+    },
+    {
+      "href": "/interest-calculator.html",
+      "text": "Interest Calculator"
+    },
+    {
+      "href": "/compound-interest-calculator.html",
+      "text": "Compound Interest Calculator"
+    },
+    {
+      "href": "/mortgage-calculator.html",
+      "text": "Mortgage"
+    },
+    {
+      "href": "/loan-calculator.html",
+      "text": "Loan"
+    },
+    {
+      "href": "/auto-loan-calculator.html",
+      "text": "Auto Loan"
+    },
+    {
+      "href": "/payment-calculator.html",
+      "text": "Payment"
+    },
+    {
+      "href": "/retirement-calculator.html",
+      "text": "Retirement"
+    },
+    {
+      "href": "/amortization-calculator.html",
+      "text": "Amortization"
+    },
+    {
+      "href": "/investment-calculator.html",
+      "text": "Investment"
+    },
+    {
+      "href": "/currency-calculator.html",
+      "text": "Currency"
+    },
+    {
+      "href": "/inflation-calculator.html",
+      "text": "Inflation"
+    },
+    {
+      "href": "/finance-calculator.html",
+      "text": "Finance"
+    },
+    {
+      "href": "/mortgage-payoff-calculator.html",
+      "text": "Mortgage Payoff"
+    },
+    {
+      "href": "/tax-calculator.html",
+      "text": "Income Tax"
+    },
+    {
+      "href": "/salary-calculator.html",
+      "text": "Salary"
+    },
+    {
+      "href": "/401k-calculator.html",
+      "text": "401K"
+    },
+    {
+      "href": "/interest-rate-calculator.html",
+      "text": "Interest Rate"
+    },
+    {
+      "href": "/sales-tax-calculator.html",
+      "text": "Sales Tax"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Simple Interest Calculator"
+}

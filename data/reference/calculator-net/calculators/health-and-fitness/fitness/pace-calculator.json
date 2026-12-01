@@ -1,0 +1,554 @@
+{
+  "path": "pace-calculator.html",
+  "url": "https://www.calculator.net/pace-calculator.html",
+  "status": 200,
+  "title": "Pace Calculator",
+  "meta_description": "This free pace calculator computes pace, time, and distance, given values for two of the variables. It can also be used for training purposes.",
+  "h1": "Pace Calculator",
+  "headings": [
+    "Multipoint Pace Calculator",
+    "Pace Converter",
+    "Finish Time Calculator",
+    "Typical Races and World Record Paces",
+    "Training Through Pace and Heart Rate",
+    "Measuring and Estimating Heart Rate and Heart Rate Zones:",
+    "Aerobic vs. Anaerobic Exercise:"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ctime",
+      "id": "ctime",
+      "default": "00:50:25",
+      "checked": false,
+      "placeholder": "",
+      "label": "Time"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cdistance",
+      "id": "cdistance",
+      "default": "5",
+      "checked": false,
+      "placeholder": "",
+      "label": "Distance"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cdistanceunit",
+      "id": "cdistanceunit",
+      "default": "Kilometers",
+      "options": [
+        "Miles",
+        "Kilometers",
+        "Meters",
+        "Yards"
+      ],
+      "label": "Distance"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cpickevent",
+      "id": "",
+      "default": "-- Or pick an event --",
+      "options": [
+        "-- Or pick an event --",
+        "Marathon",
+        "Half-Marathon",
+        "1K",
+        "5K",
+        "10K",
+        "1 Miles",
+        "5 Miles",
+        "10 Miles",
+        "800 meters",
+        "1500 meters"
+      ],
+      "label": "Distance"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cpace",
+      "id": "cpace",
+      "default": "00:08:10",
+      "checked": false,
+      "placeholder": "",
+      "label": "Pace"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cpaceunit",
+      "id": "",
+      "default": "Per Mile",
+      "options": [
+        "Per Mile",
+        "Per Kilometer",
+        "Miles Per Hour",
+        "Kilometers Per Hour",
+        "Meters Per Minute",
+        "Meters Per Second",
+        "Yards Per Minute",
+        "Yards Per Second"
+      ],
+      "label": "hh:mm:ss"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cmpdistance1",
+      "id": "",
+      "default": "1",
+      "checked": false,
+      "placeholder": "",
+      "label": "1."
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cmpdistanceunit1",
+      "id": "",
+      "default": "Kilometers",
+      "options": [
+        "Kilometers",
+        "Miles",
+        "Meters",
+        "Yards"
+      ],
+      "label": "1."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cmptime1",
+      "id": "",
+      "default": "3:25",
+      "checked": false,
+      "placeholder": "",
+      "label": "Kilometers Miles Meters Yards"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cmpdistance2",
+      "id": "",
+      "default": "2",
+      "checked": false,
+      "placeholder": "",
+      "label": "2."
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cmpdistanceunit2",
+      "id": "",
+      "default": "Kilometers",
+      "options": [
+        "Kilometers",
+        "Miles",
+        "Meters",
+        "Yards"
+      ],
+      "label": "2."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cmptime2",
+      "id": "",
+      "default": "6:55",
+      "checked": false,
+      "placeholder": "",
+      "label": "Kilometers Miles Meters Yards"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cmpdistance3",
+      "id": "",
+      "default": "3",
+      "checked": false,
+      "placeholder": "",
+      "label": "3."
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cmpdistanceunit3",
+      "id": "",
+      "default": "Kilometers",
+      "options": [
+        "Kilometers",
+        "Miles",
+        "Meters",
+        "Yards"
+      ],
+      "label": "3."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cmptime3",
+      "id": "",
+      "default": "10:25",
+      "checked": false,
+      "placeholder": "",
+      "label": "Kilometers Miles Meters Yards"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cmpdistance4",
+      "id": "",
+      "default": "4",
+      "checked": false,
+      "placeholder": "",
+      "label": "4."
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cmpdistanceunit4",
+      "id": "",
+      "default": "Kilometers",
+      "options": [
+        "Kilometers",
+        "Miles",
+        "Meters",
+        "Yards"
+      ],
+      "label": "4."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cmptime4",
+      "id": "",
+      "default": "14:01",
+      "checked": false,
+      "placeholder": "",
+      "label": "Kilometers Miles Meters Yards"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cmpdistance5",
+      "id": "",
+      "default": "5",
+      "checked": false,
+      "placeholder": "",
+      "label": "5."
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cmpdistanceunit5",
+      "id": "",
+      "default": "Kilometers",
+      "options": [
+        "Kilometers",
+        "Miles",
+        "Meters",
+        "Yards"
+      ],
+      "label": "5."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cmptime5",
+      "id": "",
+      "default": "17:25",
+      "checked": false,
+      "placeholder": "",
+      "label": "Kilometers Miles Meters Yards"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cmpdistance6",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "6."
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cmpdistanceunit6",
+      "id": "",
+      "default": "Kilometers",
+      "options": [
+        "Kilometers",
+        "Miles",
+        "Meters",
+        "Yards"
+      ],
+      "label": "6."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cmptime6",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Kilometers Miles Meters Yards"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cmpdistance7",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "7."
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cmpdistanceunit7",
+      "id": "",
+      "default": "Kilometers",
+      "options": [
+        "Kilometers",
+        "Miles",
+        "Meters",
+        "Yards"
+      ],
+      "label": "7."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cmptime7",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Kilometers Miles Meters Yards"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cmpdistance8",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "8."
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cmpdistanceunit8",
+      "id": "",
+      "default": "Kilometers",
+      "options": [
+        "Kilometers",
+        "Miles",
+        "Meters",
+        "Yards"
+      ],
+      "label": "8."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cmptime8",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Kilometers Miles Meters Yards"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cmpdistance9",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "9."
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cmpdistanceunit9",
+      "id": "",
+      "default": "Kilometers",
+      "options": [
+        "Kilometers",
+        "Miles",
+        "Meters",
+        "Yards"
+      ],
+      "label": "9."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cmptime9",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Kilometers Miles Meters Yards"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cmpdistance10",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "10."
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cmpdistanceunit10",
+      "id": "",
+      "default": "Kilometers",
+      "options": [
+        "Kilometers",
+        "Miles",
+        "Meters",
+        "Yards"
+      ],
+      "label": "10."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cmptime10",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Kilometers Miles Meters Yards"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cmpdistance11",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "11."
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cmpdistanceunit11",
+      "id": "",
+      "default": "Kilometers",
+      "options": [
+        "Kilometers",
+        "Miles",
+        "Meters",
+        "Yards"
+      ],
+      "label": "11."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cmptime11",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Kilometers Miles Meters Yards"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cmpdistance12",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "12."
+    }
+  ],
+  "related_links_count": 16,
+  "related_links": [
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "fitness & health"
+    },
+    {
+      "href": "/bmi-calculator.html",
+      "text": "BMI"
+    },
+    {
+      "href": "/calorie-calculator.html",
+      "text": "Calorie"
+    },
+    {
+      "href": "/body-fat-calculator.html",
+      "text": "Body Fat"
+    },
+    {
+      "href": "/bmr-calculator.html",
+      "text": "BMR"
+    },
+    {
+      "href": "/macro-calculator.html",
+      "text": "Macro"
+    },
+    {
+      "href": "/ideal-weight-calculator.html",
+      "text": "Ideal Weight"
+    },
+    {
+      "href": "/pregnancy-calculator.html",
+      "text": "Pregnancy"
+    },
+    {
+      "href": "/pregnancy-weight-gain-calculator.html",
+      "text": "Pregnancy Weight Gain"
+    },
+    {
+      "href": "/pregnancy-conception-calculator.html",
+      "text": "Pregnancy Conception"
+    },
+    {
+      "href": "/due-date-calculator.html",
+      "text": "Due Date"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Pace Calculator"
+}

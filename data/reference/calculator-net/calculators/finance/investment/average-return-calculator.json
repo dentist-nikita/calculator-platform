@@ -1,0 +1,541 @@
+{
+  "path": "average-return-calculator.html",
+  "url": "https://www.calculator.net/average-return-calculator.html",
+  "status": 200,
+  "title": "Average Return Calculator",
+  "meta_description": "Free calculator to find the average return of an investment considering all deposits and withdrawals or the average return of different holding lengths.",
+  "h1": "Average Return Calculator",
+  "headings": [
+    "Average Return Based on Cash Flow",
+    "Average and Cumulative Return",
+    "Average Return",
+    "Average Rate of Return",
+    "Cumulative Return"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "bb",
+      "id": "beginbalance",
+      "default": "5600",
+      "checked": false,
+      "placeholder": "",
+      "label": "Starting Balance"
+    },
+    {
+      "tag": "input",
+      "type": "date",
+      "name": "bd",
+      "id": "",
+      "default": "2023-01-01",
+      "checked": false,
+      "placeholder": "",
+      "label": "Starting Balance"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "eb",
+      "id": "endbalance",
+      "default": "18000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Ending Balance"
+    },
+    {
+      "tag": "input",
+      "type": "date",
+      "name": "ed",
+      "id": "",
+      "default": "2026-12-01",
+      "checked": false,
+      "placeholder": "",
+      "label": "Ending Balance"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "a1",
+      "id": "",
+      "default": "Deposit",
+      "options": [
+        "Deposit",
+        "Withdraw"
+      ],
+      "label": "1."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "m1",
+      "id": "m1",
+      "default": "5000",
+      "checked": false,
+      "placeholder": "",
+      "label": "DepositWithdraw"
+    },
+    {
+      "tag": "input",
+      "type": "date",
+      "name": "d1",
+      "id": "",
+      "default": "2024-01-15",
+      "checked": false,
+      "placeholder": "",
+      "label": "DepositWithdraw"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "a2",
+      "id": "",
+      "default": "Withdraw",
+      "options": [
+        "Deposit",
+        "Withdraw"
+      ],
+      "label": "2."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "m2",
+      "id": "m2",
+      "default": "1500",
+      "checked": false,
+      "placeholder": "",
+      "label": "DepositWithdraw"
+    },
+    {
+      "tag": "input",
+      "type": "date",
+      "name": "d2",
+      "id": "",
+      "default": "2024-06-01",
+      "checked": false,
+      "placeholder": "",
+      "label": "DepositWithdraw"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "a3",
+      "id": "",
+      "default": "Deposit",
+      "options": [
+        "Deposit",
+        "Withdraw"
+      ],
+      "label": "3."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "m3",
+      "id": "m3",
+      "default": "3800",
+      "checked": false,
+      "placeholder": "",
+      "label": "DepositWithdraw"
+    },
+    {
+      "tag": "input",
+      "type": "date",
+      "name": "d3",
+      "id": "",
+      "default": "2025-01-18",
+      "checked": false,
+      "placeholder": "",
+      "label": "DepositWithdraw"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "a4",
+      "id": "",
+      "default": "Deposit",
+      "options": [
+        "Deposit",
+        "Withdraw"
+      ],
+      "label": "4."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "m4",
+      "id": "m4",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "DepositWithdraw"
+    },
+    {
+      "tag": "input",
+      "type": "date",
+      "name": "d4",
+      "id": "",
+      "default": "2024-01-01",
+      "checked": false,
+      "placeholder": "",
+      "label": "DepositWithdraw"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "a5",
+      "id": "",
+      "default": "Deposit",
+      "options": [
+        "Deposit",
+        "Withdraw"
+      ],
+      "label": "5."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "m5",
+      "id": "m5",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "DepositWithdraw"
+    },
+    {
+      "tag": "input",
+      "type": "date",
+      "name": "d5",
+      "id": "",
+      "default": "2024-01-01",
+      "checked": false,
+      "placeholder": "",
+      "label": "DepositWithdraw"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "a6",
+      "id": "",
+      "default": "Deposit",
+      "options": [
+        "Deposit",
+        "Withdraw"
+      ],
+      "label": "6."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "m6",
+      "id": "m6",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "DepositWithdraw"
+    },
+    {
+      "tag": "input",
+      "type": "date",
+      "name": "d6",
+      "id": "",
+      "default": "2024-01-01",
+      "checked": false,
+      "placeholder": "",
+      "label": "DepositWithdraw"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "a7",
+      "id": "",
+      "default": "Deposit",
+      "options": [
+        "Deposit",
+        "Withdraw"
+      ],
+      "label": "7."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "m7",
+      "id": "m7",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "DepositWithdraw"
+    },
+    {
+      "tag": "input",
+      "type": "date",
+      "name": "d7",
+      "id": "",
+      "default": "2024-01-01",
+      "checked": false,
+      "placeholder": "",
+      "label": "DepositWithdraw"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "a8",
+      "id": "",
+      "default": "Deposit",
+      "options": [
+        "Deposit",
+        "Withdraw"
+      ],
+      "label": "8."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "m8",
+      "id": "m8",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "DepositWithdraw"
+    },
+    {
+      "tag": "input",
+      "type": "date",
+      "name": "d8",
+      "id": "",
+      "default": "2024-01-01",
+      "checked": false,
+      "placeholder": "",
+      "label": "DepositWithdraw"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "a9",
+      "id": "",
+      "default": "Deposit",
+      "options": [
+        "Deposit",
+        "Withdraw"
+      ],
+      "label": "9."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "m9",
+      "id": "m9",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "DepositWithdraw"
+    },
+    {
+      "tag": "input",
+      "type": "date",
+      "name": "d9",
+      "id": "",
+      "default": "2024-01-01",
+      "checked": false,
+      "placeholder": "",
+      "label": "DepositWithdraw"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "a10",
+      "id": "",
+      "default": "Deposit",
+      "options": [
+        "Deposit",
+        "Withdraw"
+      ],
+      "label": "10."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "m10",
+      "id": "m10",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "DepositWithdraw"
+    },
+    {
+      "tag": "input",
+      "type": "date",
+      "name": "d10",
+      "id": "",
+      "default": "2024-01-01",
+      "checked": false,
+      "placeholder": "",
+      "label": "DepositWithdraw"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "a11",
+      "id": "",
+      "default": "Deposit",
+      "options": [
+        "Deposit",
+        "Withdraw"
+      ],
+      "label": "11."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "m11",
+      "id": "m11",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "DepositWithdraw"
+    },
+    {
+      "tag": "input",
+      "type": "date",
+      "name": "d11",
+      "id": "",
+      "default": "2024-01-01",
+      "checked": false,
+      "placeholder": "",
+      "label": "DepositWithdraw"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "a12",
+      "id": "",
+      "default": "Deposit",
+      "options": [
+        "Deposit",
+        "Withdraw"
+      ],
+      "label": "12."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "m12",
+      "id": "m12",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "DepositWithdraw"
+    },
+    {
+      "tag": "input",
+      "type": "date",
+      "name": "d12",
+      "id": "",
+      "default": "2024-01-01",
+      "checked": false,
+      "placeholder": "",
+      "label": "DepositWithdraw"
+    }
+  ],
+  "related_links_count": 24,
+  "related_links": [
+    {
+      "href": "/financial-calculator.html",
+      "text": "financial"
+    },
+    {
+      "href": "/investment-calculator.html",
+      "text": "Investment Calculator"
+    },
+    {
+      "href": "/interest-calculator.html",
+      "text": "Interest Calculator"
+    },
+    {
+      "href": "/mortgage-calculator.html",
+      "text": "Mortgage"
+    },
+    {
+      "href": "/loan-calculator.html",
+      "text": "Loan"
+    },
+    {
+      "href": "/auto-loan-calculator.html",
+      "text": "Auto Loan"
+    },
+    {
+      "href": "/payment-calculator.html",
+      "text": "Payment"
+    },
+    {
+      "href": "/retirement-calculator.html",
+      "text": "Retirement"
+    },
+    {
+      "href": "/amortization-calculator.html",
+      "text": "Amortization"
+    },
+    {
+      "href": "/currency-calculator.html",
+      "text": "Currency"
+    },
+    {
+      "href": "/inflation-calculator.html",
+      "text": "Inflation"
+    },
+    {
+      "href": "/finance-calculator.html",
+      "text": "Finance"
+    },
+    {
+      "href": "/mortgage-payoff-calculator.html",
+      "text": "Mortgage Payoff"
+    },
+    {
+      "href": "/tax-calculator.html",
+      "text": "Income Tax"
+    },
+    {
+      "href": "/compound-interest-calculator.html",
+      "text": "Compound Interest"
+    },
+    {
+      "href": "/salary-calculator.html",
+      "text": "Salary"
+    },
+    {
+      "href": "/401k-calculator.html",
+      "text": "401K"
+    },
+    {
+      "href": "/interest-rate-calculator.html",
+      "text": "Interest Rate"
+    },
+    {
+      "href": "/sales-tax-calculator.html",
+      "text": "Sales Tax"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Average Return Calculator"
+}

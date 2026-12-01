@@ -1,0 +1,351 @@
+{
+  "path": "time-calculator.html",
+  "url": "https://www.calculator.net/time-calculator.html",
+  "status": 200,
+  "title": "Time Calculator",
+  "meta_description": "This free time calculator can add or subtract time values in terms of number of days, hours, minutes, or seconds. Also, learn the different concepts of time.",
+  "h1": "Time Calculator",
+  "headings": [
+    "Add or Subtract Time from a Date",
+    "Time Calculator in Expression",
+    "Concepts of Time:",
+    "How we measure time:",
+    "Development of the second, minute, and concept of a 24-hour day:",
+    "Early timekeeping devices:"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "tcday1",
+      "id": "tcday1",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Second"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "tchour1",
+      "id": "tchour1",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Second"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "tcminute1",
+      "id": "tcminute1",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Second"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "tcsecond1",
+      "id": "tcsecond1",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Second"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "Op",
+      "id": "cop0",
+      "default": "+",
+      "checked": true,
+      "placeholder": "",
+      "label": "Add+"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "Op",
+      "id": "cop1",
+      "default": "-",
+      "checked": false,
+      "placeholder": "",
+      "label": "Subtract\u2013"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "tcday2",
+      "id": "tcday2",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Add+ Subtract\u2013"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "tchour2",
+      "id": "tchour2",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Add+ Subtract\u2013"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "tcminute2",
+      "id": "tcminute2",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Add+ Subtract\u2013"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "tcsecond2",
+      "id": "tcsecond2",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Add+ Subtract\u2013"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "tcday3",
+      "id": "tcday3",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "="
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "tchour3",
+      "id": "tchour3",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "="
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "tcminute3",
+      "id": "tcminute3",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "="
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "tcsecond3",
+      "id": "tcsecond3",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "="
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "today2hour",
+      "id": "",
+      "default": "8",
+      "checked": false,
+      "placeholder": "",
+      "label": "Second"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "today2min",
+      "id": "",
+      "default": "30",
+      "checked": false,
+      "placeholder": "",
+      "label": ":"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "today2sec",
+      "id": "",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": ":"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "today2unit",
+      "id": "",
+      "default": "AM",
+      "options": [
+        "AM",
+        "PM",
+        "24-hour"
+      ],
+      "label": ":"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "c2op",
+      "id": "c2op0",
+      "default": "+",
+      "checked": true,
+      "placeholder": "",
+      "label": "Add+"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "c2op",
+      "id": "c2op1",
+      "default": "-",
+      "checked": false,
+      "placeholder": "",
+      "label": "Subtract\u2013"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c2day",
+      "id": "",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Second"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c2hour",
+      "id": "",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Second"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c2min",
+      "id": "",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Second"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c2sec",
+      "id": "",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Second"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "10-12 second"
+    }
+  ],
+  "related_links_count": 19,
+  "related_links": [
+    {
+      "href": "/other-calculator.html",
+      "text": "other"
+    },
+    {
+      "href": "/time-duration-calculator.html",
+      "text": "Time Duration Calculator"
+    },
+    {
+      "href": "/date-calculator.html",
+      "text": "Date Calculator"
+    },
+    {
+      "href": "/age-calculator.html",
+      "text": "Age Calculator"
+    },
+    {
+      "href": "/hours-calculator.html",
+      "text": "Hours"
+    },
+    {
+      "href": "/gpa-calculator.html",
+      "text": "GPA"
+    },
+    {
+      "href": "/grade-calculator.html",
+      "text": "Grade"
+    },
+    {
+      "href": "/height-calculator.html",
+      "text": "Height"
+    },
+    {
+      "href": "/concrete-calculator.html",
+      "text": "Concrete"
+    },
+    {
+      "href": "/ip-subnet-calculator.html",
+      "text": "IP Subnet"
+    },
+    {
+      "href": "/bra-size-calculator.html",
+      "text": "Bra Size"
+    },
+    {
+      "href": "/password-generator.html",
+      "text": "Password Generator"
+    },
+    {
+      "href": "/dice-roller.html",
+      "text": "Dice Roller"
+    },
+    {
+      "href": "/conversion-calculator.html",
+      "text": "Conversion"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Time Calculator"
+}

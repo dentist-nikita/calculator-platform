@@ -1,0 +1,252 @@
+{
+  "path": "sleep-calculator.html",
+  "url": "https://www.calculator.net/sleep-calculator.html",
+  "status": 200,
+  "title": "Sleep Calculator",
+  "meta_description": "Calculator to compute the time to wake up or go to bed based on sleep cycle or duration of sleep required. Also learn more about sleep.",
+  "h1": "Sleep Calculator",
+  "headings": [
+    "Sleep Cycle Calculator",
+    "Sleep Length Calculator",
+    "Sleep cycles",
+    "REM and non-REM sleep",
+    "Sleep quality",
+    "How much sleep do I need?"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "wto",
+      "id": "wto1",
+      "default": "u",
+      "checked": true,
+      "placeholder": "",
+      "label": "wake up at"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "wto",
+      "id": "wto2",
+      "default": "d",
+      "checked": false,
+      "placeholder": "",
+      "label": "go to bed at"
+    },
+    {
+      "tag": "input",
+      "type": "number",
+      "name": "hour",
+      "id": "",
+      "default": "6",
+      "checked": false,
+      "placeholder": "",
+      "label": "wake up at go to bed at"
+    },
+    {
+      "tag": "input",
+      "type": "number",
+      "name": "min",
+      "id": "",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "wake up at go to bed at"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "ap",
+      "id": "",
+      "default": "AM",
+      "options": [
+        "AM",
+        "PM"
+      ],
+      "label": "wake up at go to bed at"
+    },
+    {
+      "tag": "input",
+      "type": "number",
+      "name": "clength",
+      "id": "",
+      "default": "90",
+      "checked": false,
+      "placeholder": "",
+      "label": ": AM PM Now 30 minutes later 1 hour later"
+    },
+    {
+      "tag": "input",
+      "type": "number",
+      "name": "ttsleep",
+      "id": "",
+      "default": "15",
+      "checked": false,
+      "placeholder": "",
+      "label": ": AM PM Now 30 minutes later 1 hour later"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "wantto",
+      "id": "wantto1",
+      "default": "u",
+      "checked": true,
+      "placeholder": "",
+      "label": "wake up at"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "wantto",
+      "id": "wantto2",
+      "default": "d",
+      "checked": false,
+      "placeholder": "",
+      "label": "go to bed at"
+    },
+    {
+      "tag": "input",
+      "type": "number",
+      "name": "hour1",
+      "id": "",
+      "default": "6",
+      "checked": false,
+      "placeholder": "",
+      "label": "wake up at go to bed at"
+    },
+    {
+      "tag": "input",
+      "type": "number",
+      "name": "min1",
+      "id": "",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "wake up at go to bed at"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "ampm",
+      "id": "",
+      "default": "AM",
+      "options": [
+        "AM",
+        "PM"
+      ],
+      "label": "wake up at go to bed at"
+    },
+    {
+      "tag": "input",
+      "type": "number",
+      "name": "hour2",
+      "id": "",
+      "default": "7",
+      "checked": false,
+      "placeholder": "",
+      "label": "I want to sleep for"
+    },
+    {
+      "tag": "input",
+      "type": "number",
+      "name": "min2",
+      "id": "",
+      "default": "30",
+      "checked": false,
+      "placeholder": "",
+      "label": "I want to sleep for"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "7\u20138 hours"
+    }
+  ],
+  "related_links_count": 19,
+  "related_links": [
+    {
+      "href": "/other-calculator.html",
+      "text": "other"
+    },
+    {
+      "href": "/hours-calculator.html",
+      "text": "Hours Calculator"
+    },
+    {
+      "href": "/age-calculator.html",
+      "text": "Age"
+    },
+    {
+      "href": "/date-calculator.html",
+      "text": "Date"
+    },
+    {
+      "href": "/time-calculator.html",
+      "text": "Time"
+    },
+    {
+      "href": "/gpa-calculator.html",
+      "text": "GPA"
+    },
+    {
+      "href": "/grade-calculator.html",
+      "text": "Grade"
+    },
+    {
+      "href": "/height-calculator.html",
+      "text": "Height"
+    },
+    {
+      "href": "/concrete-calculator.html",
+      "text": "Concrete"
+    },
+    {
+      "href": "/ip-subnet-calculator.html",
+      "text": "IP Subnet"
+    },
+    {
+      "href": "/bra-size-calculator.html",
+      "text": "Bra Size"
+    },
+    {
+      "href": "/password-generator.html",
+      "text": "Password Generator"
+    },
+    {
+      "href": "/dice-roller.html",
+      "text": "Dice Roller"
+    },
+    {
+      "href": "/conversion-calculator.html",
+      "text": "Conversion"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Sleep Calculator"
+}

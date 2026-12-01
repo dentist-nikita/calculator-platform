@@ -1,0 +1,247 @@
+{
+  "path": "base64-encode-decode.html",
+  "url": "https://www.calculator.net/base64-encode-decode.html",
+  "status": 200,
+  "title": "Base64 Encode / Decode",
+  "meta_description": "This free online tool can Base64-encode or decode text, images, and files directly in the browser without sending the data across the internet.",
+  "h1": "Base64 Encode / Decode",
+  "headings": [
+    "Base64 Encode / Decode an Image or File"
+  ],
+  "inputs": [
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cchar",
+      "id": "",
+      "default": "UTF-8",
+      "options": [
+        "UTF-8",
+        "ASCII",
+        "UTF-16",
+        "UTF-16BE",
+        "Big5 (Chinese)",
+        "GB 18030 (Chinese)",
+        "GB 2312 (Chinese)",
+        "EUC-JP (Japanese)",
+        "ISO-2022-JP (Japanese)",
+        "Shift JIS (Japanese)",
+        "EUC-KR (Korean)",
+        "CP866 (Russian)",
+        "KOI8-R (Russian)",
+        "KOI8-U (Ukrainian)",
+        "Macintosh (x-mac-roman)",
+        "Mac OS Cyrillic (x-mac-cyrillic)",
+        "ISO-8859-1 (Latin1/Western European)",
+        "ISO-8859-2 (Latin2/Eastern European)",
+        "ISO-8859-3 (Latin3/South European)",
+        "ISO-8859-4 (Latin4/North European)",
+        "ISO-8859-5 (Latin/Cyrillic)",
+        "ISO-8859-6 (Latin/Arabic)",
+        "ISO-8859-7 (Latin/Greek)",
+        "ISO-8859-8 (Latin/Hebrew)",
+        "ISO-8859-8-I (Latin/Hebrew)",
+        "ISO-8859-10 (Latin6/Nordic)",
+        "ISO-8859-13 (Latin7/Baltic Rim)",
+        "ISO-8859-14 (Latin8/Celtic)",
+        "ISO-8859-15 (Latin9/Western European)",
+        "ISO-8859-16 (Latin10/South-Eastern European)",
+        "Windows-874 (Thai)",
+        "Windows-1250 (Eastern European)",
+        "Windows-1251 (Cyrillic)",
+        "Windows-1252 (Western European)",
+        "Windows-1253 (Greek)",
+        "Windows-1254 (Turkish)",
+        "Windows-1255 (Hebrew)",
+        "Windows-1256 (Arabic)",
+        "Windows-1257 (Baltic)",
+        "Windows-1258 (Vietnamese)"
+      ],
+      "label": "Text to encode or decode:"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "coptype",
+      "id": "",
+      "default": "encode a file",
+      "options": [
+        "encode a file",
+        "decode a file"
+      ],
+      "label": "Character: UTF-8 ASCII UTF-16 UTF-16BE Big5 (Chinese) GB 18030 (Chinese) GB 2312"
+    },
+    {
+      "tag": "input",
+      "type": "file",
+      "name": "cFileInput",
+      "id": "cFileInput",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "I want to: encode a file decode a file"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cfiletype",
+      "id": "",
+      "default": "Text file",
+      "options": [
+        "Text file",
+        "Binary or Image"
+      ],
+      "label": "I want to: encode a file decode a file"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cchar",
+      "id": "",
+      "default": "UTF-8",
+      "options": [
+        "UTF-8",
+        "ASCII",
+        "UTF-16",
+        "UTF-16BE",
+        "Big5 (Chinese)",
+        "GB 18030 (Chinese)",
+        "GB 2312 (Chinese)",
+        "EUC-JP (Japanese)",
+        "ISO-2022-JP (Japanese)",
+        "Shift JIS (Japanese)",
+        "EUC-KR (Korean)",
+        "CP866 (Russian)",
+        "KOI8-R (Russian)",
+        "KOI8-U (Ukrainian)",
+        "Macintosh (x-mac-roman)",
+        "Mac OS Cyrillic (x-mac-cyrillic)",
+        "ISO-8859-1 (Latin1/Western European)",
+        "ISO-8859-2 (Latin2/Eastern European)",
+        "ISO-8859-3 (Latin3/South European)",
+        "ISO-8859-4 (Latin4/North European)",
+        "ISO-8859-5 (Latin/Cyrillic)",
+        "ISO-8859-6 (Latin/Arabic)",
+        "ISO-8859-7 (Latin/Greek)",
+        "ISO-8859-8 (Latin/Hebrew)",
+        "ISO-8859-8-I (Latin/Hebrew)",
+        "ISO-8859-10 (Latin6/Nordic)",
+        "ISO-8859-13 (Latin7/Baltic Rim)",
+        "ISO-8859-14 (Latin8/Celtic)",
+        "ISO-8859-15 (Latin9/Western European)",
+        "ISO-8859-16 (Latin10/South-Eastern European)",
+        "Windows-874 (Thai)",
+        "Windows-1250 (Eastern European)",
+        "Windows-1251 (Cyrillic)",
+        "Windows-1252 (Western European)",
+        "Windows-1253 (Greek)",
+        "Windows-1254 (Turkish)",
+        "Windows-1255 (Hebrew)",
+        "Windows-1256 (Arabic)",
+        "Windows-1257 (Baltic)",
+        "Windows-1258 (Vietnamese)"
+      ],
+      "label": "I want to: encode a file decode a file"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cFilename",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "I want to: encode a file decode a file"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "=="
+    }
+  ],
+  "related_links_count": 19,
+  "related_links": [
+    {
+      "href": "/other-calculator.html",
+      "text": "other"
+    },
+    {
+      "href": "/age-calculator.html",
+      "text": "Age"
+    },
+    {
+      "href": "/date-calculator.html",
+      "text": "Date"
+    },
+    {
+      "href": "/time-calculator.html",
+      "text": "Time"
+    },
+    {
+      "href": "/hours-calculator.html",
+      "text": "Hours"
+    },
+    {
+      "href": "/gpa-calculator.html",
+      "text": "GPA"
+    },
+    {
+      "href": "/grade-calculator.html",
+      "text": "Grade"
+    },
+    {
+      "href": "/height-calculator.html",
+      "text": "Height"
+    },
+    {
+      "href": "/concrete-calculator.html",
+      "text": "Concrete"
+    },
+    {
+      "href": "/ip-subnet-calculator.html",
+      "text": "IP Subnet"
+    },
+    {
+      "href": "/bra-size-calculator.html",
+      "text": "Bra Size"
+    },
+    {
+      "href": "/password-generator.html",
+      "text": "Password Generator"
+    },
+    {
+      "href": "/dice-roller.html",
+      "text": "Dice Roller"
+    },
+    {
+      "href": "/conversion-calculator.html",
+      "text": "Conversion"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Base64 Encode / Decode"
+}

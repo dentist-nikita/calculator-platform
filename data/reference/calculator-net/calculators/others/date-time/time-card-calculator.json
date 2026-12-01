@@ -1,0 +1,501 @@
+{
+  "path": "time-card-calculator.html",
+  "url": "https://www.calculator.net/time-card-calculator.html",
+  "status": 200,
+  "title": "Time Card Calculator",
+  "meta_description": "This free time card calculator generates weekly time reports based on provided work times and hourly rates. It can account for various overtime situations.",
+  "h1": "Time Card Calculator",
+  "headings": [
+    "Wages and Overtime",
+    "Exempt vs. non-exempt employees",
+    "Brief history of time cards/clocks"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "label1",
+      "id": "",
+      "default": "Monday",
+      "checked": false,
+      "placeholder": "",
+      "label": "BreakDeduction"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "from11",
+      "id": "",
+      "default": "8:30AM",
+      "checked": false,
+      "placeholder": "",
+      "label": "BreakDeduction"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "to11",
+      "id": "",
+      "default": "5:00PM",
+      "checked": false,
+      "placeholder": "",
+      "label": "BreakDeduction"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "rate11",
+      "id": "",
+      "default": "0:30",
+      "checked": false,
+      "placeholder": "",
+      "label": "BreakDeduction"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "label2",
+      "id": "",
+      "default": "Tuesday",
+      "checked": false,
+      "placeholder": "",
+      "label": "BreakDeduction"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "from12",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "BreakDeduction"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "to12",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "BreakDeduction"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "rate12",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "BreakDeduction"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "label3",
+      "id": "",
+      "default": "Wednesday",
+      "checked": false,
+      "placeholder": "",
+      "label": "BreakDeduction"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "from13",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "BreakDeduction"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "to13",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "BreakDeduction"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "rate13",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "BreakDeduction"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "label4",
+      "id": "",
+      "default": "Thursday",
+      "checked": false,
+      "placeholder": "",
+      "label": "BreakDeduction"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "from14",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "BreakDeduction"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "to14",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "BreakDeduction"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "rate14",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "BreakDeduction"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "label5",
+      "id": "",
+      "default": "Friday",
+      "checked": false,
+      "placeholder": "",
+      "label": "BreakDeduction"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "from15",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "BreakDeduction"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "to15",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "BreakDeduction"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "rate15",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "BreakDeduction"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "label6",
+      "id": "",
+      "default": "Saturday",
+      "checked": false,
+      "placeholder": "",
+      "label": "BreakDeduction"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "from16",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "BreakDeduction"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "to16",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "BreakDeduction"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "rate16",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "BreakDeduction"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "label7",
+      "id": "",
+      "default": "Sunday",
+      "checked": false,
+      "placeholder": "",
+      "label": "BreakDeduction"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "from17",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "BreakDeduction"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "to17",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "BreakDeduction"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "rate17",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "BreakDeduction"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "crt",
+      "id": "",
+      "default": "No Round",
+      "options": [
+        "No Round",
+        "Round to the nearest 5 minutes",
+        "Round to the nearest 10 minutes",
+        "Round to the nearest 15 minutes",
+        "Round to the nearest 30 minutes",
+        "Round to the nearest hour"
+      ],
+      "label": "Round Time:"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "repheader",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Report Header:"
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "name": "usepayment",
+      "id": "usepayment",
+      "default": "1",
+      "checked": false,
+      "placeholder": "",
+      "label": "Include payment information"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "payrate",
+      "id": "",
+      "default": "35",
+      "checked": false,
+      "placeholder": "",
+      "label": "Report Notes:"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "cpo",
+      "id": "cpo1",
+      "default": "n",
+      "checked": false,
+      "placeholder": "",
+      "label": "No overtime rate, pay base rate for overtime worked"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "cpo",
+      "id": "cpo4",
+      "default": "nd",
+      "checked": false,
+      "placeholder": "",
+      "label": "No overtime pay, pay max hours per day"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "oth3",
+      "id": "",
+      "default": "8",
+      "checked": false,
+      "placeholder": "",
+      "label": "Report Notes:"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "cpo",
+      "id": "cpo5",
+      "default": "nw",
+      "checked": false,
+      "placeholder": "",
+      "label": "No overtime pay, pay max hours per week"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "oth4",
+      "id": "",
+      "default": "40",
+      "checked": false,
+      "placeholder": "",
+      "label": "Report Notes:"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "cpo",
+      "id": "cpo2",
+      "default": "d",
+      "checked": false,
+      "placeholder": "",
+      "label": "Overtime pay after hours per day"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "oth1",
+      "id": "",
+      "default": "8",
+      "checked": false,
+      "placeholder": "",
+      "label": "Report Notes:"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "cpo",
+      "id": "cpo3",
+      "default": "w",
+      "checked": true,
+      "placeholder": "",
+      "label": "Overtime pay after hours per week"
+    }
+  ],
+  "related_links_count": 19,
+  "related_links": [
+    {
+      "href": "/other-calculator.html",
+      "text": "other"
+    },
+    {
+      "href": "/age-calculator.html",
+      "text": "Age"
+    },
+    {
+      "href": "/date-calculator.html",
+      "text": "Date"
+    },
+    {
+      "href": "/time-calculator.html",
+      "text": "Time"
+    },
+    {
+      "href": "/hours-calculator.html",
+      "text": "Hours"
+    },
+    {
+      "href": "/gpa-calculator.html",
+      "text": "GPA"
+    },
+    {
+      "href": "/grade-calculator.html",
+      "text": "Grade"
+    },
+    {
+      "href": "/height-calculator.html",
+      "text": "Height"
+    },
+    {
+      "href": "/concrete-calculator.html",
+      "text": "Concrete"
+    },
+    {
+      "href": "/ip-subnet-calculator.html",
+      "text": "IP Subnet"
+    },
+    {
+      "href": "/bra-size-calculator.html",
+      "text": "Bra Size"
+    },
+    {
+      "href": "/password-generator.html",
+      "text": "Password Generator"
+    },
+    {
+      "href": "/dice-roller.html",
+      "text": "Dice Roller"
+    },
+    {
+      "href": "/conversion-calculator.html",
+      "text": "Conversion"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Time Card Calculator"
+}

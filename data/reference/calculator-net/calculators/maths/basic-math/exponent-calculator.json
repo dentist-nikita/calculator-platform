@@ -1,0 +1,118 @@
+{
+  "path": "exponent-calculator.html",
+  "url": "https://www.calculator.net/exponent-calculator.html",
+  "status": 200,
+  "title": "Exponent Calculator",
+  "meta_description": "This free exponent calculator determines the result of exponentiation, including expressions that use the irrational number e as a base.",
+  "h1": "Exponent Calculator",
+  "headings": [
+    "What is an exponent?",
+    "Basic exponent laws and rules"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "base",
+      "id": "base",
+      "default": "2",
+      "checked": false,
+      "placeholder": "",
+      "label": ""
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "exponent",
+      "id": "",
+      "default": "5",
+      "checked": false,
+      "placeholder": "",
+      "label": "^"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "fresult",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "^"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "25"
+    }
+  ],
+  "related_links_count": 15,
+  "related_links": [
+    {
+      "href": "/math-calculator.html",
+      "text": "math"
+    },
+    {
+      "href": "/scientific-calculator.html",
+      "text": "Scientific Calculator"
+    },
+    {
+      "href": "/log-calculator.html",
+      "text": "Log Calculator"
+    },
+    {
+      "href": "/root-calculator.html",
+      "text": "Root Calculator"
+    },
+    {
+      "href": "/fraction-calculator.html",
+      "text": "Fraction"
+    },
+    {
+      "href": "/percent-calculator.html",
+      "text": "Percentage"
+    },
+    {
+      "href": "/triangle-calculator.html",
+      "text": "Triangle"
+    },
+    {
+      "href": "/volume-calculator.html",
+      "text": "Volume"
+    },
+    {
+      "href": "/standard-deviation-calculator.html",
+      "text": "Standard Deviation"
+    },
+    {
+      "href": "/random-number-generator.html",
+      "text": "Random Number Generator"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Exponent Calculator"
+}

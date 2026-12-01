@@ -1,0 +1,505 @@
+{
+  "path": "commission-calculator.html",
+  "url": "https://www.calculator.net/commission-calculator.html",
+  "status": 200,
+  "title": "Commission Calculator",
+  "meta_description": "Free calculator to compute simple percentage commission, tiered commission, or commission that includes a base amount.",
+  "h1": "Commission Calculator",
+  "headings": [
+    "Tiered Commission Calculator",
+    "What is a commission?",
+    "Different commission structures"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "price",
+      "id": "price",
+      "default": "200000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Sales Price"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "rate",
+      "id": "",
+      "default": "3",
+      "checked": false,
+      "placeholder": "",
+      "label": "Commission Rate"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "commission",
+      "id": "commission",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Commission"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "price2",
+      "id": "",
+      "default": "200000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Commission"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "hasbc",
+      "id": "hasbc1",
+      "default": "y",
+      "checked": false,
+      "placeholder": "",
+      "label": "Yes"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "hasbc",
+      "id": "hasbc2",
+      "default": "n",
+      "checked": true,
+      "placeholder": "",
+      "label": "No"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "bc",
+      "id": "",
+      "default": "1000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Commission"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "bcunit",
+      "id": "",
+      "default": "$",
+      "options": [
+        "%",
+        "$"
+      ],
+      "label": "Commission"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "varyc",
+      "id": "varyc1",
+      "default": "y",
+      "checked": true,
+      "placeholder": "",
+      "label": "Yes"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "varyc",
+      "id": "varyc2",
+      "default": "n",
+      "checked": false,
+      "placeholder": "",
+      "label": "No"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "fc",
+      "id": "",
+      "default": "3",
+      "checked": false,
+      "placeholder": "",
+      "label": "Commission"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "fcunit",
+      "id": "",
+      "default": "%",
+      "options": [
+        "%",
+        "$"
+      ],
+      "label": "Commission"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "t1",
+      "id": "",
+      "default": "20000",
+      "checked": false,
+      "placeholder": "",
+      "label": "$0"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c1",
+      "id": "",
+      "default": "3",
+      "checked": false,
+      "placeholder": "",
+      "label": "$0"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "u1",
+      "id": "",
+      "default": "%",
+      "options": [
+        "%",
+        "$"
+      ],
+      "label": "$0"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "t2",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "$20,000"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c2",
+      "id": "",
+      "default": "5",
+      "checked": false,
+      "placeholder": "",
+      "label": "$20,000"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "u2",
+      "id": "",
+      "default": "%",
+      "options": [
+        "%",
+        "$"
+      ],
+      "label": "$20,000"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "t3",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "%$"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c3",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "%$"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "u3",
+      "id": "",
+      "default": "%",
+      "options": [
+        "%",
+        "$"
+      ],
+      "label": "%$"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "t4",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "%$"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c4",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "%$"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "u4",
+      "id": "",
+      "default": "%",
+      "options": [
+        "%",
+        "$"
+      ],
+      "label": "%$"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "t5",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "%$"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c5",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "%$"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "u5",
+      "id": "",
+      "default": "%",
+      "options": [
+        "%",
+        "$"
+      ],
+      "label": "%$"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "t6",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "%$"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c6",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "%$"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "u6",
+      "id": "",
+      "default": "%",
+      "options": [
+        "%",
+        "$"
+      ],
+      "label": "%$"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "t7",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "%$"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c7",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "%$"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "u7",
+      "id": "",
+      "default": "%",
+      "options": [
+        "%",
+        "$"
+      ],
+      "label": "%$"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "t8",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "%$"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c8",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "%$"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "u8",
+      "id": "",
+      "default": "%",
+      "options": [
+        "%",
+        "$"
+      ],
+      "label": "%$"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "%$"
+    }
+  ],
+  "related_links_count": 24,
+  "related_links": [
+    {
+      "href": "/financial-calculator.html",
+      "text": "financial"
+    },
+    {
+      "href": "/mortgage-calculator.html",
+      "text": "Mortgage"
+    },
+    {
+      "href": "/loan-calculator.html",
+      "text": "Loan"
+    },
+    {
+      "href": "/auto-loan-calculator.html",
+      "text": "Auto Loan"
+    },
+    {
+      "href": "/interest-calculator.html",
+      "text": "Interest"
+    },
+    {
+      "href": "/payment-calculator.html",
+      "text": "Payment"
+    },
+    {
+      "href": "/retirement-calculator.html",
+      "text": "Retirement"
+    },
+    {
+      "href": "/amortization-calculator.html",
+      "text": "Amortization"
+    },
+    {
+      "href": "/investment-calculator.html",
+      "text": "Investment"
+    },
+    {
+      "href": "/currency-calculator.html",
+      "text": "Currency"
+    },
+    {
+      "href": "/inflation-calculator.html",
+      "text": "Inflation"
+    },
+    {
+      "href": "/finance-calculator.html",
+      "text": "Finance"
+    },
+    {
+      "href": "/mortgage-payoff-calculator.html",
+      "text": "Mortgage Payoff"
+    },
+    {
+      "href": "/tax-calculator.html",
+      "text": "Income Tax"
+    },
+    {
+      "href": "/compound-interest-calculator.html",
+      "text": "Compound Interest"
+    },
+    {
+      "href": "/salary-calculator.html",
+      "text": "Salary"
+    },
+    {
+      "href": "/401k-calculator.html",
+      "text": "401K"
+    },
+    {
+      "href": "/interest-rate-calculator.html",
+      "text": "Interest Rate"
+    },
+    {
+      "href": "/sales-tax-calculator.html",
+      "text": "Sales Tax"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Commission Calculator"
+}

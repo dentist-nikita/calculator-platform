@@ -1,0 +1,192 @@
+{
+  "path": "lease-calculator.html",
+  "url": "https://www.calculator.net/lease-calculator.html",
+  "status": 200,
+  "title": "Lease Calculator",
+  "meta_description": "Free lease calculator to find the monthly payment or effective interest rate as well as interest cost of a lease. Also, gain some knowledge about leasing.",
+  "h1": "Lease Calculator",
+  "headings": [
+    "Result",
+    "What is a Lease?",
+    "Residual Value",
+    "Leasing a Car",
+    "Business Leasing",
+    "Leasing Real Estate"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cloanamount",
+      "id": "cloanamount",
+      "default": "20000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Asset Value"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cresidualvalue",
+      "id": "cresidualvalue",
+      "default": "8000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Residual Value"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cloantermy",
+      "id": "cloantermy",
+      "default": "3",
+      "checked": false,
+      "placeholder": "",
+      "label": "Lease Term"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cloantermm",
+      "id": "cloantermm",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Lease Term"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cinterestrate",
+      "id": "cinterestrate",
+      "default": "6",
+      "checked": false,
+      "placeholder": "",
+      "label": "Interest Rate"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cmonthlypay",
+      "id": "cmonthlypay",
+      "default": "400",
+      "checked": false,
+      "placeholder": "",
+      "label": "Monthly Payment"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "$2,582.28"
+    }
+  ],
+  "related_links_count": 26,
+  "related_links": [
+    {
+      "href": "/financial-calculator.html",
+      "text": "financial"
+    },
+    {
+      "href": "/auto-lease-calculator.html",
+      "text": "Auto Lease Calculator"
+    },
+    {
+      "href": "/auto-loan-calculator.html",
+      "text": "Auto Loan Calculator"
+    },
+    {
+      "href": "/depreciation-calculator.html",
+      "text": "Depreciation Calculator"
+    },
+    {
+      "href": "/mortgage-calculator.html",
+      "text": "Mortgage"
+    },
+    {
+      "href": "/loan-calculator.html",
+      "text": "Loan"
+    },
+    {
+      "href": "/interest-calculator.html",
+      "text": "Interest"
+    },
+    {
+      "href": "/payment-calculator.html",
+      "text": "Payment"
+    },
+    {
+      "href": "/retirement-calculator.html",
+      "text": "Retirement"
+    },
+    {
+      "href": "/amortization-calculator.html",
+      "text": "Amortization"
+    },
+    {
+      "href": "/investment-calculator.html",
+      "text": "Investment"
+    },
+    {
+      "href": "/currency-calculator.html",
+      "text": "Currency"
+    },
+    {
+      "href": "/inflation-calculator.html",
+      "text": "Inflation"
+    },
+    {
+      "href": "/finance-calculator.html",
+      "text": "Finance"
+    },
+    {
+      "href": "/mortgage-payoff-calculator.html",
+      "text": "Mortgage Payoff"
+    },
+    {
+      "href": "/tax-calculator.html",
+      "text": "Income Tax"
+    },
+    {
+      "href": "/compound-interest-calculator.html",
+      "text": "Compound Interest"
+    },
+    {
+      "href": "/salary-calculator.html",
+      "text": "Salary"
+    },
+    {
+      "href": "/401k-calculator.html",
+      "text": "401K"
+    },
+    {
+      "href": "/interest-rate-calculator.html",
+      "text": "Interest Rate"
+    },
+    {
+      "href": "/sales-tax-calculator.html",
+      "text": "Sales Tax"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    }
+  ],
+  "catalog_name": "Lease Calculator"
+}

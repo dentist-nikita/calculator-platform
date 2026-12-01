@@ -1,0 +1,265 @@
+{
+  "path": "refinance-calculator.html",
+  "url": "https://www.calculator.net/refinance-calculator.html",
+  "status": 200,
+  "title": "Refinance Calculator",
+  "meta_description": "Free calculator to plan the refinancing of loans by comparing existing and refinanced loans side by side, with options for cash out, mortgage points, and fees.",
+  "h1": "Refinance Calculator",
+  "headings": [
+    "What is Loan Refinancing?",
+    "Reasons to Refinance",
+    "Refinance Mortgages",
+    "Refinance Student Loans",
+    "Refinance Car Loans",
+    "Refinance Credit Cards",
+    "Refinance Personal Loans"
+  ],
+  "inputs": [
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cloandata",
+      "id": "",
+      "default": "I know my remaining balance",
+      "options": [
+        "I know my remaining balance",
+        "I know the original loan amount"
+      ],
+      "label": "Current loan"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "crbalance",
+      "id": "crbalance",
+      "default": "250000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Remaining balance"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cmpay",
+      "id": "cmpay",
+      "default": "1800",
+      "checked": false,
+      "placeholder": "",
+      "label": "Monthly payment"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cloanamount",
+      "id": "cloanamount",
+      "default": "300000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Original loan amount"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cloanterm",
+      "id": "cloanterm",
+      "default": "30",
+      "checked": false,
+      "placeholder": "",
+      "label": "Loan term"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cyears",
+      "id": "cyears",
+      "default": "20",
+      "checked": false,
+      "placeholder": "",
+      "label": "Time remaining"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cmonths",
+      "id": "cmonths",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Time remaining"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cinterestrate",
+      "id": "cinterestrate",
+      "default": "7",
+      "checked": false,
+      "placeholder": "",
+      "label": "Interest rate"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cnyears",
+      "id": "cnyears",
+      "default": "20",
+      "checked": false,
+      "placeholder": "",
+      "label": "New loan term"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cninterestrate",
+      "id": "cninterestrate",
+      "default": "6",
+      "checked": false,
+      "placeholder": "",
+      "label": "Interest rate"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cpoints",
+      "id": "cpoints",
+      "default": "2",
+      "checked": false,
+      "placeholder": "",
+      "label": "Points"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ccosts",
+      "id": "ccosts",
+      "default": "1500",
+      "checked": false,
+      "placeholder": "",
+      "label": "Costs and fees"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ccashout",
+      "id": "ccashout",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Cash out amount"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Cash out amount"
+    }
+  ],
+  "related_links_count": 32,
+  "related_links": [
+    {
+      "href": "/financial-calculator.html",
+      "text": "financial"
+    },
+    {
+      "href": "/mortgage-calculator.html",
+      "text": "Mortgage Calculator"
+    },
+    {
+      "href": "/mortgage-payoff-calculator.html",
+      "text": "Mortgage Payoff Calculator"
+    },
+    {
+      "href": "/apr-calculator.html",
+      "text": "APR Calculator"
+    },
+    {
+      "href": "/debt-consolidation-calculator.html",
+      "text": "Debt Consolidation Calculator"
+    },
+    {
+      "href": "/debt-payoff-calculator.html",
+      "text": "Debt Payoff Calculator"
+    },
+    {
+      "href": "/fha-loan-calculator.html",
+      "text": "FHA Loan Calculator"
+    },
+    {
+      "href": "/student-loan-calculator.html",
+      "text": "Student Loan Calculator"
+    },
+    {
+      "href": "/auto-loan-calculator.html",
+      "text": "Auto Loan Calculator"
+    },
+    {
+      "href": "/credit-card-calculator.html",
+      "text": "Credit Card Calculator"
+    },
+    {
+      "href": "/credit-card-payoff-calculator.html",
+      "text": "Credit Cards Payoff Calculator"
+    },
+    {
+      "href": "/personal-loan-calculator.html",
+      "text": "Personal Loan Calculator"
+    },
+    {
+      "href": "/loan-calculator.html",
+      "text": "Loan"
+    },
+    {
+      "href": "/interest-calculator.html",
+      "text": "Interest"
+    },
+    {
+      "href": "/payment-calculator.html",
+      "text": "Payment"
+    },
+    {
+      "href": "/retirement-calculator.html",
+      "text": "Retirement"
+    },
+    {
+      "href": "/amortization-calculator.html",
+      "text": "Amortization"
+    },
+    {
+      "href": "/investment-calculator.html",
+      "text": "Investment"
+    },
+    {
+      "href": "/currency-calculator.html",
+      "text": "Currency"
+    },
+    {
+      "href": "/inflation-calculator.html",
+      "text": "Inflation"
+    },
+    {
+      "href": "/finance-calculator.html",
+      "text": "Finance"
+    },
+    {
+      "href": "/tax-calculator.html",
+      "text": "Income Tax"
+    },
+    {
+      "href": "/compound-interest-calculator.html",
+      "text": "Compound Interest"
+    },
+    {
+      "href": "/salary-calculator.html",
+      "text": "Salary"
+    },
+    {
+      "href": "/401k-calculator.html",
+      "text": "401K"
+    }
+  ],
+  "catalog_name": "Refinance Calculator"
+}

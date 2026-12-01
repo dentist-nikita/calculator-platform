@@ -1,0 +1,170 @@
+{
+  "path": "slope-calculator.html",
+  "url": "https://www.calculator.net/slope-calculator.html",
+  "status": 200,
+  "title": "Slope Calculator",
+  "meta_description": "This slope calculator solves for parameters involving slope and the equation of a line. It takes inputs of two known points, or one known point and the slope.",
+  "h1": "Slope Calculator",
+  "headings": [
+    "If the 2 Points are Known",
+    "If 1 Point and the Slope are Known"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "x11",
+      "id": "",
+      "default": "1",
+      "checked": false,
+      "placeholder": "",
+      "label": "Y2"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "y11",
+      "id": "",
+      "default": "1",
+      "checked": false,
+      "placeholder": "",
+      "label": "Y2"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "x12",
+      "id": "",
+      "default": "2",
+      "checked": false,
+      "placeholder": "",
+      "label": "Y2"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "y12",
+      "id": "",
+      "default": "2",
+      "checked": false,
+      "placeholder": "",
+      "label": "Y2"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "x21",
+      "id": "",
+      "default": "1",
+      "checked": false,
+      "placeholder": "",
+      "label": "X1 ="
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "y21",
+      "id": "",
+      "default": "1",
+      "checked": false,
+      "placeholder": "",
+      "label": "Y1 ="
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "d2",
+      "id": "",
+      "default": "5",
+      "checked": false,
+      "placeholder": "",
+      "label": "distance (d) ="
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "m2",
+      "id": "",
+      "default": "0.75",
+      "checked": false,
+      "placeholder": "",
+      "label": "slope (m) ="
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "th2",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "slope (m) ="
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": ") = 53.13\u00b0"
+    }
+  ],
+  "related_links_count": 13,
+  "related_links": [
+    {
+      "href": "/math-calculator.html",
+      "text": "math"
+    },
+    {
+      "href": "/triangle-calculator.html",
+      "text": "Triangle Calculator"
+    },
+    {
+      "href": "/scientific-calculator.html",
+      "text": "Scientific"
+    },
+    {
+      "href": "/fraction-calculator.html",
+      "text": "Fraction"
+    },
+    {
+      "href": "/percent-calculator.html",
+      "text": "Percentage"
+    },
+    {
+      "href": "/volume-calculator.html",
+      "text": "Volume"
+    },
+    {
+      "href": "/standard-deviation-calculator.html",
+      "text": "Standard Deviation"
+    },
+    {
+      "href": "/random-number-generator.html",
+      "text": "Random Number Generator"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Slope Calculator"
+}

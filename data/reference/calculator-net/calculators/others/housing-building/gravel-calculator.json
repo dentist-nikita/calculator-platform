@@ -1,0 +1,362 @@
+{
+  "path": "gravel-calculator.html",
+  "url": "https://www.calculator.net/gravel-calculator.html",
+  "status": 200,
+  "title": "Gravel Calculator",
+  "meta_description": "This free gravel calculator estimates the amount of gravel needed to cover an area. It can also estimate the cost.",
+  "h1": "Gravel Calculator",
+  "headings": [
+    "How much gravel do I need?",
+    "What is gravel used for?",
+    "Types of gravel"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "areasetting",
+      "id": "areasetting1",
+      "default": "a",
+      "checked": true,
+      "placeholder": "",
+      "label": "Use total area"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "areasetting",
+      "id": "areasetting2",
+      "default": "r",
+      "checked": false,
+      "placeholder": "",
+      "label": "Rectangle"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "areasetting",
+      "id": "areasetting3",
+      "default": "c",
+      "checked": false,
+      "placeholder": "",
+      "label": "Circle"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "totalarea",
+      "id": "",
+      "default": "200",
+      "checked": false,
+      "placeholder": "",
+      "label": "Area to Cover:"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "totalareaunit",
+      "id": "",
+      "default": "square meters",
+      "options": [
+        "square feet",
+        "square meters",
+        "square yards",
+        "acres"
+      ],
+      "label": "Area to Cover:"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "totallength",
+      "id": "",
+      "default": "20",
+      "checked": false,
+      "placeholder": "",
+      "label": "Length"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "totallengthunit",
+      "id": "",
+      "default": "meters",
+      "options": [
+        "feet",
+        "meters",
+        "inches",
+        "cm",
+        "yards"
+      ],
+      "label": "Length"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "totalwidth",
+      "id": "",
+      "default": "15",
+      "checked": false,
+      "placeholder": "",
+      "label": "Width"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "totalwidthunit",
+      "id": "",
+      "default": "meters",
+      "options": [
+        "feet",
+        "meters",
+        "inches",
+        "cm",
+        "yards"
+      ],
+      "label": "Width"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "totaldiameter",
+      "id": "",
+      "default": "10",
+      "checked": false,
+      "placeholder": "",
+      "label": "Diameter:"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "totaldiameterunit",
+      "id": "",
+      "default": "meters",
+      "options": [
+        "feet",
+        "meters",
+        "inches",
+        "cm",
+        "yards"
+      ],
+      "label": "Diameter:"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "gdepth",
+      "id": "",
+      "default": "3",
+      "checked": false,
+      "placeholder": "",
+      "label": "Depth of Gravel:"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "gdepthunit",
+      "id": "",
+      "default": "cm",
+      "options": [
+        "inches",
+        "cm",
+        "feet",
+        "meters",
+        "yards"
+      ],
+      "label": "Depth of Gravel:"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "gdensityselect",
+      "id": "",
+      "default": "Gravel (0.2 - 2\" or 0.5 - 5 cm)",
+      "options": [
+        "Gravel (0.2 - 2\" or 0.5 - 5 cm)",
+        "Gravel with sand",
+        "Dry sand",
+        "Wet sand",
+        "Use your own density"
+      ],
+      "label": "Gravel Density:"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "gdensity",
+      "id": "",
+      "default": "1600",
+      "checked": false,
+      "placeholder": "",
+      "label": "Gravel Density:"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "gdensityunit",
+      "id": "",
+      "default": "kg/m\u00b3",
+      "options": [
+        "kg/m\u00b3",
+        "g/cm\u00b3",
+        "lbs/ft\u00b3"
+      ],
+      "label": "Gravel Density:"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "price",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Price (optional):"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "priceunit",
+      "id": "",
+      "default": "per kg",
+      "options": [
+        "per cubic foot",
+        "per cubic yard",
+        "per cubic meter",
+        "per liter",
+        "per pound",
+        "per short ton",
+        "per kg",
+        "per metric ton",
+        "per bag"
+      ],
+      "label": "Price (optional):"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "gbagsize",
+      "id": "",
+      "default": "1",
+      "checked": false,
+      "placeholder": "",
+      "label": "Price (optional):"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "gbagsizeunit",
+      "id": "",
+      "default": "kg per bag",
+      "options": [
+        "cubic feet per bag",
+        "lbs per bag",
+        "liter per bag",
+        "kg per bag"
+      ],
+      "label": "Price (optional):"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "per cubic foot per cubic yard per cubic meter per liter per pound per short ton "
+    }
+  ],
+  "related_links_count": 22,
+  "related_links": [
+    {
+      "href": "/other-calculator.html",
+      "text": "other"
+    },
+    {
+      "href": "/volume-calculator.html",
+      "text": "Volume Calculator"
+    },
+    {
+      "href": "/square-footage-calculator.html",
+      "text": "Square Footage Calculator"
+    },
+    {
+      "href": "/area-calculator.html",
+      "text": "Area Calculator"
+    },
+    {
+      "href": "/age-calculator.html",
+      "text": "Age"
+    },
+    {
+      "href": "/date-calculator.html",
+      "text": "Date"
+    },
+    {
+      "href": "/time-calculator.html",
+      "text": "Time"
+    },
+    {
+      "href": "/hours-calculator.html",
+      "text": "Hours"
+    },
+    {
+      "href": "/gpa-calculator.html",
+      "text": "GPA"
+    },
+    {
+      "href": "/grade-calculator.html",
+      "text": "Grade"
+    },
+    {
+      "href": "/height-calculator.html",
+      "text": "Height"
+    },
+    {
+      "href": "/concrete-calculator.html",
+      "text": "Concrete"
+    },
+    {
+      "href": "/ip-subnet-calculator.html",
+      "text": "IP Subnet"
+    },
+    {
+      "href": "/bra-size-calculator.html",
+      "text": "Bra Size"
+    },
+    {
+      "href": "/password-generator.html",
+      "text": "Password Generator"
+    },
+    {
+      "href": "/dice-roller.html",
+      "text": "Dice Roller"
+    },
+    {
+      "href": "/conversion-calculator.html",
+      "text": "Conversion"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Gravel Calculator"
+}

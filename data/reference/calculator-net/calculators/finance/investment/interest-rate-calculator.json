@@ -1,0 +1,167 @@
+{
+  "path": "interest-rate-calculator.html",
+  "url": "https://www.calculator.net/interest-rate-calculator.html",
+  "status": 200,
+  "title": "Interest Rate Calculator",
+  "meta_description": "Free online calculator to find the interest rate as well as the total interest cost of an amortized loan with a fixed monthly payback amount.",
+  "h1": "Interest Rate Calculator",
+  "headings": [
+    "Results",
+    "What is Interest Rate?",
+    "Uncontrollable Economic Factors that Affect Interest Rate",
+    "Controllable Factors that Determine Interest Rate",
+    "Real Interest Rate"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cloanamount",
+      "id": "cloanamount",
+      "default": "32000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Loan amount"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cloanterm",
+      "id": "cloanterm",
+      "default": "3",
+      "checked": false,
+      "placeholder": "",
+      "label": "Loan term"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cloantermmonth",
+      "id": "cloantermmonth",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Loan term"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cmonthlypay",
+      "id": "cmonthlypay",
+      "default": "960",
+      "checked": false,
+      "placeholder": "",
+      "label": "Monthly payment"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "$2,560.00"
+    }
+  ],
+  "related_links_count": 24,
+  "related_links": [
+    {
+      "href": "/financial-calculator.html",
+      "text": "financial"
+    },
+    {
+      "href": "/interest-calculator.html",
+      "text": "Interest Calculator"
+    },
+    {
+      "href": "/compound-interest-calculator.html",
+      "text": "Compound Interest Calculator"
+    },
+    {
+      "href": "/apr-calculator.html",
+      "text": "APR Calculator"
+    },
+    {
+      "href": "/inflation-calculator.html",
+      "text": "Inflation Calculator"
+    },
+    {
+      "href": "/mortgage-calculator.html",
+      "text": "Mortgage"
+    },
+    {
+      "href": "/loan-calculator.html",
+      "text": "Loan"
+    },
+    {
+      "href": "/auto-loan-calculator.html",
+      "text": "Auto Loan"
+    },
+    {
+      "href": "/payment-calculator.html",
+      "text": "Payment"
+    },
+    {
+      "href": "/retirement-calculator.html",
+      "text": "Retirement"
+    },
+    {
+      "href": "/amortization-calculator.html",
+      "text": "Amortization"
+    },
+    {
+      "href": "/investment-calculator.html",
+      "text": "Investment"
+    },
+    {
+      "href": "/currency-calculator.html",
+      "text": "Currency"
+    },
+    {
+      "href": "/finance-calculator.html",
+      "text": "Finance"
+    },
+    {
+      "href": "/mortgage-payoff-calculator.html",
+      "text": "Mortgage Payoff"
+    },
+    {
+      "href": "/tax-calculator.html",
+      "text": "Income Tax"
+    },
+    {
+      "href": "/salary-calculator.html",
+      "text": "Salary"
+    },
+    {
+      "href": "/401k-calculator.html",
+      "text": "401K"
+    },
+    {
+      "href": "/sales-tax-calculator.html",
+      "text": "Sales Tax"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Interest Rate Calculator"
+}

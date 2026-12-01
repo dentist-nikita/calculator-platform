@@ -1,0 +1,109 @@
+{
+  "path": "permutation-and-combination-calculator.html",
+  "url": "https://www.calculator.net/permutation-and-combination-calculator.html",
+  "status": 200,
+  "title": "Permutation and Combination Calculator",
+  "meta_description": "This free calculator can compute the number of possible permutations and combinations when selecting r elements from a set of n elements.",
+  "h1": "Permutation and Combination Calculator",
+  "headings": [
+    "Result",
+    "Permutations",
+    "Combinations"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cnv",
+      "id": "",
+      "default": "6",
+      "checked": false,
+      "placeholder": "",
+      "label": "Total Amount in a Set (n)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "crv",
+      "id": "",
+      "default": "2",
+      "checked": false,
+      "placeholder": "",
+      "label": "Amount in each Sub-Set (r)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "r! \u00d7 (n - 1)!"
+    }
+  ],
+  "related_links_count": 15,
+  "related_links": [
+    {
+      "href": "/math-calculator.html",
+      "text": "math"
+    },
+    {
+      "href": "/probability-calculator.html",
+      "text": "Probability Calculator"
+    },
+    {
+      "href": "/sample-size-calculator.html",
+      "text": "Sample Size Calculator"
+    },
+    {
+      "href": "/scientific-calculator.html",
+      "text": "Scientific"
+    },
+    {
+      "href": "/fraction-calculator.html",
+      "text": "Fraction"
+    },
+    {
+      "href": "/percent-calculator.html",
+      "text": "Percentage"
+    },
+    {
+      "href": "/triangle-calculator.html",
+      "text": "Triangle"
+    },
+    {
+      "href": "/volume-calculator.html",
+      "text": "Volume"
+    },
+    {
+      "href": "/standard-deviation-calculator.html",
+      "text": "Standard Deviation"
+    },
+    {
+      "href": "/random-number-generator.html",
+      "text": "Random Number Generator"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Permutation and Combination Calculator"
+}

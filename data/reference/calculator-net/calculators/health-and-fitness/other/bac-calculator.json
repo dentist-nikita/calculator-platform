@@ -1,0 +1,346 @@
+{
+  "path": "bac-calculator.html",
+  "url": "https://www.calculator.net/bac-calculator.html",
+  "status": 200,
+  "title": "BAC Calculator",
+  "meta_description": "Online calculator to estimate the Blood Alcohol Concentration (BAC) level based on the amount of alcohol consumed, the time elapsed, gender, and body weight.",
+  "h1": "Blood Alcohol Concentration (BAC) Calculator",
+  "headings": [
+    "Alcohol and health",
+    "Effects by blood alcohol concentration"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "csex",
+      "id": "csex1",
+      "default": "m",
+      "checked": true,
+      "placeholder": "",
+      "label": "Male"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "csex",
+      "id": "csex2",
+      "default": "f",
+      "checked": false,
+      "placeholder": "",
+      "label": "Female"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "bodyweight",
+      "id": "",
+      "default": "70",
+      "checked": false,
+      "placeholder": "",
+      "label": "Body Weight"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "bodyweightunit",
+      "id": "",
+      "default": "kilograms",
+      "options": [
+        "pounds",
+        "kilograms",
+        "grams"
+      ],
+      "label": "Body Weight"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "thour",
+      "id": "",
+      "default": "2",
+      "checked": false,
+      "placeholder": "",
+      "label": "Time Since First Drink"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "tmin",
+      "id": "",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "hours"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ba",
+      "id": "",
+      "default": "2",
+      "checked": false,
+      "placeholder": "",
+      "label": "Beer"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "bsize",
+      "id": "",
+      "default": "12oz/330ml bottle",
+      "options": [
+        "250ml bottle",
+        "12oz/330ml bottle",
+        "16oz/500ml bottle",
+        "250ml bar cup",
+        "12oz/330ml bar cup (small)",
+        "16oz/500ml bar cup",
+        "20oz/600ml bar cup (tall)",
+        "12oz/330ml can",
+        "16oz/500ml can",
+        "20oz/600ml can",
+        "1 liter"
+      ],
+      "label": "Beer"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "babv",
+      "id": "",
+      "default": "5%",
+      "options": [
+        "4.2%, light",
+        "5%",
+        "5.8%"
+      ],
+      "label": "250ml bottle 12oz/330ml bottle 16oz/500ml bottle 250ml bar cup 12oz/330ml bar cu"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "wa",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Wine"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "wsize",
+      "id": "",
+      "default": "5oz/150ml cup",
+      "options": [
+        "2oz/60ml cup (small)",
+        "5oz/150ml cup",
+        "8oz/250ml cup (big)",
+        "375ml bottle",
+        "500ml bottle",
+        "750ml bottle",
+        "1 l bottle",
+        "1.5 l bottle"
+      ],
+      "label": "Wine"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "wabv",
+      "id": "",
+      "default": "12%",
+      "options": [
+        "6%",
+        "7%",
+        "8%",
+        "9%",
+        "10%",
+        "11%",
+        "12%",
+        "13%",
+        "14%",
+        "15%",
+        "16%"
+      ],
+      "label": "2oz/60ml cup (small) 5oz/150ml cup 8oz/250ml cup (big) 375ml bottle 500ml bottle"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "la",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Liquor"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "lsize",
+      "id": "",
+      "default": "1.5oz/50ml shot",
+      "options": [
+        "0.5oz/15ml shot",
+        "1oz/30ml shot",
+        "1.5oz/50ml shot",
+        "8oz/250ml cup",
+        "100 ml bottle",
+        "250 ml bottle",
+        "375 ml bottle",
+        "500 ml bottle",
+        "750 ml bottle"
+      ],
+      "label": "Liquor"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "labv",
+      "id": "",
+      "default": "40%",
+      "options": [
+        "35%",
+        "40%",
+        "45%",
+        "50%",
+        "55%",
+        "60%"
+      ],
+      "label": "0.5oz/15ml shot 1oz/30ml shot 1.5oz/50ml shot 8oz/250ml cup 100 ml bottle 250 ml"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "oa",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Other"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "osize",
+      "id": "",
+      "default": "250",
+      "checked": false,
+      "placeholder": "",
+      "label": "Other"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "osizeunit",
+      "id": "",
+      "default": "Milliliter, ml",
+      "options": [
+        "Milliliter, ml",
+        "Liter, l",
+        "Cup (Metric)",
+        "Fluid Oz (US)",
+        "Pint (US)",
+        "Cup (US)",
+        "Fluid Oz (UK)",
+        "Pint (UK)",
+        "Cup (UK)"
+      ],
+      "label": "Other"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "oabv",
+      "id": "",
+      "default": "8",
+      "checked": false,
+      "placeholder": "",
+      "label": "Milliliter, ml Liter, l Cup (Metric) Fluid Oz (US) Pint (US) Cup (US) Fluid Oz ("
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "High possibility of death"
+    }
+  ],
+  "related_links_count": 17,
+  "related_links": [
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "fitness & health"
+    },
+    {
+      "href": "/bmi-calculator.html",
+      "text": "BMI"
+    },
+    {
+      "href": "/calorie-calculator.html",
+      "text": "Calorie"
+    },
+    {
+      "href": "/body-fat-calculator.html",
+      "text": "Body Fat"
+    },
+    {
+      "href": "/bmr-calculator.html",
+      "text": "BMR"
+    },
+    {
+      "href": "/macro-calculator.html",
+      "text": "Macro"
+    },
+    {
+      "href": "/ideal-weight-calculator.html",
+      "text": "Ideal Weight"
+    },
+    {
+      "href": "/pregnancy-calculator.html",
+      "text": "Pregnancy"
+    },
+    {
+      "href": "/pregnancy-weight-gain-calculator.html",
+      "text": "Pregnancy Weight Gain"
+    },
+    {
+      "href": "/pregnancy-conception-calculator.html",
+      "text": "Pregnancy Conception"
+    },
+    {
+      "href": "/due-date-calculator.html",
+      "text": "Due Date"
+    },
+    {
+      "href": "/pace-calculator.html",
+      "text": "Pace"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "BAC Calculator"
+}

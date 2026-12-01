@@ -1,0 +1,199 @@
+{
+  "path": "salary-calculator.html",
+  "url": "https://www.calculator.net/salary-calculator.html",
+  "status": 200,
+  "title": "Salary Calculator",
+  "meta_description": "A free calculator to convert a salary between its hourly, biweekly, monthly, and annual amounts. Adjustments are made for holiday and vacation days.",
+  "h1": "Salary Calculator",
+  "headings": [
+    "Result",
+    "Salary",
+    "Wage",
+    "Miscellaneous Employee Benefits",
+    "Self-employed Contractors",
+    "How Unadjusted and Adjusted Salaries are calculated?",
+    "Different Pay Frequencies",
+    "U.S. Salary Information",
+    "How to Increase Salary"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "camount",
+      "id": "camount",
+      "default": "50",
+      "checked": false,
+      "placeholder": "",
+      "label": ""
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cunit",
+      "id": "",
+      "default": "Hour",
+      "options": [
+        "Hour",
+        "Day",
+        "Week",
+        "Bi-week",
+        "Semi-month",
+        "Month",
+        "Quarter",
+        "Year"
+      ],
+      "label": ""
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "chours",
+      "id": "chours",
+      "default": "40",
+      "checked": false,
+      "placeholder": "",
+      "label": "Hours per week"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cdays",
+      "id": "cdays",
+      "default": "5",
+      "checked": false,
+      "placeholder": "",
+      "label": "Days per week"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cholidays",
+      "id": "cholidays",
+      "default": "10",
+      "checked": false,
+      "placeholder": "",
+      "label": "Holidays per year"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cvacation",
+      "id": "cvacation",
+      "default": "15",
+      "checked": false,
+      "placeholder": "",
+      "label": "Vacation days per year"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Christmas Day"
+    }
+  ],
+  "related_links_count": 24,
+  "related_links": [
+    {
+      "href": "/financial-calculator.html",
+      "text": "financial"
+    },
+    {
+      "href": "/take-home-pay-calculator.html",
+      "text": "Take Home Pay Calculator"
+    },
+    {
+      "href": "/tax-calculator.html",
+      "text": "Income Tax Calculator"
+    },
+    {
+      "href": "/mortgage-calculator.html",
+      "text": "Mortgage"
+    },
+    {
+      "href": "/loan-calculator.html",
+      "text": "Loan"
+    },
+    {
+      "href": "/auto-loan-calculator.html",
+      "text": "Auto Loan"
+    },
+    {
+      "href": "/interest-calculator.html",
+      "text": "Interest"
+    },
+    {
+      "href": "/payment-calculator.html",
+      "text": "Payment"
+    },
+    {
+      "href": "/retirement-calculator.html",
+      "text": "Retirement"
+    },
+    {
+      "href": "/amortization-calculator.html",
+      "text": "Amortization"
+    },
+    {
+      "href": "/investment-calculator.html",
+      "text": "Investment"
+    },
+    {
+      "href": "/currency-calculator.html",
+      "text": "Currency"
+    },
+    {
+      "href": "/inflation-calculator.html",
+      "text": "Inflation"
+    },
+    {
+      "href": "/finance-calculator.html",
+      "text": "Finance"
+    },
+    {
+      "href": "/mortgage-payoff-calculator.html",
+      "text": "Mortgage Payoff"
+    },
+    {
+      "href": "/compound-interest-calculator.html",
+      "text": "Compound Interest"
+    },
+    {
+      "href": "/401k-calculator.html",
+      "text": "401K"
+    },
+    {
+      "href": "/interest-rate-calculator.html",
+      "text": "Interest Rate"
+    },
+    {
+      "href": "/sales-tax-calculator.html",
+      "text": "Sales Tax"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Salary Calculator"
+}

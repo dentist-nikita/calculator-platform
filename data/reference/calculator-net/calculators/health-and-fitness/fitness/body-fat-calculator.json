@@ -1,0 +1,265 @@
+{
+  "path": "body-fat-calculator.html",
+  "url": "https://www.calculator.net/body-fat-calculator.html",
+  "status": 200,
+  "title": "Body Fat Calculator",
+  "meta_description": "This free body fat calculator estimates body fat percentage based on the U.S. Navy Method and the BMI method. It gives the loss needed to reach ideal body fat.",
+  "h1": "Body Fat Calculator",
+  "headings": [
+    "Result",
+    "Reference",
+    "Body Fat, Overweight, and Obesity",
+    "Potential Complications of Excess Body Fat",
+    "Measuring Body Fat Percentage"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "csex",
+      "id": "csex1",
+      "default": "m",
+      "checked": true,
+      "placeholder": "",
+      "label": "male"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "csex",
+      "id": "csex2",
+      "default": "f",
+      "checked": false,
+      "placeholder": "",
+      "label": "female"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cage",
+      "id": "",
+      "default": "25",
+      "checked": false,
+      "placeholder": "",
+      "label": "Age"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cweightlbs",
+      "id": "",
+      "default": "152",
+      "checked": false,
+      "placeholder": "",
+      "label": "Weight"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cheightfeet",
+      "id": "cheightfeet",
+      "default": "5",
+      "checked": false,
+      "placeholder": "",
+      "label": "Height"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cheightinch",
+      "id": "cheightinch",
+      "default": "10.5",
+      "checked": false,
+      "placeholder": "",
+      "label": "feet"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cneckfeet",
+      "id": "cneckfeet",
+      "default": "1",
+      "checked": false,
+      "placeholder": "",
+      "label": "Neck"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cneckinch",
+      "id": "cneckinch",
+      "default": "7.5",
+      "checked": false,
+      "placeholder": "",
+      "label": "feet"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cwaistfeet",
+      "id": "cwaistfeet",
+      "default": "3",
+      "checked": false,
+      "placeholder": "",
+      "label": "Waist"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cwaistinch",
+      "id": "cwaistinch",
+      "default": "1.5",
+      "checked": false,
+      "placeholder": "",
+      "label": "feet"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "chipfeet",
+      "id": "chipfeet",
+      "default": "2",
+      "checked": false,
+      "placeholder": "",
+      "label": "Hip"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "chipinch",
+      "id": "chipinch",
+      "default": "10.5",
+      "checked": false,
+      "placeholder": "",
+      "label": "feet"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cweightkgs",
+      "id": "",
+      "default": "70",
+      "checked": false,
+      "placeholder": "",
+      "label": "Weight"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cheightmeter",
+      "id": "cheightmeter",
+      "default": "178",
+      "checked": false,
+      "placeholder": "",
+      "label": "Height"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cneckmeter",
+      "id": "cneckmeter",
+      "default": "50",
+      "checked": false,
+      "placeholder": "",
+      "label": "Neck"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cwaistmeter",
+      "id": "cwaistmeter",
+      "default": "96",
+      "checked": false,
+      "placeholder": "",
+      "label": "Waist"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "chipmeter",
+      "id": "chipmeter",
+      "default": "92",
+      "checked": false,
+      "placeholder": "",
+      "label": "Hip"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "- 450"
+    }
+  ],
+  "related_links_count": 16,
+  "related_links": [
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "fitness & health"
+    },
+    {
+      "href": "/bmi-calculator.html",
+      "text": "BMI Calculator"
+    },
+    {
+      "href": "/calorie-calculator.html",
+      "text": "Calorie Calculator"
+    },
+    {
+      "href": "/ideal-weight-calculator.html",
+      "text": "Ideal Weight Calculator"
+    },
+    {
+      "href": "/bmr-calculator.html",
+      "text": "BMR"
+    },
+    {
+      "href": "/macro-calculator.html",
+      "text": "Macro"
+    },
+    {
+      "href": "/pregnancy-calculator.html",
+      "text": "Pregnancy"
+    },
+    {
+      "href": "/pregnancy-weight-gain-calculator.html",
+      "text": "Pregnancy Weight Gain"
+    },
+    {
+      "href": "/pregnancy-conception-calculator.html",
+      "text": "Pregnancy Conception"
+    },
+    {
+      "href": "/due-date-calculator.html",
+      "text": "Due Date"
+    },
+    {
+      "href": "/pace-calculator.html",
+      "text": "Pace"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Body Fat Calculator"
+}

@@ -1,0 +1,27 @@
+# Implementation Plan and Stories
+
+## Dependency order
+
+Owner product choices (initial locale, launch breadth, launch-wave tool set, formula/reviewer approach) → project/bootstrap and hosting preview path → per-tool requirements/formula/input contracts → shared engine and fixtures → first vertical slice and site pages → SEO/content/accessibility gates → web preview validation → optional post-web API/MCP milestone → custom-domain launch → measured iteration → approved monetization experiment.
+
+## Phases and stories
+
+| ID | Story | Acceptance outcome | Blocked by |
+|---|---|---|---|
+| CP-000 | Bootstrap the calculator project and preview pipeline | Create or designate the project Git repository and default branch; register the project in the AI Software Factory; initialize the documented Next.js/TypeScript/Tailwind scaffold, lockfile, local run/build commands, CI build/check workflow, preview/production environment separation and deployment ownership; prove a minimal non-indexed branch preview deployment and document rollback. Do not connect a paid production service or purchase a domain in this story. | Owner confirms repository/provider access; no domain decision required |
+| CP-001 | Define all-category coverage and locale policy | Approved taxonomy, 10 parent navigation groups, 18 calculator families, locale/year support policy and family coverage measure | Owner decision |
+| CP-002 | Choose brand and domain candidate | Shortlist, availability checks, pronunciation/legal/trademark checks; no purchase until explicit approval | CP-001, owner |
+| CP-003 | Prioritize catalog and launch wave | Master catalog with candidates in all 18 families; 40 calculator pages plus 4 category hubs audited; proposed 25–40 reviewed launch tools with at least one approved representative per family or an owner-approved deferral, distinct intents, sources and reviewers | CP-001 |
+| CP-004 | Define calculator schema and calculation core | Versioned pure functions, input/output types, per-field validation bounds, errors, formula provenance and approved fixtures; scientific-expression parsing uses a bounded allowlisted grammar or is deferred | CP-003, owner confirms D-09 |
+| CP-005 | Build web shell and first vertical slice | Responsive calculator page using shared engine; category/home navigation, search, coherent form/result/method/source content, core SEO metadata and a buildable app deployable to the CP-000 preview | CP-000, CP-004 |
+| CP-006 | Build remaining MVP tools and content | For every approved launch tool: completed spec; reviewed formula/source and example fixtures; implemented fields/modes/units/field bounds and error states; responsive accessible UX; unique canonical page with approved intent/title/H1/content/related links; lifecycle, reviewer and refresh owner recorded. Hubs link only to published tools. | CP-003, CP-004, CP-005 |
+| CP-007 | Technical SEO and privacy-safe telemetry | Build emits intended metadata/canonicals/robots/sitemap; only approved pages indexable; crawler and mobile checks recorded; Search Console and consent/privacy-reviewed aggregate events are configured without calculator values; preview remains noindex | CP-005, CP-006 |
+| CP-008 | Deliver remote API/MCP follow-on (optional to web-only launch) | Versioned OpenAPI and remote MCP endpoints use the shared core; schema, parity, free-use quotas, abuse/privacy controls, health monitoring and endpoint runbook are documented and reviewed. Marketplace submissions are excluded from this story. | CP-004, web contract stable, owner approves endpoint budget/provider |
+| CP-009 | Validate the website deployment cycle in preview | CI builds the site and deploys a branch/PR to the CP-000 temporary preview URL; verify env config, routes, calculator flow, headers, sitemap/canonical/indexation, logs, rollback and provider limits; preview remains noindex and contains no production secrets/data | CP-005, CP-007 |
+| CP-010 | Launch the website on the selected custom domain | Select and register/transfer an owner-approved domain; configure DNS, TLS, canonical host/redirects, production analytics/Search Console, monitoring, support, privacy and operational gates; capture rollback evidence | CP-002, CP-009, explicit owner authorization |
+| CP-011 | Publish AI-client listings (optional distribution) | Each selected client passes current connection/schema/security/privacy review; install/connect/call/update docs and support owner are recorded. Do not infer listing approval from endpoint availability. | CP-008, owner selection/authorization; website domain launch not required unless client listing terms require it |
+| CP-012 | Evaluate ads and next growth areas | Evidence-based UX/revenue report; ads remain disabled unless approved | CP-010, owner decision |
+
+## Story definition of done
+
+The story satisfies PRD acceptance checks; owner/formula review is recorded where required; implementation has automated verification for behavior changed; page/contract docs are aligned; logs exclude sensitive input values; accessibility and indexability are reviewed; preview deployment evidence is captured; and progress doc lists remaining work. A temporary preview proves the deployment workflow only; it is not the production/custom-domain launch. Do not call the project production-ready until CP-010 is completed. CP-008/011 may follow the web launch and are not web-only launch blockers.

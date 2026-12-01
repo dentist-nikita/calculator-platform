@@ -1,0 +1,234 @@
+{
+  "path": "social-security-calculator.html",
+  "url": "https://www.calculator.net/social-security-calculator.html",
+  "status": 200,
+  "title": "Social Security Calculator",
+  "meta_description": "Free Social Security calculator to find the best age to start SS benefits, or to compare the differences between starting SS at different ages in the U.S.",
+  "h1": "Social Security Calculator",
+  "headings": [
+    "Determine the ideal application age",
+    "Compare two application ages",
+    "Social Security in the U.S.",
+    "Cost-of-Living Adjustment",
+    "Social Security Tax",
+    "Social Security for Retirement",
+    "Social Security for the Disabled",
+    "Social Security for Spouses and Survivors"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cbirthyear",
+      "id": "",
+      "default": "1970",
+      "checked": false,
+      "placeholder": "",
+      "label": "Your birth year"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "clifeexpectancy",
+      "id": "",
+      "default": "83",
+      "checked": false,
+      "placeholder": "",
+      "label": "Your life expectancy"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "creturn",
+      "id": "",
+      "default": "5",
+      "checked": false,
+      "placeholder": "",
+      "label": "Your investment return"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ccola",
+      "id": "",
+      "default": "3",
+      "checked": false,
+      "placeholder": "",
+      "label": "Cost of living adjustment*"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cretirementage1",
+      "id": "",
+      "default": "62",
+      "checked": false,
+      "placeholder": "",
+      "label": "Retirement age"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cmonthlyincome1",
+      "id": "cmonthlyincome1",
+      "default": "1600",
+      "checked": false,
+      "placeholder": "",
+      "label": "Monthly payment"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cretirementage2",
+      "id": "",
+      "default": "70",
+      "checked": false,
+      "placeholder": "",
+      "label": "Retirement age"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cmonthlyincome2",
+      "id": "cmonthlyincome2",
+      "default": "2810",
+      "checked": false,
+      "placeholder": "",
+      "label": "Monthly payment"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "creturn",
+      "id": "",
+      "default": "5",
+      "checked": false,
+      "placeholder": "",
+      "label": "Your investment return"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ccola",
+      "id": "",
+      "default": "3",
+      "checked": false,
+      "placeholder": "",
+      "label": "Cost of living adjustment*"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "per year"
+    }
+  ],
+  "related_links_count": 25,
+  "related_links": [
+    {
+      "href": "/financial-calculator.html",
+      "text": "financial"
+    },
+    {
+      "href": "/retirement-calculator.html",
+      "text": "Retirement Calculator"
+    },
+    {
+      "href": "/pension-calculator.html",
+      "text": "Pension Calculator"
+    },
+    {
+      "href": "/401k-calculator.html",
+      "text": "401K Calculator"
+    },
+    {
+      "href": "/mortgage-calculator.html",
+      "text": "Mortgage"
+    },
+    {
+      "href": "/loan-calculator.html",
+      "text": "Loan"
+    },
+    {
+      "href": "/auto-loan-calculator.html",
+      "text": "Auto Loan"
+    },
+    {
+      "href": "/interest-calculator.html",
+      "text": "Interest"
+    },
+    {
+      "href": "/payment-calculator.html",
+      "text": "Payment"
+    },
+    {
+      "href": "/amortization-calculator.html",
+      "text": "Amortization"
+    },
+    {
+      "href": "/investment-calculator.html",
+      "text": "Investment"
+    },
+    {
+      "href": "/currency-calculator.html",
+      "text": "Currency"
+    },
+    {
+      "href": "/inflation-calculator.html",
+      "text": "Inflation"
+    },
+    {
+      "href": "/finance-calculator.html",
+      "text": "Finance"
+    },
+    {
+      "href": "/mortgage-payoff-calculator.html",
+      "text": "Mortgage Payoff"
+    },
+    {
+      "href": "/tax-calculator.html",
+      "text": "Income Tax"
+    },
+    {
+      "href": "/compound-interest-calculator.html",
+      "text": "Compound Interest"
+    },
+    {
+      "href": "/salary-calculator.html",
+      "text": "Salary"
+    },
+    {
+      "href": "/interest-rate-calculator.html",
+      "text": "Interest Rate"
+    },
+    {
+      "href": "/sales-tax-calculator.html",
+      "text": "Sales Tax"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Social Security Calculator"
+}

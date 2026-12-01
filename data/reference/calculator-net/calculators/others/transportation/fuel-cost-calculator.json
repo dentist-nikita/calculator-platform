@@ -1,0 +1,191 @@
+{
+  "path": "fuel-cost-calculator.html",
+  "url": "https://www.calculator.net/fuel-cost-calculator.html",
+  "status": 200,
+  "title": "Fuel Cost Calculator",
+  "meta_description": "This free fuel cost calculator estimates the fuel cost of a trip based on fuel efficiency, distance, and gas price using various units of measurement.",
+  "h1": "Fuel Cost Calculator",
+  "headings": [
+    "Use public transportation",
+    "Carpool",
+    "Use a more fuel efficient vehicle",
+    "Tune the engine",
+    "Adjust tires",
+    "Use the correct motor oil",
+    "Plan trips carefully",
+    "Factors that determine the fuel price",
+    "Government intervention",
+    "Financial markets",
+    "Politics",
+    "Geographic area",
+    "Natural disaster or weather"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "tripdistance",
+      "id": "",
+      "default": "500",
+      "checked": false,
+      "placeholder": "",
+      "label": "Trip Distance"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "tripdistanceunit",
+      "id": "",
+      "default": "kilometers (km)",
+      "options": [
+        "miles",
+        "kilometers (km)"
+      ],
+      "label": "Trip Distance"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "fuelefficiency",
+      "id": "",
+      "default": "10",
+      "checked": false,
+      "placeholder": "",
+      "label": "Fuel Efficiency"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "fuelefficiencyunit",
+      "id": "",
+      "default": "liters per 100 km (L/100 km)",
+      "options": [
+        "miles per gallon (mpg)",
+        "liters per 100 km (L/100 km)",
+        "kilometres per liter (km/L)",
+        "liters per mile"
+      ],
+      "label": "Fuel Efficiency"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "gasprice",
+      "id": "",
+      "default": "3",
+      "checked": false,
+      "placeholder": "",
+      "label": "Gas/Fuel Price"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "gaspriceunit",
+      "id": "",
+      "default": "per liter",
+      "options": [
+        "per gallon",
+        "per liter"
+      ],
+      "label": "Gas/Fuel Price"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "per gallon per liter"
+    }
+  ],
+  "related_links_count": 21,
+  "related_links": [
+    {
+      "href": "/other-calculator.html",
+      "text": "other"
+    },
+    {
+      "href": "/gas-mileage-calculator.html",
+      "text": "Gas Mileage Calculator"
+    },
+    {
+      "href": "/mileage-calculator.html",
+      "text": "Mileage Calculator"
+    },
+    {
+      "href": "/age-calculator.html",
+      "text": "Age"
+    },
+    {
+      "href": "/date-calculator.html",
+      "text": "Date"
+    },
+    {
+      "href": "/time-calculator.html",
+      "text": "Time"
+    },
+    {
+      "href": "/hours-calculator.html",
+      "text": "Hours"
+    },
+    {
+      "href": "/gpa-calculator.html",
+      "text": "GPA"
+    },
+    {
+      "href": "/grade-calculator.html",
+      "text": "Grade"
+    },
+    {
+      "href": "/height-calculator.html",
+      "text": "Height"
+    },
+    {
+      "href": "/concrete-calculator.html",
+      "text": "Concrete"
+    },
+    {
+      "href": "/ip-subnet-calculator.html",
+      "text": "IP Subnet"
+    },
+    {
+      "href": "/bra-size-calculator.html",
+      "text": "Bra Size"
+    },
+    {
+      "href": "/password-generator.html",
+      "text": "Password Generator"
+    },
+    {
+      "href": "/dice-roller.html",
+      "text": "Dice Roller"
+    },
+    {
+      "href": "/conversion-calculator.html",
+      "text": "Conversion"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Fuel Cost Calculator"
+}

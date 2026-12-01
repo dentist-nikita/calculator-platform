@@ -1,0 +1,241 @@
+{
+  "path": "repayment-calculator.html",
+  "url": "https://www.calculator.net/repayment-calculator.html",
+  "status": 200,
+  "title": "Repayment Calculator",
+  "meta_description": "Free repayment calculator to find different ways to repay a loan, based on compounding periods, payment frequency, and fixed loan term or fixed payback amount.",
+  "h1": "Repayment Calculator",
+  "headings": [
+    "Result",
+    "Fixed Loan Term",
+    "Fixed Installments",
+    "Mortgages",
+    "Auto Loan",
+    "Student Loans",
+    "Credit Cards",
+    "How to Repay Loans Faster"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cloanamount",
+      "id": "cloanamount",
+      "default": "10000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Loan balance"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cinterestrate",
+      "id": "cinterestrate",
+      "default": "10",
+      "checked": false,
+      "placeholder": "",
+      "label": "Interest rate"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "ccompound",
+      "id": "ccompound",
+      "default": "monthly (APR)",
+      "options": [
+        "annually (APY)",
+        "semi-annually",
+        "quarterly",
+        "monthly (APR)",
+        "semi-monthly",
+        "biweekly",
+        "weekly",
+        "daily",
+        "continuously"
+      ],
+      "label": "Compound"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cpayback",
+      "id": "cpayback",
+      "default": "every month",
+      "options": [
+        "every day",
+        "every week",
+        "every 2 weeks",
+        "every half month",
+        "every month",
+        "every quarter",
+        "every 6 months",
+        "every year"
+      ],
+      "label": "Pay back"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "cpaybackway",
+      "id": "cpaybackway1",
+      "default": "t",
+      "checked": true,
+      "placeholder": "",
+      "label": "Repay within a fixed time"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cyears",
+      "id": "cyears",
+      "default": "5",
+      "checked": false,
+      "placeholder": "",
+      "label": "of"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cmonths",
+      "id": "cmonths",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "years"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "cpaybackway",
+      "id": "cpaybackway2",
+      "default": "a",
+      "checked": false,
+      "placeholder": "",
+      "label": "Repay with a fixed installment"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cpaybackwayamount",
+      "id": "cpaybackwayamt",
+      "default": "200",
+      "checked": false,
+      "placeholder": "",
+      "label": "of"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "$2,748.23"
+    }
+  ],
+  "related_links_count": 26,
+  "related_links": [
+    {
+      "href": "/financial-calculator.html",
+      "text": "financial"
+    },
+    {
+      "href": "/mortgage-calculator.html",
+      "text": "Mortgage Calculator"
+    },
+    {
+      "href": "/auto-loan-calculator.html",
+      "text": "Auto Loan Calculator"
+    },
+    {
+      "href": "/credit-card-calculator.html",
+      "text": "Credit Card Calculator"
+    },
+    {
+      "href": "/loan-calculator.html",
+      "text": "Loan Calculator"
+    },
+    {
+      "href": "/student-loan-calculator.html",
+      "text": "Student Loan Calculator"
+    },
+    {
+      "href": "/interest-calculator.html",
+      "text": "Interest"
+    },
+    {
+      "href": "/payment-calculator.html",
+      "text": "Payment"
+    },
+    {
+      "href": "/retirement-calculator.html",
+      "text": "Retirement"
+    },
+    {
+      "href": "/amortization-calculator.html",
+      "text": "Amortization"
+    },
+    {
+      "href": "/investment-calculator.html",
+      "text": "Investment"
+    },
+    {
+      "href": "/currency-calculator.html",
+      "text": "Currency"
+    },
+    {
+      "href": "/inflation-calculator.html",
+      "text": "Inflation"
+    },
+    {
+      "href": "/finance-calculator.html",
+      "text": "Finance"
+    },
+    {
+      "href": "/mortgage-payoff-calculator.html",
+      "text": "Mortgage Payoff"
+    },
+    {
+      "href": "/tax-calculator.html",
+      "text": "Income Tax"
+    },
+    {
+      "href": "/compound-interest-calculator.html",
+      "text": "Compound Interest"
+    },
+    {
+      "href": "/salary-calculator.html",
+      "text": "Salary"
+    },
+    {
+      "href": "/401k-calculator.html",
+      "text": "401K"
+    },
+    {
+      "href": "/interest-rate-calculator.html",
+      "text": "Interest Rate"
+    },
+    {
+      "href": "/sales-tax-calculator.html",
+      "text": "Sales Tax"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    }
+  ],
+  "catalog_name": "Repayment Calculator"
+}

@@ -1,0 +1,665 @@
+{
+  "path": "amortization-calculator.html",
+  "url": "https://www.calculator.net/amortization-calculator.html",
+  "status": 200,
+  "title": "Amortization Calculator",
+  "meta_description": "This amortization calculator returns monthly payment amounts as well as displays a schedule, graph, and pie chart breakdown of an amortized loan.",
+  "h1": "Amortization Calculator",
+  "headings": [
+    "Monthly Pay: $1,687.71",
+    "Amortization schedule",
+    "What is Amortization?",
+    "Paying Off a Loan Over Time",
+    "Spreading Costs"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cloanamount",
+      "id": "cloanamount",
+      "default": "200000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Loan amount"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cloanterm",
+      "id": "cloanterm",
+      "default": "15",
+      "checked": false,
+      "placeholder": "",
+      "label": "Loan term"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cloantermmonth",
+      "id": "cloantermmonth",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Loan term"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cinterestrate",
+      "id": "cinterestrate",
+      "default": "6",
+      "checked": false,
+      "placeholder": "",
+      "label": "Interest rate"
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "name": "caddoptional",
+      "id": "caddoptional",
+      "default": "1",
+      "checked": false,
+      "placeholder": "",
+      "label": "Optional: make extra payments"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cstartmonth",
+      "id": "cstartmonth",
+      "default": "Dec",
+      "options": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+      ],
+      "label": "Optional: make extra payments"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cstartyear",
+      "id": "cstartyear",
+      "default": "2026",
+      "checked": false,
+      "placeholder": "",
+      "label": "Optional: make extra payments"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cexma",
+      "id": "cexma",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Loan start date JanFebMarAprMayJunJulAugSepOctNovDec"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cexmsm",
+      "id": "",
+      "default": "Dec",
+      "options": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+      ],
+      "label": "Loan start date JanFebMarAprMayJunJulAugSepOctNovDec"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cexmsy",
+      "id": "",
+      "default": "2026",
+      "checked": false,
+      "placeholder": "",
+      "label": "Loan start date JanFebMarAprMayJunJulAugSepOctNovDec"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cexya",
+      "id": "cexya",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Extra monthly pay from JanFebMarAprMayJunJulAugSepOctNovDec"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cexysm",
+      "id": "",
+      "default": "Dec",
+      "options": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+      ],
+      "label": "Extra monthly pay from JanFebMarAprMayJunJulAugSepOctNovDec"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cexysy",
+      "id": "",
+      "default": "2026",
+      "checked": false,
+      "placeholder": "",
+      "label": "Extra monthly pay from JanFebMarAprMayJunJulAugSepOctNovDec"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cexoa",
+      "id": "cexoa",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Extra yearly pay from JanFebMarAprMayJunJulAugSepOctNovDec"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cexosm",
+      "id": "",
+      "default": "Dec",
+      "options": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+      ],
+      "label": "Extra yearly pay from JanFebMarAprMayJunJulAugSepOctNovDec"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cexosy",
+      "id": "",
+      "default": "2026",
+      "checked": false,
+      "placeholder": "",
+      "label": "Extra yearly pay from JanFebMarAprMayJunJulAugSepOctNovDec"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "xa1",
+      "id": "xa1",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Extra yearly pay from JanFebMarAprMayJunJulAugSepOctNovDec"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "xm1",
+      "id": "",
+      "default": "Dec",
+      "options": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+      ],
+      "label": "Extra yearly pay from JanFebMarAprMayJunJulAugSepOctNovDec"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "xy1",
+      "id": "",
+      "default": "2026",
+      "checked": false,
+      "placeholder": "",
+      "label": "Extra yearly pay from JanFebMarAprMayJunJulAugSepOctNovDec"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "xa2",
+      "id": "xa2",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Extra yearly pay from JanFebMarAprMayJunJulAugSepOctNovDec"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "xm2",
+      "id": "",
+      "default": "Dec",
+      "options": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+      ],
+      "label": "Extra yearly pay from JanFebMarAprMayJunJulAugSepOctNovDec"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "xy2",
+      "id": "",
+      "default": "2026",
+      "checked": false,
+      "placeholder": "",
+      "label": "Extra yearly pay from JanFebMarAprMayJunJulAugSepOctNovDec"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "xa3",
+      "id": "xa3",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Extra yearly pay from JanFebMarAprMayJunJulAugSepOctNovDec"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "xm3",
+      "id": "",
+      "default": "Dec",
+      "options": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+      ],
+      "label": "Extra yearly pay from JanFebMarAprMayJunJulAugSepOctNovDec"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "xy3",
+      "id": "",
+      "default": "2026",
+      "checked": false,
+      "placeholder": "",
+      "label": "Extra yearly pay from JanFebMarAprMayJunJulAugSepOctNovDec"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "xa4",
+      "id": "xa4",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Extra yearly pay from JanFebMarAprMayJunJulAugSepOctNovDec"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "xm4",
+      "id": "",
+      "default": "Dec",
+      "options": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+      ],
+      "label": "Extra yearly pay from JanFebMarAprMayJunJulAugSepOctNovDec"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "xy4",
+      "id": "",
+      "default": "2026",
+      "checked": false,
+      "placeholder": "",
+      "label": "Extra yearly pay from JanFebMarAprMayJunJulAugSepOctNovDec"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "xa5",
+      "id": "xa5",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Extra yearly pay from JanFebMarAprMayJunJulAugSepOctNovDec"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "xm5",
+      "id": "",
+      "default": "Dec",
+      "options": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+      ],
+      "label": "Extra yearly pay from JanFebMarAprMayJunJulAugSepOctNovDec"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "xy5",
+      "id": "",
+      "default": "2026",
+      "checked": false,
+      "placeholder": "",
+      "label": "Extra yearly pay from JanFebMarAprMayJunJulAugSepOctNovDec"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "xa6",
+      "id": "xa6",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Extra yearly pay from JanFebMarAprMayJunJulAugSepOctNovDec"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "xm6",
+      "id": "",
+      "default": "Dec",
+      "options": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+      ],
+      "label": "Extra yearly pay from JanFebMarAprMayJunJulAugSepOctNovDec"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "xy6",
+      "id": "",
+      "default": "2026",
+      "checked": false,
+      "placeholder": "",
+      "label": "Extra yearly pay from JanFebMarAprMayJunJulAugSepOctNovDec"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "xa7",
+      "id": "xa7",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Extra yearly pay from JanFebMarAprMayJunJulAugSepOctNovDec"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "xm7",
+      "id": "",
+      "default": "Dec",
+      "options": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+      ],
+      "label": "Extra yearly pay from JanFebMarAprMayJunJulAugSepOctNovDec"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "xy7",
+      "id": "",
+      "default": "2026",
+      "checked": false,
+      "placeholder": "",
+      "label": "Extra yearly pay from JanFebMarAprMayJunJulAugSepOctNovDec"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "xa8",
+      "id": "xa8",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Extra yearly pay from JanFebMarAprMayJunJulAugSepOctNovDec"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "xm8",
+      "id": "",
+      "default": "Dec",
+      "options": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+      ],
+      "label": "Extra yearly pay from JanFebMarAprMayJunJulAugSepOctNovDec"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "xy8",
+      "id": "",
+      "default": "2026",
+      "checked": false,
+      "placeholder": "",
+      "label": "Extra yearly pay from JanFebMarAprMayJunJulAugSepOctNovDec"
+    }
+  ],
+  "related_links_count": 31,
+  "related_links": [
+    {
+      "href": "/financial-calculator.html",
+      "text": "financial"
+    },
+    {
+      "href": "/mortgage-calculator.html",
+      "text": "Mortgage Calculator"
+    },
+    {
+      "href": "/auto-loan-calculator.html",
+      "text": "Auto Loan Calculator"
+    },
+    {
+      "href": "/investment-calculator.html",
+      "text": "Investment Calculator"
+    },
+    {
+      "href": "/business-loan-calculator.html",
+      "text": "Business Loan Calculator"
+    },
+    {
+      "href": "/personal-loan-calculator.html",
+      "text": "Personal Loan Calculator"
+    },
+    {
+      "href": "/fha-loan-calculator.html",
+      "text": "FHA Loan Calculator"
+    },
+    {
+      "href": "/va-mortgage-calculator.html",
+      "text": "VA Mortgage Calculator"
+    },
+    {
+      "href": "/annuity-calculator.html",
+      "text": "Annuity Calculator"
+    },
+    {
+      "href": "/credit-card-calculator.html",
+      "text": "Credit Card Calculator"
+    },
+    {
+      "href": "/credit-card-payoff-calculator.html",
+      "text": "Credit Cards Payoff Calculator"
+    },
+    {
+      "href": "/depreciation-calculator.html",
+      "text": "Depreciation Calculator"
+    },
+    {
+      "href": "/loan-calculator.html",
+      "text": "Loan"
+    },
+    {
+      "href": "/interest-calculator.html",
+      "text": "Interest"
+    },
+    {
+      "href": "/payment-calculator.html",
+      "text": "Payment"
+    },
+    {
+      "href": "/retirement-calculator.html",
+      "text": "Retirement"
+    },
+    {
+      "href": "/currency-calculator.html",
+      "text": "Currency"
+    },
+    {
+      "href": "/inflation-calculator.html",
+      "text": "Inflation"
+    },
+    {
+      "href": "/finance-calculator.html",
+      "text": "Finance"
+    },
+    {
+      "href": "/mortgage-payoff-calculator.html",
+      "text": "Mortgage Payoff"
+    },
+    {
+      "href": "/tax-calculator.html",
+      "text": "Income Tax"
+    },
+    {
+      "href": "/compound-interest-calculator.html",
+      "text": "Compound Interest"
+    },
+    {
+      "href": "/salary-calculator.html",
+      "text": "Salary"
+    },
+    {
+      "href": "/401k-calculator.html",
+      "text": "401K"
+    },
+    {
+      "href": "/interest-rate-calculator.html",
+      "text": "Interest Rate"
+    }
+  ],
+  "catalog_name": "Amortization Calculator"
+}

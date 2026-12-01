@@ -1,0 +1,233 @@
+{
+  "path": "pregnancy-weight-gain-calculator.html",
+  "url": "https://www.calculator.net/pregnancy-weight-gain-calculator.html",
+  "status": 200,
+  "title": "Pregnancy Weight Gain Calculator",
+  "meta_description": "This pregnancy weight gain calculator provides a recommended weight gain schedule on a week-by-week basis based on pre-pregnancy bodyweight and IOM guidelines.",
+  "h1": "Pregnancy Weight Gain Calculator",
+  "headings": [
+    "Recommended weight gain during pregnancy",
+    "Potential complications of suboptimal weight gain",
+    "What to eat during pregnancy?"
+  ],
+  "inputs": [
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "pstage",
+      "id": "",
+      "default": "Week 20",
+      "options": [
+        "Week 1",
+        "Week 2",
+        "Week 3",
+        "Week 4",
+        "Week 5",
+        "Week 6",
+        "Week 7",
+        "Week 8",
+        "Week 9",
+        "Week 10",
+        "Week 11",
+        "Week 12",
+        "Week 13",
+        "Week 14",
+        "Week 15",
+        "Week 16",
+        "Week 17",
+        "Week 18",
+        "Week 19",
+        "Week 20",
+        "Week 21",
+        "Week 22",
+        "Week 23",
+        "Week 24",
+        "Week 25",
+        "Week 26",
+        "Week 27",
+        "Week 28",
+        "Week 29",
+        "Week 30",
+        "Week 31",
+        "Week 32",
+        "Week 33",
+        "Week 34",
+        "Week 35",
+        "Week 36",
+        "Week 37",
+        "Week 38",
+        "Week 39",
+        "Week 40"
+      ],
+      "label": "Your Current Pregnancy Stage"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "twins",
+      "id": "twins1",
+      "default": "0",
+      "checked": true,
+      "placeholder": "",
+      "label": "No"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "twins",
+      "id": "twins2",
+      "default": "1",
+      "checked": false,
+      "placeholder": "",
+      "label": "Yes"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cheightfeet",
+      "id": "",
+      "default": "5",
+      "checked": false,
+      "placeholder": "",
+      "label": "Your Height"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cheightinch",
+      "id": "",
+      "default": "6",
+      "checked": false,
+      "placeholder": "",
+      "label": "feet"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cpoundbefore",
+      "id": "",
+      "default": "120",
+      "checked": false,
+      "placeholder": "",
+      "label": "Your Weight Before Pregnancy"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cpoundnow",
+      "id": "",
+      "default": "130",
+      "checked": false,
+      "placeholder": "",
+      "label": "Your Weight Now"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cheightmeter",
+      "id": "cheightmeter",
+      "default": "165",
+      "checked": false,
+      "placeholder": "",
+      "label": "Your Height"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ckgbefore",
+      "id": "",
+      "default": "50",
+      "checked": false,
+      "placeholder": "",
+      "label": "Your Weight Before Pregnancy"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ckgnow",
+      "id": "",
+      "default": "55",
+      "checked": false,
+      "placeholder": "",
+      "label": "Your Weight Now"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "6-8 pounds"
+    }
+  ],
+  "related_links_count": 16,
+  "related_links": [
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "fitness & health"
+    },
+    {
+      "href": "/bmi-calculator.html",
+      "text": "BMI"
+    },
+    {
+      "href": "/calorie-calculator.html",
+      "text": "Calorie"
+    },
+    {
+      "href": "/body-fat-calculator.html",
+      "text": "Body Fat"
+    },
+    {
+      "href": "/bmr-calculator.html",
+      "text": "BMR"
+    },
+    {
+      "href": "/macro-calculator.html",
+      "text": "Macro"
+    },
+    {
+      "href": "/ideal-weight-calculator.html",
+      "text": "Ideal Weight"
+    },
+    {
+      "href": "/pregnancy-calculator.html",
+      "text": "Pregnancy"
+    },
+    {
+      "href": "/pregnancy-conception-calculator.html",
+      "text": "Pregnancy Conception"
+    },
+    {
+      "href": "/due-date-calculator.html",
+      "text": "Due Date"
+    },
+    {
+      "href": "/pace-calculator.html",
+      "text": "Pace"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Pregnancy Weight Gain Calculator"
+}

@@ -1,0 +1,152 @@
+{
+  "path": "half-life-calculator.html",
+  "url": "https://www.calculator.net/half-life-calculator.html",
+  "status": 200,
+  "title": "Half-Life Calculator",
+  "meta_description": "This calculator computes any of the values in the half-life formula given the rest values. It also converts between half-life, mean lifetime, decay constant.",
+  "h1": "Half-Life Calculator",
+  "headings": [
+    "Half-Life Calculator",
+    "Half-Life, Mean Lifetime, and Decay Constant Conversion",
+    "Definition and Formula",
+    "Derivation of the Relationship Between Half-Life Constants"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "nt",
+      "id": "",
+      "default": "10",
+      "checked": false,
+      "placeholder": "",
+      "label": "half-lifet1/2"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "n0",
+      "id": "",
+      "default": "100",
+      "checked": false,
+      "placeholder": "",
+      "label": "half-lifet1/2"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "t",
+      "id": "",
+      "default": "50",
+      "checked": false,
+      "placeholder": "",
+      "label": "half-lifet1/2"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "t12",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "half-lifet1/2"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "chalflife",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "decay constant\u03bb"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cmeanlifetime",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "="
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cdecayconstant",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "="
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "="
+    }
+  ],
+  "related_links_count": 13,
+  "related_links": [
+    {
+      "href": "/math-calculator.html",
+      "text": "math"
+    },
+    {
+      "href": "/scientific-calculator.html",
+      "text": "Scientific"
+    },
+    {
+      "href": "/fraction-calculator.html",
+      "text": "Fraction"
+    },
+    {
+      "href": "/percent-calculator.html",
+      "text": "Percentage"
+    },
+    {
+      "href": "/triangle-calculator.html",
+      "text": "Triangle"
+    },
+    {
+      "href": "/volume-calculator.html",
+      "text": "Volume"
+    },
+    {
+      "href": "/standard-deviation-calculator.html",
+      "text": "Standard Deviation"
+    },
+    {
+      "href": "/random-number-generator.html",
+      "text": "Random Number Generator"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Half-Life Calculator"
+}

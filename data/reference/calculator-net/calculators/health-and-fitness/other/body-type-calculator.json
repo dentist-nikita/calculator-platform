@@ -1,0 +1,185 @@
+{
+  "path": "body-type-calculator.html",
+  "url": "https://www.calculator.net/body-type-calculator.html",
+  "status": 200,
+  "title": "Body Type Calculator",
+  "meta_description": "This free body type calculator estimates body type based on provided measurements of bust, waist, and hip size, and their relation to societal conventions.",
+  "h1": "Body Type Calculator",
+  "headings": [
+    "Female body shapes in the fashion industry",
+    "What is my body shape?",
+    "Waist-hip ratio"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "bustsize",
+      "id": "bustsizeinput",
+      "default": "90",
+      "checked": false,
+      "placeholder": "",
+      "label": "Bust Size"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "bustsizeunit",
+      "id": "",
+      "default": "cm",
+      "options": [
+        "inches",
+        "cm"
+      ],
+      "label": "Bust Size"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "waistsize",
+      "id": "",
+      "default": "60",
+      "checked": false,
+      "placeholder": "",
+      "label": "Waist Size"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "waistsizeunit",
+      "id": "",
+      "default": "cm",
+      "options": [
+        "inches",
+        "cm"
+      ],
+      "label": "Waist Size"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "highhipsize",
+      "id": "",
+      "default": "80",
+      "checked": false,
+      "placeholder": "",
+      "label": "High Hip Size"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "highhipsizeunit",
+      "id": "",
+      "default": "cm",
+      "options": [
+        "inches",
+        "cm"
+      ],
+      "label": "High Hip Size"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "hipsize",
+      "id": "",
+      "default": "90",
+      "checked": false,
+      "placeholder": "",
+      "label": "Hip Size"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "hipsizeunit",
+      "id": "",
+      "default": "cm",
+      "options": [
+        "inches",
+        "cm"
+      ],
+      "label": "Hip Size"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "inches cm"
+    }
+  ],
+  "related_links_count": 17,
+  "related_links": [
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "fitness & health"
+    },
+    {
+      "href": "/bmi-calculator.html",
+      "text": "BMI"
+    },
+    {
+      "href": "/calorie-calculator.html",
+      "text": "Calorie"
+    },
+    {
+      "href": "/body-fat-calculator.html",
+      "text": "Body Fat"
+    },
+    {
+      "href": "/bmr-calculator.html",
+      "text": "BMR"
+    },
+    {
+      "href": "/macro-calculator.html",
+      "text": "Macro"
+    },
+    {
+      "href": "/ideal-weight-calculator.html",
+      "text": "Ideal Weight"
+    },
+    {
+      "href": "/pregnancy-calculator.html",
+      "text": "Pregnancy"
+    },
+    {
+      "href": "/pregnancy-weight-gain-calculator.html",
+      "text": "Pregnancy Weight Gain"
+    },
+    {
+      "href": "/pregnancy-conception-calculator.html",
+      "text": "Pregnancy Conception"
+    },
+    {
+      "href": "/due-date-calculator.html",
+      "text": "Due Date"
+    },
+    {
+      "href": "/pace-calculator.html",
+      "text": "Pace"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Body Type Calculator"
+}

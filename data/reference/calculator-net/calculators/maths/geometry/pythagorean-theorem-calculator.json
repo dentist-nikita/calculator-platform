@@ -1,0 +1,143 @@
+{
+  "path": "pythagorean-theorem-calculator.html",
+  "url": "https://www.calculator.net/pythagorean-theorem-calculator.html",
+  "status": 200,
+  "title": "Pythagorean Theorem Calculator",
+  "meta_description": "Pythagorean Theorem calculator to find out the unknown length of a right triangle. It can provide the calculation steps, area, perimeter, height, and angles.",
+  "h1": "Pythagorean Theorem Calculator",
+  "headings": [
+    "Pythagorean Theorem"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "av",
+      "id": "",
+      "default": "2",
+      "checked": false,
+      "placeholder": "",
+      "label": "a ="
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "asv",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "\u221a"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "bv",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "b ="
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "bsv",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "\u221a"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cv",
+      "id": "",
+      "default": "2",
+      "checked": false,
+      "placeholder": "",
+      "label": "c ="
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "csv",
+      "id": "",
+      "default": "5",
+      "checked": false,
+      "placeholder": "",
+      "label": "\u221a"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "a2 + b2"
+    }
+  ],
+  "related_links_count": 14,
+  "related_links": [
+    {
+      "href": "/math-calculator.html",
+      "text": "math"
+    },
+    {
+      "href": "/triangle-calculator.html",
+      "text": "Triangle Calculator"
+    },
+    {
+      "href": "/right-triangle-calculator.html",
+      "text": "Right Triangle Calculator"
+    },
+    {
+      "href": "/scientific-calculator.html",
+      "text": "Scientific"
+    },
+    {
+      "href": "/fraction-calculator.html",
+      "text": "Fraction"
+    },
+    {
+      "href": "/percent-calculator.html",
+      "text": "Percentage"
+    },
+    {
+      "href": "/volume-calculator.html",
+      "text": "Volume"
+    },
+    {
+      "href": "/standard-deviation-calculator.html",
+      "text": "Standard Deviation"
+    },
+    {
+      "href": "/random-number-generator.html",
+      "text": "Random Number Generator"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Pythagorean Theorem Calculator"
+}

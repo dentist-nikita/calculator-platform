@@ -1,0 +1,519 @@
+{
+  "path": "debt-consolidation-calculator.html",
+  "url": "https://www.calculator.net/debt-consolidation-calculator.html",
+  "status": 200,
+  "title": "Debt Consolidation Calculator",
+  "meta_description": "Free debt consolidation calculator to evaluate the consolidation of debts such as credit cards debts, auto loans, or personal loans based on the real cost.",
+  "h1": "Debt Consolidation Calculator",
+  "headings": [
+    "Debt Consolidation",
+    "Considerations",
+    "Fix the Real Problem First"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cnm1",
+      "id": "",
+      "default": "Credit card 1",
+      "checked": false,
+      "placeholder": "",
+      "label": "1."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cbal1",
+      "id": "cbal1",
+      "default": "10000",
+      "checked": false,
+      "placeholder": "",
+      "label": "1."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cmpy1",
+      "id": "cmpy1",
+      "default": "260",
+      "checked": false,
+      "placeholder": "",
+      "label": "1."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cint1",
+      "id": "",
+      "default": "17.99",
+      "checked": false,
+      "placeholder": "",
+      "label": "1."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cnm2",
+      "id": "",
+      "default": "Credit card 2",
+      "checked": false,
+      "placeholder": "",
+      "label": "2."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cbal2",
+      "id": "cbal2",
+      "default": "7500",
+      "checked": false,
+      "placeholder": "",
+      "label": "2."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cmpy2",
+      "id": "cmpy2",
+      "default": "190",
+      "checked": false,
+      "placeholder": "",
+      "label": "2."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cint2",
+      "id": "",
+      "default": "19.99",
+      "checked": false,
+      "placeholder": "",
+      "label": "2."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cnm3",
+      "id": "",
+      "default": "High interest debt",
+      "checked": false,
+      "placeholder": "",
+      "label": "3."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cbal3",
+      "id": "cbal3",
+      "default": "6500",
+      "checked": false,
+      "placeholder": "",
+      "label": "3."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cmpy3",
+      "id": "cmpy3",
+      "default": "180",
+      "checked": false,
+      "placeholder": "",
+      "label": "3."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cint3",
+      "id": "",
+      "default": "18.99",
+      "checked": false,
+      "placeholder": "",
+      "label": "3."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cnm4",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "4."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cbal4",
+      "id": "cbal4",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "4."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cmpy4",
+      "id": "cmpy4",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "4."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cint4",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "4."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cnm5",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "5."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cbal5",
+      "id": "cbal5",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "5."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cmpy5",
+      "id": "cmpy5",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "5."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cint5",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "5."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cnm6",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "6."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cbal6",
+      "id": "cbal6",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "6."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cmpy6",
+      "id": "cmpy6",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "6."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cint6",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "6."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cnm7",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "7."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cbal7",
+      "id": "cbal7",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "7."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cmpy7",
+      "id": "cmpy7",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "7."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cint7",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "7."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cnm8",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "8."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cbal8",
+      "id": "cbal8",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "8."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cmpy8",
+      "id": "cmpy8",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "8."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cint8",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "8."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cnm9",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "9."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cbal9",
+      "id": "cbal9",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "9."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cmpy9",
+      "id": "cmpy9",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "9."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cint9",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "9."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cnm10",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "10."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cbal10",
+      "id": "cbal10",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "10."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cmpy10",
+      "id": "cmpy10",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "10."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cint10",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "10."
+    }
+  ],
+  "related_links_count": 26,
+  "related_links": [
+    {
+      "href": "/financial-calculator.html",
+      "text": "financial"
+    },
+    {
+      "href": "/debt-payoff-calculator.html",
+      "text": "Debt Payoff Calculator"
+    },
+    {
+      "href": "/apr-calculator.html",
+      "text": "APR Calculator"
+    },
+    {
+      "href": "/mortgage-calculator.html",
+      "text": "Mortgage"
+    },
+    {
+      "href": "/loan-calculator.html",
+      "text": "Loan"
+    },
+    {
+      "href": "/auto-loan-calculator.html",
+      "text": "Auto Loan"
+    },
+    {
+      "href": "/interest-calculator.html",
+      "text": "Interest"
+    },
+    {
+      "href": "/payment-calculator.html",
+      "text": "Payment"
+    },
+    {
+      "href": "/retirement-calculator.html",
+      "text": "Retirement"
+    },
+    {
+      "href": "/amortization-calculator.html",
+      "text": "Amortization"
+    },
+    {
+      "href": "/investment-calculator.html",
+      "text": "Investment"
+    },
+    {
+      "href": "/currency-calculator.html",
+      "text": "Currency"
+    },
+    {
+      "href": "/inflation-calculator.html",
+      "text": "Inflation"
+    },
+    {
+      "href": "/finance-calculator.html",
+      "text": "Finance"
+    },
+    {
+      "href": "/mortgage-payoff-calculator.html",
+      "text": "Mortgage Payoff"
+    },
+    {
+      "href": "/tax-calculator.html",
+      "text": "Income Tax"
+    },
+    {
+      "href": "/compound-interest-calculator.html",
+      "text": "Compound Interest"
+    },
+    {
+      "href": "/salary-calculator.html",
+      "text": "Salary"
+    },
+    {
+      "href": "/401k-calculator.html",
+      "text": "401K"
+    },
+    {
+      "href": "/interest-rate-calculator.html",
+      "text": "Interest Rate"
+    },
+    {
+      "href": "/sales-tax-calculator.html",
+      "text": "Sales Tax"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    }
+  ],
+  "catalog_name": "Debt Consolidation Calculator"
+}

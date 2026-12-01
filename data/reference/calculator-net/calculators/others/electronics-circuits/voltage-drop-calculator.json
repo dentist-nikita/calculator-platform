@@ -1,0 +1,346 @@
+{
+  "path": "voltage-drop-calculator.html",
+  "url": "https://www.calculator.net/voltage-drop-calculator.html",
+  "status": 200,
+  "title": "Voltage Drop Calculator",
+  "meta_description": "This free voltage drop calculator estimates the voltage drop of an electrical circuit based on the wire size, distance, and anticipated load current.",
+  "h1": "Voltage Drop Calculator",
+  "headings": [
+    "Voltage drop calculation",
+    "Typical AWG wire sizes"
+  ],
+  "inputs": [
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "necmaterial",
+      "id": "",
+      "default": "Copper",
+      "options": [
+        "Copper",
+        "Aluminum"
+      ],
+      "label": "Wire material"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "necwiresize",
+      "id": "",
+      "default": "3 AWG",
+      "options": [
+        "14 AWG",
+        "12 AWG",
+        "10 AWG",
+        "8 AWG",
+        "6 AWG",
+        "4 AWG",
+        "3 AWG",
+        "2 AWG",
+        "1 AWG",
+        "1/0 AWG",
+        "2/0 AWG",
+        "3/0 AWG",
+        "4/0 AWG",
+        "250 kcmil",
+        "300 kcmil",
+        "350 kcmil",
+        "400 kcmil",
+        "500 kcmil",
+        "600 kcmil",
+        "750 kcmil",
+        "1000 kcmil"
+      ],
+      "label": "Wire size"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "necconduit",
+      "id": "",
+      "default": "Steel",
+      "options": [
+        "PVC",
+        "Aluminum",
+        "Steel"
+      ],
+      "label": "Material of conduit"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "necpf",
+      "id": "",
+      "default": "0.85",
+      "checked": false,
+      "placeholder": "",
+      "label": "Power factor (PF)"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "material",
+      "id": "",
+      "default": "Copper",
+      "options": [
+        "Copper",
+        "Aluminum",
+        "Silver",
+        "Gold"
+      ],
+      "label": "Wire material"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "wiresize",
+      "id": "",
+      "default": "1 AWG (83.7 kcmil)",
+      "options": [
+        "600 kcmil",
+        "500 kcmil",
+        "400 kcmil",
+        "350 kcmil",
+        "300 kcmil",
+        "250 kcmil",
+        "4/0 AWG (212 kcmil)",
+        "3/0 AWG (168 kcmil)",
+        "2/0 AWG (133 kcmil)",
+        "1/0 AWG (106 kcmil)",
+        "1 AWG (83.7 kcmil)",
+        "2 AWG (66.4 kcmil)",
+        "3 AWG (52.6 kcmil)",
+        "4 AWG (41.7 kcmil)",
+        "5 AWG (33.1 kcmil)",
+        "6 AWG (26.3 kcmil)",
+        "7 AWG (20.8 kcmil)",
+        "8 AWG (16.5 kcmil)",
+        "9 AWG (13.1 kcmil)",
+        "10 AWG (10.4 kcmil)",
+        "11 AWG (8.23 kcmil)",
+        "12 AWG (6.53 kcmil)",
+        "13 AWG (5.18 kcmil)",
+        "14 AWG (4.11 kcmil)",
+        "15 AWG (3.26 kcmil)",
+        "16 AWG (2.58 kcmil)",
+        "17 AWG (2.05 kcmil)",
+        "18 AWG (1.62 kcmil)",
+        "19 AWG (1.29 kcmil)",
+        "20 AWG (1.02 kcmil)",
+        "21 AWG (0.810 kcmil)",
+        "22 AWG (0.642 kcmil)",
+        "23 AWG (0.509 kcmil)",
+        "24 AWG (0.404 kcmil)",
+        "25 AWG (0.320 kcmil)",
+        "26 AWG (0.254 kcmil)",
+        "27 AWG (0.202 kcmil)",
+        "28 AWG (0.160 kcmil)",
+        "29 AWG (0.127 kcmil)",
+        "30 AWG (0.101 kcmil)",
+        "31 AWG (0.0797 kcmil)",
+        "32 AWG (0.0632 kcmil)",
+        "33 AWG (0.0501 kcmil)",
+        "34 AWG (0.0398 kcmil)",
+        "35 AWG (0.0315 kcmil)",
+        "36 AWG (0.0250 kcmil)",
+        "37 AWG (0.0198 kcmil)",
+        "38 AWG (0.0157 kcmil)",
+        "39 AWG (0.0125 kcmil)",
+        "40 AWG (0.00989 kcmil)"
+      ],
+      "label": "Wire size"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "resistance",
+      "id": "",
+      "default": "1.2",
+      "checked": false,
+      "placeholder": "",
+      "label": "Wire impendence or resistance"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "resistanceunit",
+      "id": "",
+      "default": "\u03a9/km",
+      "options": [
+        "\u03a9/km",
+        "\u03a9/m",
+        "m\u03a9/m",
+        "\u03a9/1000ft",
+        "\u03a9/ft",
+        "m\u03a9/ft"
+      ],
+      "label": "Wire impendence or resistance"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "voltage",
+      "id": "",
+      "default": "120",
+      "checked": false,
+      "placeholder": "",
+      "label": "Voltage"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "phase",
+      "id": "",
+      "default": "AC single phase",
+      "options": [
+        "DC",
+        "AC single phase",
+        "AC 3-phase"
+      ],
+      "label": "Phase"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "noofconductor",
+      "id": "",
+      "default": "single set of conductors",
+      "options": [
+        "single set of conductors",
+        "2 conductors per phase in parallel",
+        "3 conductors per phase in parallel",
+        "4 conductors per phase in parallel",
+        "5 conductors per phase in parallel",
+        "6 conductors per phase in parallel",
+        "7 conductors per phase in parallel",
+        "8 conductors per phase in parallel",
+        "9 conductors per phase in parallel"
+      ],
+      "label": "Number of conductors"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "distance",
+      "id": "",
+      "default": "500",
+      "checked": false,
+      "placeholder": "",
+      "label": "Distance (one-way)"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "distanceunit",
+      "id": "",
+      "default": "meters",
+      "options": [
+        "feet",
+        "meters",
+        "miles",
+        "kilometers"
+      ],
+      "label": "Distance (one-way)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "amperes",
+      "id": "",
+      "default": "1",
+      "checked": false,
+      "placeholder": "",
+      "label": "Load current"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "1049"
+    }
+  ],
+  "related_links_count": 19,
+  "related_links": [
+    {
+      "href": "/other-calculator.html",
+      "text": "other"
+    },
+    {
+      "href": "/age-calculator.html",
+      "text": "Age"
+    },
+    {
+      "href": "/date-calculator.html",
+      "text": "Date"
+    },
+    {
+      "href": "/time-calculator.html",
+      "text": "Time"
+    },
+    {
+      "href": "/hours-calculator.html",
+      "text": "Hours"
+    },
+    {
+      "href": "/gpa-calculator.html",
+      "text": "GPA"
+    },
+    {
+      "href": "/grade-calculator.html",
+      "text": "Grade"
+    },
+    {
+      "href": "/height-calculator.html",
+      "text": "Height"
+    },
+    {
+      "href": "/concrete-calculator.html",
+      "text": "Concrete"
+    },
+    {
+      "href": "/ip-subnet-calculator.html",
+      "text": "IP Subnet"
+    },
+    {
+      "href": "/bra-size-calculator.html",
+      "text": "Bra Size"
+    },
+    {
+      "href": "/password-generator.html",
+      "text": "Password Generator"
+    },
+    {
+      "href": "/dice-roller.html",
+      "text": "Dice Roller"
+    },
+    {
+      "href": "/conversion-calculator.html",
+      "text": "Conversion"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Voltage Drop Calculator"
+}

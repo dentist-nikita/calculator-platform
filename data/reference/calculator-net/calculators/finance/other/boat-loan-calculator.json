@@ -1,0 +1,241 @@
+{
+  "path": "boat-loan-calculator.html",
+  "url": "https://www.calculator.net/boat-loan-calculator.html",
+  "status": 200,
+  "title": "Boat Loan Calculator",
+  "meta_description": "Free boat loan calculator to determine the monthly payment and total cost of a boat loan, while accounting for sales tax, fees, trade-in value, and more.",
+  "h1": "Boat Loan Calculator",
+  "headings": [
+    "Monthly Pay: $325.10",
+    "Amortization schedule",
+    "Boat Loan",
+    "Fees Associated with Buying a Boat",
+    "Ongoing Costs of Boat Ownership"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "csaleprice",
+      "id": "csaleprice",
+      "default": "35000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Boat Price Monthly Payment"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cmonthlypay",
+      "id": "cmonthlypay",
+      "default": "350",
+      "checked": false,
+      "placeholder": "",
+      "label": "Boat Price Monthly Payment"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cloanterm",
+      "id": "cloanterm",
+      "default": "10",
+      "checked": false,
+      "placeholder": "",
+      "label": "Loan Term"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cloantermunit",
+      "id": "",
+      "default": "years",
+      "options": [
+        "years",
+        "months"
+      ],
+      "label": "Loan Term"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cinterestrate",
+      "id": "cinterestrate",
+      "default": "7",
+      "checked": false,
+      "placeholder": "",
+      "label": "Interest Rate"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cdownpayment",
+      "id": "cdownpayment",
+      "default": "7000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Down Payment"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cdownpaymentunit",
+      "id": "",
+      "default": "$",
+      "options": [
+        "$",
+        "%"
+      ],
+      "label": "Down Payment"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ctradeinvalue",
+      "id": "ctradeinvalue",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Trade-in Value"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "csaletax",
+      "id": "csaletax",
+      "default": "7",
+      "checked": false,
+      "placeholder": "",
+      "label": "Sales Tax"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ctitlereg",
+      "id": "ctitlereg",
+      "default": "2000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Fees"
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "name": "cttrinloan",
+      "id": "cttrinloan",
+      "default": "1",
+      "checked": false,
+      "placeholder": "",
+      "label": "Include all fees in loan"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "$0.00"
+    }
+  ],
+  "related_links_count": 24,
+  "related_links": [
+    {
+      "href": "/financial-calculator.html",
+      "text": "financial"
+    },
+    {
+      "href": "/mortgage-calculator.html",
+      "text": "Mortgage"
+    },
+    {
+      "href": "/loan-calculator.html",
+      "text": "Loan"
+    },
+    {
+      "href": "/auto-loan-calculator.html",
+      "text": "Auto Loan"
+    },
+    {
+      "href": "/interest-calculator.html",
+      "text": "Interest"
+    },
+    {
+      "href": "/payment-calculator.html",
+      "text": "Payment"
+    },
+    {
+      "href": "/retirement-calculator.html",
+      "text": "Retirement"
+    },
+    {
+      "href": "/amortization-calculator.html",
+      "text": "Amortization"
+    },
+    {
+      "href": "/investment-calculator.html",
+      "text": "Investment"
+    },
+    {
+      "href": "/currency-calculator.html",
+      "text": "Currency"
+    },
+    {
+      "href": "/inflation-calculator.html",
+      "text": "Inflation"
+    },
+    {
+      "href": "/finance-calculator.html",
+      "text": "Finance"
+    },
+    {
+      "href": "/mortgage-payoff-calculator.html",
+      "text": "Mortgage Payoff"
+    },
+    {
+      "href": "/tax-calculator.html",
+      "text": "Income Tax"
+    },
+    {
+      "href": "/compound-interest-calculator.html",
+      "text": "Compound Interest"
+    },
+    {
+      "href": "/salary-calculator.html",
+      "text": "Salary"
+    },
+    {
+      "href": "/401k-calculator.html",
+      "text": "401K"
+    },
+    {
+      "href": "/interest-rate-calculator.html",
+      "text": "Interest Rate"
+    },
+    {
+      "href": "/sales-tax-calculator.html",
+      "text": "Sales Tax"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Boat Loan Calculator"
+}

@@ -1,0 +1,191 @@
+{
+  "path": "density-calculator.html",
+  "url": "https://www.calculator.net/density-calculator.html",
+  "status": 200,
+  "title": "Density Calculator",
+  "meta_description": "This free density calculator determines any of the three variables in the density equation given the other two.",
+  "h1": "Density Calculator",
+  "headings": [
+    "Common Density Units",
+    "Density of Common Materials"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cdensity",
+      "id": "cdensity",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Density (\u03c1)"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cdensityunit",
+      "id": "cdensityunit",
+      "default": "kilogram/cubic meter [kg/m\u00b3]",
+      "options": [
+        "kilogram/cubic meter [kg/m\u00b3]",
+        "kilogram/cubic centimeter [kg/cm\u00b3]",
+        "gram/cubic meter [g/m\u00b3]",
+        "gram/cubic centimeter [g/cm\u00b3]",
+        "kilogram/liter [kg/L]",
+        "gram/liter [g/L]",
+        "pound/cubic inch [lb/in\u00b3]",
+        "pound/cubic foot [lb/ft\u00b3]",
+        "pound/cubic yard [lb/yd\u00b3]",
+        "pound/gallon [US] [lb/gal]",
+        "pound/gallon [UK] [lb/gal]"
+      ],
+      "label": "Density (\u03c1)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cvolume",
+      "id": "cvolume",
+      "default": "1",
+      "checked": false,
+      "placeholder": "",
+      "label": "Volume (V)"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cvolumeunit",
+      "id": "cvolumeunit",
+      "default": "cubic meter [m\u00b3]",
+      "options": [
+        "cubic meter [m\u00b3]",
+        "liter [L]",
+        "milliliter [mL]",
+        "gallon[US] [gal]",
+        "gallon[UK] [gal]",
+        "cubic foot [ft\u00b3]",
+        "cubic yard [yd\u00b3]",
+        "cubic inch [in\u00b3]",
+        "cubic centimeter [cm\u00b3]"
+      ],
+      "label": "Volume (V)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cmass",
+      "id": "cmass",
+      "default": "8900",
+      "checked": false,
+      "placeholder": "",
+      "label": "Mass (m)"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cmassunit",
+      "id": "",
+      "default": "kilogram [kg]",
+      "options": [
+        "kilogram [kg]",
+        "gram [g]",
+        "milligram [mg]",
+        "metric ton [t]",
+        "pound [lb]",
+        "ounce [oz]",
+        "carat [ct]"
+      ],
+      "label": "Mass (m)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "above 1\u00d71018"
+    }
+  ],
+  "related_links_count": 19,
+  "related_links": [
+    {
+      "href": "/other-calculator.html",
+      "text": "other"
+    },
+    {
+      "href": "/age-calculator.html",
+      "text": "Age"
+    },
+    {
+      "href": "/date-calculator.html",
+      "text": "Date"
+    },
+    {
+      "href": "/time-calculator.html",
+      "text": "Time"
+    },
+    {
+      "href": "/hours-calculator.html",
+      "text": "Hours"
+    },
+    {
+      "href": "/gpa-calculator.html",
+      "text": "GPA"
+    },
+    {
+      "href": "/grade-calculator.html",
+      "text": "Grade"
+    },
+    {
+      "href": "/height-calculator.html",
+      "text": "Height"
+    },
+    {
+      "href": "/concrete-calculator.html",
+      "text": "Concrete"
+    },
+    {
+      "href": "/ip-subnet-calculator.html",
+      "text": "IP Subnet"
+    },
+    {
+      "href": "/bra-size-calculator.html",
+      "text": "Bra Size"
+    },
+    {
+      "href": "/password-generator.html",
+      "text": "Password Generator"
+    },
+    {
+      "href": "/dice-roller.html",
+      "text": "Dice Roller"
+    },
+    {
+      "href": "/conversion-calculator.html",
+      "text": "Conversion"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Density Calculator"
+}

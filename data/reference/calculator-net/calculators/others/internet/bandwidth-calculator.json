@@ -1,0 +1,304 @@
+{
+  "path": "bandwidth-calculator.html",
+  "url": "https://www.calculator.net/bandwidth-calculator.html",
+  "status": 200,
+  "title": "Bandwidth Calculator",
+  "meta_description": "This calculator can convert between units of bandwidth, estimate download or upload times, as well as estimate the bandwidth required to host a website.",
+  "h1": "Bandwidth Calculator",
+  "headings": [
+    "Data Unit Converter",
+    "Download/Upload Time Calculator",
+    "Website Bandwidth Calculator",
+    "Hosting Bandwidth Converter",
+    "Common Internet Connection Bandwidth",
+    "Mobile Broadband Connection Bandwidth"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "convertamount",
+      "id": "",
+      "default": "500",
+      "checked": false,
+      "placeholder": "",
+      "label": ""
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "convertunit",
+      "id": "",
+      "default": "Megabytes (MB)",
+      "options": [
+        "bits (b)",
+        "kilobits (kb)",
+        "megabits (mb)",
+        "gigabits (gb)",
+        "terabits (tb)",
+        "Bytes (B)",
+        "Kilobytes (KB)",
+        "Megabytes (MB)",
+        "Gigabytes (GB)",
+        "Terabytes (TB)"
+      ],
+      "label": ""
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "downloadsize2",
+      "id": "",
+      "default": "500",
+      "checked": false,
+      "placeholder": "",
+      "label": "File Size"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "downloadsize2unit",
+      "id": "",
+      "default": "Megabytes (MB)",
+      "options": [
+        "Bytes (B)",
+        "Kilobytes (KB)",
+        "Megabytes (MB)",
+        "Gigabytes (GB)",
+        "Terabytes (TB)"
+      ],
+      "label": "File Size"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "bandwidth2",
+      "id": "",
+      "default": "5",
+      "checked": false,
+      "placeholder": "",
+      "label": "Bandwidth"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "bandwidth2unit",
+      "id": "",
+      "default": "Mbit/s",
+      "options": [
+        "bit/s",
+        "Kbit/s",
+        "Mbit/s",
+        "Gbit/s",
+        "Tbit/s"
+      ],
+      "label": "Bandwidth"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "pageviews",
+      "id": "",
+      "default": "5000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Page Views"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "pageviewsunit",
+      "id": "",
+      "default": "Per Day",
+      "options": [
+        "Per Second",
+        "Per Minute",
+        "Per Hour",
+        "Per Day",
+        "Per Week",
+        "Per Month",
+        "Per Year"
+      ],
+      "label": "Page Views"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "pagesize",
+      "id": "",
+      "default": "500",
+      "checked": false,
+      "placeholder": "",
+      "label": "Average Page Size"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "pagesizeunit",
+      "id": "",
+      "default": "Kilobytes (KB)",
+      "options": [
+        "Bytes (B)",
+        "Kilobytes (KB)",
+        "Megabytes (MB)",
+        "Gigabytes (GB)",
+        "Terabytes (TB)"
+      ],
+      "label": "Average Page Size"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "redundancyf",
+      "id": "",
+      "default": "2",
+      "checked": false,
+      "placeholder": "",
+      "label": "Redundancy Factor"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "usage",
+      "id": "",
+      "default": "1000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Monthly Usage"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "usageunit",
+      "id": "",
+      "default": "Gigabytes (GB)",
+      "options": [
+        "Bytes (B)",
+        "Kilobytes (KB)",
+        "Megabytes (MB)",
+        "Gigabytes (GB)",
+        "Terabytes (TB)"
+      ],
+      "label": "Monthly Usage"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "bandwidth4",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Bandwidth"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "bandwidth4unit",
+      "id": "",
+      "default": "Mbit/s",
+      "options": [
+        "bit/s",
+        "Kbit/s",
+        "Mbit/s",
+        "Gbit/s",
+        "Tbit/s"
+      ],
+      "label": "Bandwidth"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "500-1500"
+    }
+  ],
+  "related_links_count": 20,
+  "related_links": [
+    {
+      "href": "/other-calculator.html",
+      "text": "other"
+    },
+    {
+      "href": "/ip-subnet-calculator.html",
+      "text": "IP Subnet Calculator"
+    },
+    {
+      "href": "/binary-calculator.html",
+      "text": "Binary Calculator"
+    },
+    {
+      "href": "/age-calculator.html",
+      "text": "Age"
+    },
+    {
+      "href": "/date-calculator.html",
+      "text": "Date"
+    },
+    {
+      "href": "/time-calculator.html",
+      "text": "Time"
+    },
+    {
+      "href": "/hours-calculator.html",
+      "text": "Hours"
+    },
+    {
+      "href": "/gpa-calculator.html",
+      "text": "GPA"
+    },
+    {
+      "href": "/grade-calculator.html",
+      "text": "Grade"
+    },
+    {
+      "href": "/height-calculator.html",
+      "text": "Height"
+    },
+    {
+      "href": "/concrete-calculator.html",
+      "text": "Concrete"
+    },
+    {
+      "href": "/bra-size-calculator.html",
+      "text": "Bra Size"
+    },
+    {
+      "href": "/password-generator.html",
+      "text": "Password Generator"
+    },
+    {
+      "href": "/dice-roller.html",
+      "text": "Dice Roller"
+    },
+    {
+      "href": "/conversion-calculator.html",
+      "text": "Conversion"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Bandwidth Calculator"
+}

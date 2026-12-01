@@ -1,0 +1,109 @@
+{
+  "path": "standard-deviation-calculator.html",
+  "url": "https://www.calculator.net/standard-deviation-calculator.html",
+  "status": 200,
+  "title": "Standard Deviation Calculator",
+  "meta_description": "This free standard deviation calculator computes the standard deviation, variance, mean, sum, and error margin of a given data set.",
+  "h1": "Standard Deviation Calculator",
+  "headings": [
+    "Population Standard Deviation",
+    "Sample Standard Deviation",
+    "Applications of Standard Deviation"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "ctype",
+      "id": "ctype1",
+      "default": "p",
+      "checked": true,
+      "placeholder": "",
+      "label": "Population"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "ctype",
+      "id": "ctype2",
+      "default": "s",
+      "checked": false,
+      "placeholder": "",
+      "label": "Sample"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Where xi is one sample value x\u0304 is the sample mean N is the sample size"
+    }
+  ],
+  "related_links_count": 15,
+  "related_links": [
+    {
+      "href": "/math-calculator.html",
+      "text": "math"
+    },
+    {
+      "href": "/probability-calculator.html",
+      "text": "Probability Calculator"
+    },
+    {
+      "href": "/sample-size-calculator.html",
+      "text": "Sample Size Calculator"
+    },
+    {
+      "href": "/statistics-calculator.html",
+      "text": "Statistics Calculator"
+    },
+    {
+      "href": "/scientific-calculator.html",
+      "text": "Scientific"
+    },
+    {
+      "href": "/fraction-calculator.html",
+      "text": "Fraction"
+    },
+    {
+      "href": "/percent-calculator.html",
+      "text": "Percentage"
+    },
+    {
+      "href": "/triangle-calculator.html",
+      "text": "Triangle"
+    },
+    {
+      "href": "/volume-calculator.html",
+      "text": "Volume"
+    },
+    {
+      "href": "/random-number-generator.html",
+      "text": "Random Number Generator"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Standard Deviation Calculator"
+}

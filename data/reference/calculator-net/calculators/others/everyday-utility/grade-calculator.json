@@ -1,0 +1,617 @@
+{
+  "path": "grade-calculator.html",
+  "url": "https://www.calculator.net/grade-calculator.html",
+  "status": 200,
+  "title": "Grade Calculator",
+  "meta_description": "This free grade calculator can calculate a weighted average grade. It accepts both numerical as well as letter grades.",
+  "h1": "Grade Calculator",
+  "headings": [
+    "Final Grade Calculator",
+    "Brief history of different grading systems",
+    "An alternative to the letter grading system"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "d1",
+      "id": "",
+      "default": "Homework 1",
+      "checked": false,
+      "placeholder": "",
+      "label": "Weight"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "s1",
+      "id": "",
+      "default": "90",
+      "checked": false,
+      "placeholder": "",
+      "label": "Weight"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "l1",
+      "id": "",
+      "default": "A",
+      "options": [
+        "-",
+        "A+",
+        "A",
+        "A-",
+        "B+",
+        "B",
+        "B-",
+        "C+",
+        "C",
+        "C-",
+        "D+",
+        "D",
+        "D-",
+        "F"
+      ],
+      "label": "Weight"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "w1",
+      "id": "",
+      "default": "5",
+      "checked": false,
+      "placeholder": "",
+      "label": "-A+AA-B+BB-C+CC-D+DD-F"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "d2",
+      "id": "",
+      "default": "Project",
+      "checked": false,
+      "placeholder": "",
+      "label": "-A+AA-B+BB-C+CC-D+DD-F"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "s2",
+      "id": "",
+      "default": "B",
+      "checked": false,
+      "placeholder": "",
+      "label": "-A+AA-B+BB-C+CC-D+DD-F"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "l2",
+      "id": "",
+      "default": "B",
+      "options": [
+        "-",
+        "A+",
+        "A",
+        "A-",
+        "B+",
+        "B",
+        "B-",
+        "C+",
+        "C",
+        "C-",
+        "D+",
+        "D",
+        "D-",
+        "F"
+      ],
+      "label": "-A+AA-B+BB-C+CC-D+DD-F"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "w2",
+      "id": "",
+      "default": "20",
+      "checked": false,
+      "placeholder": "",
+      "label": "-A+AA-B+BB-C+CC-D+DD-F"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "d3",
+      "id": "",
+      "default": "Midterm exam",
+      "checked": false,
+      "placeholder": "",
+      "label": "-A+AA-B+BB-C+CC-D+DD-F"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "s3",
+      "id": "",
+      "default": "88",
+      "checked": false,
+      "placeholder": "",
+      "label": "-A+AA-B+BB-C+CC-D+DD-F"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "l3",
+      "id": "",
+      "default": "B+",
+      "options": [
+        "-",
+        "A+",
+        "A",
+        "A-",
+        "B+",
+        "B",
+        "B-",
+        "C+",
+        "C",
+        "C-",
+        "D+",
+        "D",
+        "D-",
+        "F"
+      ],
+      "label": "-A+AA-B+BB-C+CC-D+DD-F"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "w3",
+      "id": "",
+      "default": "20",
+      "checked": false,
+      "placeholder": "",
+      "label": "-A+AA-B+BB-C+CC-D+DD-F"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "d4",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "-A+AA-B+BB-C+CC-D+DD-F"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "s4",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "-A+AA-B+BB-C+CC-D+DD-F"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "l4",
+      "id": "",
+      "default": "-",
+      "options": [
+        "-",
+        "A+",
+        "A",
+        "A-",
+        "B+",
+        "B",
+        "B-",
+        "C+",
+        "C",
+        "C-",
+        "D+",
+        "D",
+        "D-",
+        "F"
+      ],
+      "label": "-A+AA-B+BB-C+CC-D+DD-F"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "w4",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "-A+AA-B+BB-C+CC-D+DD-F"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "d5",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "-A+AA-B+BB-C+CC-D+DD-F"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "s5",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "-A+AA-B+BB-C+CC-D+DD-F"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "l5",
+      "id": "",
+      "default": "-",
+      "options": [
+        "-",
+        "A+",
+        "A",
+        "A-",
+        "B+",
+        "B",
+        "B-",
+        "C+",
+        "C",
+        "C-",
+        "D+",
+        "D",
+        "D-",
+        "F"
+      ],
+      "label": "-A+AA-B+BB-C+CC-D+DD-F"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "w5",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "-A+AA-B+BB-C+CC-D+DD-F"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "d6",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "-A+AA-B+BB-C+CC-D+DD-F"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "s6",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "-A+AA-B+BB-C+CC-D+DD-F"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "l6",
+      "id": "",
+      "default": "-",
+      "options": [
+        "-",
+        "A+",
+        "A",
+        "A-",
+        "B+",
+        "B",
+        "B-",
+        "C+",
+        "C",
+        "C-",
+        "D+",
+        "D",
+        "D-",
+        "F"
+      ],
+      "label": "-A+AA-B+BB-C+CC-D+DD-F"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "w6",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "-A+AA-B+BB-C+CC-D+DD-F"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "d7",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "-A+AA-B+BB-C+CC-D+DD-F"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "s7",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "-A+AA-B+BB-C+CC-D+DD-F"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "l7",
+      "id": "",
+      "default": "-",
+      "options": [
+        "-",
+        "A+",
+        "A",
+        "A-",
+        "B+",
+        "B",
+        "B-",
+        "C+",
+        "C",
+        "C-",
+        "D+",
+        "D",
+        "D-",
+        "F"
+      ],
+      "label": "-A+AA-B+BB-C+CC-D+DD-F"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "w7",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "-A+AA-B+BB-C+CC-D+DD-F"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "d8",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "-A+AA-B+BB-C+CC-D+DD-F"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "s8",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "-A+AA-B+BB-C+CC-D+DD-F"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "l8",
+      "id": "",
+      "default": "-",
+      "options": [
+        "-",
+        "A+",
+        "A",
+        "A-",
+        "B+",
+        "B",
+        "B-",
+        "C+",
+        "C",
+        "C-",
+        "D+",
+        "D",
+        "D-",
+        "F"
+      ],
+      "label": "-A+AA-B+BB-C+CC-D+DD-F"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "w8",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "-A+AA-B+BB-C+CC-D+DD-F"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "sgoal",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Final Grade Goal"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "lgoal",
+      "id": "",
+      "default": "-",
+      "options": [
+        "-",
+        "A+",
+        "A",
+        "A-",
+        "B+",
+        "B",
+        "B-",
+        "C+",
+        "C",
+        "C-",
+        "D+",
+        "D",
+        "D-",
+        "F"
+      ],
+      "label": "Final Grade Goal"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "wremain",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Weight of Remaining Tasks"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "format",
+      "id": "format2",
+      "default": "p",
+      "checked": true,
+      "placeholder": "",
+      "label": "Points, percentage, mix"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "format",
+      "id": "format1",
+      "default": "l",
+      "checked": false,
+      "placeholder": "",
+      "label": "Letters"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "weight",
+      "id": "weight1",
+      "default": "p",
+      "checked": true,
+      "placeholder": "",
+      "label": "Percentage"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "weight",
+      "id": "weight2",
+      "default": "o",
+      "checked": false,
+      "placeholder": "",
+      "label": "Points"
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "name": "plan",
+      "id": "plan",
+      "default": "1",
+      "checked": true,
+      "placeholder": "",
+      "label": "Show Final Grade Planning Options"
+    }
+  ],
+  "related_links_count": 18,
+  "related_links": [
+    {
+      "href": "/other-calculator.html",
+      "text": "other"
+    },
+    {
+      "href": "/gpa-calculator.html",
+      "text": "GPA Calculator"
+    },
+    {
+      "href": "/age-calculator.html",
+      "text": "Age"
+    },
+    {
+      "href": "/date-calculator.html",
+      "text": "Date"
+    },
+    {
+      "href": "/time-calculator.html",
+      "text": "Time"
+    },
+    {
+      "href": "/hours-calculator.html",
+      "text": "Hours"
+    },
+    {
+      "href": "/height-calculator.html",
+      "text": "Height"
+    },
+    {
+      "href": "/concrete-calculator.html",
+      "text": "Concrete"
+    },
+    {
+      "href": "/ip-subnet-calculator.html",
+      "text": "IP Subnet"
+    },
+    {
+      "href": "/bra-size-calculator.html",
+      "text": "Bra Size"
+    },
+    {
+      "href": "/password-generator.html",
+      "text": "Password Generator"
+    },
+    {
+      "href": "/dice-roller.html",
+      "text": "Dice Roller"
+    },
+    {
+      "href": "/conversion-calculator.html",
+      "text": "Conversion"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Grade Calculator"
+}

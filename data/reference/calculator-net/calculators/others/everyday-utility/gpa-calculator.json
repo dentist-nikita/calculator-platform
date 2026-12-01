@@ -1,0 +1,493 @@
+{
+  "path": "gpa-calculator.html",
+  "url": "https://www.calculator.net/gpa-calculator.html",
+  "status": 200,
+  "title": "GPA Calculator",
+  "meta_description": "This GPA calculator computes GPA and generates a report based on course credits and the achieved grade. It accepts both numerical and letter grades.",
+  "h1": "GPA Calculator",
+  "headings": [
+    "GPA Planning Calculator",
+    "Letter grade and the numerical equivalents used for this calculator",
+    "Guidelines for raising GPA",
+    "Actively attending classes:",
+    "Planning:"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "da1",
+      "id": "",
+      "default": "Math",
+      "checked": false,
+      "placeholder": "",
+      "label": "Grade"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ca1",
+      "id": "",
+      "default": "3",
+      "checked": false,
+      "placeholder": "",
+      "label": "Grade"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "la1",
+      "id": "",
+      "default": "A",
+      "options": [
+        "-",
+        "A+",
+        "A",
+        "A-",
+        "B+",
+        "B",
+        "B-",
+        "C+",
+        "C",
+        "C-",
+        "D+",
+        "D",
+        "D-",
+        "F",
+        "P",
+        "NP"
+      ],
+      "label": "Grade"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "sa1",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Grade"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "da2",
+      "id": "",
+      "default": "English",
+      "checked": false,
+      "placeholder": "",
+      "label": "-A+AA-B+BB-C+CC-D+DD-FPNP"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ca2",
+      "id": "",
+      "default": "3",
+      "checked": false,
+      "placeholder": "",
+      "label": "-A+AA-B+BB-C+CC-D+DD-FPNP"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "la2",
+      "id": "",
+      "default": "B+",
+      "options": [
+        "-",
+        "A+",
+        "A",
+        "A-",
+        "B+",
+        "B",
+        "B-",
+        "C+",
+        "C",
+        "C-",
+        "D+",
+        "D",
+        "D-",
+        "F",
+        "P",
+        "NP"
+      ],
+      "label": "-A+AA-B+BB-C+CC-D+DD-FPNP"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "sa2",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "-A+AA-B+BB-C+CC-D+DD-FPNP"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "da3",
+      "id": "",
+      "default": "History",
+      "checked": false,
+      "placeholder": "",
+      "label": "-A+AA-B+BB-C+CC-D+DD-FPNP"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ca3",
+      "id": "",
+      "default": "2",
+      "checked": false,
+      "placeholder": "",
+      "label": "-A+AA-B+BB-C+CC-D+DD-FPNP"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "la3",
+      "id": "",
+      "default": "A-",
+      "options": [
+        "-",
+        "A+",
+        "A",
+        "A-",
+        "B+",
+        "B",
+        "B-",
+        "C+",
+        "C",
+        "C-",
+        "D+",
+        "D",
+        "D-",
+        "F",
+        "P",
+        "NP"
+      ],
+      "label": "-A+AA-B+BB-C+CC-D+DD-FPNP"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "sa3",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "-A+AA-B+BB-C+CC-D+DD-FPNP"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "da4",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "-A+AA-B+BB-C+CC-D+DD-FPNP"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ca4",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "-A+AA-B+BB-C+CC-D+DD-FPNP"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "la4",
+      "id": "",
+      "default": "-",
+      "options": [
+        "-",
+        "A+",
+        "A",
+        "A-",
+        "B+",
+        "B",
+        "B-",
+        "C+",
+        "C",
+        "C-",
+        "D+",
+        "D",
+        "D-",
+        "F",
+        "P",
+        "NP"
+      ],
+      "label": "-A+AA-B+BB-C+CC-D+DD-FPNP"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "sa4",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "-A+AA-B+BB-C+CC-D+DD-FPNP"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "da5",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "-A+AA-B+BB-C+CC-D+DD-FPNP"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ca5",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "-A+AA-B+BB-C+CC-D+DD-FPNP"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "la5",
+      "id": "",
+      "default": "-",
+      "options": [
+        "-",
+        "A+",
+        "A",
+        "A-",
+        "B+",
+        "B",
+        "B-",
+        "C+",
+        "C",
+        "C-",
+        "D+",
+        "D",
+        "D-",
+        "F",
+        "P",
+        "NP"
+      ],
+      "label": "-A+AA-B+BB-C+CC-D+DD-FPNP"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "sa5",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "-A+AA-B+BB-C+CC-D+DD-FPNP"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "pgpa",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Prior Semester's GPA"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "pcredit",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Credits Completed"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "format",
+      "id": "format1",
+      "default": "l",
+      "checked": true,
+      "placeholder": "",
+      "label": "Letter"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "format",
+      "id": "format2",
+      "default": "p",
+      "checked": false,
+      "placeholder": "",
+      "label": "Percentage"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "format",
+      "id": "format3",
+      "default": "v",
+      "checked": false,
+      "placeholder": "",
+      "label": "Point Value"
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "name": "prior",
+      "id": "prior",
+      "default": "1",
+      "checked": false,
+      "placeholder": "",
+      "label": "Add GPA of prior semesters"
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "name": "group",
+      "id": "group",
+      "default": "1",
+      "checked": false,
+      "placeholder": "",
+      "label": "Group courses into semesters"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "grcCurrentGPA",
+      "id": "",
+      "default": "2.8",
+      "checked": false,
+      "placeholder": "",
+      "label": "Current GPA"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "grcTargetGPA",
+      "id": "",
+      "default": "3",
+      "checked": false,
+      "placeholder": "",
+      "label": "Target GPA"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "grcCurrentCredit",
+      "id": "",
+      "default": "25",
+      "checked": false,
+      "placeholder": "",
+      "label": "Current Credits"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "grcAdditionalCredit",
+      "id": "",
+      "default": "15",
+      "checked": false,
+      "placeholder": "",
+      "label": "Additional Credits"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "26 / 9 = 2.89"
+    }
+  ],
+  "related_links_count": 18,
+  "related_links": [
+    {
+      "href": "/other-calculator.html",
+      "text": "other"
+    },
+    {
+      "href": "/grade-calculator.html",
+      "text": "Grade Calculator"
+    },
+    {
+      "href": "/age-calculator.html",
+      "text": "Age"
+    },
+    {
+      "href": "/date-calculator.html",
+      "text": "Date"
+    },
+    {
+      "href": "/time-calculator.html",
+      "text": "Time"
+    },
+    {
+      "href": "/hours-calculator.html",
+      "text": "Hours"
+    },
+    {
+      "href": "/height-calculator.html",
+      "text": "Height"
+    },
+    {
+      "href": "/concrete-calculator.html",
+      "text": "Concrete"
+    },
+    {
+      "href": "/ip-subnet-calculator.html",
+      "text": "IP Subnet"
+    },
+    {
+      "href": "/bra-size-calculator.html",
+      "text": "Bra Size"
+    },
+    {
+      "href": "/password-generator.html",
+      "text": "Password Generator"
+    },
+    {
+      "href": "/dice-roller.html",
+      "text": "Dice Roller"
+    },
+    {
+      "href": "/conversion-calculator.html",
+      "text": "Conversion"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "GPA Calculator"
+}

@@ -1,0 +1,228 @@
+{
+  "path": "horsepower-calculator.html",
+  "url": "https://www.calculator.net/horsepower-calculator.html",
+  "status": 200,
+  "title": "Horsepower Calculator",
+  "meta_description": "This free calculator determines horsepower as a unit of power given force, distance, and time. Also provided is a converter for common units of power.",
+  "h1": "Horsepower Calculator",
+  "headings": [
+    "Horsepower Calculation Based on Definition",
+    "Horsepower Converter",
+    "Horsepower",
+    "Watt",
+    "BTU",
+    "Different Horsepowers"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "force",
+      "id": "",
+      "default": "10",
+      "checked": false,
+      "placeholder": "",
+      "label": "Force:"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "forceunit",
+      "id": "",
+      "default": "newton",
+      "options": [
+        "newton",
+        "kilonewton",
+        "pound-force",
+        "kilogram-force"
+      ],
+      "label": "Force:"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "distance",
+      "id": "",
+      "default": "3",
+      "checked": false,
+      "placeholder": "",
+      "label": "Distance:"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "distanceunit",
+      "id": "",
+      "default": "meter",
+      "options": [
+        "meter",
+        "kilometer",
+        "mile",
+        "yard"
+      ],
+      "label": "Distance:"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "time",
+      "id": "",
+      "default": "2",
+      "checked": false,
+      "placeholder": "",
+      "label": "Time:"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "timeunit",
+      "id": "",
+      "default": "second",
+      "options": [
+        "second",
+        "minute",
+        "hour",
+        "day"
+      ],
+      "label": "Time:"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "convertamount",
+      "id": "",
+      "default": "1",
+      "checked": false,
+      "placeholder": "",
+      "label": "Convert To:"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "convertfrom",
+      "id": "",
+      "default": "Mechanical Horsepower",
+      "options": [
+        "Watt",
+        "Kilowatt",
+        "Mechanical Horsepower",
+        "Metric Horsepower",
+        "Electrical Horsepower",
+        "Boiler Horsepower",
+        "BTU/h"
+      ],
+      "label": "Convert To:"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "convertto",
+      "id": "",
+      "default": "Watt",
+      "options": [
+        "Watt",
+        "Kilowatt",
+        "Mechanical Horsepower",
+        "Metric Horsepower",
+        "Electrical Horsepower",
+        "Boiler Horsepower",
+        "BTU/h"
+      ],
+      "label": "Watt Kilowatt Mechanical Horsepower Metric Horsepower Electrical Horsepower Boil"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Watt Kilowatt Mechanical Horsepower Metric Horsepower Electrical Horsepower Boil"
+    }
+  ],
+  "related_links_count": 20,
+  "related_links": [
+    {
+      "href": "/other-calculator.html",
+      "text": "other"
+    },
+    {
+      "href": "/engine-horsepower-calculator.html",
+      "text": "Engine Horsepower Calculator"
+    },
+    {
+      "href": "/age-calculator.html",
+      "text": "Age"
+    },
+    {
+      "href": "/date-calculator.html",
+      "text": "Date"
+    },
+    {
+      "href": "/time-calculator.html",
+      "text": "Time"
+    },
+    {
+      "href": "/hours-calculator.html",
+      "text": "Hours"
+    },
+    {
+      "href": "/gpa-calculator.html",
+      "text": "GPA"
+    },
+    {
+      "href": "/grade-calculator.html",
+      "text": "Grade"
+    },
+    {
+      "href": "/height-calculator.html",
+      "text": "Height"
+    },
+    {
+      "href": "/concrete-calculator.html",
+      "text": "Concrete"
+    },
+    {
+      "href": "/ip-subnet-calculator.html",
+      "text": "IP Subnet"
+    },
+    {
+      "href": "/bra-size-calculator.html",
+      "text": "Bra Size"
+    },
+    {
+      "href": "/password-generator.html",
+      "text": "Password Generator"
+    },
+    {
+      "href": "/dice-roller.html",
+      "text": "Dice Roller"
+    },
+    {
+      "href": "/conversion-calculator.html",
+      "text": "Conversion"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Horsepower Calculator"
+}

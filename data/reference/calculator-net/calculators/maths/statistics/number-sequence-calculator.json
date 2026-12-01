@@ -1,0 +1,158 @@
+{
+  "path": "number-sequence-calculator.html",
+  "url": "https://www.calculator.net/number-sequence-calculator.html",
+  "status": 200,
+  "title": "Number Sequence Calculator",
+  "meta_description": "This free number sequence calculator can determine the terms (as well as the sum of all terms) of the arithmetic, geometric, or Fibonacci sequence.",
+  "h1": "Number Sequence Calculator",
+  "headings": [
+    "Arithmetic Sequence Calculator",
+    "Geometric Sequence Calculator",
+    "Fibonacci Sequence Calculator",
+    "Arithmetic Sequence",
+    "Geometric Sequence",
+    "Fibonacci Sequence"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "afirstnumber",
+      "id": "afirstnumber",
+      "default": "2",
+      "checked": false,
+      "placeholder": "",
+      "label": "the first number"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "afactor",
+      "id": "afactor",
+      "default": "5",
+      "checked": false,
+      "placeholder": "",
+      "label": "common difference (f)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "athenumber",
+      "id": "athenumber",
+      "default": "20",
+      "checked": false,
+      "placeholder": "",
+      "label": "the nth number to obtain"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "gfirstnumber",
+      "id": "gfirstnumber",
+      "default": "2",
+      "checked": false,
+      "placeholder": "",
+      "label": "the first number"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "gfactor",
+      "id": "gfactor",
+      "default": "5",
+      "checked": false,
+      "placeholder": "",
+      "label": "common ratio (r)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "gthenumber",
+      "id": "gthenumber",
+      "default": "12",
+      "checked": false,
+      "placeholder": "",
+      "label": "the nth number to obtain"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "fthenumber",
+      "id": "fthenumber",
+      "default": "10",
+      "checked": false,
+      "placeholder": "",
+      "label": "the nth number to obtain"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "a0 = 0; a1 = 1"
+    }
+  ],
+  "related_links_count": 14,
+  "related_links": [
+    {
+      "href": "/math-calculator.html",
+      "text": "math"
+    },
+    {
+      "href": "/gcf-calculator.html",
+      "text": "greatest common factor"
+    },
+    {
+      "href": "/scientific-calculator.html",
+      "text": "Scientific"
+    },
+    {
+      "href": "/fraction-calculator.html",
+      "text": "Fraction"
+    },
+    {
+      "href": "/percent-calculator.html",
+      "text": "Percentage"
+    },
+    {
+      "href": "/triangle-calculator.html",
+      "text": "Triangle"
+    },
+    {
+      "href": "/volume-calculator.html",
+      "text": "Volume"
+    },
+    {
+      "href": "/standard-deviation-calculator.html",
+      "text": "Standard Deviation"
+    },
+    {
+      "href": "/random-number-generator.html",
+      "text": "Random Number Generator"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Number Sequence Calculator"
+}

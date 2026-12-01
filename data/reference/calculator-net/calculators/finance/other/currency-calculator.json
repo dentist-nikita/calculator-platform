@@ -1,0 +1,184 @@
+{
+  "path": "currency-calculator.html",
+  "url": "https://www.calculator.net/currency-calculator.html",
+  "status": 200,
+  "title": "Currency Calculator",
+  "meta_description": "Free currency calculator to convert between most of the global currencies using live or custom exchange rates. Also, check the latest exchange rate.",
+  "h1": "Currency Calculator",
+  "headings": [
+    "With Live Exchange Rate",
+    "Customized Currency Exchange Rate",
+    "Market Exchange Rates Table",
+    "Important Key Terms",
+    "What is Currency?",
+    "Forex and Exchange Rates",
+    "Factors that Influence Exchange Rates Between Currencies",
+    "Some Tips for Traveling Overseas"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "eamount",
+      "id": "eamount",
+      "default": "100",
+      "checked": false,
+      "placeholder": "",
+      "label": "Amount"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "efrom",
+      "id": "efrom",
+      "default": "",
+      "options": [],
+      "label": "From"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "eto",
+      "id": "eto",
+      "default": "",
+      "options": [],
+      "label": "To"
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "name": "ccmajorccsettingbox",
+      "id": "ccmajorccsettingbox",
+      "default": "1",
+      "checked": true,
+      "placeholder": "",
+      "label": "Show most popular currencies only"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "erate",
+      "id": "erate",
+      "default": "4",
+      "checked": false,
+      "placeholder": "",
+      "label": "Exchange rate for currency A/B"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "eamount2",
+      "id": "eamount2",
+      "default": "100",
+      "checked": false,
+      "placeholder": "",
+      "label": "Amount to exchange"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Amount to exchange"
+    }
+  ],
+  "related_links_count": 23,
+  "related_links": [
+    {
+      "href": "/financial-calculator.html",
+      "text": "financial"
+    },
+    {
+      "href": "/mortgage-calculator.html",
+      "text": "Mortgage"
+    },
+    {
+      "href": "/loan-calculator.html",
+      "text": "Loan"
+    },
+    {
+      "href": "/auto-loan-calculator.html",
+      "text": "Auto Loan"
+    },
+    {
+      "href": "/interest-calculator.html",
+      "text": "Interest"
+    },
+    {
+      "href": "/payment-calculator.html",
+      "text": "Payment"
+    },
+    {
+      "href": "/retirement-calculator.html",
+      "text": "Retirement"
+    },
+    {
+      "href": "/amortization-calculator.html",
+      "text": "Amortization"
+    },
+    {
+      "href": "/investment-calculator.html",
+      "text": "Investment"
+    },
+    {
+      "href": "/inflation-calculator.html",
+      "text": "Inflation"
+    },
+    {
+      "href": "/finance-calculator.html",
+      "text": "Finance"
+    },
+    {
+      "href": "/mortgage-payoff-calculator.html",
+      "text": "Mortgage Payoff"
+    },
+    {
+      "href": "/tax-calculator.html",
+      "text": "Income Tax"
+    },
+    {
+      "href": "/compound-interest-calculator.html",
+      "text": "Compound Interest"
+    },
+    {
+      "href": "/salary-calculator.html",
+      "text": "Salary"
+    },
+    {
+      "href": "/401k-calculator.html",
+      "text": "401K"
+    },
+    {
+      "href": "/interest-rate-calculator.html",
+      "text": "Interest Rate"
+    },
+    {
+      "href": "/sales-tax-calculator.html",
+      "text": "Sales Tax"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Currency Calculator"
+}

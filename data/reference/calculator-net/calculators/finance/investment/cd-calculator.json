@@ -1,0 +1,204 @@
+{
+  "path": "cd-calculator.html",
+  "url": "https://www.calculator.net/cd-calculator.html",
+  "status": 200,
+  "title": "CD Calculator",
+  "meta_description": "Free calculator to find the total interest, end balance, and the growth chart of a Certificate of Deposit with the option to consider income tax.",
+  "h1": "CD Calculator",
+  "headings": [
+    "Results",
+    "Accumulation Schedule",
+    "What is a Certificate of Deposit?",
+    "FDIC-Backed",
+    "Where and How to Purchase CDs",
+    "History of CDs",
+    "How to Use CDs",
+    "Withdrawing from a CD",
+    "CD Ladder",
+    "APY vs. APR",
+    "Compounding Frequency",
+    "Types of CDs",
+    "Alternatives to CDs"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cstartingprinciple",
+      "id": "cstartingprinciple",
+      "default": "10000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Initial deposit"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cinterestrate",
+      "id": "cinterestrate",
+      "default": "5",
+      "checked": false,
+      "placeholder": "",
+      "label": "Interest rate"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "ccompound",
+      "id": "ccompound",
+      "default": "annually (APY)",
+      "options": [
+        "annually (APY)",
+        "semiannually",
+        "quarterly",
+        "monthly (APR)",
+        "continuously"
+      ],
+      "label": "Compound"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cyears",
+      "id": "cyears",
+      "default": "3",
+      "checked": false,
+      "placeholder": "",
+      "label": "Deposit length"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cmonths",
+      "id": "cmonths",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Deposit length"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ctaxtrate",
+      "id": "ctaxtrate",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Marginal tax rate"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "$11,576.25"
+    }
+  ],
+  "related_links_count": 26,
+  "related_links": [
+    {
+      "href": "/financial-calculator.html",
+      "text": "financial"
+    },
+    {
+      "href": "/investment-calculator.html",
+      "text": "Investment Calculator"
+    },
+    {
+      "href": "/interest-calculator.html",
+      "text": "Interest Calculator"
+    },
+    {
+      "href": "/ira-calculator.html",
+      "text": "IRA Calculator"
+    },
+    {
+      "href": "/roth-ira-calculator.html",
+      "text": "Roth IRA Calculator"
+    },
+    {
+      "href": "/compound-interest-calculator.html",
+      "text": "Compound Interest Calculator"
+    },
+    {
+      "href": "/mortgage-calculator.html",
+      "text": "Mortgage"
+    },
+    {
+      "href": "/loan-calculator.html",
+      "text": "Loan"
+    },
+    {
+      "href": "/auto-loan-calculator.html",
+      "text": "Auto Loan"
+    },
+    {
+      "href": "/payment-calculator.html",
+      "text": "Payment"
+    },
+    {
+      "href": "/retirement-calculator.html",
+      "text": "Retirement"
+    },
+    {
+      "href": "/amortization-calculator.html",
+      "text": "Amortization"
+    },
+    {
+      "href": "/currency-calculator.html",
+      "text": "Currency"
+    },
+    {
+      "href": "/inflation-calculator.html",
+      "text": "Inflation"
+    },
+    {
+      "href": "/finance-calculator.html",
+      "text": "Finance"
+    },
+    {
+      "href": "/mortgage-payoff-calculator.html",
+      "text": "Mortgage Payoff"
+    },
+    {
+      "href": "/tax-calculator.html",
+      "text": "Income Tax"
+    },
+    {
+      "href": "/salary-calculator.html",
+      "text": "Salary"
+    },
+    {
+      "href": "/401k-calculator.html",
+      "text": "401K"
+    },
+    {
+      "href": "/interest-rate-calculator.html",
+      "text": "Interest Rate"
+    },
+    {
+      "href": "/sales-tax-calculator.html",
+      "text": "Sales Tax"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    }
+  ],
+  "catalog_name": "CD Calculator"
+}

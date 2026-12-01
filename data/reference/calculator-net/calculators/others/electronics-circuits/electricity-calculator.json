@@ -1,0 +1,218 @@
+{
+  "path": "electricity-calculator.html",
+  "url": "https://www.calculator.net/electricity-calculator.html",
+  "status": 200,
+  "title": "Electricity Calculator",
+  "meta_description": "Free electricity calculator to estimate electricity usage as well as cost based on the power requirements and usage of appliances.",
+  "h1": "Electricity Calculator",
+  "headings": [
+    "Units of electricity:",
+    "Amount of energy used by common appliances:",
+    "Energy saving tips:"
+  ],
+  "inputs": [
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "appliance",
+      "id": "",
+      "default": "Define your own",
+      "options": [
+        "Define your own",
+        "Air conditioner (HVAC)",
+        "Air conditioner (window unit)",
+        "Heater (home)",
+        "Heater (portable)",
+        "Humidifier",
+        "Dehumidifier",
+        "Fan (ceiling, table)",
+        "Light bulb (LED)",
+        "Light bulb (incandescent)",
+        "Electric water heater",
+        "Refrigerator",
+        "Electric range/oven",
+        "Electric cooktop/stove",
+        "Microwave oven",
+        "Dishwashers",
+        "Coffee maker",
+        "Toaster",
+        "Electric kettle",
+        "Electric cooker",
+        "Electric vehicle charger",
+        "Television",
+        "Clothes washer",
+        "Clothes dryer",
+        "Clothes iron",
+        "Hair dryer",
+        "Desktop computer",
+        "Laptop computer",
+        "Phone",
+        "Water pump/motor"
+      ],
+      "label": "Typical appliance:"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "power",
+      "id": "power",
+      "default": "1000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Appliance power:"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "powerunit",
+      "id": "powerunit",
+      "default": "watt [W]",
+      "options": [
+        "watt [W]",
+        "kilowatt [kW]",
+        "BTU/hour [BTU/h]",
+        "horsepower (metric) [hp]",
+        "ton (refrigeration)"
+      ],
+      "label": "Appliance power:"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "capacity",
+      "id": "capacity",
+      "default": "100",
+      "checked": false,
+      "placeholder": "",
+      "label": "Use/run at:"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "usage",
+      "id": "usage",
+      "default": "24",
+      "checked": false,
+      "placeholder": "",
+      "label": "Usage:"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "usageunit",
+      "id": "usageunit",
+      "default": "hours per day",
+      "options": [
+        "minutes per day",
+        "hours per day",
+        "hours per week",
+        "hours per month",
+        "days per week",
+        "days per month",
+        "days per year",
+        "months per year"
+      ],
+      "label": "Usage:"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "price",
+      "id": "price",
+      "default": "0.15",
+      "checked": false,
+      "placeholder": "",
+      "label": "Electricity Price:"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "750-2000"
+    }
+  ],
+  "related_links_count": 19,
+  "related_links": [
+    {
+      "href": "/other-calculator.html",
+      "text": "other"
+    },
+    {
+      "href": "/age-calculator.html",
+      "text": "Age"
+    },
+    {
+      "href": "/date-calculator.html",
+      "text": "Date"
+    },
+    {
+      "href": "/time-calculator.html",
+      "text": "Time"
+    },
+    {
+      "href": "/hours-calculator.html",
+      "text": "Hours"
+    },
+    {
+      "href": "/gpa-calculator.html",
+      "text": "GPA"
+    },
+    {
+      "href": "/grade-calculator.html",
+      "text": "Grade"
+    },
+    {
+      "href": "/height-calculator.html",
+      "text": "Height"
+    },
+    {
+      "href": "/concrete-calculator.html",
+      "text": "Concrete"
+    },
+    {
+      "href": "/ip-subnet-calculator.html",
+      "text": "IP Subnet"
+    },
+    {
+      "href": "/bra-size-calculator.html",
+      "text": "Bra Size"
+    },
+    {
+      "href": "/password-generator.html",
+      "text": "Password Generator"
+    },
+    {
+      "href": "/dice-roller.html",
+      "text": "Dice Roller"
+    },
+    {
+      "href": "/conversion-calculator.html",
+      "text": "Conversion"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Electricity Calculator"
+}

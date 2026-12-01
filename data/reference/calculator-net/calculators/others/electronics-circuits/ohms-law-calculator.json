@@ -1,0 +1,202 @@
+{
+  "path": "ohms-law-calculator.html",
+  "url": "https://www.calculator.net/ohms-law-calculator.html",
+  "status": 200,
+  "title": "Ohms Law Calculator",
+  "meta_description": "This free Ohm's Law calculator solves for any of the variables in the Ohm's Law equation using various units of measurement and gives out the solving steps.",
+  "h1": "Ohms Law Calculator",
+  "headings": [
+    "Ohm's Law",
+    "Electrical Power",
+    "Ohm's Law Formula Wheel"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "v",
+      "id": "",
+      "default": "110",
+      "checked": false,
+      "placeholder": "",
+      "label": "Voltage (V):"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "vunit",
+      "id": "",
+      "default": "volts [V]",
+      "options": [
+        "kilovolts [kV]",
+        "volts [V]",
+        "millivolts [mV]"
+      ],
+      "label": "Voltage (V):"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c",
+      "id": "",
+      "default": "0.2",
+      "checked": false,
+      "placeholder": "",
+      "label": "Current (I):"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cunit",
+      "id": "",
+      "default": "amperes [A]",
+      "options": [
+        "amperes [A]",
+        "milliamperes [mA]"
+      ],
+      "label": "Current (I):"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "r",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Resistance (R):"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "runit",
+      "id": "",
+      "default": "ohms [\u03a9]",
+      "options": [
+        "ohms [\u03a9]",
+        "kilohms [k\u03a9]",
+        "megohms [M\u03a9]"
+      ],
+      "label": "Resistance (R):"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "p",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Power (P):"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "punit",
+      "id": "",
+      "default": "watts [W]",
+      "options": [
+        "watts [W]",
+        "kilowatts [kW]",
+        "megawatts [MW]",
+        "horsepowers",
+        "BTU/h"
+      ],
+      "label": "Power (P):"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "P = I2 \u00d7 R"
+    }
+  ],
+  "related_links_count": 20,
+  "related_links": [
+    {
+      "href": "/other-calculator.html",
+      "text": "other"
+    },
+    {
+      "href": "/resistor-calculator.html",
+      "text": "resistor calculator"
+    },
+    {
+      "href": "/age-calculator.html",
+      "text": "Age"
+    },
+    {
+      "href": "/date-calculator.html",
+      "text": "Date"
+    },
+    {
+      "href": "/time-calculator.html",
+      "text": "Time"
+    },
+    {
+      "href": "/hours-calculator.html",
+      "text": "Hours"
+    },
+    {
+      "href": "/gpa-calculator.html",
+      "text": "GPA"
+    },
+    {
+      "href": "/grade-calculator.html",
+      "text": "Grade"
+    },
+    {
+      "href": "/height-calculator.html",
+      "text": "Height"
+    },
+    {
+      "href": "/concrete-calculator.html",
+      "text": "Concrete"
+    },
+    {
+      "href": "/ip-subnet-calculator.html",
+      "text": "IP Subnet"
+    },
+    {
+      "href": "/bra-size-calculator.html",
+      "text": "Bra Size"
+    },
+    {
+      "href": "/password-generator.html",
+      "text": "Password Generator"
+    },
+    {
+      "href": "/dice-roller.html",
+      "text": "Dice Roller"
+    },
+    {
+      "href": "/conversion-calculator.html",
+      "text": "Conversion"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Ohms Law Calculator"
+}

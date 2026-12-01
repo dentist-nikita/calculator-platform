@@ -1,0 +1,222 @@
+{
+  "path": "finance-calculator.html",
+  "url": "https://www.calculator.net/finance-calculator.html",
+  "status": 200,
+  "title": "Finance Calculator",
+  "meta_description": "Free online finance calculator to find the future value (FV), compounding periods (N), interest rate (I/Y), periodic payment (PMT), and present value (PV).",
+  "h1": "Finance Calculator",
+  "headings": [
+    "Results",
+    "Schedule",
+    "The Time Value of Money (TVM)",
+    "PMT",
+    "Finance Class",
+    "The Importance of the Finance Calculator"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cyearsv",
+      "id": "cyearsv",
+      "default": "10",
+      "checked": false,
+      "placeholder": "",
+      "label": "N (# of periods)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cinterestratev",
+      "id": "cinterestratev",
+      "default": "6",
+      "checked": false,
+      "placeholder": "",
+      "label": "I/Y (Interest per year)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cstartingprinciplev",
+      "id": "cstartingprinciplev",
+      "default": "20000",
+      "checked": false,
+      "placeholder": "",
+      "label": "PV (Present Value)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ccontributeamountv",
+      "id": "ccontributeamountv",
+      "default": "-2000",
+      "checked": false,
+      "placeholder": "",
+      "label": "PMT (Periodic Payment)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ctargetamountv",
+      "id": "ctargetamountv",
+      "default": "-10000",
+      "checked": false,
+      "placeholder": "",
+      "label": "FV (Future Value)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cpy",
+      "id": "",
+      "default": "1",
+      "checked": false,
+      "placeholder": "",
+      "label": "P/Y (# of periods per year)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ccy",
+      "id": "",
+      "default": "1",
+      "checked": false,
+      "placeholder": "",
+      "label": "C/Y (# of times interest compound per year)"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "ciadditionat1",
+      "id": "ciadditionat1",
+      "default": "beginning",
+      "checked": false,
+      "placeholder": "",
+      "label": "beginning"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "ciadditionat1",
+      "id": "ciadditionat2",
+      "default": "end",
+      "checked": true,
+      "placeholder": "",
+      "label": "end"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "$-9,455.36"
+    }
+  ],
+  "related_links_count": 25,
+  "related_links": [
+    {
+      "href": "/financial-calculator.html",
+      "text": "financial"
+    },
+    {
+      "href": "/loan-calculator.html",
+      "text": "Loan Calculator"
+    },
+    {
+      "href": "/interest-calculator.html",
+      "text": "Interest Calculator"
+    },
+    {
+      "href": "/investment-calculator.html",
+      "text": "Investment Calculator"
+    },
+    {
+      "href": "/rental-property-calculator.html",
+      "text": "rental property"
+    },
+    {
+      "href": "/mortgage-calculator.html",
+      "text": "Mortgage Calculator"
+    },
+    {
+      "href": "/credit-card-calculator.html",
+      "text": "Credit Card Calculator"
+    },
+    {
+      "href": "/auto-loan-calculator.html",
+      "text": "Auto Loan Calculator"
+    },
+    {
+      "href": "/payment-calculator.html",
+      "text": "Payment"
+    },
+    {
+      "href": "/retirement-calculator.html",
+      "text": "Retirement"
+    },
+    {
+      "href": "/amortization-calculator.html",
+      "text": "Amortization"
+    },
+    {
+      "href": "/currency-calculator.html",
+      "text": "Currency"
+    },
+    {
+      "href": "/inflation-calculator.html",
+      "text": "Inflation"
+    },
+    {
+      "href": "/mortgage-payoff-calculator.html",
+      "text": "Mortgage Payoff"
+    },
+    {
+      "href": "/tax-calculator.html",
+      "text": "Income Tax"
+    },
+    {
+      "href": "/compound-interest-calculator.html",
+      "text": "Compound Interest"
+    },
+    {
+      "href": "/salary-calculator.html",
+      "text": "Salary"
+    },
+    {
+      "href": "/401k-calculator.html",
+      "text": "401K"
+    },
+    {
+      "href": "/interest-rate-calculator.html",
+      "text": "Interest Rate"
+    },
+    {
+      "href": "/sales-tax-calculator.html",
+      "text": "Sales Tax"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Finance Calculator"
+}

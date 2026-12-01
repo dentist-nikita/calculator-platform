@@ -1,0 +1,572 @@
+{
+  "path": "mulch-calculator.html",
+  "url": "https://www.calculator.net/mulch-calculator.html",
+  "status": 200,
+  "title": "Mulch Calculator",
+  "meta_description": "This free mulch calculator estimates the total amount of mulch needed to cover an area, such as a garden. It can also estimate the associated costs.",
+  "h1": "Mulch Calculator",
+  "headings": [
+    "How much mulch do I need?",
+    "The benefits of mulch",
+    "Mulch regulates soil temperature and protects against weather",
+    "Mulch can increase moisture retention",
+    "Mulch reduces weed growth and the possibility of plant diseases",
+    "Types of mulch",
+    "Organic mulches",
+    "Synthetic mulches"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "areasetting",
+      "id": "areasetting1",
+      "default": "a",
+      "checked": true,
+      "placeholder": "",
+      "label": "Use Total Area"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "areasetting",
+      "id": "areasetting2",
+      "default": "d",
+      "checked": false,
+      "placeholder": "",
+      "label": "Use Dimensions"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "totalarea",
+      "id": "",
+      "default": "200",
+      "checked": false,
+      "placeholder": "",
+      "label": "Area to Cover:"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "totalareaunit",
+      "id": "",
+      "default": "square meters",
+      "options": [
+        "square feet",
+        "square meters",
+        "square yards",
+        "acres"
+      ],
+      "label": "Area to Cover:"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "l1",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Width"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "w1",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Width"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "u1",
+      "id": "",
+      "default": "meters",
+      "options": [
+        "feet",
+        "meters",
+        "yards",
+        "inches",
+        "cm"
+      ],
+      "label": "Width"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "l2",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "feet meters yards inches cm"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "w2",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "feet meters yards inches cm"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "u2",
+      "id": "",
+      "default": "meters",
+      "options": [
+        "feet",
+        "meters",
+        "yards",
+        "inches",
+        "cm"
+      ],
+      "label": "feet meters yards inches cm"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "l3",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "feet meters yards inches cm"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "w3",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "feet meters yards inches cm"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "u3",
+      "id": "",
+      "default": "meters",
+      "options": [
+        "feet",
+        "meters",
+        "yards",
+        "inches",
+        "cm"
+      ],
+      "label": "feet meters yards inches cm"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "l4",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "feet meters yards inches cm"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "w4",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "feet meters yards inches cm"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "u4",
+      "id": "",
+      "default": "meters",
+      "options": [
+        "feet",
+        "meters",
+        "yards",
+        "inches",
+        "cm"
+      ],
+      "label": "feet meters yards inches cm"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "l5",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "feet meters yards inches cm"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "w5",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "feet meters yards inches cm"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "u5",
+      "id": "",
+      "default": "meters",
+      "options": [
+        "feet",
+        "meters",
+        "yards",
+        "inches",
+        "cm"
+      ],
+      "label": "feet meters yards inches cm"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "l6",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "feet meters yards inches cm"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "w6",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "feet meters yards inches cm"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "u6",
+      "id": "",
+      "default": "meters",
+      "options": [
+        "feet",
+        "meters",
+        "yards",
+        "inches",
+        "cm"
+      ],
+      "label": "feet meters yards inches cm"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "l7",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "feet meters yards inches cm"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "w7",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "feet meters yards inches cm"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "u7",
+      "id": "",
+      "default": "meters",
+      "options": [
+        "feet",
+        "meters",
+        "yards",
+        "inches",
+        "cm"
+      ],
+      "label": "feet meters yards inches cm"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "l8",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "feet meters yards inches cm"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "w8",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "feet meters yards inches cm"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "u8",
+      "id": "",
+      "default": "meters",
+      "options": [
+        "feet",
+        "meters",
+        "yards",
+        "inches",
+        "cm"
+      ],
+      "label": "feet meters yards inches cm"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "l9",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "feet meters yards inches cm"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "w9",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "feet meters yards inches cm"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "u9",
+      "id": "",
+      "default": "meters",
+      "options": [
+        "feet",
+        "meters",
+        "yards",
+        "inches",
+        "cm"
+      ],
+      "label": "feet meters yards inches cm"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "l10",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "feet meters yards inches cm"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "w10",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "feet meters yards inches cm"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "u10",
+      "id": "",
+      "default": "meters",
+      "options": [
+        "feet",
+        "meters",
+        "yards",
+        "inches",
+        "cm"
+      ],
+      "label": "feet meters yards inches cm"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "l11",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "feet meters yards inches cm"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "w11",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "feet meters yards inches cm"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "u11",
+      "id": "",
+      "default": "meters",
+      "options": [
+        "feet",
+        "meters",
+        "yards",
+        "inches",
+        "cm"
+      ],
+      "label": "feet meters yards inches cm"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "l12",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "feet meters yards inches cm"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "w12",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "feet meters yards inches cm"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "u12",
+      "id": "",
+      "default": "meters",
+      "options": [
+        "feet",
+        "meters",
+        "yards",
+        "inches",
+        "cm"
+      ],
+      "label": "feet meters yards inches cm"
+    }
+  ],
+  "related_links_count": 21,
+  "related_links": [
+    {
+      "href": "/other-calculator.html",
+      "text": "other"
+    },
+    {
+      "href": "/square-footage-calculator.html",
+      "text": "Square Footage Calculator"
+    },
+    {
+      "href": "/area-calculator.html",
+      "text": "Area Calculator"
+    },
+    {
+      "href": "/age-calculator.html",
+      "text": "Age"
+    },
+    {
+      "href": "/date-calculator.html",
+      "text": "Date"
+    },
+    {
+      "href": "/time-calculator.html",
+      "text": "Time"
+    },
+    {
+      "href": "/hours-calculator.html",
+      "text": "Hours"
+    },
+    {
+      "href": "/gpa-calculator.html",
+      "text": "GPA"
+    },
+    {
+      "href": "/grade-calculator.html",
+      "text": "Grade"
+    },
+    {
+      "href": "/height-calculator.html",
+      "text": "Height"
+    },
+    {
+      "href": "/concrete-calculator.html",
+      "text": "Concrete"
+    },
+    {
+      "href": "/ip-subnet-calculator.html",
+      "text": "IP Subnet"
+    },
+    {
+      "href": "/bra-size-calculator.html",
+      "text": "Bra Size"
+    },
+    {
+      "href": "/password-generator.html",
+      "text": "Password Generator"
+    },
+    {
+      "href": "/dice-roller.html",
+      "text": "Dice Roller"
+    },
+    {
+      "href": "/conversion-calculator.html",
+      "text": "Conversion"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Mulch Calculator"
+}

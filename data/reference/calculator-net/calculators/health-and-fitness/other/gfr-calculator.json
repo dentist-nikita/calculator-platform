@@ -1,0 +1,216 @@
+{
+  "path": "gfr-calculator.html",
+  "url": "https://www.calculator.net/gfr-calculator.html",
+  "status": 200,
+  "title": "GFR Calculator",
+  "meta_description": "This GFR calculator estimates the glomerular filtration rate for both adults and children based on serum creatinine value.",
+  "h1": "GFR Calculator",
+  "headings": [
+    "GFR Calculator for Adults",
+    "GFR Calculator for Children",
+    "What is Glomerular filtration rate (GFR)?",
+    "Population Mean Estimated GFR",
+    "Chronic Kidney Disease Stages",
+    "Measuring GFR"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "creatinine",
+      "id": "",
+      "default": "0.9",
+      "checked": false,
+      "placeholder": "",
+      "label": "Serum creatinine (SCr)"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "creatinineunit",
+      "id": "",
+      "default": "mg/dL",
+      "options": [
+        "mg/dL",
+        "micromole/L"
+      ],
+      "label": "Serum creatinine (SCr)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "age",
+      "id": "",
+      "default": "50",
+      "checked": false,
+      "placeholder": "",
+      "label": "Age"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "gender",
+      "id": "gender1",
+      "default": "male",
+      "checked": true,
+      "placeholder": "",
+      "label": "Male"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "gender",
+      "id": "gender2",
+      "default": "female",
+      "checked": false,
+      "placeholder": "",
+      "label": "Female"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "race",
+      "id": "race1",
+      "default": "1",
+      "checked": false,
+      "placeholder": "",
+      "label": "Black"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "race",
+      "id": "race2",
+      "default": "0",
+      "checked": true,
+      "placeholder": "",
+      "label": "Not Black"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ccreatinine",
+      "id": "",
+      "default": "0.9",
+      "checked": false,
+      "placeholder": "",
+      "label": "Serum creatinine (SCr)"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "ccreatinineunit",
+      "id": "",
+      "default": "mg/dL",
+      "options": [
+        "mg/dL",
+        "\ufffdmol/L"
+      ],
+      "label": "Serum creatinine (SCr)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "height",
+      "id": "",
+      "default": "110",
+      "checked": false,
+      "placeholder": "",
+      "label": "Height"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "heightunit",
+      "id": "",
+      "default": "cm",
+      "options": [
+        "inch",
+        "cm"
+      ],
+      "label": "Height"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "less than 15"
+    }
+  ],
+  "related_links_count": 17,
+  "related_links": [
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "fitness & health"
+    },
+    {
+      "href": "/bmi-calculator.html",
+      "text": "BMI"
+    },
+    {
+      "href": "/calorie-calculator.html",
+      "text": "Calorie"
+    },
+    {
+      "href": "/body-fat-calculator.html",
+      "text": "Body Fat"
+    },
+    {
+      "href": "/bmr-calculator.html",
+      "text": "BMR"
+    },
+    {
+      "href": "/macro-calculator.html",
+      "text": "Macro"
+    },
+    {
+      "href": "/ideal-weight-calculator.html",
+      "text": "Ideal Weight"
+    },
+    {
+      "href": "/pregnancy-calculator.html",
+      "text": "Pregnancy"
+    },
+    {
+      "href": "/pregnancy-weight-gain-calculator.html",
+      "text": "Pregnancy Weight Gain"
+    },
+    {
+      "href": "/pregnancy-conception-calculator.html",
+      "text": "Pregnancy Conception"
+    },
+    {
+      "href": "/due-date-calculator.html",
+      "text": "Due Date"
+    },
+    {
+      "href": "/pace-calculator.html",
+      "text": "Pace"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "GFR Calculator"
+}

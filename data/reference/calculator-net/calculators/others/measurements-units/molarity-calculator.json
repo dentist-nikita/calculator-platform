@@ -1,0 +1,223 @@
+{
+  "path": "molarity-calculator.html",
+  "url": "https://www.calculator.net/molarity-calculator.html",
+  "status": 200,
+  "title": "Molarity Calculator",
+  "meta_description": "This free molarity calculator determines any of the four variables in the molarity equation, given the other three.",
+  "h1": "Molarity Calculator",
+  "headings": [
+    "Measuring molarity using molecular weight",
+    "Disambiguation of terminology"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cmass",
+      "id": "cmass",
+      "default": "100",
+      "checked": false,
+      "placeholder": "",
+      "label": "Mass"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cmassunit",
+      "id": "cmassunit",
+      "default": "g [gram]",
+      "options": [
+        "t [metric ton]",
+        "kg [kilogram]",
+        "g [gram]",
+        "mg [miligram]",
+        "\u03bcg [microgram]",
+        "Da [atomic mass unit]",
+        "lb [pound]",
+        "oz [ounce]"
+      ],
+      "label": "Mass"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cmw",
+      "id": "cmw",
+      "default": "58.44",
+      "checked": false,
+      "placeholder": "",
+      "label": "Molecular Weight"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cmwunit",
+      "id": "",
+      "default": "g/mol [gram/mole]",
+      "options": [
+        "g/mol [gram/mole]",
+        "kg/mol [kilogram/mole]"
+      ],
+      "label": "Molecular Weight"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cvolume",
+      "id": "cvolume",
+      "default": "2",
+      "checked": false,
+      "placeholder": "",
+      "label": "Volume"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cvolumeunit",
+      "id": "",
+      "default": "L [liter]",
+      "options": [
+        "m\u00b3 [cubic meter]",
+        "cm\u00b3 [cubic centimeter]",
+        "mm\u00b3 [cubic milimeter]",
+        "L [liter]",
+        "mL [milliliter]",
+        "gal [US gallon]",
+        "qt [US quart]",
+        "pt [US pint]",
+        "c [US cup]",
+        "fl oz [US fluid ounce]",
+        "yd\u00b3 [cubic yard]",
+        "ft\u00b3 [cubic foot]",
+        "in\u00b3 [cubic inch]"
+      ],
+      "label": "Volume"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cconcentration",
+      "id": "cconcentration",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Concentration"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cconcentrationunit",
+      "id": "",
+      "default": "M [molar, mole/liter]",
+      "options": [
+        "M [molar, mole/liter]",
+        "mM [millimolar, millimole/liter]",
+        "\u03bcM [micromolar, micromole/liter]",
+        "nM [nanomolar, nanomole/liter]",
+        "mol/m\u00b3 [mole/cubic meter]",
+        "kg/L [kilogram/liter]",
+        "g/L [gram/liter]",
+        "mg/L [miligram/liter]",
+        "ppm [parts per million]",
+        "ppb [parts per billion]",
+        "kg/m\u00b3 [kilogram/cubic meter]",
+        "g/m\u00b3 [gram/cubic meter]"
+      ],
+      "label": "Concentration"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "M [molar, mole/liter] mM [millimolar, millimole/liter] \u03bcM [micromolar, micromole"
+    }
+  ],
+  "related_links_count": 20,
+  "related_links": [
+    {
+      "href": "/other-calculator.html",
+      "text": "other"
+    },
+    {
+      "href": "/molecular-weight-calculator.html",
+      "text": "Molecular Weight Calculator"
+    },
+    {
+      "href": "/age-calculator.html",
+      "text": "Age"
+    },
+    {
+      "href": "/date-calculator.html",
+      "text": "Date"
+    },
+    {
+      "href": "/time-calculator.html",
+      "text": "Time"
+    },
+    {
+      "href": "/hours-calculator.html",
+      "text": "Hours"
+    },
+    {
+      "href": "/gpa-calculator.html",
+      "text": "GPA"
+    },
+    {
+      "href": "/grade-calculator.html",
+      "text": "Grade"
+    },
+    {
+      "href": "/height-calculator.html",
+      "text": "Height"
+    },
+    {
+      "href": "/concrete-calculator.html",
+      "text": "Concrete"
+    },
+    {
+      "href": "/ip-subnet-calculator.html",
+      "text": "IP Subnet"
+    },
+    {
+      "href": "/bra-size-calculator.html",
+      "text": "Bra Size"
+    },
+    {
+      "href": "/password-generator.html",
+      "text": "Password Generator"
+    },
+    {
+      "href": "/dice-roller.html",
+      "text": "Dice Roller"
+    },
+    {
+      "href": "/conversion-calculator.html",
+      "text": "Conversion"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Molarity Calculator"
+}

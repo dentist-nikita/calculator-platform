@@ -1,0 +1,183 @@
+{
+  "path": "one-rep-max-calculator.html",
+  "url": "https://www.calculator.net/one-rep-max-calculator.html",
+  "status": 200,
+  "title": "One Rep Max Calculator",
+  "meta_description": "This free calculator estimates a person's one rep max (1RM) based on the number of repetitions they can perform with a given weight.",
+  "h1": "One Rep Max Calculator",
+  "headings": [
+    "How to use this calculator to save (and improve) your 1RM",
+    "Why one rep max is important",
+    "How to measure one rep max",
+    "How to directly measure one rep max",
+    "How to estimate one rep max",
+    "How to use one rep max",
+    "How to improve one rep max"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "clift",
+      "id": "",
+      "default": "100",
+      "checked": false,
+      "placeholder": "",
+      "label": "Weight Lifted"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cliftunit",
+      "id": "",
+      "default": "kilograms",
+      "options": [
+        "kilograms",
+        "pounds"
+      ],
+      "label": "Weight Lifted"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "crepeat",
+      "id": "",
+      "default": "5",
+      "checked": false,
+      "placeholder": "",
+      "label": "Repeated"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "coutunit",
+      "id": "coutunit1",
+      "default": "kg",
+      "checked": true,
+      "placeholder": "",
+      "label": "Kilogram"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "coutunit",
+      "id": "coutunit2",
+      "default": "lb",
+      "checked": false,
+      "placeholder": "",
+      "label": "Pound"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "cformula",
+      "id": "cformula1",
+      "default": "e",
+      "checked": true,
+      "placeholder": "",
+      "label": "Epley"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "cformula",
+      "id": "cformula2",
+      "default": "b",
+      "checked": false,
+      "placeholder": "",
+      "label": "Brzycki"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "cformula",
+      "id": "cformula3",
+      "default": "l",
+      "checked": false,
+      "placeholder": "",
+      "label": "Lombardi"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "+ Settings Desired unit: Kilogram Pound 1RM estimation formula: Epley Brzycki Lo"
+    }
+  ],
+  "related_links_count": 17,
+  "related_links": [
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "fitness & health"
+    },
+    {
+      "href": "/bmi-calculator.html",
+      "text": "BMI"
+    },
+    {
+      "href": "/calorie-calculator.html",
+      "text": "Calorie"
+    },
+    {
+      "href": "/body-fat-calculator.html",
+      "text": "Body Fat"
+    },
+    {
+      "href": "/bmr-calculator.html",
+      "text": "BMR"
+    },
+    {
+      "href": "/macro-calculator.html",
+      "text": "Macro"
+    },
+    {
+      "href": "/ideal-weight-calculator.html",
+      "text": "Ideal Weight"
+    },
+    {
+      "href": "/pregnancy-calculator.html",
+      "text": "Pregnancy"
+    },
+    {
+      "href": "/pregnancy-weight-gain-calculator.html",
+      "text": "Pregnancy Weight Gain"
+    },
+    {
+      "href": "/pregnancy-conception-calculator.html",
+      "text": "Pregnancy Conception"
+    },
+    {
+      "href": "/due-date-calculator.html",
+      "text": "Due Date"
+    },
+    {
+      "href": "/pace-calculator.html",
+      "text": "Pace"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "One Rep Max Calculator"
+}

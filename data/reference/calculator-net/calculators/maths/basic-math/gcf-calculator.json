@@ -1,0 +1,89 @@
+{
+  "path": "gcf-calculator.html",
+  "url": "https://www.calculator.net/gcf-calculator.html",
+  "status": 200,
+  "title": "Greatest Common Factor Calculator",
+  "meta_description": "This free GCF calculator determines the greatest common factor of a given set of numbers. Also, learn more about several methods for finding the GCF.",
+  "h1": "Greatest Common Factor Calculator",
+  "headings": [
+    "What is the Greatest Common Factor (GCF)?",
+    "Prime Factorization Method",
+    "Euclidean Algorithm"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "GCF(268442, 178296) 268442 - 178296 = 90146 178296 - 90146 = 88150 90146 - 88150"
+    }
+  ],
+  "related_links_count": 15,
+  "related_links": [
+    {
+      "href": "/math-calculator.html",
+      "text": "math"
+    },
+    {
+      "href": "/lcm-calculator.html",
+      "text": "LCM Calculator"
+    },
+    {
+      "href": "/factor-calculator.html",
+      "text": "Factor Calculator"
+    },
+    {
+      "href": "/scientific-calculator.html",
+      "text": "Scientific"
+    },
+    {
+      "href": "/fraction-calculator.html",
+      "text": "Fraction"
+    },
+    {
+      "href": "/percent-calculator.html",
+      "text": "Percentage"
+    },
+    {
+      "href": "/triangle-calculator.html",
+      "text": "Triangle"
+    },
+    {
+      "href": "/volume-calculator.html",
+      "text": "Volume"
+    },
+    {
+      "href": "/standard-deviation-calculator.html",
+      "text": "Standard Deviation"
+    },
+    {
+      "href": "/random-number-generator.html",
+      "text": "Random Number Generator"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Greatest Common Factor Calculator"
+}

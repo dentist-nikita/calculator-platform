@@ -1,0 +1,392 @@
+{
+  "path": "distance-calculator.html",
+  "url": "https://www.calculator.net/distance-calculator.html",
+  "status": 200,
+  "title": "Distance Calculator",
+  "meta_description": "Free calculators to compute the distance between two coordinates on a 2D plane or 3D space. Distance calculators for two points on a map are also provided.",
+  "h1": "Distance Calculator",
+  "headings": [
+    "2D Distance Calculator",
+    "3D Distance Calculator",
+    "Distance Based on Latitude and Longitude",
+    "Distance on Map",
+    "Distance in a coordinate system",
+    "Distance between two points on Earth's surface"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "x11",
+      "id": "",
+      "default": "1",
+      "checked": false,
+      "placeholder": "",
+      "label": "Point 1:"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "y11",
+      "id": "",
+      "default": "1",
+      "checked": false,
+      "placeholder": "",
+      "label": "("
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "x12",
+      "id": "",
+      "default": "4",
+      "checked": false,
+      "placeholder": "",
+      "label": "Point 2:"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "y12",
+      "id": "",
+      "default": "5",
+      "checked": false,
+      "placeholder": "",
+      "label": "("
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "x21",
+      "id": "",
+      "default": "1",
+      "checked": false,
+      "placeholder": "",
+      "label": "Point 1:"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "y21",
+      "id": "",
+      "default": "1",
+      "checked": false,
+      "placeholder": "",
+      "label": "("
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "z21",
+      "id": "",
+      "default": "1",
+      "checked": false,
+      "placeholder": "",
+      "label": "("
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "x22",
+      "id": "",
+      "default": "2",
+      "checked": false,
+      "placeholder": "",
+      "label": "Point 2:"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "y22",
+      "id": "",
+      "default": "2",
+      "checked": false,
+      "placeholder": "",
+      "label": "("
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "z22",
+      "id": "",
+      "default": "2",
+      "checked": false,
+      "placeholder": "",
+      "label": "("
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "la1",
+      "id": "",
+      "default": "38.8976",
+      "checked": false,
+      "placeholder": "",
+      "label": "Point 1:"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "lo1",
+      "id": "",
+      "default": "-77.0366",
+      "checked": false,
+      "placeholder": "",
+      "label": "Point 1:"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "la2",
+      "id": "",
+      "default": "39.9496",
+      "checked": false,
+      "placeholder": "",
+      "label": "Point 2:"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "lo2",
+      "id": "",
+      "default": "-75.1503",
+      "checked": false,
+      "placeholder": "",
+      "label": "Point 2:"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "lad1",
+      "id": "",
+      "default": "38",
+      "checked": false,
+      "placeholder": "",
+      "label": "Latitude:"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "lam1",
+      "id": "",
+      "default": "53",
+      "checked": false,
+      "placeholder": "",
+      "label": "Latitude:"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "las1",
+      "id": "",
+      "default": "51.36",
+      "checked": false,
+      "placeholder": "",
+      "label": "Latitude:"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "lau1",
+      "id": "",
+      "default": "N",
+      "options": [
+        "N",
+        "S"
+      ],
+      "label": "Latitude:"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "lod1",
+      "id": "",
+      "default": "77",
+      "checked": false,
+      "placeholder": "",
+      "label": "Longitude:"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "lom1",
+      "id": "",
+      "default": "2",
+      "checked": false,
+      "placeholder": "",
+      "label": "Longitude:"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "los1",
+      "id": "",
+      "default": "11.76",
+      "checked": false,
+      "placeholder": "",
+      "label": "Longitude:"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "lou1",
+      "id": "",
+      "default": "W",
+      "options": [
+        "E",
+        "W"
+      ],
+      "label": "Longitude:"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "lad2",
+      "id": "",
+      "default": "39",
+      "checked": false,
+      "placeholder": "",
+      "label": "Latitude:"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "lam2",
+      "id": "",
+      "default": "56",
+      "checked": false,
+      "placeholder": "",
+      "label": "Latitude:"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "las2",
+      "id": "",
+      "default": "58.56",
+      "checked": false,
+      "placeholder": "",
+      "label": "Latitude:"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "lau2",
+      "id": "",
+      "default": "N",
+      "options": [
+        "N",
+        "S"
+      ],
+      "label": "Latitude:"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "lod2",
+      "id": "",
+      "default": "75",
+      "checked": false,
+      "placeholder": "",
+      "label": "Longitude:"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "lom2",
+      "id": "",
+      "default": "9",
+      "checked": false,
+      "placeholder": "",
+      "label": "Longitude:"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "los2",
+      "id": "",
+      "default": "1.08",
+      "checked": false,
+      "placeholder": "",
+      "label": "Longitude:"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "lou2",
+      "id": "",
+      "default": "W",
+      "options": [
+        "E",
+        "W"
+      ],
+      "label": "Longitude:"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "sin2(\u03c3/2)"
+    }
+  ],
+  "related_links_count": 13,
+  "related_links": [
+    {
+      "href": "/math-calculator.html",
+      "text": "math"
+    },
+    {
+      "href": "/scientific-calculator.html",
+      "text": "Scientific"
+    },
+    {
+      "href": "/fraction-calculator.html",
+      "text": "Fraction"
+    },
+    {
+      "href": "/percent-calculator.html",
+      "text": "Percentage"
+    },
+    {
+      "href": "/triangle-calculator.html",
+      "text": "Triangle"
+    },
+    {
+      "href": "/volume-calculator.html",
+      "text": "Volume"
+    },
+    {
+      "href": "/standard-deviation-calculator.html",
+      "text": "Standard Deviation"
+    },
+    {
+      "href": "/random-number-generator.html",
+      "text": "Random Number Generator"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Distance Calculator"
+}

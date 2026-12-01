@@ -1,0 +1,272 @@
+{
+  "path": "time-duration-calculator.html",
+  "url": "https://www.calculator.net/time-duration-calculator.html",
+  "status": 200,
+  "title": "Time Duration Calculator",
+  "meta_description": "Free calculator to get the number of hours, minutes, and seconds between two times. Also, a full version to calculate the time duration between two dates.",
+  "h1": "Time Duration Calculator",
+  "headings": [
+    "Time Between Two Dates",
+    "Calculate the duration between two times"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "starthour",
+      "id": "",
+      "default": "8",
+      "checked": false,
+      "placeholder": "",
+      "label": "Start Time"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "startmin",
+      "id": "",
+      "default": "30",
+      "checked": false,
+      "placeholder": "",
+      "label": "Start Time"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "startsec",
+      "id": "",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Start Time"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "startunit",
+      "id": "",
+      "default": "AM",
+      "options": [
+        "AM",
+        "PM"
+      ],
+      "label": "Start Time"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "endhour",
+      "id": "",
+      "default": "5",
+      "checked": false,
+      "placeholder": "",
+      "label": "End Time"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "endmin",
+      "id": "",
+      "default": "30",
+      "checked": false,
+      "placeholder": "",
+      "label": "End Time"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "endsec",
+      "id": "",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "End Time"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "endunit",
+      "id": "",
+      "default": "PM",
+      "options": [
+        "AM",
+        "PM"
+      ],
+      "label": "End Time"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "starthour2",
+      "id": "",
+      "default": "8",
+      "checked": false,
+      "placeholder": "",
+      "label": "Second"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "startmin2",
+      "id": "",
+      "default": "30",
+      "checked": false,
+      "placeholder": "",
+      "label": "Second"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "startsec2",
+      "id": "",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Second"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "startunit2",
+      "id": "",
+      "default": "AM",
+      "options": [
+        "AM",
+        "PM"
+      ],
+      "label": "Second"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "endhour2",
+      "id": "",
+      "default": "5",
+      "checked": false,
+      "placeholder": "",
+      "label": "Second"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "endmin2",
+      "id": "",
+      "default": "30",
+      "checked": false,
+      "placeholder": "",
+      "label": "Second"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "endsec2",
+      "id": "",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Second"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "endunit2",
+      "id": "",
+      "default": "PM",
+      "options": [
+        "AM",
+        "PM"
+      ],
+      "label": "Second"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "3:59"
+    }
+  ],
+  "related_links_count": 19,
+  "related_links": [
+    {
+      "href": "/other-calculator.html",
+      "text": "other"
+    },
+    {
+      "href": "/date-calculator.html",
+      "text": "Date Calculator"
+    },
+    {
+      "href": "/time-calculator.html",
+      "text": "Time Calculator"
+    },
+    {
+      "href": "/age-calculator.html",
+      "text": "Age Calculator"
+    },
+    {
+      "href": "/hours-calculator.html",
+      "text": "Hours"
+    },
+    {
+      "href": "/gpa-calculator.html",
+      "text": "GPA"
+    },
+    {
+      "href": "/grade-calculator.html",
+      "text": "Grade"
+    },
+    {
+      "href": "/height-calculator.html",
+      "text": "Height"
+    },
+    {
+      "href": "/concrete-calculator.html",
+      "text": "Concrete"
+    },
+    {
+      "href": "/ip-subnet-calculator.html",
+      "text": "IP Subnet"
+    },
+    {
+      "href": "/bra-size-calculator.html",
+      "text": "Bra Size"
+    },
+    {
+      "href": "/password-generator.html",
+      "text": "Password Generator"
+    },
+    {
+      "href": "/dice-roller.html",
+      "text": "Dice Roller"
+    },
+    {
+      "href": "/conversion-calculator.html",
+      "text": "Conversion"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Time Duration Calculator"
+}

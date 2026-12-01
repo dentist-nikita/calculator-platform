@@ -1,0 +1,206 @@
+{
+  "path": "ira-calculator.html",
+  "url": "https://www.calculator.net/ira-calculator.html",
+  "status": 200,
+  "title": "IRA Calculator",
+  "meta_description": "Free IRA calculator to estimate growth, tax savings, total return, and balance at retirement of Traditional, Roth IRA, SIMPLE, and SEP IRAs.",
+  "h1": "IRA Calculator",
+  "headings": [
+    "Result",
+    "Annual Schedule",
+    "Traditional IRA",
+    "Roth IRA",
+    "SEP IRA",
+    "SIMPLE IRA",
+    "IRA Rollovers",
+    "Comparison to 401(k)s",
+    "Investments Options in an IRA",
+    "Self-Directed IRA"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cstartingprinciple",
+      "id": "cstartingprinciple",
+      "default": "30000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Current balance"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cannualaddition",
+      "id": "cannualaddition",
+      "default": "7500",
+      "checked": false,
+      "placeholder": "",
+      "label": "Annual before tax contribution"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cinterestrate",
+      "id": "cinterestrate",
+      "default": "6",
+      "checked": false,
+      "placeholder": "",
+      "label": "Expected rate of return"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ccurrentage",
+      "id": "ccurrentage",
+      "default": "30",
+      "checked": false,
+      "placeholder": "",
+      "label": "Current age"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cretirementage",
+      "id": "cretirementage",
+      "default": "65",
+      "checked": false,
+      "placeholder": "",
+      "label": "Retirement age"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ctaxtrate",
+      "id": "ctaxtrate",
+      "default": "25",
+      "checked": false,
+      "placeholder": "",
+      "label": "Current marginal tax rate"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ctaxtrateafter",
+      "id": "ctaxtrateafter",
+      "default": "15",
+      "checked": false,
+      "placeholder": "",
+      "label": "Expected tax rate in retirement"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "$563,434"
+    }
+  ],
+  "related_links_count": 26,
+  "related_links": [
+    {
+      "href": "/financial-calculator.html",
+      "text": "financial"
+    },
+    {
+      "href": "/roth-ira-calculator.html",
+      "text": "Roth IRA Calculator"
+    },
+    {
+      "href": "/retirement-calculator.html",
+      "text": "Retirement Calculator"
+    },
+    {
+      "href": "/annuity-payout-calculator.html",
+      "text": "Annuity Payout Calculator"
+    },
+    {
+      "href": "/mortgage-calculator.html",
+      "text": "Mortgage"
+    },
+    {
+      "href": "/loan-calculator.html",
+      "text": "Loan"
+    },
+    {
+      "href": "/auto-loan-calculator.html",
+      "text": "Auto Loan"
+    },
+    {
+      "href": "/interest-calculator.html",
+      "text": "Interest"
+    },
+    {
+      "href": "/payment-calculator.html",
+      "text": "Payment"
+    },
+    {
+      "href": "/amortization-calculator.html",
+      "text": "Amortization"
+    },
+    {
+      "href": "/investment-calculator.html",
+      "text": "Investment"
+    },
+    {
+      "href": "/currency-calculator.html",
+      "text": "Currency"
+    },
+    {
+      "href": "/inflation-calculator.html",
+      "text": "Inflation"
+    },
+    {
+      "href": "/finance-calculator.html",
+      "text": "Finance"
+    },
+    {
+      "href": "/mortgage-payoff-calculator.html",
+      "text": "Mortgage Payoff"
+    },
+    {
+      "href": "/tax-calculator.html",
+      "text": "Income Tax"
+    },
+    {
+      "href": "/compound-interest-calculator.html",
+      "text": "Compound Interest"
+    },
+    {
+      "href": "/salary-calculator.html",
+      "text": "Salary"
+    },
+    {
+      "href": "/401k-calculator.html",
+      "text": "401K"
+    },
+    {
+      "href": "/interest-rate-calculator.html",
+      "text": "Interest Rate"
+    },
+    {
+      "href": "/sales-tax-calculator.html",
+      "text": "Sales Tax"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    }
+  ],
+  "catalog_name": "IRA Calculator"
+}

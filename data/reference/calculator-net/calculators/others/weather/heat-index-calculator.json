@@ -1,0 +1,194 @@
+{
+  "path": "heat-index-calculator.html",
+  "url": "https://www.calculator.net/heat-index-calculator.html",
+  "status": 200,
+  "title": "Heat Index Calculator",
+  "meta_description": "This calculator estimates heat index temperature felt by the human body based on the actual measured air temperature together with humidity level or dew point.",
+  "h1": "Heat Index Calculator",
+  "headings": [
+    "Use Relative Humidity",
+    "Use Dew Point Temperature",
+    "What is Heat Index?",
+    "How to Calculate Heat Index?",
+    "Potential effects of heat index"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "airtemperature",
+      "id": "",
+      "default": "30",
+      "checked": false,
+      "placeholder": "",
+      "label": "Air Temperature"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "airtemperatureunit",
+      "id": "",
+      "default": "Celsius \u00b0C",
+      "options": [
+        "Fahrenheit \u00b0F",
+        "Celsius \u00b0C",
+        "Kelvin"
+      ],
+      "label": "Air Temperature"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "humidity",
+      "id": "",
+      "default": "70",
+      "checked": false,
+      "placeholder": "",
+      "label": "Relative Humidity"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "airtemperature2",
+      "id": "",
+      "default": "30",
+      "checked": false,
+      "placeholder": "",
+      "label": "Air Temperature"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "airtemperatureunit2",
+      "id": "",
+      "default": "Celsius \u00b0C",
+      "options": [
+        "Fahrenheit \u00b0F",
+        "Celsius \u00b0C",
+        "Kelvin"
+      ],
+      "label": "Air Temperature"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "dewpoint",
+      "id": "",
+      "default": "22",
+      "checked": false,
+      "placeholder": "",
+      "label": "Dew Point Temperature"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "dewpointunit",
+      "id": "",
+      "default": "Celsius \u00b0C",
+      "options": [
+        "Fahrenheit \u00b0F",
+        "Celsius \u00b0C",
+        "Kelvin"
+      ],
+      "label": "Dew Point Temperature"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Extreme danger: heat stroke is imminent."
+    }
+  ],
+  "related_links_count": 21,
+  "related_links": [
+    {
+      "href": "/other-calculator.html",
+      "text": "other"
+    },
+    {
+      "href": "/wind-chill-calculator.html",
+      "text": "Wind Chill Calculator"
+    },
+    {
+      "href": "/dew-point-calculator.html",
+      "text": "Dew Point Calculator"
+    },
+    {
+      "href": "/age-calculator.html",
+      "text": "Age"
+    },
+    {
+      "href": "/date-calculator.html",
+      "text": "Date"
+    },
+    {
+      "href": "/time-calculator.html",
+      "text": "Time"
+    },
+    {
+      "href": "/hours-calculator.html",
+      "text": "Hours"
+    },
+    {
+      "href": "/gpa-calculator.html",
+      "text": "GPA"
+    },
+    {
+      "href": "/grade-calculator.html",
+      "text": "Grade"
+    },
+    {
+      "href": "/height-calculator.html",
+      "text": "Height"
+    },
+    {
+      "href": "/concrete-calculator.html",
+      "text": "Concrete"
+    },
+    {
+      "href": "/ip-subnet-calculator.html",
+      "text": "IP Subnet"
+    },
+    {
+      "href": "/bra-size-calculator.html",
+      "text": "Bra Size"
+    },
+    {
+      "href": "/password-generator.html",
+      "text": "Password Generator"
+    },
+    {
+      "href": "/dice-roller.html",
+      "text": "Dice Roller"
+    },
+    {
+      "href": "/conversion-calculator.html",
+      "text": "Conversion"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Heat Index Calculator"
+}

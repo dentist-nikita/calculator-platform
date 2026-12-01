@@ -1,0 +1,428 @@
+{
+  "path": "401k-calculator.html",
+  "url": "https://www.calculator.net/401k-calculator.html",
+  "status": 200,
+  "title": "401K Calculator",
+  "meta_description": "Free 401K calculator to plan and estimate a 401K balance and payout amount in retirement or help with early withdrawals or maximizing employer match.",
+  "h1": "401K Calculator",
+  "headings": [
+    "401(k) Early Withdrawal Costs Calculator",
+    "Maximize Employer 401(k) Match Calculator",
+    "401(k) Information",
+    "General Pros and Cons of a 401(k)",
+    "A 401(k) is a Defined Contribution Plan",
+    "401(k) Investments",
+    "Employer Match",
+    "Early Withdrawal",
+    "401(k) Distributions in Retirement",
+    "Required Minimum Distributions",
+    "Self-Directed 401(k)",
+    "Roth 401(k)"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "age",
+      "id": "",
+      "default": "30",
+      "checked": false,
+      "placeholder": "",
+      "label": "Current age"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "income",
+      "id": "income",
+      "default": "75000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Current annual salary"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "balance",
+      "id": "balance",
+      "default": "35000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Current 401(k) balance"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "contribution",
+      "id": "",
+      "default": "10",
+      "checked": false,
+      "placeholder": "",
+      "label": "Contribution (% of salary)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ematch",
+      "id": "",
+      "default": "50",
+      "checked": false,
+      "placeholder": "",
+      "label": "Employer match"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ematchend",
+      "id": "",
+      "default": "3",
+      "checked": false,
+      "placeholder": "",
+      "label": "Employer match limit"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "retirementage",
+      "id": "",
+      "default": "65",
+      "checked": false,
+      "placeholder": "",
+      "label": "Expected retirement age"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "lifeexpectancy",
+      "id": "",
+      "default": "85",
+      "checked": false,
+      "placeholder": "",
+      "label": "Life expectancy"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "incomeincrease",
+      "id": "",
+      "default": "3",
+      "checked": false,
+      "placeholder": "",
+      "label": "Expected salary increase"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "rate",
+      "id": "",
+      "default": "6",
+      "checked": false,
+      "placeholder": "",
+      "label": "Expected annual return"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "inflation",
+      "id": "",
+      "default": "3",
+      "checked": false,
+      "placeholder": "",
+      "label": "Expected inflation rate"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "withdrawamt",
+      "id": "withdrawamt",
+      "default": "10000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Early withdrawal amount"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "fedtax",
+      "id": "",
+      "default": "25",
+      "checked": false,
+      "placeholder": "",
+      "label": "Federal income tax rate"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "statetax",
+      "id": "",
+      "default": "5",
+      "checked": false,
+      "placeholder": "",
+      "label": "State income tax rate"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "localtax",
+      "id": "",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Local/city income tax rate"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "isemployed",
+      "id": "isemployed1",
+      "default": "y",
+      "checked": true,
+      "placeholder": "",
+      "label": "Yes"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "isemployed",
+      "id": "isemployed2",
+      "default": "n",
+      "checked": false,
+      "placeholder": "",
+      "label": "No"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "is55plus",
+      "id": "is55plus1",
+      "default": "y",
+      "checked": false,
+      "placeholder": "",
+      "label": "Yes"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "is55plus",
+      "id": "is55plus2",
+      "default": "n",
+      "checked": true,
+      "placeholder": "",
+      "label": "No"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "isdisabled",
+      "id": "isdisabled1",
+      "default": "y",
+      "checked": false,
+      "placeholder": "",
+      "label": "Yes"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "isdisabled",
+      "id": "isdisabled2",
+      "default": "n",
+      "checked": true,
+      "placeholder": "",
+      "label": "No"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "isexempt",
+      "id": "isexempt1",
+      "default": "y",
+      "checked": false,
+      "placeholder": "",
+      "label": "Yes"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "isexempt",
+      "id": "isexempt2",
+      "default": "n",
+      "checked": true,
+      "placeholder": "",
+      "label": "No"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "age",
+      "id": "",
+      "default": "30",
+      "checked": false,
+      "placeholder": "",
+      "label": "Current age"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "income",
+      "id": "income2",
+      "default": "75000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Current annual salary"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ematch",
+      "id": "",
+      "default": "50",
+      "checked": false,
+      "placeholder": "",
+      "label": "Employer match 1"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ematchend",
+      "id": "",
+      "default": "3",
+      "checked": false,
+      "placeholder": "",
+      "label": "Employer match 1 limit"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ematch2",
+      "id": "",
+      "default": "20",
+      "checked": false,
+      "placeholder": "",
+      "label": "Employer match 2"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ematchend2",
+      "id": "",
+      "default": "6",
+      "checked": false,
+      "placeholder": "",
+      "label": "Employer match 2 limit"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Employer match 2 limit"
+    }
+  ],
+  "related_links_count": 26,
+  "related_links": [
+    {
+      "href": "/financial-calculator.html",
+      "text": "financial"
+    },
+    {
+      "href": "/retirement-calculator.html",
+      "text": "Retirement Calculator"
+    },
+    {
+      "href": "/roth-ira-calculator.html",
+      "text": "Roth IRA Calculator"
+    },
+    {
+      "href": "/annuity-payout-calculator.html",
+      "text": "Annuity Payout Calculator"
+    },
+    {
+      "href": "/pension-calculator.html",
+      "text": "Pension Calculator"
+    },
+    {
+      "href": "/mortgage-calculator.html",
+      "text": "Mortgage"
+    },
+    {
+      "href": "/loan-calculator.html",
+      "text": "Loan"
+    },
+    {
+      "href": "/auto-loan-calculator.html",
+      "text": "Auto Loan"
+    },
+    {
+      "href": "/interest-calculator.html",
+      "text": "Interest"
+    },
+    {
+      "href": "/payment-calculator.html",
+      "text": "Payment"
+    },
+    {
+      "href": "/amortization-calculator.html",
+      "text": "Amortization"
+    },
+    {
+      "href": "/investment-calculator.html",
+      "text": "Investment"
+    },
+    {
+      "href": "/currency-calculator.html",
+      "text": "Currency"
+    },
+    {
+      "href": "/inflation-calculator.html",
+      "text": "Inflation"
+    },
+    {
+      "href": "/finance-calculator.html",
+      "text": "Finance"
+    },
+    {
+      "href": "/mortgage-payoff-calculator.html",
+      "text": "Mortgage Payoff"
+    },
+    {
+      "href": "/tax-calculator.html",
+      "text": "Income Tax"
+    },
+    {
+      "href": "/compound-interest-calculator.html",
+      "text": "Compound Interest"
+    },
+    {
+      "href": "/salary-calculator.html",
+      "text": "Salary"
+    },
+    {
+      "href": "/interest-rate-calculator.html",
+      "text": "Interest Rate"
+    },
+    {
+      "href": "/sales-tax-calculator.html",
+      "text": "Sales Tax"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    }
+  ],
+  "catalog_name": "401K Calculator"
+}

@@ -1,0 +1,118 @@
+{
+  "path": "log-calculator.html",
+  "url": "https://www.calculator.net/log-calculator.html",
+  "status": 200,
+  "title": "Log Calculator",
+  "meta_description": "This free log calculator solves for the unknown portions of a logarithmic expression using base e, 2, 10, or any other desired base.",
+  "h1": "Log Calculator (Logarithm)",
+  "headings": [
+    "What is Log?",
+    "Basic Log Rules"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "xv",
+      "id": "",
+      "default": "100",
+      "checked": false,
+      "placeholder": "",
+      "label": "log"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "base",
+      "id": "",
+      "default": "e",
+      "checked": false,
+      "placeholder": "",
+      "label": "log"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "yv",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "="
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "log2(5)"
+    }
+  ],
+  "related_links_count": 15,
+  "related_links": [
+    {
+      "href": "/math-calculator.html",
+      "text": "math"
+    },
+    {
+      "href": "/scientific-calculator.html",
+      "text": "Scientific Calculator"
+    },
+    {
+      "href": "/exponent-calculator.html",
+      "text": "Exponent Calculator"
+    },
+    {
+      "href": "/binary-calculator.html",
+      "text": "binary"
+    },
+    {
+      "href": "/fraction-calculator.html",
+      "text": "Fraction"
+    },
+    {
+      "href": "/percent-calculator.html",
+      "text": "Percentage"
+    },
+    {
+      "href": "/triangle-calculator.html",
+      "text": "Triangle"
+    },
+    {
+      "href": "/volume-calculator.html",
+      "text": "Volume"
+    },
+    {
+      "href": "/standard-deviation-calculator.html",
+      "text": "Standard Deviation"
+    },
+    {
+      "href": "/random-number-generator.html",
+      "text": "Random Number Generator"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Log Calculator"
+}

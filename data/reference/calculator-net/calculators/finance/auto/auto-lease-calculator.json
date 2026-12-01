@@ -1,0 +1,222 @@
+{
+  "path": "auto-lease-calculator.html",
+  "url": "https://www.calculator.net/auto-lease-calculator.html",
+  "status": 200,
+  "title": "Auto Lease Calculator",
+  "meta_description": "Free auto lease calculator to find the monthly payment and total cost for an auto lease. It also compares the cost of leasing to that of purchasing a vehicle.",
+  "h1": "Auto Lease Calculator",
+  "headings": [
+    "Auto Leases",
+    "Why Lease?",
+    "Getting out of a Car Lease Early",
+    "Explanation of How the Calculator Computes Monthly Leases"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cloanamount",
+      "id": "cloanamount",
+      "default": "50000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Auto Price Monthly Pay"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cmonthlypay",
+      "id": "cmonthlypay",
+      "default": "600",
+      "checked": false,
+      "placeholder": "",
+      "label": "Auto Price Monthly Pay"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cloanterm",
+      "id": "cloanterm",
+      "default": "36",
+      "checked": false,
+      "placeholder": "",
+      "label": "Lease Term"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cratetype",
+      "id": "cratetype",
+      "default": "Money Factor",
+      "options": [
+        "Interest Rate(%)",
+        "Money Factor"
+      ],
+      "label": "months"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cinterestrate",
+      "id": "cinterestrate",
+      "default": "0.00208",
+      "checked": false,
+      "placeholder": "",
+      "label": "Interest Rate(%)Money Factor"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cdownpayment",
+      "id": "cdownpayment",
+      "default": "10000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Down Payment"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ctradeinvalue",
+      "id": "ctradeinvalue",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Trade-in Value"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "csaletax",
+      "id": "csaletax",
+      "default": "7",
+      "checked": false,
+      "placeholder": "",
+      "label": "Sales Tax"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cresidualvalue",
+      "id": "cresidualvalue",
+      "default": "24000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Residual Value"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Residual Value"
+    }
+  ],
+  "related_links_count": 25,
+  "related_links": [
+    {
+      "href": "/financial-calculator.html",
+      "text": "financial"
+    },
+    {
+      "href": "/auto-loan-calculator.html",
+      "text": "Auto Loan Calculator"
+    },
+    {
+      "href": "/lease-calculator.html",
+      "text": "Lease Calculator"
+    },
+    {
+      "href": "/mortgage-calculator.html",
+      "text": "Mortgage"
+    },
+    {
+      "href": "/loan-calculator.html",
+      "text": "Loan"
+    },
+    {
+      "href": "/interest-calculator.html",
+      "text": "Interest"
+    },
+    {
+      "href": "/payment-calculator.html",
+      "text": "Payment"
+    },
+    {
+      "href": "/retirement-calculator.html",
+      "text": "Retirement"
+    },
+    {
+      "href": "/amortization-calculator.html",
+      "text": "Amortization"
+    },
+    {
+      "href": "/investment-calculator.html",
+      "text": "Investment"
+    },
+    {
+      "href": "/currency-calculator.html",
+      "text": "Currency"
+    },
+    {
+      "href": "/inflation-calculator.html",
+      "text": "Inflation"
+    },
+    {
+      "href": "/finance-calculator.html",
+      "text": "Finance"
+    },
+    {
+      "href": "/mortgage-payoff-calculator.html",
+      "text": "Mortgage Payoff"
+    },
+    {
+      "href": "/tax-calculator.html",
+      "text": "Income Tax"
+    },
+    {
+      "href": "/compound-interest-calculator.html",
+      "text": "Compound Interest"
+    },
+    {
+      "href": "/salary-calculator.html",
+      "text": "Salary"
+    },
+    {
+      "href": "/401k-calculator.html",
+      "text": "401K"
+    },
+    {
+      "href": "/interest-rate-calculator.html",
+      "text": "Interest Rate"
+    },
+    {
+      "href": "/sales-tax-calculator.html",
+      "text": "Sales Tax"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Auto Lease Calculator"
+}

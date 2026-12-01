@@ -1,0 +1,307 @@
+{
+  "path": "auto-loan-calculator.html",
+  "url": "https://www.calculator.net/auto-loan-calculator.html",
+  "status": 200,
+  "title": "Auto Loan Calculator",
+  "meta_description": "Free auto loan calculator to determine the monthly payment and total cost of an auto loan, while accounting for sales tax, fees, trade-in value, and more.",
+  "h1": "Auto Loan Calculator",
+  "headings": [
+    "Monthly Pay: $754.85",
+    "Amortization schedule",
+    "Auto Loans",
+    "Dealership Financing vs. Direct Lending",
+    "Vehicle Rebates",
+    "Fees",
+    "Auto Loan Strategies",
+    "Buying a Car with Cash Instead",
+    "Trade-in Value"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "csaleprice",
+      "id": "csaleprice",
+      "default": "50000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Auto Price Monthly Pay"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cmonthlypay",
+      "id": "cmonthlypay",
+      "default": "750",
+      "checked": false,
+      "placeholder": "",
+      "label": "Auto Price Monthly Pay"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cloanterm",
+      "id": "cloanterm",
+      "default": "60",
+      "checked": false,
+      "placeholder": "",
+      "label": "Loan Term"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cinterestrate",
+      "id": "cinterestrate",
+      "default": "5",
+      "checked": false,
+      "placeholder": "",
+      "label": "Interest Rate"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cincentive",
+      "id": "cincentive",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Cash Incentives"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cdownpayment",
+      "id": "cdownpayment",
+      "default": "10000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Down Payment"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ctradeinvalue",
+      "id": "ctradeinvalue",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Trade-in Value"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ctradeinowned",
+      "id": "ctradeinowned",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Amount Owed on Trade-in"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cstate",
+      "id": "",
+      "default": "-- Select --",
+      "options": [
+        "-- Select --",
+        "Alabama",
+        "Alaska",
+        "Arizona",
+        "Arkansas",
+        "California",
+        "Colorado",
+        "Connecticut",
+        "Delaware",
+        "District of Columbia",
+        "Florida",
+        "Georgia",
+        "Hawaii",
+        "Idaho",
+        "Illinois",
+        "Indiana",
+        "Iowa",
+        "Kansas",
+        "Kentucky",
+        "Louisiana",
+        "Maine",
+        "Maryland",
+        "Massachusetts",
+        "Michigan",
+        "Minnesota",
+        "Mississippi",
+        "Missouri",
+        "Montana",
+        "Nebraska",
+        "Nevada",
+        "New Hampshire",
+        "New Jersey",
+        "New Mexico",
+        "New York",
+        "North Carolina",
+        "North Dakota",
+        "Ohio",
+        "Oklahoma",
+        "Oregon",
+        "Pennsylvania",
+        "Rhode Island",
+        "South Carolina",
+        "South Dakota",
+        "Tennessee",
+        "Texas",
+        "Utah",
+        "Vermont",
+        "Virginia",
+        "Washington",
+        "West Virginia",
+        "Wisconsin",
+        "Wyoming"
+      ],
+      "label": "Your State"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "csaletax",
+      "id": "csaletax",
+      "default": "7",
+      "checked": false,
+      "placeholder": "",
+      "label": "Sales Tax"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ctitlereg",
+      "id": "ctitlereg",
+      "default": "2000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Title, Registrationand Other Fees"
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "name": "cttrinloan",
+      "id": "cttrinloan",
+      "default": "1",
+      "checked": false,
+      "placeholder": "",
+      "label": "Include taxes and fees in loan"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "$0.00"
+    }
+  ],
+  "related_links_count": 25,
+  "related_links": [
+    {
+      "href": "/financial-calculator.html",
+      "text": "financial"
+    },
+    {
+      "href": "/cash-back-or-low-interest-calculator.html",
+      "text": "Cash Back or Low Interest Calculator"
+    },
+    {
+      "href": "/auto-lease-calculator.html",
+      "text": "Auto Lease Calculator"
+    },
+    {
+      "href": "/mortgage-calculator.html",
+      "text": "Mortgage"
+    },
+    {
+      "href": "/loan-calculator.html",
+      "text": "Loan"
+    },
+    {
+      "href": "/interest-calculator.html",
+      "text": "Interest"
+    },
+    {
+      "href": "/payment-calculator.html",
+      "text": "Payment"
+    },
+    {
+      "href": "/retirement-calculator.html",
+      "text": "Retirement"
+    },
+    {
+      "href": "/amortization-calculator.html",
+      "text": "Amortization"
+    },
+    {
+      "href": "/investment-calculator.html",
+      "text": "Investment"
+    },
+    {
+      "href": "/currency-calculator.html",
+      "text": "Currency"
+    },
+    {
+      "href": "/inflation-calculator.html",
+      "text": "Inflation"
+    },
+    {
+      "href": "/finance-calculator.html",
+      "text": "Finance"
+    },
+    {
+      "href": "/mortgage-payoff-calculator.html",
+      "text": "Mortgage Payoff"
+    },
+    {
+      "href": "/tax-calculator.html",
+      "text": "Income Tax"
+    },
+    {
+      "href": "/compound-interest-calculator.html",
+      "text": "Compound Interest"
+    },
+    {
+      "href": "/salary-calculator.html",
+      "text": "Salary"
+    },
+    {
+      "href": "/401k-calculator.html",
+      "text": "401K"
+    },
+    {
+      "href": "/interest-rate-calculator.html",
+      "text": "Interest Rate"
+    },
+    {
+      "href": "/sales-tax-calculator.html",
+      "text": "Sales Tax"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Auto Loan Calculator"
+}

@@ -1,0 +1,121 @@
+{
+  "path": "circle-calculator.html",
+  "url": "https://www.calculator.net/circle-calculator.html",
+  "status": 200,
+  "title": "Circle Calculator",
+  "meta_description": "This calculator computes the values of typical circle parameters such as radius, diameter, circumference, and area, using various common units of measurement.",
+  "h1": "Circle Calculator",
+  "headings": [
+    "Parts of a circle",
+    "The constant \u03c0",
+    "Circle formulas"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "radius",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Radius (R)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "diameter",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Diameter (D)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "circumference",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Circumference (C)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "area",
+      "id": "",
+      "default": "100",
+      "checked": false,
+      "placeholder": "",
+      "label": "Area (A)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "where: R: Radius D: Diameter C: Circumference A: Area \u03c0: 3.14159"
+    }
+  ],
+  "related_links_count": 13,
+  "related_links": [
+    {
+      "href": "/math-calculator.html",
+      "text": "math"
+    },
+    {
+      "href": "/scientific-calculator.html",
+      "text": "Scientific"
+    },
+    {
+      "href": "/fraction-calculator.html",
+      "text": "Fraction"
+    },
+    {
+      "href": "/percent-calculator.html",
+      "text": "Percentage"
+    },
+    {
+      "href": "/triangle-calculator.html",
+      "text": "Triangle"
+    },
+    {
+      "href": "/volume-calculator.html",
+      "text": "Volume"
+    },
+    {
+      "href": "/standard-deviation-calculator.html",
+      "text": "Standard Deviation"
+    },
+    {
+      "href": "/random-number-generator.html",
+      "text": "Random Number Generator"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Circle Calculator"
+}

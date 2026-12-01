@@ -1,0 +1,199 @@
+{
+  "path": "roi-calculator.html",
+  "url": "https://www.calculator.net/roi-calculator.html",
+  "status": 200,
+  "title": "Return on Investment (ROI) Calculator",
+  "meta_description": "Free return on investment (ROI) calculator that returns total ROI rate and annualized ROI using either actual dates of investment or simply investment length.",
+  "h1": "Return on Investment (ROI) Calculator",
+  "headings": [
+    "Result",
+    "Difficulty in Usage",
+    "Annualized ROI"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "beginbalance",
+      "id": "beginbalance",
+      "default": "1000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Amount Invested"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "endbalance",
+      "id": "endbalance",
+      "default": "2000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Amount Returned"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "investmenttime",
+      "id": "investmenttime1",
+      "default": "date",
+      "checked": true,
+      "placeholder": "",
+      "label": "Use Dates"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "investmenttime",
+      "id": "investmenttime2",
+      "default": "length",
+      "checked": false,
+      "placeholder": "",
+      "label": "Use Length"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "investmentlength",
+      "id": "investmentlength",
+      "default": "2.5",
+      "checked": false,
+      "placeholder": "",
+      "label": "Investment Length"
+    },
+    {
+      "tag": "input",
+      "type": "date",
+      "name": "beginbalanceday",
+      "id": "",
+      "default": "2026-12-01",
+      "checked": false,
+      "placeholder": "",
+      "label": "From"
+    },
+    {
+      "tag": "input",
+      "type": "date",
+      "name": "endbalanceday",
+      "id": "",
+      "default": "2030-12-31",
+      "checked": false,
+      "placeholder": "",
+      "label": "To"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "= 40%"
+    }
+  ],
+  "related_links_count": 25,
+  "related_links": [
+    {
+      "href": "/financial-calculator.html",
+      "text": "financial"
+    },
+    {
+      "href": "/investment-calculator.html",
+      "text": "Investment Calculator"
+    },
+    {
+      "href": "/average-return-calculator.html",
+      "text": "Average Return Calculator"
+    },
+    {
+      "href": "/mortgage-calculator.html",
+      "text": "Mortgage"
+    },
+    {
+      "href": "/loan-calculator.html",
+      "text": "Loan"
+    },
+    {
+      "href": "/auto-loan-calculator.html",
+      "text": "Auto Loan"
+    },
+    {
+      "href": "/interest-calculator.html",
+      "text": "Interest"
+    },
+    {
+      "href": "/payment-calculator.html",
+      "text": "Payment"
+    },
+    {
+      "href": "/retirement-calculator.html",
+      "text": "Retirement"
+    },
+    {
+      "href": "/amortization-calculator.html",
+      "text": "Amortization"
+    },
+    {
+      "href": "/currency-calculator.html",
+      "text": "Currency"
+    },
+    {
+      "href": "/inflation-calculator.html",
+      "text": "Inflation"
+    },
+    {
+      "href": "/finance-calculator.html",
+      "text": "Finance"
+    },
+    {
+      "href": "/mortgage-payoff-calculator.html",
+      "text": "Mortgage Payoff"
+    },
+    {
+      "href": "/tax-calculator.html",
+      "text": "Income Tax"
+    },
+    {
+      "href": "/compound-interest-calculator.html",
+      "text": "Compound Interest"
+    },
+    {
+      "href": "/salary-calculator.html",
+      "text": "Salary"
+    },
+    {
+      "href": "/401k-calculator.html",
+      "text": "401K"
+    },
+    {
+      "href": "/interest-rate-calculator.html",
+      "text": "Interest Rate"
+    },
+    {
+      "href": "/sales-tax-calculator.html",
+      "text": "Sales Tax"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "ROI Calculator"
+}

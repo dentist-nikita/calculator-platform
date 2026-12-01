@@ -1,0 +1,559 @@
+{
+  "path": "budget-calculator.html",
+  "url": "https://www.calculator.net/budget-calculator.html",
+  "status": 200,
+  "title": "Budget Calculator",
+  "meta_description": "Detailed free budget calculator to plan personal finances with Debt-to-Income (DTI) ratio and expense breakdown. Also, download our free budget template.",
+  "h1": "Budget Calculator",
+  "headings": [
+    "What is a Budget?",
+    "How to Budget",
+    "Budget Template",
+    "Incomes",
+    "Expenses"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "salary",
+      "id": "salary",
+      "default": "80000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Salary & Earned Income"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "lgsalary",
+      "id": "",
+      "default": "Year",
+      "options": [
+        "Month",
+        "Year"
+      ],
+      "label": "Salary & Earned Income"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "pension",
+      "id": "pension",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Pension & Social Security"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "lgpension",
+      "id": "",
+      "default": "Year",
+      "options": [
+        "Month",
+        "Year"
+      ],
+      "label": "Pension & Social Security"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "investment",
+      "id": "investment",
+      "default": "1000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Investments & Savings"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "lginvestment",
+      "id": "",
+      "default": "Year",
+      "options": [
+        "Month",
+        "Year"
+      ],
+      "label": "Investments & Savings"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "otherincome",
+      "id": "otherincome",
+      "default": "2000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Other Income"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "lgotherincome",
+      "id": "",
+      "default": "Year",
+      "options": [
+        "Month",
+        "Year"
+      ],
+      "label": "Other Income"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "taxrate",
+      "id": "taxrate",
+      "default": "28",
+      "checked": false,
+      "placeholder": "",
+      "label": "Income Tax Rate:"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "mortgage",
+      "id": "mortgage",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Mortgage"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "lgmortgage",
+      "id": "",
+      "default": "Month",
+      "options": [
+        "Month",
+        "Year"
+      ],
+      "label": "Mortgage"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "propertytax",
+      "id": "propertytax",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Property Tax"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "lgpropertytax",
+      "id": "",
+      "default": "Year",
+      "options": [
+        "Month",
+        "Year"
+      ],
+      "label": "Property Tax"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "rental",
+      "id": "rental",
+      "default": "1400",
+      "checked": false,
+      "placeholder": "",
+      "label": "Rental"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "lgrental",
+      "id": "",
+      "default": "Month",
+      "options": [
+        "Month",
+        "Year"
+      ],
+      "label": "Rental"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "houseinsurance",
+      "id": "houseinsurance",
+      "default": "200",
+      "checked": false,
+      "placeholder": "",
+      "label": "Insurance"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "lghouseinsurance",
+      "id": "",
+      "default": "Year",
+      "options": [
+        "Month",
+        "Year"
+      ],
+      "label": "Insurance"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "hoafee",
+      "id": "hoafee",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "HOA/Co-Op Fee"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "lghoafee",
+      "id": "",
+      "default": "Year",
+      "options": [
+        "Month",
+        "Year"
+      ],
+      "label": "HOA/Co-Op Fee"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "homemaintenance",
+      "id": "homemaintenance",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Home Maintenance"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "lghomemaintenance",
+      "id": "",
+      "default": "Month",
+      "options": [
+        "Month",
+        "Year"
+      ],
+      "label": "Home Maintenance"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "utilities",
+      "id": "utilities",
+      "default": "250",
+      "checked": false,
+      "placeholder": "",
+      "label": "Utilities"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "lgutilities",
+      "id": "",
+      "default": "Month",
+      "options": [
+        "Month",
+        "Year"
+      ],
+      "label": "Utilities"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "autoloan",
+      "id": "autoloan",
+      "default": "250",
+      "checked": false,
+      "placeholder": "",
+      "label": "Auto Loan"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "lgautoloan",
+      "id": "",
+      "default": "Month",
+      "options": [
+        "Month",
+        "Year"
+      ],
+      "label": "Auto Loan"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "autoinsurance",
+      "id": "autoinsurance",
+      "default": "700",
+      "checked": false,
+      "placeholder": "",
+      "label": "Auto Insurance"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "lgautoinsurance",
+      "id": "",
+      "default": "Year",
+      "options": [
+        "Month",
+        "Year"
+      ],
+      "label": "Auto Insurance"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "gasoline",
+      "id": "gasoline",
+      "default": "100",
+      "checked": false,
+      "placeholder": "",
+      "label": "Gasoline"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "lggasoline",
+      "id": "",
+      "default": "Month",
+      "options": [
+        "Month",
+        "Year"
+      ],
+      "label": "Gasoline"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "automaintenance",
+      "id": "automaintenance",
+      "default": "600",
+      "checked": false,
+      "placeholder": "",
+      "label": "Auto Maintenance"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "lgautomaintenance",
+      "id": "",
+      "default": "Year",
+      "options": [
+        "Month",
+        "Year"
+      ],
+      "label": "Auto Maintenance"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "parkingtoll",
+      "id": "parkingtoll",
+      "default": "20",
+      "checked": false,
+      "placeholder": "",
+      "label": "Parking/Tolls"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "lgparkingtoll",
+      "id": "",
+      "default": "Month",
+      "options": [
+        "Month",
+        "Year"
+      ],
+      "label": "Parking/Tolls"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "othertransportation",
+      "id": "othertransportation",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Other Transportation Costs"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "lgothertransportation",
+      "id": "",
+      "default": "Month",
+      "options": [
+        "Month",
+        "Year"
+      ],
+      "label": "Other Transportation Costs"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "creditcard",
+      "id": "otherloan",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Credit Card"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "lgcreditcard",
+      "id": "",
+      "default": "Month",
+      "options": [
+        "Month",
+        "Year"
+      ],
+      "label": "Credit Card"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "studentloan",
+      "id": "studentloan",
+      "default": "250",
+      "checked": false,
+      "placeholder": "",
+      "label": "Student Loan"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "lgstudentloan",
+      "id": "",
+      "default": "Month",
+      "options": [
+        "Month",
+        "Year"
+      ],
+      "label": "Student Loan"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "otherloan",
+      "id": "otherloan",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Other Loans & Liabilities"
+    }
+  ],
+  "related_links_count": 43,
+  "related_links": [
+    {
+      "href": "/financial-calculator.html",
+      "text": "financial"
+    },
+    {
+      "href": "/debt-ratio-calculator.html",
+      "text": "Debt Ratio Calculator"
+    },
+    {
+      "href": "/credit-card-calculator.html",
+      "text": "Credit Card Calculator"
+    },
+    {
+      "href": "/college-cost-calculator.html",
+      "text": "College Cost Calculator"
+    },
+    {
+      "href": "/take-home-pay-calculator.html",
+      "text": "Take-Home-Paycheck Calculator"
+    },
+    {
+      "href": "/tax-calculator.html",
+      "text": "Income Tax Calculator"
+    },
+    {
+      "href": "/salary-calculator.html",
+      "text": "Salary Calculator"
+    },
+    {
+      "href": "/social-security-calculator.html",
+      "text": "Social Security Calculator"
+    },
+    {
+      "href": "/house-affordability-calculator.html",
+      "text": "House Affordability Calculator"
+    },
+    {
+      "href": "/mortgage-calculator.html",
+      "text": "Mortgage Calculator"
+    },
+    {
+      "href": "/rent-calculator.html",
+      "text": "Rent Calculator"
+    },
+    {
+      "href": "/auto-loan-calculator.html",
+      "text": "Auto Loan Calculator"
+    },
+    {
+      "href": "/cash-back-or-low-interest-calculator.html",
+      "text": "Cash Back or Low Interest Calculator"
+    },
+    {
+      "href": "/auto-lease-calculator.html",
+      "text": "Auto Lease Calculator"
+    },
+    {
+      "href": "/gas-mileage-calculator.html",
+      "text": "Gas Mileage Calculator"
+    },
+    {
+      "href": "/fuel-cost-calculator.html",
+      "text": "Fuel Cost Calculator"
+    },
+    {
+      "href": "/credit-card-payoff-calculator.html",
+      "text": "Credit Cards Payoff Calculator"
+    },
+    {
+      "href": "/debt-payoff-calculator.html",
+      "text": "Debt Payoff Calculator"
+    },
+    {
+      "href": "/student-loan-calculator.html",
+      "text": "Student Loan Calculator"
+    },
+    {
+      "href": "/401K-calculator.html",
+      "text": "401K Calculator"
+    },
+    {
+      "href": "/roth-ira-calculator.html",
+      "text": "Roth IRA Calculator"
+    },
+    {
+      "href": "/ira-calculator.html",
+      "text": "IRA Calculator"
+    },
+    {
+      "href": "/retirement-calculator.html",
+      "text": "Retirement Calculator"
+    },
+    {
+      "href": "/pension-calculator.html",
+      "text": "Pension Calculator"
+    },
+    {
+      "href": "/savings-calculator.html",
+      "text": "Savings Calculator"
+    }
+  ],
+  "catalog_name": "Budget Calculator"
+}

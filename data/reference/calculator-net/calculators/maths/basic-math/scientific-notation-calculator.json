@@ -1,0 +1,144 @@
+{
+  "path": "scientific-notation-calculator.html",
+  "url": "https://www.calculator.net/scientific-notation-calculator.html",
+  "status": 200,
+  "title": "Scientific Notation Calculator",
+  "meta_description": "Online tool to convert between number formats including scientific notation, E-notation, engineering notation, and real numbers.",
+  "h1": "Scientific Notation Calculator",
+  "headings": [
+    "Scientific Notation Converter",
+    "Scientific Notation Calculator",
+    "Scientific notation",
+    "Calculations with scientific notation",
+    "Engineering notation",
+    "E-notation"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cvtnum",
+      "id": "",
+      "default": "1568938",
+      "checked": false,
+      "placeholder": "",
+      "label": ""
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "x",
+      "id": "",
+      "default": "1.23",
+      "checked": false,
+      "placeholder": "",
+      "label": "X="
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "xpow",
+      "id": "",
+      "default": "7",
+      "checked": false,
+      "placeholder": "",
+      "label": "\u00d710"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "y",
+      "id": "",
+      "default": "3.45",
+      "checked": false,
+      "placeholder": "",
+      "label": "Y="
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ypow",
+      "id": "",
+      "default": "2",
+      "checked": false,
+      "placeholder": "",
+      "label": "\u00d710"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cp",
+      "id": "",
+      "default": "20",
+      "checked": false,
+      "placeholder": "",
+      "label": "Precision:"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "-5E9"
+    }
+  ],
+  "related_links_count": 13,
+  "related_links": [
+    {
+      "href": "/math-calculator.html",
+      "text": "math"
+    },
+    {
+      "href": "/scientific-calculator.html",
+      "text": "Scientific"
+    },
+    {
+      "href": "/fraction-calculator.html",
+      "text": "Fraction"
+    },
+    {
+      "href": "/percent-calculator.html",
+      "text": "Percentage"
+    },
+    {
+      "href": "/triangle-calculator.html",
+      "text": "Triangle"
+    },
+    {
+      "href": "/volume-calculator.html",
+      "text": "Volume"
+    },
+    {
+      "href": "/standard-deviation-calculator.html",
+      "text": "Standard Deviation"
+    },
+    {
+      "href": "/random-number-generator.html",
+      "text": "Random Number Generator"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Scientific Notation Calculator"
+}

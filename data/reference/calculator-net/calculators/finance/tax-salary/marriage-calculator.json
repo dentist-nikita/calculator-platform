@@ -1,0 +1,435 @@
+{
+  "path": "marriage-calculator.html",
+  "url": "https://www.calculator.net/marriage-calculator.html",
+  "status": 200,
+  "title": "Marriage Tax Calculator",
+  "meta_description": "Free calculator to estimate the financial consequences of marriage to the participant individuals in terms of U.S. federal income taxation.",
+  "h1": "Marriage Tax Calculator",
+  "headings": [
+    "Benefits of Filing Jointly as Married Spouses",
+    "Married Filing Separately",
+    "The Marriage Penalty"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "csalaryincome",
+      "id": "csalaryincome",
+      "default": "65000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Salary+Business Income"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "csalaryincome2",
+      "id": "csalaryincome2",
+      "default": "45000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Salary+Business Income"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cinterestincome",
+      "id": "cinterestincome",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Interest+Dividends Income"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cinterestincome2",
+      "id": "cinterestincome2",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Interest+Dividends Income"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "crentalincome",
+      "id": "crentalincome",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Rental, Royalty, Passive Income"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "crentalincome2",
+      "id": "crentalincome2",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Rental, Royalty, Passive Income"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cshortcapitalgain",
+      "id": "cshortcapitalgain",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Short Term Capital Gain"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cshortcapitalgain2",
+      "id": "cshortcapitalgain2",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Short Term Capital Gain"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "clongcapitalgain",
+      "id": "clongcapitalgain",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Long Term Capital Gain"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "clongcapitalgain2",
+      "id": "clongcapitalgain2",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Long Term Capital Gain"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cqualifieddividends",
+      "id": "cqualifieddividends",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Qualified Dividends"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cqualifieddividends2",
+      "id": "cqualifieddividends2",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Qualified Dividends"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c401k",
+      "id": "c401k",
+      "default": "10000",
+      "checked": false,
+      "placeholder": "",
+      "label": "401K, IRA... Savings"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c401k2",
+      "id": "c401k2",
+      "default": "6000",
+      "checked": false,
+      "placeholder": "",
+      "label": "401K, IRA... Savings"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cfilestatus",
+      "id": "cfilestatus",
+      "default": "Single",
+      "options": [
+        "Single",
+        "Qualified Widow",
+        "Head of Household"
+      ],
+      "label": "File Status (Before Marriage)"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cfilestatus2",
+      "id": "cfilestatus2",
+      "default": "Single",
+      "options": [
+        "Single",
+        "Qualified Widow",
+        "Head of Household"
+      ],
+      "label": "SingleQualified WidowHead of Household"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "callowance",
+      "id": "callowance",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "No. of Dependents"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "callowance2",
+      "id": "callowance2",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "No. of Dependents"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "cstandarddeduction1",
+      "id": "cstandarddeduction1",
+      "default": "yes",
+      "checked": true,
+      "placeholder": "",
+      "label": "yes"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "cstandarddeduction1",
+      "id": "cstandarddeduction2",
+      "default": "no",
+      "checked": false,
+      "placeholder": "",
+      "label": "no"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ctotaldeduction",
+      "id": "ctotaldeduction",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Deductions: Mortgage Interest Charitable Donations Student Loan Interest, $2,500"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "cstandarddeduction21",
+      "id": "cstandarddeduction21",
+      "default": "yes",
+      "checked": true,
+      "placeholder": "",
+      "label": "yes"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "cstandarddeduction21",
+      "id": "cstandarddeduction22",
+      "default": "no",
+      "checked": false,
+      "placeholder": "",
+      "label": "no"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ctotaldeduction2",
+      "id": "ctotaldeduction2",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Use Standard Deduction? yes no Total Deductions:"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cstatetax",
+      "id": "cstatetax",
+      "default": "5",
+      "checked": false,
+      "placeholder": "",
+      "label": "State+City Tax Rate"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cstatetax2",
+      "id": "cstatetax2",
+      "default": "5",
+      "checked": false,
+      "placeholder": "",
+      "label": "State+City Tax Rate"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "cadditionat1",
+      "id": "cadditionat1",
+      "default": "yes",
+      "checked": false,
+      "placeholder": "",
+      "label": "yes"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "cadditionat1",
+      "id": "cadditionat2",
+      "default": "no",
+      "checked": true,
+      "placeholder": "",
+      "label": "no"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "cadditionat21",
+      "id": "cadditionat21",
+      "default": "yes",
+      "checked": false,
+      "placeholder": "",
+      "label": "yes"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "cadditionat21",
+      "id": "cadditionat22",
+      "default": "no",
+      "checked": true,
+      "placeholder": "",
+      "label": "no"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "yes no"
+    }
+  ],
+  "related_links_count": 25,
+  "related_links": [
+    {
+      "href": "/financial-calculator.html",
+      "text": "financial"
+    },
+    {
+      "href": "/tax-calculator.html",
+      "text": "Income Tax Calculator"
+    },
+    {
+      "href": "/take-home-pay-calculator.html",
+      "text": "Take-Home-Paycheck Calculator"
+    },
+    {
+      "href": "/mortgage-calculator.html",
+      "text": "Mortgage"
+    },
+    {
+      "href": "/loan-calculator.html",
+      "text": "Loan"
+    },
+    {
+      "href": "/auto-loan-calculator.html",
+      "text": "Auto Loan"
+    },
+    {
+      "href": "/interest-calculator.html",
+      "text": "Interest"
+    },
+    {
+      "href": "/payment-calculator.html",
+      "text": "Payment"
+    },
+    {
+      "href": "/retirement-calculator.html",
+      "text": "Retirement"
+    },
+    {
+      "href": "/amortization-calculator.html",
+      "text": "Amortization"
+    },
+    {
+      "href": "/investment-calculator.html",
+      "text": "Investment"
+    },
+    {
+      "href": "/currency-calculator.html",
+      "text": "Currency"
+    },
+    {
+      "href": "/inflation-calculator.html",
+      "text": "Inflation"
+    },
+    {
+      "href": "/finance-calculator.html",
+      "text": "Finance"
+    },
+    {
+      "href": "/mortgage-payoff-calculator.html",
+      "text": "Mortgage Payoff"
+    },
+    {
+      "href": "/compound-interest-calculator.html",
+      "text": "Compound Interest"
+    },
+    {
+      "href": "/salary-calculator.html",
+      "text": "Salary"
+    },
+    {
+      "href": "/401k-calculator.html",
+      "text": "401K"
+    },
+    {
+      "href": "/interest-rate-calculator.html",
+      "text": "Interest Rate"
+    },
+    {
+      "href": "/sales-tax-calculator.html",
+      "text": "Sales Tax"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Marriage Tax Calculator"
+}

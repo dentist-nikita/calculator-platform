@@ -1,0 +1,190 @@
+{
+  "path": "sample-size-calculator.html",
+  "url": "https://www.calculator.net/sample-size-calculator.html",
+  "status": 200,
+  "title": "Sample Size Calculator",
+  "meta_description": "This free sample size calculator determines the sample size required to meet a given set of constraints. Also, learn more about population standard deviation.",
+  "h1": "Sample Size Calculator",
+  "headings": [
+    "Find Out The Sample Size",
+    "Find Out the Margin of Error",
+    "Statistics of a Random Sample",
+    "Confidence Level",
+    "Confidence Interval",
+    "Sample Size Calculation"
+  ],
+  "inputs": [
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cl",
+      "id": "",
+      "default": "95%",
+      "options": [
+        "70%",
+        "75%",
+        "80%",
+        "85%",
+        "90%",
+        "95%",
+        "98%",
+        "99%",
+        "99.9%",
+        "99.99%",
+        "99.999%"
+      ],
+      "label": "Confidence Level:"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ci",
+      "id": "",
+      "default": "5",
+      "checked": false,
+      "placeholder": "",
+      "label": "Margin of Error:"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "pp",
+      "id": "",
+      "default": "50",
+      "checked": false,
+      "placeholder": "",
+      "label": "Population Proportion:"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ps",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Population Size:"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cl2",
+      "id": "",
+      "default": "95%",
+      "options": [
+        "70%",
+        "75%",
+        "80%",
+        "85%",
+        "90%",
+        "95%",
+        "98%",
+        "99%",
+        "99.9%",
+        "99.99%",
+        "99.999%"
+      ],
+      "label": "Confidence Level:"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ss2",
+      "id": "",
+      "default": "100",
+      "checked": false,
+      "placeholder": "",
+      "label": "Sample Size:"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "pc2",
+      "id": "",
+      "default": "60",
+      "checked": false,
+      "placeholder": "",
+      "label": "Population Proportion:"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ps2",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Population Size:"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "where z is the z score \u03b5 is the margin of error N is the population size p\u0302 is t"
+    }
+  ],
+  "related_links_count": 14,
+  "related_links": [
+    {
+      "href": "/math-calculator.html",
+      "text": "math"
+    },
+    {
+      "href": "/standard-deviation-calculator.html",
+      "text": "Standard Deviation Calculator"
+    },
+    {
+      "href": "/probability-calculator.html",
+      "text": "Probability Calculator"
+    },
+    {
+      "href": "/scientific-calculator.html",
+      "text": "Scientific"
+    },
+    {
+      "href": "/fraction-calculator.html",
+      "text": "Fraction"
+    },
+    {
+      "href": "/percent-calculator.html",
+      "text": "Percentage"
+    },
+    {
+      "href": "/triangle-calculator.html",
+      "text": "Triangle"
+    },
+    {
+      "href": "/volume-calculator.html",
+      "text": "Volume"
+    },
+    {
+      "href": "/random-number-generator.html",
+      "text": "Random Number Generator"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Sample Size Calculator"
+}

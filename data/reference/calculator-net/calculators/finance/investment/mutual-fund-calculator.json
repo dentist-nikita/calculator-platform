@@ -1,0 +1,220 @@
+{
+  "path": "mutual-fund-calculator.html",
+  "url": "https://www.calculator.net/mutual-fund-calculator.html",
+  "status": 200,
+  "title": "Mutual Fund Calculator",
+  "meta_description": "Free calculator to estimate the ending balance and net return of mutual funds. It can also calculate the IRR after accounting for charges and fees.",
+  "h1": "Mutual Fund Calculator",
+  "headings": [
+    "Results",
+    "Mutual fund fees and expenses",
+    "Transaction Fees",
+    "Periodic Fees"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cinvestamt",
+      "id": "cinvestamt",
+      "default": "20000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Initial investment"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cannualadd",
+      "id": "cannualadd",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Annual contribution"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cmonthlyadd",
+      "id": "cmonthlyadd",
+      "default": "1000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Monthly contribution"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "creturnrate",
+      "id": "creturnrate",
+      "default": "5",
+      "checked": false,
+      "placeholder": "",
+      "label": "Rate of return"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cyears",
+      "id": "cyears",
+      "default": "5",
+      "checked": false,
+      "placeholder": "",
+      "label": "Holding length"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cmonths",
+      "id": "cmonths",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Holding length"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "csalecharge",
+      "id": "csalecharge",
+      "default": "2",
+      "checked": false,
+      "placeholder": "",
+      "label": "Sales charge"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cdefercharge",
+      "id": "cdefercharge",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Deferred sales charge"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "coperatecost",
+      "id": "coperatecost",
+      "default": "0.5",
+      "checked": false,
+      "placeholder": "",
+      "label": "Operating expenses"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": ".mcpline{stroke:white;stroke-width:1;} .mcplegend{font-size:13;font-family:arial"
+    }
+  ],
+  "related_links_count": 26,
+  "related_links": [
+    {
+      "href": "/financial-calculator.html",
+      "text": "financial"
+    },
+    {
+      "href": "/investment-calculator.html",
+      "text": "Investment Calculator"
+    },
+    {
+      "href": "/irr-calculator.html",
+      "text": "IRR Calculator"
+    },
+    {
+      "href": "/bond-calculator.html",
+      "text": "Bond Calculator"
+    },
+    {
+      "href": "/mortgage-calculator.html",
+      "text": "Mortgage"
+    },
+    {
+      "href": "/loan-calculator.html",
+      "text": "Loan"
+    },
+    {
+      "href": "/auto-loan-calculator.html",
+      "text": "Auto Loan"
+    },
+    {
+      "href": "/interest-calculator.html",
+      "text": "Interest"
+    },
+    {
+      "href": "/payment-calculator.html",
+      "text": "Payment"
+    },
+    {
+      "href": "/retirement-calculator.html",
+      "text": "Retirement"
+    },
+    {
+      "href": "/amortization-calculator.html",
+      "text": "Amortization"
+    },
+    {
+      "href": "/currency-calculator.html",
+      "text": "Currency"
+    },
+    {
+      "href": "/inflation-calculator.html",
+      "text": "Inflation"
+    },
+    {
+      "href": "/finance-calculator.html",
+      "text": "Finance"
+    },
+    {
+      "href": "/mortgage-payoff-calculator.html",
+      "text": "Mortgage Payoff"
+    },
+    {
+      "href": "/tax-calculator.html",
+      "text": "Income Tax"
+    },
+    {
+      "href": "/compound-interest-calculator.html",
+      "text": "Compound Interest"
+    },
+    {
+      "href": "/salary-calculator.html",
+      "text": "Salary"
+    },
+    {
+      "href": "/401k-calculator.html",
+      "text": "401K"
+    },
+    {
+      "href": "/interest-rate-calculator.html",
+      "text": "Interest Rate"
+    },
+    {
+      "href": "/sales-tax-calculator.html",
+      "text": "Sales Tax"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    }
+  ],
+  "catalog_name": "Mutual Fund Calculator"
+}

@@ -1,0 +1,128 @@
+{
+  "path": "fitness-and-health-calculator.html",
+  "url": "https://www.calculator.net/fitness-and-health-calculator.html",
+  "status": 200,
+  "title": "Fitness and Health Calculators",
+  "meta_description": "Explore a variety of free fitness and health calculators including a BMI calculator, body fat calculator, calorie calculator, and many more.",
+  "h1": "Fitness and Health Calculators",
+  "headings": [
+    "Fitness",
+    "Pregnancy",
+    "Other"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "PregnancyPregnancy CalculatorPregnancy Weight Gain CalculatorPregnancy Conceptio"
+    }
+  ],
+  "related_links_count": 33,
+  "related_links": [
+    {
+      "href": "/bmi-calculator.html",
+      "text": "BMI Calculator"
+    },
+    {
+      "href": "/calorie-calculator.html",
+      "text": "Calorie Calculator"
+    },
+    {
+      "href": "/body-fat-calculator.html",
+      "text": "Body Fat Calculator"
+    },
+    {
+      "href": "/bmr-calculator.html",
+      "text": "BMR Calculator"
+    },
+    {
+      "href": "/ideal-weight-calculator.html",
+      "text": "Ideal Weight Calculator"
+    },
+    {
+      "href": "/pace-calculator.html",
+      "text": "Pace Calculator"
+    },
+    {
+      "href": "/army-body-fat-calculator.html",
+      "text": "Army Body Fat Calculator"
+    },
+    {
+      "href": "/lean-body-mass-calculator.html",
+      "text": "Lean Body Mass Calculator"
+    },
+    {
+      "href": "/healthy-weight-calculator.html",
+      "text": "Healthy Weight Calculator"
+    },
+    {
+      "href": "/calories-burned-calculator.html",
+      "text": "Calories Burned Calculator"
+    },
+    {
+      "href": "/one-rep-max-calculator.html",
+      "text": "One Rep Max Calculator"
+    },
+    {
+      "href": "/target-heart-rate-calculator.html",
+      "text": "Target Heart Rate Calculator"
+    },
+    {
+      "href": "/pregnancy-calculator.html",
+      "text": "Pregnancy Calculator"
+    },
+    {
+      "href": "/pregnancy-weight-gain-calculator.html",
+      "text": "Pregnancy Weight Gain Calculator"
+    },
+    {
+      "href": "/pregnancy-conception-calculator.html",
+      "text": "Pregnancy Conception Calculator"
+    },
+    {
+      "href": "/due-date-calculator.html",
+      "text": "Due Date Calculator"
+    },
+    {
+      "href": "/ovulation-calculator.html",
+      "text": "Ovulation Calculator"
+    },
+    {
+      "href": "/conception-calculator.html",
+      "text": "Conception Calculator"
+    },
+    {
+      "href": "/period-calculator.html",
+      "text": "Period Calculator"
+    },
+    {
+      "href": "/macro-calculator.html",
+      "text": "Macro Calculator"
+    },
+    {
+      "href": "/carbohydrate-calculator.html",
+      "text": "Carbohydrate Calculator"
+    },
+    {
+      "href": "/protein-calculator.html",
+      "text": "Protein Calculator"
+    },
+    {
+      "href": "/fat-intake-calculator.html",
+      "text": "Fat Intake Calculator"
+    },
+    {
+      "href": "/tdee-calculator.html",
+      "text": "TDEE Calculator"
+    },
+    {
+      "href": "/gfr-calculator.html",
+      "text": "GFR Calculator"
+    }
+  ]
+}

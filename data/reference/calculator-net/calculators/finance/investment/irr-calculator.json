@@ -1,0 +1,531 @@
+{
+  "path": "irr-calculator.html",
+  "url": "https://www.calculator.net/irr-calculator.html",
+  "status": 200,
+  "title": "Internal Rate of Return (IRR) Calculator",
+  "meta_description": "This calculator can calculate the Internal Rate of Return (IRR) for scenarios involving a fixed recurring cash flow, no cash flow, or irregular annual cash flows.",
+  "h1": "Internal Rate of Return (IRR) Calculator",
+  "headings": [
+    "IRR based on fixed cash flow",
+    "IRR based on irregular cash flow",
+    "What is the internal rate of return?",
+    "How is IRR calculated?",
+    "What is the use of IRR?",
+    "Limitations of IRR"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "iv",
+      "id": "iv",
+      "default": "10000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Initial Investment"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "hy",
+      "id": "hy",
+      "default": "2",
+      "checked": false,
+      "placeholder": "",
+      "label": "Holding"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "hm",
+      "id": "hm",
+      "default": "6",
+      "checked": false,
+      "placeholder": "",
+      "label": "Holding"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ir",
+      "id": "ir",
+      "default": "15000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Ending Balance"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "po",
+      "id": "",
+      "default": "Withdraw",
+      "options": [
+        "Deposit",
+        "Withdraw"
+      ],
+      "label": "Ending Balance"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "pa",
+      "id": "pa",
+      "default": "100",
+      "checked": false,
+      "placeholder": "",
+      "label": "Deposit Withdraw"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "pf",
+      "id": "",
+      "default": "monthly",
+      "options": [
+        "annually",
+        "semiannually",
+        "quarterly",
+        "monthly",
+        "semimonthly",
+        "biweekly",
+        "weekly"
+      ],
+      "label": "Deposit Withdraw"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "pt",
+      "id": "periodictime1",
+      "default": "b",
+      "checked": false,
+      "placeholder": "",
+      "label": "beginning"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "pt",
+      "id": "periodictime2",
+      "default": "e",
+      "checked": true,
+      "placeholder": "",
+      "label": "end"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "bb",
+      "id": "beginbalance",
+      "default": "50000",
+      "checked": false,
+      "placeholder": "",
+      "label": "at the beginning end of each period"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "m1",
+      "id": "m1",
+      "default": "-10000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Year 1."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "m2",
+      "id": "m2",
+      "default": "30000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Year 2."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "m3",
+      "id": "m3",
+      "default": "50000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Year 3."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "m4",
+      "id": "m4",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Year 4."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "m5",
+      "id": "m5",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Year 5."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "m6",
+      "id": "m6",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Year 6."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "m7",
+      "id": "m7",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Year 7."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "m8",
+      "id": "m8",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Year 8."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "m9",
+      "id": "m9",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Year 9."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "m10",
+      "id": "m10",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Year 10."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "m11",
+      "id": "m11",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Year 11."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "m12",
+      "id": "m12",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Year 12."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "m13",
+      "id": "m13",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Year 13."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "m14",
+      "id": "m14",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Year 14."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "m15",
+      "id": "m15",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Year 15."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "m16",
+      "id": "m16",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Year 16."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "m17",
+      "id": "m17",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Year 17."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "m18",
+      "id": "m18",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Year 18."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "m19",
+      "id": "m19",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Year 19."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "m20",
+      "id": "m20",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Year 20."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "m21",
+      "id": "m21",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Year 21."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "m22",
+      "id": "m22",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Year 22."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "m23",
+      "id": "m23",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Year 23."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "m24",
+      "id": "m24",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Year 24."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "m25",
+      "id": "m25",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Year 25."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "m26",
+      "id": "m26",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Year 26."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "m27",
+      "id": "m27",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Year 27."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "m28",
+      "id": "m28",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Year 28."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "m29",
+      "id": "m29",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Year 29."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "m30",
+      "id": "m30",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Year 30."
+    }
+  ],
+  "related_links_count": 26,
+  "related_links": [
+    {
+      "href": "/financial-calculator.html",
+      "text": "financial"
+    },
+    {
+      "href": "/average-return-calculator.html",
+      "text": "Average Return Calculator"
+    },
+    {
+      "href": "/investment-calculator.html",
+      "text": "Investment Calculator"
+    },
+    {
+      "href": "/interest-calculator.html",
+      "text": "Interest Calculator"
+    },
+    {
+      "href": "/payback-period-calculator.html",
+      "text": "payback period"
+    },
+    {
+      "href": "/mortgage-calculator.html",
+      "text": "Mortgage"
+    },
+    {
+      "href": "/loan-calculator.html",
+      "text": "Loan"
+    },
+    {
+      "href": "/auto-loan-calculator.html",
+      "text": "Auto Loan"
+    },
+    {
+      "href": "/payment-calculator.html",
+      "text": "Payment"
+    },
+    {
+      "href": "/retirement-calculator.html",
+      "text": "Retirement"
+    },
+    {
+      "href": "/amortization-calculator.html",
+      "text": "Amortization"
+    },
+    {
+      "href": "/currency-calculator.html",
+      "text": "Currency"
+    },
+    {
+      "href": "/inflation-calculator.html",
+      "text": "Inflation"
+    },
+    {
+      "href": "/finance-calculator.html",
+      "text": "Finance"
+    },
+    {
+      "href": "/mortgage-payoff-calculator.html",
+      "text": "Mortgage Payoff"
+    },
+    {
+      "href": "/tax-calculator.html",
+      "text": "Income Tax"
+    },
+    {
+      "href": "/compound-interest-calculator.html",
+      "text": "Compound Interest"
+    },
+    {
+      "href": "/salary-calculator.html",
+      "text": "Salary"
+    },
+    {
+      "href": "/401k-calculator.html",
+      "text": "401K"
+    },
+    {
+      "href": "/interest-rate-calculator.html",
+      "text": "Interest Rate"
+    },
+    {
+      "href": "/sales-tax-calculator.html",
+      "text": "Sales Tax"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    }
+  ],
+  "catalog_name": "IRR Calculator"
+}

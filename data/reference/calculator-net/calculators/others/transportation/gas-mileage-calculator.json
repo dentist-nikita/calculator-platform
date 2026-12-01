@@ -1,0 +1,191 @@
+{
+  "path": "gas-mileage-calculator.html",
+  "url": "https://www.calculator.net/gas-mileage-calculator.html",
+  "status": 200,
+  "title": "Gas Mileage Calculator",
+  "meta_description": "This free gas mileage calculator estimates gas mileage based on odometer readings, gas price per gallon, and the amount of gas in the tank.",
+  "h1": "Gas Mileage Calculator",
+  "headings": [
+    "How to Improve Gas Mileage?"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "uscodreading",
+      "id": "uscodreading",
+      "default": "12360",
+      "checked": false,
+      "placeholder": "",
+      "label": "Current Odometer Reading"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "uspodreading",
+      "id": "uspodreading",
+      "default": "12000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Previous Odometer Reading"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "usgasputin",
+      "id": "usgasputin",
+      "default": "15",
+      "checked": false,
+      "placeholder": "",
+      "label": "Gas Added to the Tank"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "usgasprice",
+      "id": "usgasprice",
+      "default": "3",
+      "checked": false,
+      "placeholder": "",
+      "label": "Gas Price (Optional)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "mucodreading",
+      "id": "mucodreading",
+      "default": "18900",
+      "checked": false,
+      "placeholder": "",
+      "label": "Current Odometer Reading"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "mupodreading",
+      "id": "mupodreading",
+      "default": "18300",
+      "checked": false,
+      "placeholder": "",
+      "label": "Previous Odometer Reading"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "mugasputin",
+      "id": "mugasputin",
+      "default": "50",
+      "checked": false,
+      "placeholder": "",
+      "label": "Gas Added to the Tank"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "mugasprice",
+      "id": "mugasprice",
+      "default": "1",
+      "checked": false,
+      "placeholder": "",
+      "label": "Gas Price (Optional)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "per liter"
+    }
+  ],
+  "related_links_count": 21,
+  "related_links": [
+    {
+      "href": "/other-calculator.html",
+      "text": "other"
+    },
+    {
+      "href": "/mileage-calculator.html",
+      "text": "Mileage Calculator"
+    },
+    {
+      "href": "/fuel-cost-calculator.html",
+      "text": "Fuel Cost Calculator"
+    },
+    {
+      "href": "/age-calculator.html",
+      "text": "Age"
+    },
+    {
+      "href": "/date-calculator.html",
+      "text": "Date"
+    },
+    {
+      "href": "/time-calculator.html",
+      "text": "Time"
+    },
+    {
+      "href": "/hours-calculator.html",
+      "text": "Hours"
+    },
+    {
+      "href": "/gpa-calculator.html",
+      "text": "GPA"
+    },
+    {
+      "href": "/grade-calculator.html",
+      "text": "Grade"
+    },
+    {
+      "href": "/height-calculator.html",
+      "text": "Height"
+    },
+    {
+      "href": "/concrete-calculator.html",
+      "text": "Concrete"
+    },
+    {
+      "href": "/ip-subnet-calculator.html",
+      "text": "IP Subnet"
+    },
+    {
+      "href": "/bra-size-calculator.html",
+      "text": "Bra Size"
+    },
+    {
+      "href": "/password-generator.html",
+      "text": "Password Generator"
+    },
+    {
+      "href": "/dice-roller.html",
+      "text": "Dice Roller"
+    },
+    {
+      "href": "/conversion-calculator.html",
+      "text": "Conversion"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Gas Mileage Calculator"
+}

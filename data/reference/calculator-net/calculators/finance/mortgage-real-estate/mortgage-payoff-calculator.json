@@ -1,0 +1,343 @@
+{
+  "path": "mortgage-payoff-calculator.html",
+  "url": "https://www.calculator.net/mortgage-payoff-calculator.html",
+  "status": 200,
+  "title": "Mortgage Payoff Calculator",
+  "meta_description": "Free mortgage payoff calculator to evaluate options to pay off a mortgage earlier, such as extra payments, bi-weekly payments, or paying back altogether.",
+  "h1": "Mortgage Payoff Calculator",
+  "headings": [
+    "If you know the remaining loan term",
+    "Payoff in 17 years and 3 months",
+    "If you don't know the remaining loan term",
+    "Payoff in 14 years and 4 months",
+    "Principal and Interest of a Mortgage",
+    "Extra Payments",
+    "Biweekly Payments",
+    "Refinance to a shorter term",
+    "Prepayment Penalties",
+    "Opportunity Costs",
+    "Examples"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cloanamount",
+      "id": "cloanamount",
+      "default": "400000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Original loan amount"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cloanterm",
+      "id": "",
+      "default": "30",
+      "checked": false,
+      "placeholder": "",
+      "label": "Original loan term"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cinterestrate",
+      "id": "",
+      "default": "6",
+      "checked": false,
+      "placeholder": "",
+      "label": "Interest rate"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cremainingyear",
+      "id": "cremainingyear",
+      "default": "25",
+      "checked": false,
+      "placeholder": "",
+      "label": "Remaining term"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cremainingmonth",
+      "id": "cremainingmonth",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Remaining term"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "cpayoffoption",
+      "id": "cpayoff1",
+      "default": "together",
+      "checked": false,
+      "placeholder": "",
+      "label": "Payback altogether"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "cpayoffoption",
+      "id": "cpayoff2",
+      "default": "extra",
+      "checked": true,
+      "placeholder": "",
+      "label": "Repayment with extra payments"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cadditionalmonth",
+      "id": "cadditionalmonth",
+      "default": "500",
+      "checked": false,
+      "placeholder": "",
+      "label": "years months"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cadditionalyear",
+      "id": "cadditionalyear",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "years months"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cadditionalonetime",
+      "id": "cadditionalonetime",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "years months"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "cpayoffoption",
+      "id": "cpayoff3",
+      "default": "biweekly",
+      "checked": false,
+      "placeholder": "",
+      "label": "Biweekly repayment"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "cpayoffoption",
+      "id": "cpayoff4",
+      "default": "original",
+      "checked": false,
+      "placeholder": "",
+      "label": "Normal repayment"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cunpaidprincipal",
+      "id": "cunpaidprincipal",
+      "default": "230000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Unpaid principal balance"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cmonthlypayment2",
+      "id": "cmonthlypayment2",
+      "default": "1500",
+      "checked": false,
+      "placeholder": "",
+      "label": "Monthly payment"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cinterestrate2",
+      "id": "",
+      "default": "6",
+      "checked": false,
+      "placeholder": "",
+      "label": "Interest rate"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "cpayoffoption2",
+      "id": "c2payoff2",
+      "default": "extra",
+      "checked": true,
+      "placeholder": "",
+      "label": "Repayment with extra payments"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cadditionalmonth2",
+      "id": "cadditionalmonth2",
+      "default": "500",
+      "checked": false,
+      "placeholder": "",
+      "label": "Interest rate"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cadditionalyear2",
+      "id": "cadditionalyear2",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Interest rate"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cadditionalonetime2",
+      "id": "cadditionalonetime2",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Interest rate"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "cpayoffoption2",
+      "id": "c2payoff3",
+      "default": "biweekly",
+      "checked": false,
+      "placeholder": "",
+      "label": "Biweekly repayment"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "cpayoffoption2",
+      "id": "c2payoff4",
+      "default": "original",
+      "checked": false,
+      "placeholder": "",
+      "label": "Normal repayment"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "$113,122.63"
+    }
+  ],
+  "related_links_count": 24,
+  "related_links": [
+    {
+      "href": "/financial-calculator.html",
+      "text": "financial"
+    },
+    {
+      "href": "/mortgage-calculator.html",
+      "text": "Mortgage Calculator"
+    },
+    {
+      "href": "/refinance-calculator.html",
+      "text": "Refinance Calculator"
+    },
+    {
+      "href": "/loan-calculator.html",
+      "text": "Loan Calculator"
+    },
+    {
+      "href": "/auto-loan-calculator.html",
+      "text": "Auto Loan"
+    },
+    {
+      "href": "/interest-calculator.html",
+      "text": "Interest"
+    },
+    {
+      "href": "/payment-calculator.html",
+      "text": "Payment"
+    },
+    {
+      "href": "/retirement-calculator.html",
+      "text": "Retirement"
+    },
+    {
+      "href": "/amortization-calculator.html",
+      "text": "Amortization"
+    },
+    {
+      "href": "/investment-calculator.html",
+      "text": "Investment"
+    },
+    {
+      "href": "/currency-calculator.html",
+      "text": "Currency"
+    },
+    {
+      "href": "/inflation-calculator.html",
+      "text": "Inflation"
+    },
+    {
+      "href": "/finance-calculator.html",
+      "text": "Finance"
+    },
+    {
+      "href": "/tax-calculator.html",
+      "text": "Income Tax"
+    },
+    {
+      "href": "/compound-interest-calculator.html",
+      "text": "Compound Interest"
+    },
+    {
+      "href": "/salary-calculator.html",
+      "text": "Salary"
+    },
+    {
+      "href": "/401k-calculator.html",
+      "text": "401K"
+    },
+    {
+      "href": "/interest-rate-calculator.html",
+      "text": "Interest Rate"
+    },
+    {
+      "href": "/sales-tax-calculator.html",
+      "text": "Sales Tax"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Mortgage Payoff Calculator"
+}

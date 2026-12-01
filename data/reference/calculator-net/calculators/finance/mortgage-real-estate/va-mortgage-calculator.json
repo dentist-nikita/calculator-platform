@@ -1,0 +1,535 @@
+{
+  "path": "va-mortgage-calculator.html",
+  "url": "https://www.calculator.net/va-mortgage-calculator.html",
+  "status": 200,
+  "title": "VA Mortgage Calculator",
+  "meta_description": "Free VA mortgage calculator to find the monthly payment, total interest, funding fee, and amortization details of a VA loan, or to learn more about VA loans.",
+  "h1": "VA Mortgage Calculator",
+  "headings": [
+    "Monthly Pay: $3,441.02",
+    "Amortization schedule",
+    "VA Funding Fee",
+    "Other Common Fees Paid at Closing",
+    "Pros and Cons of VA Loans",
+    "Prepayment",
+    "House Affordability"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "chouseprice",
+      "id": "chouseprice",
+      "default": "500000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Home Price"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cdownpayment",
+      "id": "cdownpayment",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Down Payment"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cdownpaymentunit",
+      "id": "",
+      "default": "%",
+      "options": [
+        "%",
+        "$"
+      ],
+      "label": "Down Payment"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cloanterm",
+      "id": "cloanterm",
+      "default": "30",
+      "checked": false,
+      "placeholder": "",
+      "label": "Loan Term"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cinterestrate",
+      "id": "cinterestrate",
+      "default": "7.125",
+      "checked": false,
+      "placeholder": "",
+      "label": "Interest Rate"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "vaeligibility",
+      "id": "vaeligibility1",
+      "default": "v",
+      "checked": true,
+      "placeholder": "",
+      "label": "Active/Veteran"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "vaeligibility",
+      "id": "vaeligibility2",
+      "default": "r",
+      "checked": false,
+      "placeholder": "",
+      "label": "Reservist/National Guard"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "vaeligibility",
+      "id": "vaeligibility3",
+      "default": "s",
+      "checked": false,
+      "placeholder": "",
+      "label": "Surviving Spouses"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "valoanbefore",
+      "id": "valoanbefore1",
+      "default": "y",
+      "checked": false,
+      "placeholder": "",
+      "label": "Yes"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "valoanbefore",
+      "id": "valoanbefore2",
+      "default": "n",
+      "checked": true,
+      "placeholder": "",
+      "label": "No"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "disabled",
+      "id": "disabled1",
+      "default": "y",
+      "checked": false,
+      "placeholder": "",
+      "label": "Yes"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "disabled",
+      "id": "disabled2",
+      "default": "n",
+      "checked": true,
+      "placeholder": "",
+      "label": "No"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "fundingfeeoption",
+      "id": "fundingfeeoption1",
+      "default": "f",
+      "checked": true,
+      "placeholder": "",
+      "label": "Financed Into Loan"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "fundingfeeoption",
+      "id": "fundingfeeoption2",
+      "default": "u",
+      "checked": false,
+      "placeholder": "",
+      "label": "Paid Upfront"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cpropertytaxes",
+      "id": "cpropertytaxes",
+      "default": "1.2",
+      "checked": false,
+      "placeholder": "",
+      "label": "Property Taxes"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cpropertytaxesunit",
+      "id": "",
+      "default": "%",
+      "options": [
+        "%",
+        "$"
+      ],
+      "label": "Property Taxes"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "chomeins",
+      "id": "chomeins",
+      "default": "2500",
+      "checked": false,
+      "placeholder": "",
+      "label": "Home Insurance"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "choa",
+      "id": "choa",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "HOA Fee"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cothercost",
+      "id": "cothercost",
+      "default": "5000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Other Costs"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cstartmonth",
+      "id": "cstartmonth",
+      "default": "Dec",
+      "options": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+      ],
+      "label": "Start Date"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cstartyear",
+      "id": "cstartyear",
+      "default": "2026",
+      "checked": false,
+      "placeholder": "",
+      "label": "Start Date"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cpropertytaxesincrease",
+      "id": "",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Property Taxes Increase"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "chomeinsincrease",
+      "id": "",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Home Insurance Increase"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "choainsincrease",
+      "id": "",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "HOA Fee Increase"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cothercostincrease",
+      "id": "",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Other Costs Increase"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cextramonthly",
+      "id": "cextramonthly",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Extra Payments"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cextramonthlystartmonth",
+      "id": "",
+      "default": "Dec",
+      "options": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+      ],
+      "label": "Extra Payments"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cextramonthlystartyear",
+      "id": "",
+      "default": "2026",
+      "checked": false,
+      "placeholder": "",
+      "label": "Extra Payments"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cextrayearly",
+      "id": "cextrayearly",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Extra Monthly Pay from JanFebMarAprMayJunJulAugSepOctNovDec"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cextrayearlystartmonth",
+      "id": "",
+      "default": "Dec",
+      "options": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+      ],
+      "label": "Extra Monthly Pay from JanFebMarAprMayJunJulAugSepOctNovDec"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cextrayearlystartyear",
+      "id": "",
+      "default": "2026",
+      "checked": false,
+      "placeholder": "",
+      "label": "Extra Monthly Pay from JanFebMarAprMayJunJulAugSepOctNovDec"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cextraonetime",
+      "id": "cextraonetime",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Extra Yearly Pay from JanFebMarAprMayJunJulAugSepOctNovDec"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cextraonetimestartmonth",
+      "id": "",
+      "default": "Dec",
+      "options": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+      ],
+      "label": "Extra Yearly Pay from JanFebMarAprMayJunJulAugSepOctNovDec"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cextraonetimestartyear",
+      "id": "",
+      "default": "2026",
+      "checked": false,
+      "placeholder": "",
+      "label": "Extra Yearly Pay from JanFebMarAprMayJunJulAugSepOctNovDec"
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "name": "cshowbiweekly",
+      "id": "cshowbiweekly",
+      "default": "1",
+      "checked": true,
+      "placeholder": "",
+      "label": "Show Biweekly Payback Results"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "1.25%"
+    }
+  ],
+  "related_links_count": 25,
+  "related_links": [
+    {
+      "href": "/financial-calculator.html",
+      "text": "financial"
+    },
+    {
+      "href": "/house-affordability-calculator.html",
+      "text": "House Affordability Calculator"
+    },
+    {
+      "href": "/mortgage-calculator.html",
+      "text": "Mortgage"
+    },
+    {
+      "href": "/loan-calculator.html",
+      "text": "Loan"
+    },
+    {
+      "href": "/auto-loan-calculator.html",
+      "text": "Auto Loan"
+    },
+    {
+      "href": "/interest-calculator.html",
+      "text": "Interest"
+    },
+    {
+      "href": "/payment-calculator.html",
+      "text": "Payment"
+    },
+    {
+      "href": "/retirement-calculator.html",
+      "text": "Retirement"
+    },
+    {
+      "href": "/amortization-calculator.html",
+      "text": "Amortization"
+    },
+    {
+      "href": "/investment-calculator.html",
+      "text": "Investment"
+    },
+    {
+      "href": "/currency-calculator.html",
+      "text": "Currency"
+    },
+    {
+      "href": "/inflation-calculator.html",
+      "text": "Inflation"
+    },
+    {
+      "href": "/finance-calculator.html",
+      "text": "Finance"
+    },
+    {
+      "href": "/mortgage-payoff-calculator.html",
+      "text": "Mortgage Payoff"
+    },
+    {
+      "href": "/tax-calculator.html",
+      "text": "Income Tax"
+    },
+    {
+      "href": "/compound-interest-calculator.html",
+      "text": "Compound Interest"
+    },
+    {
+      "href": "/salary-calculator.html",
+      "text": "Salary"
+    },
+    {
+      "href": "/401k-calculator.html",
+      "text": "401K"
+    },
+    {
+      "href": "/interest-rate-calculator.html",
+      "text": "Interest Rate"
+    },
+    {
+      "href": "/sales-tax-calculator.html",
+      "text": "Sales Tax"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "VA Mortgage Calculator"
+}

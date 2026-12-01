@@ -1,0 +1,525 @@
+{
+  "path": "payback-period-calculator.html",
+  "url": "https://www.calculator.net/payback-period-calculator.html",
+  "status": 200,
+  "title": "Payback Period Calculator",
+  "meta_description": "Free calculator to find payback period, discounted payback period, and the average return of either steady or irregular cash flows.",
+  "h1": "Payback Period Calculator",
+  "headings": [
+    "Fixed Cash Flow",
+    "Irregular Cash Flow Each Year",
+    "Cash Flow",
+    "Discounted Cash Flow",
+    "Discount Rate",
+    "Payback Period",
+    "Discounted Payback Period"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "initialinvestment1",
+      "id": "",
+      "default": "100000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Initial Investment"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cashflow",
+      "id": "",
+      "default": "30000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Cash Flow"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cashflowchange",
+      "id": "",
+      "default": "Increase",
+      "options": [
+        "Increase",
+        "Decrease"
+      ],
+      "label": "/Year"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cashflowchangerate",
+      "id": "",
+      "default": "5",
+      "checked": false,
+      "placeholder": "",
+      "label": "Increase Decrease"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "years",
+      "id": "",
+      "default": "5",
+      "checked": false,
+      "placeholder": "",
+      "label": "Number of Years"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "discountrate",
+      "id": "",
+      "default": "10",
+      "checked": false,
+      "placeholder": "",
+      "label": "Discount Rate"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "initialinvestment2",
+      "id": "",
+      "default": "100000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Initial Investment"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "discountrate2",
+      "id": "",
+      "default": "10",
+      "checked": false,
+      "placeholder": "",
+      "label": "Discount Rate"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "am1",
+      "id": "",
+      "default": "5000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Year 1."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "am2",
+      "id": "",
+      "default": "25000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Year 2."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "am3",
+      "id": "",
+      "default": "35000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Year 3."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "am4",
+      "id": "",
+      "default": "40000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Year 4."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "am5",
+      "id": "",
+      "default": "30000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Year 5."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "am6",
+      "id": "",
+      "default": "10000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Year 6."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "am7",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Year 7."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "am8",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Year 8."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "am9",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Year 9."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "am10",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Year 10."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "am11",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Year 11."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "am12",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Year 12."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "am13",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Year 13."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "am14",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Year 14."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "am15",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Year 15."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "am16",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Year 16."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "am17",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Year 17."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "am18",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Year 18."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "am19",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Year 19."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "am20",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Year 20."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "am21",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Year 21."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "am22",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Year 22."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "am23",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Year 23."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "am24",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Year 24."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "am25",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Year 25."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "am26",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Year 26."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "am27",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Year 27."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "am28",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Year 28."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "am29",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Year 29."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "am30",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Year 30."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "am31",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Year 31."
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "am32",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Year 32."
+    }
+  ],
+  "related_links_count": 25,
+  "related_links": [
+    {
+      "href": "/financial-calculator.html",
+      "text": "financial"
+    },
+    {
+      "href": "/investment-calculator.html",
+      "text": "Investment Calculator"
+    },
+    {
+      "href": "/average-return-calculator.html",
+      "text": "Average Return Calculator"
+    },
+    {
+      "href": "/mortgage-calculator.html",
+      "text": "Mortgage"
+    },
+    {
+      "href": "/loan-calculator.html",
+      "text": "Loan"
+    },
+    {
+      "href": "/auto-loan-calculator.html",
+      "text": "Auto Loan"
+    },
+    {
+      "href": "/interest-calculator.html",
+      "text": "Interest"
+    },
+    {
+      "href": "/payment-calculator.html",
+      "text": "Payment"
+    },
+    {
+      "href": "/retirement-calculator.html",
+      "text": "Retirement"
+    },
+    {
+      "href": "/amortization-calculator.html",
+      "text": "Amortization"
+    },
+    {
+      "href": "/currency-calculator.html",
+      "text": "Currency"
+    },
+    {
+      "href": "/inflation-calculator.html",
+      "text": "Inflation"
+    },
+    {
+      "href": "/finance-calculator.html",
+      "text": "Finance"
+    },
+    {
+      "href": "/mortgage-payoff-calculator.html",
+      "text": "Mortgage Payoff"
+    },
+    {
+      "href": "/tax-calculator.html",
+      "text": "Income Tax"
+    },
+    {
+      "href": "/compound-interest-calculator.html",
+      "text": "Compound Interest"
+    },
+    {
+      "href": "/salary-calculator.html",
+      "text": "Salary"
+    },
+    {
+      "href": "/401k-calculator.html",
+      "text": "401K"
+    },
+    {
+      "href": "/interest-rate-calculator.html",
+      "text": "Interest Rate"
+    },
+    {
+      "href": "/sales-tax-calculator.html",
+      "text": "Sales Tax"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Payback Period Calculator"
+}

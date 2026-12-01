@@ -1,0 +1,460 @@
+{
+  "path": "stair-calculator.html",
+  "url": "https://www.calculator.net/stair-calculator.html",
+  "status": 200,
+  "title": "Stair Calculator",
+  "meta_description": "This stair calculator computes stair parameters such as rise, total run, angle, and stringer length based on the height, run, tread, and headroom requirements.",
+  "h1": "Stair Calculator",
+  "headings": [
+    "Basic Version",
+    "Comprehensive Version",
+    "Stair terminology and common building codes",
+    "Fraction to Decimal Conversion"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "run",
+      "id": "",
+      "default": "25",
+      "checked": false,
+      "placeholder": "",
+      "label": "Run"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "rununit",
+      "id": "",
+      "default": "centimeters",
+      "options": [
+        "feet",
+        "inches",
+        "meters",
+        "centimeters"
+      ],
+      "label": "Run"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "totalrun",
+      "id": "",
+      "default": "5",
+      "checked": false,
+      "placeholder": "",
+      "label": "Total Run"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "totalrununit",
+      "id": "",
+      "default": "meters",
+      "options": [
+        "feet",
+        "inches",
+        "meters",
+        "centimeters"
+      ],
+      "label": "Total Run"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "totalheight",
+      "id": "",
+      "default": "3.5",
+      "checked": false,
+      "placeholder": "",
+      "label": "Total Rise"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "totalheightunit",
+      "id": "",
+      "default": "meters",
+      "options": [
+        "feet",
+        "inches",
+        "meters",
+        "centimeters"
+      ],
+      "label": "Total Rise"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "run2",
+      "id": "",
+      "default": "25",
+      "checked": false,
+      "placeholder": "",
+      "label": "Run"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "rununit2",
+      "id": "",
+      "default": "centimeters",
+      "options": [
+        "feet",
+        "inches",
+        "meters",
+        "centimeters"
+      ],
+      "label": "Run"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "totalrun2",
+      "id": "",
+      "default": "5",
+      "checked": false,
+      "placeholder": "",
+      "label": "Total Run"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "totalrununit2",
+      "id": "",
+      "default": "meters",
+      "options": [
+        "feet",
+        "inches",
+        "meters",
+        "centimeters"
+      ],
+      "label": "Total Run"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "totalheight2",
+      "id": "",
+      "default": "3.5",
+      "checked": false,
+      "placeholder": "",
+      "label": "Total Rise"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "totalheightunit2",
+      "id": "",
+      "default": "meters",
+      "options": [
+        "feet",
+        "inches",
+        "meters",
+        "centimeters"
+      ],
+      "label": "Total Rise"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "risesetting",
+      "id": "risesetting1",
+      "default": "r",
+      "checked": true,
+      "placeholder": "",
+      "label": "Fixed rise (step height)"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "risesetting",
+      "id": "risesetting2",
+      "default": "s",
+      "checked": false,
+      "placeholder": "",
+      "label": "Fixed number of steps"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "rise2",
+      "id": "",
+      "default": "20",
+      "checked": false,
+      "placeholder": "",
+      "label": "Rise"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "riseunit2",
+      "id": "",
+      "default": "centimeters",
+      "options": [
+        "feet",
+        "inches",
+        "meters",
+        "centimeters"
+      ],
+      "label": "Rise"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "step2",
+      "id": "",
+      "default": "15",
+      "checked": false,
+      "placeholder": "",
+      "label": "Rise"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "treadsetting",
+      "id": "treadsetting2",
+      "default": "n",
+      "checked": true,
+      "placeholder": "",
+      "label": "No tread"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "treadsetting",
+      "id": "treadsetting1",
+      "default": "y",
+      "checked": false,
+      "placeholder": "",
+      "label": "Has tread"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "treadthickness2",
+      "id": "",
+      "default": "1",
+      "checked": false,
+      "placeholder": "",
+      "label": "Tread"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "treadthicknessunit2",
+      "id": "",
+      "default": "centimeters",
+      "options": [
+        "feet",
+        "inches",
+        "meters",
+        "centimeters"
+      ],
+      "label": "Tread"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "headroomsetting",
+      "id": "headroomsetting2",
+      "default": "n",
+      "checked": true,
+      "placeholder": "",
+      "label": "No headroom restriction"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "headroomsetting",
+      "id": "headroomsetting1",
+      "default": "y",
+      "checked": false,
+      "placeholder": "",
+      "label": "Has headroom restriction"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "flooropen",
+      "id": "",
+      "default": "7",
+      "checked": false,
+      "placeholder": "",
+      "label": "Headroom"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "flooropenunit",
+      "id": "",
+      "default": "meters",
+      "options": [
+        "feet",
+        "inches",
+        "meters",
+        "centimeters"
+      ],
+      "label": "Headroom"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "floorthickness",
+      "id": "",
+      "default": "15",
+      "checked": false,
+      "placeholder": "",
+      "label": "Headroom"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "floorthicknessunit",
+      "id": "",
+      "default": "centimeters",
+      "options": [
+        "feet",
+        "inches",
+        "meters",
+        "centimeters"
+      ],
+      "label": "Headroom"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "headroom",
+      "id": "",
+      "default": "3",
+      "checked": false,
+      "placeholder": "",
+      "label": "Headroom"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "headroomunit",
+      "id": "",
+      "default": "meters",
+      "options": [
+        "feet",
+        "inches",
+        "meters",
+        "centimeters"
+      ],
+      "label": "Headroom"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "mountsetting",
+      "id": "mountsetting1",
+      "default": "s",
+      "checked": true,
+      "placeholder": "",
+      "label": "Standard stringer mount"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "mountsetting",
+      "id": "mountsetting2",
+      "default": "f",
+      "checked": false,
+      "placeholder": "",
+      "label": "Flush stringer mount"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "1"
+    }
+  ],
+  "related_links_count": 19,
+  "related_links": [
+    {
+      "href": "/other-calculator.html",
+      "text": "other"
+    },
+    {
+      "href": "/age-calculator.html",
+      "text": "Age"
+    },
+    {
+      "href": "/date-calculator.html",
+      "text": "Date"
+    },
+    {
+      "href": "/time-calculator.html",
+      "text": "Time"
+    },
+    {
+      "href": "/hours-calculator.html",
+      "text": "Hours"
+    },
+    {
+      "href": "/gpa-calculator.html",
+      "text": "GPA"
+    },
+    {
+      "href": "/grade-calculator.html",
+      "text": "Grade"
+    },
+    {
+      "href": "/height-calculator.html",
+      "text": "Height"
+    },
+    {
+      "href": "/concrete-calculator.html",
+      "text": "Concrete"
+    },
+    {
+      "href": "/ip-subnet-calculator.html",
+      "text": "IP Subnet"
+    },
+    {
+      "href": "/bra-size-calculator.html",
+      "text": "Bra Size"
+    },
+    {
+      "href": "/password-generator.html",
+      "text": "Password Generator"
+    },
+    {
+      "href": "/dice-roller.html",
+      "text": "Dice Roller"
+    },
+    {
+      "href": "/conversion-calculator.html",
+      "text": "Conversion"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Stair Calculator"
+}

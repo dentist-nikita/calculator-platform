@@ -1,0 +1,244 @@
+{
+  "path": "investment-calculator.html",
+  "url": "https://www.calculator.net/investment-calculator.html",
+  "status": 200,
+  "title": "Investment Calculator",
+  "meta_description": "Free investment calculator to evaluate various investment situations considering starting and ending balance, contributions, return rate, and investment length.",
+  "h1": "Investment Calculator",
+  "headings": [
+    "Results",
+    "Accumulation Schedule",
+    "Variables involved",
+    "Different Types of Investments",
+    "CDs",
+    "Bonds",
+    "Stocks",
+    "Real Estate",
+    "Commodities"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ctargetamountv",
+      "id": "ctargetamountv",
+      "default": "1000000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Your Target"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cstartingprinciplev",
+      "id": "cstartingprinciplev",
+      "default": "20000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Starting Amount"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cyearsv",
+      "id": "cyearsv",
+      "default": "10",
+      "checked": false,
+      "placeholder": "",
+      "label": "After"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cinterestratev",
+      "id": "cinterestratev",
+      "default": "6",
+      "checked": false,
+      "placeholder": "",
+      "label": "Return Rate"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "ccompound",
+      "id": "ccompound",
+      "default": "annually",
+      "options": [
+        "annually",
+        "semiannually",
+        "quarterly",
+        "monthly",
+        "semimonthly",
+        "biweekly",
+        "weekly",
+        "daily",
+        "continuously"
+      ],
+      "label": "Compound"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ccontributeamountv",
+      "id": "ccontributeamountv",
+      "default": "1000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Additional Contribution"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "cadditionat1",
+      "id": "cadditionat1",
+      "default": "beginning",
+      "checked": false,
+      "placeholder": "",
+      "label": "beginning"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "cadditionat1",
+      "id": "cadditionat2",
+      "default": "end",
+      "checked": true,
+      "placeholder": "",
+      "label": "end"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "ciadditionat1",
+      "id": "ciadditionat1",
+      "default": "monthly",
+      "checked": true,
+      "placeholder": "",
+      "label": "month"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "ciadditionat1",
+      "id": "ciadditionat2",
+      "default": "annually",
+      "checked": false,
+      "placeholder": "",
+      "label": "year"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "$198,290.40"
+    }
+  ],
+  "related_links_count": 28,
+  "related_links": [
+    {
+      "href": "/financial-calculator.html",
+      "text": "financial"
+    },
+    {
+      "href": "/interest-calculator.html",
+      "text": "Interest Calculator"
+    },
+    {
+      "href": "/average-return-calculator.html",
+      "text": "Average Return Calculator"
+    },
+    {
+      "href": "/roi-calculator.html",
+      "text": "ROI Calculator"
+    },
+    {
+      "href": "/cd-calculator.html",
+      "text": "CD Calculator"
+    },
+    {
+      "href": "/inflation-calculator.html",
+      "text": "Inflation Calculator"
+    },
+    {
+      "href": "/rental-property-calculator.html",
+      "text": "Rental Property Calculator"
+    },
+    {
+      "href": "/real-estate-calculator.html",
+      "text": "real estate calculators"
+    },
+    {
+      "href": "/mortgage-calculator.html",
+      "text": "Mortgage"
+    },
+    {
+      "href": "/loan-calculator.html",
+      "text": "Loan"
+    },
+    {
+      "href": "/auto-loan-calculator.html",
+      "text": "Auto Loan"
+    },
+    {
+      "href": "/payment-calculator.html",
+      "text": "Payment"
+    },
+    {
+      "href": "/retirement-calculator.html",
+      "text": "Retirement"
+    },
+    {
+      "href": "/amortization-calculator.html",
+      "text": "Amortization"
+    },
+    {
+      "href": "/currency-calculator.html",
+      "text": "Currency"
+    },
+    {
+      "href": "/finance-calculator.html",
+      "text": "Finance"
+    },
+    {
+      "href": "/mortgage-payoff-calculator.html",
+      "text": "Mortgage Payoff"
+    },
+    {
+      "href": "/tax-calculator.html",
+      "text": "Income Tax"
+    },
+    {
+      "href": "/compound-interest-calculator.html",
+      "text": "Compound Interest"
+    },
+    {
+      "href": "/salary-calculator.html",
+      "text": "Salary"
+    },
+    {
+      "href": "/401k-calculator.html",
+      "text": "401K"
+    },
+    {
+      "href": "/interest-rate-calculator.html",
+      "text": "Interest Rate"
+    },
+    {
+      "href": "/sales-tax-calculator.html",
+      "text": "Sales Tax"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    }
+  ],
+  "catalog_name": "Investment Calculator"
+}

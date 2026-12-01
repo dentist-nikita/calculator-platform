@@ -1,0 +1,170 @@
+{
+  "path": "compound-interest-calculator.html",
+  "url": "https://www.calculator.net/compound-interest-calculator.html",
+  "status": 200,
+  "title": "Compound Interest Calculator",
+  "meta_description": "Free compound interest calculator to convert and compare interest rates of different compounding periods, or to gain more knowledge on compound interest.",
+  "h1": "Compound Interest Calculator",
+  "headings": [
+    "What is compound interest?",
+    "Different compounding frequencies",
+    "Compound interest formulas",
+    "History of Compound Interest"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cinterestrate",
+      "id": "cinterestrate",
+      "default": "6",
+      "checked": false,
+      "placeholder": "",
+      "label": "Compound"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cincompound",
+      "id": "cincompound",
+      "default": "Monthly (APR)",
+      "options": [
+        "Annually (APY)",
+        "Semiannually",
+        "Quarterly",
+        "Monthly (APR)",
+        "Semimonthly",
+        "Biweekly",
+        "Weekly",
+        "Daily",
+        "Continuously"
+      ],
+      "label": "Compound"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "coutcompound",
+      "id": "coutcompound",
+      "default": "Annually (APY)",
+      "options": [
+        "Annually (APY)",
+        "Semiannually",
+        "Quarterly",
+        "Monthly (APR)",
+        "Semimonthly",
+        "Biweekly",
+        "Weekly",
+        "Daily",
+        "Continuously"
+      ],
+      "label": "6.16778%"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": ")nt"
+    }
+  ],
+  "related_links_count": 23,
+  "related_links": [
+    {
+      "href": "/financial-calculator.html",
+      "text": "financial"
+    },
+    {
+      "href": "/interest-calculator.html",
+      "text": "Interest Calculator"
+    },
+    {
+      "href": "/investment-calculator.html",
+      "text": "Investment Calculator"
+    },
+    {
+      "href": "/auto-loan-calculator.html",
+      "text": "Auto Loan Calculator"
+    },
+    {
+      "href": "/mortgage-calculator.html",
+      "text": "Mortgage"
+    },
+    {
+      "href": "/loan-calculator.html",
+      "text": "Loan"
+    },
+    {
+      "href": "/payment-calculator.html",
+      "text": "Payment"
+    },
+    {
+      "href": "/retirement-calculator.html",
+      "text": "Retirement"
+    },
+    {
+      "href": "/amortization-calculator.html",
+      "text": "Amortization"
+    },
+    {
+      "href": "/currency-calculator.html",
+      "text": "Currency"
+    },
+    {
+      "href": "/inflation-calculator.html",
+      "text": "Inflation"
+    },
+    {
+      "href": "/finance-calculator.html",
+      "text": "Finance"
+    },
+    {
+      "href": "/mortgage-payoff-calculator.html",
+      "text": "Mortgage Payoff"
+    },
+    {
+      "href": "/tax-calculator.html",
+      "text": "Income Tax"
+    },
+    {
+      "href": "/salary-calculator.html",
+      "text": "Salary"
+    },
+    {
+      "href": "/401k-calculator.html",
+      "text": "401K"
+    },
+    {
+      "href": "/interest-rate-calculator.html",
+      "text": "Interest Rate"
+    },
+    {
+      "href": "/sales-tax-calculator.html",
+      "text": "Sales Tax"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Compound Interest Calculator"
+}

@@ -1,0 +1,319 @@
+{
+  "path": "btu-calculator.html",
+  "url": "https://www.calculator.net/btu-calculator.html",
+  "status": 200,
+  "title": "BTU Calculator",
+  "meta_description": "Two free calculators estimate the number of BTUs needed to cool or heat a room or house based on its size, insulation, and some other conditions.",
+  "h1": "BTU Calculator",
+  "headings": [
+    "AC BTU Calculator",
+    "General Purpose AC or Heating BTU Calculator",
+    "What is a BTU?",
+    "Size and Ceiling Height",
+    "Insulation Condition",
+    "Desired Temperature Increase or Decrease",
+    "Other Factors"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "roomsize1",
+      "id": "",
+      "default": "18",
+      "checked": false,
+      "placeholder": "",
+      "label": "Size"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "roomsize1unit",
+      "id": "",
+      "default": "square meters",
+      "options": [
+        "square feet",
+        "square meters"
+      ],
+      "label": "Size"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ceilingheight1",
+      "id": "",
+      "default": "3",
+      "checked": false,
+      "placeholder": "",
+      "label": "Room Ceiling Height"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "ceilingheight1unit",
+      "id": "",
+      "default": "meters",
+      "options": [
+        "feet",
+        "meters"
+      ],
+      "label": "Room Ceiling Height"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "people1",
+      "id": "",
+      "default": "2",
+      "checked": false,
+      "placeholder": "",
+      "label": "Number of People Inside Regularly"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "roomtype1",
+      "id": "",
+      "default": "Bedroom",
+      "options": [
+        "Bedroom",
+        "Living Room",
+        "Kitchen",
+        "Entire House",
+        "Entire First Floor",
+        "Entire Second Floor or Above"
+      ],
+      "label": "Type"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "insulation1",
+      "id": "",
+      "default": "Average",
+      "options": [
+        "Good (very few leakages or windows)",
+        "Average",
+        "Poor (many leakages or windows)"
+      ],
+      "label": "Insulation Condition"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "sunexposure1",
+      "id": "",
+      "default": "Average",
+      "options": [
+        "Heavily shaded",
+        "Average",
+        "Very sunny"
+      ],
+      "label": "Sun Exposure"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "climate1",
+      "id": "",
+      "default": "Average",
+      "options": [
+        "Cold (e.g. Boston)",
+        "Average",
+        "Hot (e.g. Houston)"
+      ],
+      "label": "Climate"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "roomwidth",
+      "id": "",
+      "default": "5",
+      "checked": false,
+      "placeholder": "",
+      "label": "Room/House Width"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "roomwidthunit",
+      "id": "",
+      "default": "meters",
+      "options": [
+        "feet",
+        "meters"
+      ],
+      "label": "Room/House Width"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "roomlength",
+      "id": "",
+      "default": "5",
+      "checked": false,
+      "placeholder": "",
+      "label": "Room/House Length"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "roomlengthunit",
+      "id": "",
+      "default": "meters",
+      "options": [
+        "feet",
+        "meters"
+      ],
+      "label": "Room/House Length"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ceilingheight",
+      "id": "",
+      "default": "3",
+      "checked": false,
+      "placeholder": "",
+      "label": "Ceiling Height"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "ceilingheightunit",
+      "id": "",
+      "default": "meters",
+      "options": [
+        "feet",
+        "meters"
+      ],
+      "label": "Ceiling Height"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "insulation",
+      "id": "",
+      "default": "normal",
+      "options": [
+        "good (very few leakages or windows)",
+        "normal",
+        "poor (many leakages or windows)"
+      ],
+      "label": "Insulation Condition"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "temperature",
+      "id": "",
+      "default": "25",
+      "checked": false,
+      "placeholder": "",
+      "label": "Desired Temperature Increase or Decrease"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "temperatureunit",
+      "id": "",
+      "default": "Celsius",
+      "options": [
+        "Fahrenheit",
+        "Celsius"
+      ],
+      "label": "Desired Temperature Increase or Decrease"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "34,000"
+    }
+  ],
+  "related_links_count": 19,
+  "related_links": [
+    {
+      "href": "/other-calculator.html",
+      "text": "other"
+    },
+    {
+      "href": "/age-calculator.html",
+      "text": "Age"
+    },
+    {
+      "href": "/date-calculator.html",
+      "text": "Date"
+    },
+    {
+      "href": "/time-calculator.html",
+      "text": "Time"
+    },
+    {
+      "href": "/hours-calculator.html",
+      "text": "Hours"
+    },
+    {
+      "href": "/gpa-calculator.html",
+      "text": "GPA"
+    },
+    {
+      "href": "/grade-calculator.html",
+      "text": "Grade"
+    },
+    {
+      "href": "/height-calculator.html",
+      "text": "Height"
+    },
+    {
+      "href": "/concrete-calculator.html",
+      "text": "Concrete"
+    },
+    {
+      "href": "/ip-subnet-calculator.html",
+      "text": "IP Subnet"
+    },
+    {
+      "href": "/bra-size-calculator.html",
+      "text": "Bra Size"
+    },
+    {
+      "href": "/password-generator.html",
+      "text": "Password Generator"
+    },
+    {
+      "href": "/dice-roller.html",
+      "text": "Dice Roller"
+    },
+    {
+      "href": "/conversion-calculator.html",
+      "text": "Conversion"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "BTU Calculator"
+}

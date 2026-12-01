@@ -1,0 +1,203 @@
+{
+  "path": "mass-calculator.html",
+  "url": "https://www.calculator.net/mass-calculator.html",
+  "status": 200,
+  "title": "Mass Calculator",
+  "meta_description": "This free mass calculator calculates mass, given density and volume, using various standard units of measurement.",
+  "h1": "Mass Calculator",
+  "headings": [
+    "What is mass?",
+    "Mass vs. Weight"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cdensity",
+      "id": "cdensity",
+      "default": "8900",
+      "checked": false,
+      "placeholder": "",
+      "label": "Density"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cdensityunit",
+      "id": "cdensityunit",
+      "default": "kilogram/cubic meter [kg/m\u00b3]",
+      "options": [
+        "kilogram/cubic meter [kg/m\u00b3]",
+        "kilogram/cubic centimeter [kg/cm\u00b3]",
+        "gram/cubic meter [g/m\u00b3]",
+        "gram/cubic centimeter [g/cm\u00b3]",
+        "gram/cubic millimeter [g/mm\u00b3]",
+        "milligram/cubic meter [mg/m\u00b3]",
+        "milligram/cubic centimeter [mg/cm\u00b3]",
+        "milligram/cubic millimeter [mg/mm\u00b3]",
+        "exagram/liter [Eg/L]",
+        "petagram/liter [Pg/L]",
+        "teragram/liter [Tg/L]",
+        "gigagram/liter [Gg/L]",
+        "megagram/liter [Mg/L]",
+        "kilogram/liter [kg/L]",
+        "hectogram/liter [hg/L]",
+        "dekagram/liter [dag/L]",
+        "gram/liter [g/L]",
+        "decigram/liter [dg/L]",
+        "centigram/liter [cg/L]",
+        "milligram/liter [mg/L]",
+        "microgram/liter [\u00b5g/L]",
+        "nanogram/liter [ng/L]",
+        "picogram/liter [pg/L]",
+        "femtogram/liter [fg/L]",
+        "attogram/liter [ag/L]",
+        "pound/cubic inch [lb/in\u00b3]",
+        "pound/cubic foot [lb/ft\u00b3]",
+        "pound/cubic yard [lb/yd\u00b3]",
+        "pound/gallon (US)",
+        "pound/gallon (UK)",
+        "ounce/cubic inch [oz/in\u00b3]",
+        "ounce/cubic foot [oz/ft\u00b3]",
+        "ounce/gallon (US)",
+        "ounce/gallon (UK)",
+        "grain/gallon (US)",
+        "grain/gallon (UK)",
+        "grain/cubic foot [gr/ft\u00b3]",
+        "ton (short)/cubic yard",
+        "ton (long)/cubic yard",
+        "slug/cubic foot [slug/ft\u00b3]",
+        "psi/1000 feet"
+      ],
+      "label": "Density"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cvolume",
+      "id": "cvolume",
+      "default": "1",
+      "checked": false,
+      "placeholder": "",
+      "label": "Volume"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cvolumeunit",
+      "id": "cvolumeunit",
+      "default": "cubic meter [m\u00b3]",
+      "options": [
+        "cubic meter [m\u00b3]",
+        "cubic foot [ft\u00b3]",
+        "cubic yard [yd\u00b3]",
+        "cubic inch [in\u00b3]",
+        "cubic kilometer [km\u00b3]",
+        "cubic mile [mi\u00b3]",
+        "cubic centimeter [cm\u00b3]",
+        "cubic millimeter [mm\u00b3]",
+        "liter [L]",
+        "milliliter [mL]",
+        "pint [pt]",
+        "quart [qt]",
+        "gallon (US) [gal]",
+        "gallon (UK) [gal]"
+      ],
+      "label": "Volume"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "r2"
+    }
+  ],
+  "related_links_count": 20,
+  "related_links": [
+    {
+      "href": "/other-calculator.html",
+      "text": "other"
+    },
+    {
+      "href": "/density-calculator.html",
+      "text": "density calculator"
+    },
+    {
+      "href": "/age-calculator.html",
+      "text": "Age"
+    },
+    {
+      "href": "/date-calculator.html",
+      "text": "Date"
+    },
+    {
+      "href": "/time-calculator.html",
+      "text": "Time"
+    },
+    {
+      "href": "/hours-calculator.html",
+      "text": "Hours"
+    },
+    {
+      "href": "/gpa-calculator.html",
+      "text": "GPA"
+    },
+    {
+      "href": "/grade-calculator.html",
+      "text": "Grade"
+    },
+    {
+      "href": "/height-calculator.html",
+      "text": "Height"
+    },
+    {
+      "href": "/concrete-calculator.html",
+      "text": "Concrete"
+    },
+    {
+      "href": "/ip-subnet-calculator.html",
+      "text": "IP Subnet"
+    },
+    {
+      "href": "/bra-size-calculator.html",
+      "text": "Bra Size"
+    },
+    {
+      "href": "/password-generator.html",
+      "text": "Password Generator"
+    },
+    {
+      "href": "/dice-roller.html",
+      "text": "Dice Roller"
+    },
+    {
+      "href": "/conversion-calculator.html",
+      "text": "Conversion"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Mass Calculator"
+}

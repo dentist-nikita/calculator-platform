@@ -1,0 +1,292 @@
+{
+  "path": "speed-calculator.html",
+  "url": "https://www.calculator.net/speed-calculator.html",
+  "status": 200,
+  "title": "Speed Calculator",
+  "meta_description": "This free speed calculator computes any of the three variables in the speed distance time equation given the other two.",
+  "h1": "Speed Calculator",
+  "headings": [
+    "Speed Converter",
+    "Speed, distance, and time"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cspeed",
+      "id": "cspeed",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Speed"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cspeedunit",
+      "id": "cspeedunit",
+      "default": "meters/second [m/s]",
+      "options": [
+        "meters/second [m/s]",
+        "kilometers/hour [km/h]",
+        "miles/hour [mph]",
+        "knots [kn]",
+        "feet/second [ft/s]",
+        "kilometers/minute [km/min]",
+        "kilometers/second [km/s]",
+        "meters/hour [m/h]",
+        "meters/minute [m/min]",
+        "centimeters/hour [cm/h]",
+        "centimeters/minute [cm/min]",
+        "centimeters/second [cm/s]",
+        "millimeters/hour [mm/h]",
+        "millimeters/minute [mm/min]",
+        "millimeters/second [mm/s]",
+        "miles/minute [mi/min]",
+        "miles/second [mi/s]",
+        "yards/hour [yd/h]",
+        "yards/minute [yd/min]",
+        "yards/second [yd/s]",
+        "feet/hour [ft/h]",
+        "feet/minute [ft/min]",
+        "inches/hour [in/h]",
+        "inches/minute [in/min]",
+        "inches/second [in/s]",
+        "light speed [c]"
+      ],
+      "label": "Speed"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cdistance",
+      "id": "cdistance",
+      "default": "100",
+      "checked": false,
+      "placeholder": "",
+      "label": "Distance"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cdistanceunit",
+      "id": "",
+      "default": "meters [m]",
+      "options": [
+        "millimeters [mm]",
+        "centimeters [cm]",
+        "meters [m]",
+        "kilometers [km]",
+        "inches [in]",
+        "feet [ft]",
+        "yards [yd]",
+        "miles [mi]",
+        "nautical miles [nmi]",
+        "light years [ly]"
+      ],
+      "label": "Distance"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ctimeh",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Time"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ctimem",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "hour"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ctimes",
+      "id": "",
+      "default": "20",
+      "checked": false,
+      "placeholder": "",
+      "label": "min"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "fromVal",
+      "id": "",
+      "default": "1",
+      "checked": false,
+      "placeholder": "",
+      "label": "Amount"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "calFrom",
+      "id": "",
+      "default": "miles/hour [mph]",
+      "options": [
+        "meters/second [m/s]",
+        "kilometers/hour [km/h]",
+        "miles/hour [mph]",
+        "knots [kn]",
+        "feet/second [ft/s]",
+        "kilometers/minute [km/min]",
+        "kilometers/second [km/s]",
+        "meters/hour [m/h]",
+        "meters/minute [m/min]",
+        "centimeters/hour [cm/h]",
+        "centimeters/minute [cm/min]",
+        "centimeters/second [cm/s]",
+        "millimeters/hour [mm/h]",
+        "millimeters/minute [mm/min]",
+        "millimeters/second [mm/s]",
+        "miles/minute [mi/min]",
+        "miles/second [mi/s]",
+        "yards/hour [yd/h]",
+        "yards/minute [yd/min]",
+        "yards/second [yd/s]",
+        "feet/hour [ft/h]",
+        "feet/minute [ft/min]",
+        "inches/hour [in/h]",
+        "inches/minute [in/min]",
+        "inches/second [in/s]",
+        "light speed [c]"
+      ],
+      "label": "From"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "calTo",
+      "id": "",
+      "default": "meters/second [m/s]",
+      "options": [
+        "meters/second [m/s]",
+        "kilometers/hour [km/h]",
+        "miles/hour [mph]",
+        "knots [kn]",
+        "feet/second [ft/s]",
+        "kilometers/minute [km/min]",
+        "kilometers/second [km/s]",
+        "meters/hour [m/h]",
+        "meters/minute [m/min]",
+        "centimeters/hour [cm/h]",
+        "centimeters/minute [cm/min]",
+        "centimeters/second [cm/s]",
+        "millimeters/hour [mm/h]",
+        "millimeters/minute [mm/min]",
+        "millimeters/second [mm/s]",
+        "miles/minute [mi/min]",
+        "miles/second [mi/s]",
+        "yards/hour [yd/h]",
+        "yards/minute [yd/min]",
+        "yards/second [yd/s]",
+        "feet/hour [ft/h]",
+        "feet/minute [ft/min]",
+        "inches/hour [in/h]",
+        "inches/minute [in/min]",
+        "inches/second [in/s]",
+        "light speed [c]"
+      ],
+      "label": "To"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "670,616,629"
+    }
+  ],
+  "related_links_count": 19,
+  "related_links": [
+    {
+      "href": "/other-calculator.html",
+      "text": "other"
+    },
+    {
+      "href": "/age-calculator.html",
+      "text": "Age"
+    },
+    {
+      "href": "/date-calculator.html",
+      "text": "Date"
+    },
+    {
+      "href": "/time-calculator.html",
+      "text": "Time"
+    },
+    {
+      "href": "/hours-calculator.html",
+      "text": "Hours"
+    },
+    {
+      "href": "/gpa-calculator.html",
+      "text": "GPA"
+    },
+    {
+      "href": "/grade-calculator.html",
+      "text": "Grade"
+    },
+    {
+      "href": "/height-calculator.html",
+      "text": "Height"
+    },
+    {
+      "href": "/concrete-calculator.html",
+      "text": "Concrete"
+    },
+    {
+      "href": "/ip-subnet-calculator.html",
+      "text": "IP Subnet"
+    },
+    {
+      "href": "/bra-size-calculator.html",
+      "text": "Bra Size"
+    },
+    {
+      "href": "/password-generator.html",
+      "text": "Password Generator"
+    },
+    {
+      "href": "/dice-roller.html",
+      "text": "Dice Roller"
+    },
+    {
+      "href": "/conversion-calculator.html",
+      "text": "Conversion"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Speed Calculator"
+}

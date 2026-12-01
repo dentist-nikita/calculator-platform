@@ -1,0 +1,707 @@
+{
+  "path": "volume-calculator.html",
+  "url": "https://www.calculator.net/volume-calculator.html",
+  "status": 200,
+  "title": "Volume Calculator",
+  "meta_description": "This free volume calculator computes the volumes of common shapes, including sphere, cone, cube, cylinder, capsule, cap, conical frustum, ellipsoid, and more.",
+  "h1": "Volume Calculator",
+  "headings": [
+    "Sphere Volume Calculator",
+    "Cone Volume Calculator",
+    "Cube Volume Calculator",
+    "Cylinder Volume Calculator",
+    "Rectangular Tank Volume Calculator",
+    "Capsule Volume Calculator",
+    "Spherical Cap Volume Calculator",
+    "Conical Frustum Volume Calculator",
+    "Ellipsoid Volume Calculator",
+    "Square Pyramid Volume Calculator",
+    "Tube Volume Calculator",
+    "Sphere",
+    "Cone",
+    "Cube",
+    "Cylinder"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ballradius",
+      "id": "ballradius",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Radius (r)"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "ballradiusunit",
+      "id": "",
+      "default": "meters",
+      "options": [
+        "miles",
+        "yards",
+        "feet",
+        "inches",
+        "kilometers",
+        "meters",
+        "centimeters",
+        "millimeters",
+        "micrometers",
+        "nanometers",
+        "angstroms"
+      ],
+      "label": "Radius (r)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "coneradius",
+      "id": "coneradius",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Base Radius (r)"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "coneradiusunit",
+      "id": "",
+      "default": "meters",
+      "options": [
+        "miles",
+        "yards",
+        "feet",
+        "inches",
+        "kilometers",
+        "meters",
+        "centimeters",
+        "millimeters",
+        "micrometers",
+        "nanometers",
+        "angstroms"
+      ],
+      "label": "Base Radius (r)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "coneheight",
+      "id": "coneheight",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Height (h)"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "coneheightunit",
+      "id": "",
+      "default": "meters",
+      "options": [
+        "miles",
+        "yards",
+        "feet",
+        "inches",
+        "kilometers",
+        "meters",
+        "centimeters",
+        "millimeters",
+        "micrometers",
+        "nanometers",
+        "angstroms"
+      ],
+      "label": "Height (h)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cubeedge",
+      "id": "cubeedge",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Edge Length (a)"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cubeedgeunit",
+      "id": "",
+      "default": "meters",
+      "options": [
+        "miles",
+        "yards",
+        "feet",
+        "inches",
+        "kilometers",
+        "meters",
+        "centimeters",
+        "millimeters",
+        "micrometers",
+        "nanometers",
+        "angstroms"
+      ],
+      "label": "Edge Length (a)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ctankradius",
+      "id": "ctankradius",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Base Radius (r)"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "ctankradiusunit",
+      "id": "",
+      "default": "meters",
+      "options": [
+        "miles",
+        "yards",
+        "feet",
+        "inches",
+        "kilometers",
+        "meters",
+        "centimeters",
+        "millimeters",
+        "micrometers",
+        "nanometers",
+        "angstroms"
+      ],
+      "label": "Base Radius (r)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ctanklength",
+      "id": "ctanklength",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Height (h)"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "ctanklengthunit",
+      "id": "",
+      "default": "meters",
+      "options": [
+        "miles",
+        "yards",
+        "feet",
+        "inches",
+        "kilometers",
+        "meters",
+        "centimeters",
+        "millimeters",
+        "micrometers",
+        "nanometers",
+        "angstroms"
+      ],
+      "label": "Height (h)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "rtanklength",
+      "id": "rtanklength",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Length (l)"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "rtanklengthunit",
+      "id": "",
+      "default": "meters",
+      "options": [
+        "miles",
+        "yards",
+        "feet",
+        "inches",
+        "kilometers",
+        "meters",
+        "centimeters",
+        "millimeters",
+        "micrometers",
+        "nanometers",
+        "angstroms"
+      ],
+      "label": "Length (l)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "rtankwidth",
+      "id": "rtankwidth",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Width (w)"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "rtankwidthunit",
+      "id": "",
+      "default": "meters",
+      "options": [
+        "miles",
+        "yards",
+        "feet",
+        "inches",
+        "kilometers",
+        "meters",
+        "centimeters",
+        "millimeters",
+        "micrometers",
+        "nanometers",
+        "angstroms"
+      ],
+      "label": "Width (w)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "rtankheight",
+      "id": "rtankheight",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Height (h)"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "rtankheightunit",
+      "id": "",
+      "default": "meters",
+      "options": [
+        "miles",
+        "yards",
+        "feet",
+        "inches",
+        "kilometers",
+        "meters",
+        "centimeters",
+        "millimeters",
+        "micrometers",
+        "nanometers",
+        "angstroms"
+      ],
+      "label": "Height (h)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "rcapsuleradius",
+      "id": "rcapsuleradius",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Base Radius (r)"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "rcapsuleradiusunit",
+      "id": "",
+      "default": "meters",
+      "options": [
+        "miles",
+        "yards",
+        "feet",
+        "inches",
+        "kilometers",
+        "meters",
+        "centimeters",
+        "millimeters",
+        "micrometers",
+        "nanometers",
+        "angstroms"
+      ],
+      "label": "Base Radius (r)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "rcapsuleheight",
+      "id": "rcapsuleheight",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Height (h)"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "rcapsuleheightunit",
+      "id": "",
+      "default": "meters",
+      "options": [
+        "miles",
+        "yards",
+        "feet",
+        "inches",
+        "kilometers",
+        "meters",
+        "centimeters",
+        "millimeters",
+        "micrometers",
+        "nanometers",
+        "angstroms"
+      ],
+      "label": "Height (h)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ccapbaseradius",
+      "id": "ccapbaseradius",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Base Radius (r)"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "ccapbaseradiusunit",
+      "id": "",
+      "default": "meters",
+      "options": [
+        "miles",
+        "yards",
+        "feet",
+        "inches",
+        "kilometers",
+        "meters",
+        "centimeters",
+        "millimeters",
+        "micrometers",
+        "nanometers",
+        "angstroms"
+      ],
+      "label": "Base Radius (r)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ccapballradius",
+      "id": "ccapballradius",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Ball Radius (R)"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "ccapballradiusunit",
+      "id": "",
+      "default": "meters",
+      "options": [
+        "miles",
+        "yards",
+        "feet",
+        "inches",
+        "kilometers",
+        "meters",
+        "centimeters",
+        "millimeters",
+        "micrometers",
+        "nanometers",
+        "angstroms"
+      ],
+      "label": "Ball Radius (R)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ccapheight",
+      "id": "ccapheight",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Height (h)"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "ccapheightunit",
+      "id": "",
+      "default": "meters",
+      "options": [
+        "miles",
+        "yards",
+        "feet",
+        "inches",
+        "kilometers",
+        "meters",
+        "centimeters",
+        "millimeters",
+        "micrometers",
+        "nanometers",
+        "angstroms"
+      ],
+      "label": "Height (h)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "rconicalfrustumtopradius",
+      "id": "rconicalfrustumtopradius",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Top Radius (r)"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "rconicalfrustumtopradiusunit",
+      "id": "",
+      "default": "meters",
+      "options": [
+        "miles",
+        "yards",
+        "feet",
+        "inches",
+        "kilometers",
+        "meters",
+        "centimeters",
+        "millimeters",
+        "micrometers",
+        "nanometers",
+        "angstroms"
+      ],
+      "label": "Top Radius (r)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "rconicalfrustumbottomradius",
+      "id": "rconicalfrustumbottomradius",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Bottom Radius (R)"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "rconicalfrustumbottomradiusunit",
+      "id": "",
+      "default": "meters",
+      "options": [
+        "miles",
+        "yards",
+        "feet",
+        "inches",
+        "kilometers",
+        "meters",
+        "centimeters",
+        "millimeters",
+        "micrometers",
+        "nanometers",
+        "angstroms"
+      ],
+      "label": "Bottom Radius (R)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "rconicalfrustumheight",
+      "id": "rconicalfrustumheight",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Height (h)"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "rconicalfrustumheightunit",
+      "id": "",
+      "default": "meters",
+      "options": [
+        "miles",
+        "yards",
+        "feet",
+        "inches",
+        "kilometers",
+        "meters",
+        "centimeters",
+        "millimeters",
+        "micrometers",
+        "nanometers",
+        "angstroms"
+      ],
+      "label": "Height (h)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "rellipsoidaxis1",
+      "id": "rellipsoidaxis1",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Axis 1 (a)"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "rellipsoidaxis1unit",
+      "id": "",
+      "default": "meters",
+      "options": [
+        "miles",
+        "yards",
+        "feet",
+        "inches",
+        "kilometers",
+        "meters",
+        "centimeters",
+        "millimeters",
+        "micrometers",
+        "nanometers",
+        "angstroms"
+      ],
+      "label": "Axis 1 (a)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "rellipsoidaxis2",
+      "id": "rellipsoidaxis2",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Axis 2 (b)"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "rellipsoidaxis2unit",
+      "id": "",
+      "default": "meters",
+      "options": [
+        "miles",
+        "yards",
+        "feet",
+        "inches",
+        "kilometers",
+        "meters",
+        "centimeters",
+        "millimeters",
+        "micrometers",
+        "nanometers",
+        "angstroms"
+      ],
+      "label": "Axis 2 (b)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "rellipsoidaxis3",
+      "id": "rellipsoidaxis3",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Axis 3 (c)"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "rellipsoidaxis3unit",
+      "id": "",
+      "default": "meters",
+      "options": [
+        "miles",
+        "yards",
+        "feet",
+        "inches",
+        "kilometers",
+        "meters",
+        "centimeters",
+        "millimeters",
+        "micrometers",
+        "nanometers",
+        "angstroms"
+      ],
+      "label": "Axis 3 (c)"
+    }
+  ],
+  "related_links_count": 14,
+  "related_links": [
+    {
+      "href": "/math-calculator.html",
+      "text": "math"
+    },
+    {
+      "href": "/surface-area-calculator.html",
+      "text": "Surface Area Calculator"
+    },
+    {
+      "href": "/area-calculator.html",
+      "text": "Area Calculator"
+    },
+    {
+      "href": "/scientific-calculator.html",
+      "text": "Scientific"
+    },
+    {
+      "href": "/fraction-calculator.html",
+      "text": "Fraction"
+    },
+    {
+      "href": "/percent-calculator.html",
+      "text": "Percentage"
+    },
+    {
+      "href": "/triangle-calculator.html",
+      "text": "Triangle"
+    },
+    {
+      "href": "/standard-deviation-calculator.html",
+      "text": "Standard Deviation"
+    },
+    {
+      "href": "/random-number-generator.html",
+      "text": "Random Number Generator"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Volume Calculator"
+}

@@ -1,0 +1,147 @@
+{
+  "path": "binary-calculator.html",
+  "url": "https://www.calculator.net/binary-calculator.html",
+  "status": 200,
+  "title": "Binary Calculator",
+  "meta_description": "This free binary calculator can add, subtract, multiply, and divide binary values, as well as convert between binary and decimal values.",
+  "h1": "Binary Calculator",
+  "headings": [
+    "Binary Calculation\u2014Add, Subtract, Multiply, or Divide",
+    "Convert Binary Value to Decimal Value",
+    "Convert Decimal Value to Binary Value",
+    "Binary Addition",
+    "Binary Subtraction",
+    "Binary Multiplication",
+    "Binary Division"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "number1",
+      "id": "number1",
+      "default": "10101010",
+      "checked": false,
+      "placeholder": "",
+      "label": ""
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "c2op",
+      "id": "c2op",
+      "default": "+",
+      "options": [
+        "+",
+        "-",
+        "\u00d7",
+        "\u00f7"
+      ],
+      "label": ""
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "number2",
+      "id": "number2",
+      "default": "11001100",
+      "checked": false,
+      "placeholder": "",
+      "label": ""
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "b2dnumber1",
+      "id": "b2dnumber1",
+      "default": "10101010",
+      "checked": false,
+      "placeholder": "",
+      "label": "+ - \u00d7 \u00f7 = ?"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "d2bnumber1",
+      "id": "d2bnumber1",
+      "default": "170",
+      "checked": false,
+      "placeholder": "",
+      "label": "Binary Value: = ?"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "0"
+    }
+  ],
+  "related_links_count": 15,
+  "related_links": [
+    {
+      "href": "/math-calculator.html",
+      "text": "math"
+    },
+    {
+      "href": "/hex-calculator.html",
+      "text": "Hex Calculator"
+    },
+    {
+      "href": "/ip-subnet-calculator.html",
+      "text": "IP Subnet Calculator"
+    },
+    {
+      "href": "/scientific-calculator.html",
+      "text": "Scientific"
+    },
+    {
+      "href": "/fraction-calculator.html",
+      "text": "Fraction"
+    },
+    {
+      "href": "/percent-calculator.html",
+      "text": "Percentage"
+    },
+    {
+      "href": "/triangle-calculator.html",
+      "text": "Triangle"
+    },
+    {
+      "href": "/volume-calculator.html",
+      "text": "Volume"
+    },
+    {
+      "href": "/standard-deviation-calculator.html",
+      "text": "Standard Deviation"
+    },
+    {
+      "href": "/random-number-generator.html",
+      "text": "Random Number Generator"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Binary Calculator"
+}

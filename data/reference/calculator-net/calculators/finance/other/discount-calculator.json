@@ -1,0 +1,185 @@
+{
+  "path": "discount-calculator.html",
+  "url": "https://www.calculator.net/discount-calculator.html",
+  "status": 200,
+  "title": "Discount Calculator",
+  "meta_description": "Online calculator to determine the final price after discount, the amount saved, or the original price before discount related to a discounted purchase.",
+  "h1": "Discount Calculator",
+  "headings": [],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "pricebefore",
+      "id": "fmpricebefore",
+      "default": "59.99",
+      "checked": false,
+      "placeholder": "",
+      "label": "Price before discount"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "discount",
+      "id": "discountinput",
+      "default": "15",
+      "checked": false,
+      "placeholder": "",
+      "label": "Discount"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "priceafter",
+      "id": "fmpriceafter",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Price after discount"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "savedamount",
+      "id": "savedamountinput",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "You saved"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "format",
+      "id": "format1",
+      "default": "p",
+      "checked": true,
+      "placeholder": "",
+      "label": "Percent off"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "format",
+      "id": "format2",
+      "default": "f",
+      "checked": false,
+      "placeholder": "",
+      "label": "Fixed amount off"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Percent off Fixed amount off"
+    }
+  ],
+  "related_links_count": 25,
+  "related_links": [
+    {
+      "href": "/financial-calculator.html",
+      "text": "financial"
+    },
+    {
+      "href": "/percent-off-calculator.html",
+      "text": "Percent Off Calculator"
+    },
+    {
+      "href": "/mortgage-calculator.html",
+      "text": "Mortgage"
+    },
+    {
+      "href": "/loan-calculator.html",
+      "text": "Loan"
+    },
+    {
+      "href": "/auto-loan-calculator.html",
+      "text": "Auto Loan"
+    },
+    {
+      "href": "/interest-calculator.html",
+      "text": "Interest"
+    },
+    {
+      "href": "/payment-calculator.html",
+      "text": "Payment"
+    },
+    {
+      "href": "/retirement-calculator.html",
+      "text": "Retirement"
+    },
+    {
+      "href": "/amortization-calculator.html",
+      "text": "Amortization"
+    },
+    {
+      "href": "/investment-calculator.html",
+      "text": "Investment"
+    },
+    {
+      "href": "/currency-calculator.html",
+      "text": "Currency"
+    },
+    {
+      "href": "/inflation-calculator.html",
+      "text": "Inflation"
+    },
+    {
+      "href": "/finance-calculator.html",
+      "text": "Finance"
+    },
+    {
+      "href": "/mortgage-payoff-calculator.html",
+      "text": "Mortgage Payoff"
+    },
+    {
+      "href": "/tax-calculator.html",
+      "text": "Income Tax"
+    },
+    {
+      "href": "/compound-interest-calculator.html",
+      "text": "Compound Interest"
+    },
+    {
+      "href": "/salary-calculator.html",
+      "text": "Salary"
+    },
+    {
+      "href": "/401k-calculator.html",
+      "text": "401K"
+    },
+    {
+      "href": "/interest-rate-calculator.html",
+      "text": "Interest Rate"
+    },
+    {
+      "href": "/sales-tax-calculator.html",
+      "text": "Sales Tax"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Discount Calculator"
+}

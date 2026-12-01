@@ -1,0 +1,291 @@
+{
+  "path": "fraction-calculator.html",
+  "url": "https://www.calculator.net/fraction-calculator.html",
+  "status": 200,
+  "title": "Fraction Calculator",
+  "meta_description": "This free fraction calculator supports fraction addition, subtraction, multiplication, division, and conversion.",
+  "h1": "Fraction Calculator",
+  "headings": [
+    "Mixed Numbers Calculator",
+    "Simplify Fractions Calculator",
+    "Decimal to Fraction Calculator",
+    "Fraction to Decimal Calculator",
+    "Big Number Fraction Calculator",
+    "Addition:",
+    "Subtraction:",
+    "Multiplication:",
+    "Division:",
+    "Simplification:",
+    "Converting between fractions and decimals:"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "t1",
+      "id": "t1",
+      "default": "2",
+      "checked": false,
+      "placeholder": "",
+      "label": ""
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "op",
+      "id": "op",
+      "default": "+",
+      "options": [
+        "+",
+        "-",
+        "x",
+        "/"
+      ],
+      "label": ""
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "t2",
+      "id": "t2",
+      "default": "3",
+      "checked": false,
+      "placeholder": "",
+      "label": "+ - x /"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "b1",
+      "id": "b1",
+      "default": "7",
+      "checked": false,
+      "placeholder": "",
+      "label": "?"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "b2",
+      "id": "b2",
+      "default": "8",
+      "checked": false,
+      "placeholder": "",
+      "label": "?"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c5num1",
+      "id": "c5num1",
+      "default": "-2 3/4",
+      "checked": false,
+      "placeholder": "",
+      "label": "?"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "c5op",
+      "id": "c5op",
+      "default": "+",
+      "options": [
+        "+",
+        "-",
+        "x",
+        "/"
+      ],
+      "label": "?"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c5num2",
+      "id": "c5num2",
+      "default": "3 5/7",
+      "checked": false,
+      "placeholder": "",
+      "label": "+ - x /"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c4l1",
+      "id": "c4l1",
+      "default": "2",
+      "checked": false,
+      "placeholder": "",
+      "label": "= ?"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c4t1",
+      "id": "c4t1",
+      "default": "21",
+      "checked": false,
+      "placeholder": "",
+      "label": "= ?"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c4b1",
+      "id": "c4b1",
+      "default": "98",
+      "checked": false,
+      "placeholder": "",
+      "label": "= ?"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c2d1",
+      "id": "c2d1",
+      "default": "1.375",
+      "checked": false,
+      "placeholder": "",
+      "label": "= ?"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c3t1",
+      "id": "c3t1",
+      "default": "2",
+      "checked": false,
+      "placeholder": "",
+      "label": "?"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c3b1",
+      "id": "c3b1",
+      "default": "7",
+      "checked": false,
+      "placeholder": "",
+      "label": "= ?"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c6t1",
+      "id": "",
+      "default": "1234",
+      "checked": false,
+      "placeholder": "",
+      "label": "= ?"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "c6op",
+      "id": "",
+      "default": "+",
+      "options": [
+        "+",
+        "-",
+        "x",
+        "/"
+      ],
+      "label": "= ?"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c6t2",
+      "id": "",
+      "default": "33434421132232234333",
+      "checked": false,
+      "placeholder": "",
+      "label": "+ - x /"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c6b1",
+      "id": "",
+      "default": "748892928829",
+      "checked": false,
+      "placeholder": "",
+      "label": "= ?"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c6b2",
+      "id": "",
+      "default": "8877277388288288288",
+      "checked": false,
+      "placeholder": "",
+      "label": "= ?"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Multiples of 6: 6, 12"
+    }
+  ],
+  "related_links_count": 13,
+  "related_links": [
+    {
+      "href": "/math-calculator.html",
+      "text": "math"
+    },
+    {
+      "href": "/lcm-calculator.html",
+      "text": "least common multiple (LCM)"
+    },
+    {
+      "href": "/scientific-calculator.html",
+      "text": "Scientific"
+    },
+    {
+      "href": "/percent-calculator.html",
+      "text": "Percentage"
+    },
+    {
+      "href": "/triangle-calculator.html",
+      "text": "Triangle"
+    },
+    {
+      "href": "/volume-calculator.html",
+      "text": "Volume"
+    },
+    {
+      "href": "/standard-deviation-calculator.html",
+      "text": "Standard Deviation"
+    },
+    {
+      "href": "/random-number-generator.html",
+      "text": "Random Number Generator"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Fraction Calculator"
+}

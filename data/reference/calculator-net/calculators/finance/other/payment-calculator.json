@@ -1,0 +1,173 @@
+{
+  "path": "payment-calculator.html",
+  "url": "https://www.calculator.net/payment-calculator.html",
+  "status": 200,
+  "title": "Payment Calculator",
+  "meta_description": "Free payment calculator to find monthly payment amount or time period to pay off a loan using a fixed term or a fixed payment.",
+  "h1": "Payment Calculator",
+  "headings": [
+    "Monthly Payment: $1,687.71",
+    "Amortization schedule",
+    "Fixed Term",
+    "Fixed Monthly Payment Amount",
+    "Interest Rate (APR)",
+    "Variable vs. Fixed",
+    "Variable Rate Information"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cloanamount",
+      "id": "cloanamount",
+      "default": "200000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Loan Amount"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cloanterm",
+      "id": "cloanterm",
+      "default": "15",
+      "checked": false,
+      "placeholder": "",
+      "label": "Loan Term"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cmonthlypay",
+      "id": "cmonthlypay",
+      "default": "2000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Monthly Pay"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cinterestrate",
+      "id": "cinterestrate",
+      "default": "6",
+      "checked": false,
+      "placeholder": "",
+      "label": "Interest Rate"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "$0.00"
+    }
+  ],
+  "related_links_count": 29,
+  "related_links": [
+    {
+      "href": "/financial-calculator.html",
+      "text": "financial"
+    },
+    {
+      "href": "/auto-loan-calculator.html",
+      "text": "Auto Loan Calculator"
+    },
+    {
+      "href": "/take-home-pay-calculator.html",
+      "text": "Take-Home-Pay Calculator"
+    },
+    {
+      "href": "/loan-calculator.html",
+      "text": "Loan Calculator"
+    },
+    {
+      "href": "/mortgage-calculator.html",
+      "text": "Mortgage Calculator"
+    },
+    {
+      "href": "/apr-calculator.html",
+      "text": "APR Calculator"
+    },
+    {
+      "href": "/interest-rate-calculator.html",
+      "text": "Interest Rate Calculator"
+    },
+    {
+      "href": "/student-loan-calculator.html",
+      "text": "Student Loan Calculator"
+    },
+    {
+      "href": "/personal-loan-calculator.html",
+      "text": "Personal Loan Calculator"
+    },
+    {
+      "href": "/credit-card-calculator.html",
+      "text": "Credit Card Calculator"
+    },
+    {
+      "href": "/credit-card-payoff-calculator.html",
+      "text": "Credit Cards Payoff Calculator"
+    },
+    {
+      "href": "/interest-calculator.html",
+      "text": "Interest"
+    },
+    {
+      "href": "/retirement-calculator.html",
+      "text": "Retirement"
+    },
+    {
+      "href": "/amortization-calculator.html",
+      "text": "Amortization"
+    },
+    {
+      "href": "/investment-calculator.html",
+      "text": "Investment"
+    },
+    {
+      "href": "/currency-calculator.html",
+      "text": "Currency"
+    },
+    {
+      "href": "/inflation-calculator.html",
+      "text": "Inflation"
+    },
+    {
+      "href": "/finance-calculator.html",
+      "text": "Finance"
+    },
+    {
+      "href": "/mortgage-payoff-calculator.html",
+      "text": "Mortgage Payoff"
+    },
+    {
+      "href": "/tax-calculator.html",
+      "text": "Income Tax"
+    },
+    {
+      "href": "/compound-interest-calculator.html",
+      "text": "Compound Interest"
+    },
+    {
+      "href": "/salary-calculator.html",
+      "text": "Salary"
+    },
+    {
+      "href": "/401k-calculator.html",
+      "text": "401K"
+    },
+    {
+      "href": "/sales-tax-calculator.html",
+      "text": "Sales Tax"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    }
+  ],
+  "catalog_name": "Payment Calculator"
+}

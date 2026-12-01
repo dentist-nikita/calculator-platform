@@ -1,0 +1,435 @@
+{
+  "path": "house-affordability-calculator.html",
+  "url": "https://www.calculator.net/house-affordability-calculator.html",
+  "status": 200,
+  "title": "How Much House Can I Afford? - House Affordability Calculator",
+  "meta_description": "Free house affordability calculator to estimate an affordable house price based on factors such as income, debt, down payment, or simply budget.",
+  "h1": "How Much House Can I Afford?",
+  "headings": [
+    "House Affordability Calculator",
+    "House affordability based on fixed, monthly budgets",
+    "Front-End Ratio",
+    "Back-End Ratio",
+    "Conventional Loans and the 28/36 Rule",
+    "FHA Loans",
+    "VA Loans",
+    "Custom Debt-to-Income Ratios",
+    "Unaffordability"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cannualincome",
+      "id": "cannualincome",
+      "default": "120000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Annual household income"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cloanterm",
+      "id": "",
+      "default": "30",
+      "checked": false,
+      "placeholder": "",
+      "label": "Mortgage loan term"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cinterestrate",
+      "id": "",
+      "default": "7.125",
+      "checked": false,
+      "placeholder": "",
+      "label": "Interest rate"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cmonthlydebt",
+      "id": "cmonthlydebt",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Monthly debt payback"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cdownpercent",
+      "id": "cdownpercent",
+      "default": "20",
+      "checked": false,
+      "placeholder": "",
+      "label": "Down payment"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cdownpaymentunit",
+      "id": "",
+      "default": "%",
+      "options": [
+        "%",
+        "$"
+      ],
+      "label": "Down payment"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cpropertytax",
+      "id": "cpropertytax",
+      "default": "1.5",
+      "checked": false,
+      "placeholder": "",
+      "label": "Property tax"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cpropertytaxunit",
+      "id": "",
+      "default": "%",
+      "options": [
+        "%",
+        "$"
+      ],
+      "label": "Property tax"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "choa",
+      "id": "choa",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "HOA or co-op fee"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "choaunit",
+      "id": "",
+      "default": "%",
+      "options": [
+        "%",
+        "$"
+      ],
+      "label": "HOA or co-op fee"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cinsurance",
+      "id": "cinsurance",
+      "default": "0.5",
+      "checked": false,
+      "placeholder": "",
+      "label": "Insurance"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cinsuranceunit",
+      "id": "",
+      "default": "%",
+      "options": [
+        "%",
+        "$"
+      ],
+      "label": "Insurance"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cdtiunit",
+      "id": "",
+      "default": "Conventional loan (28/36 rule)",
+      "options": [
+        "Conventional loan (28/36 rule)",
+        "FHA loan (31% front-end, 43% back-end)",
+        "VA loan (41%)",
+        "10%",
+        "15%",
+        "20%",
+        "25%",
+        "30%",
+        "35%",
+        "40%",
+        "45%",
+        "50%"
+      ],
+      "label": "Debt-to-income (DTI) ratio"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c2budget",
+      "id": "c2budget",
+      "default": "3500",
+      "checked": false,
+      "placeholder": "",
+      "label": "Budget for house"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c2loanterm",
+      "id": "",
+      "default": "30",
+      "checked": false,
+      "placeholder": "",
+      "label": "Mortgage loan term"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c2interestrate",
+      "id": "",
+      "default": "7.125",
+      "checked": false,
+      "placeholder": "",
+      "label": "Interest rate"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c2downpercent",
+      "id": "c2downpercent",
+      "default": "20",
+      "checked": false,
+      "placeholder": "",
+      "label": "Down payment"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "c2downpaymentunit",
+      "id": "",
+      "default": "%",
+      "options": [
+        "%",
+        "$"
+      ],
+      "label": "Down payment"
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "name": "c2coverfees",
+      "id": "c2coverfees",
+      "default": "1",
+      "checked": true,
+      "placeholder": "",
+      "label": "Include the tax and fees below into the budget"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c2propertytax",
+      "id": "c2propertytax",
+      "default": "1.5",
+      "checked": false,
+      "placeholder": "",
+      "label": "Property tax"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "c2propertytaxunit",
+      "id": "",
+      "default": "%",
+      "options": [
+        "%",
+        "$"
+      ],
+      "label": "Property tax"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c2hoa",
+      "id": "c2hoa",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "HOA or co-op fee"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "c2hoaunit",
+      "id": "",
+      "default": "%",
+      "options": [
+        "%",
+        "$"
+      ],
+      "label": "HOA or co-op fee"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c2insurance",
+      "id": "c2insurance",
+      "default": "0.5",
+      "checked": false,
+      "placeholder": "",
+      "label": "Insurance"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "c2insuranceunit",
+      "id": "",
+      "default": "%",
+      "options": [
+        "%",
+        "$"
+      ],
+      "label": "Insurance"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c2maintenance",
+      "id": "c2maintenance",
+      "default": "1.5",
+      "checked": false,
+      "placeholder": "",
+      "label": "Maintenance cost(repair, utility etc.)"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "c2maintenanceunit",
+      "id": "",
+      "default": "%",
+      "options": [
+        "%",
+        "$"
+      ],
+      "label": "Maintenance cost(repair, utility etc.)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "\u00d7 100%"
+    }
+  ],
+  "related_links_count": 29,
+  "related_links": [
+    {
+      "href": "/financial-calculator.html",
+      "text": "financial"
+    },
+    {
+      "href": "/mortgage-calculator.html",
+      "text": "Mortgage Calculator"
+    },
+    {
+      "href": "/refinance-calculator.html",
+      "text": "Refinance Calculator"
+    },
+    {
+      "href": "/mortgage-payoff-calculator.html",
+      "text": "Mortgage Payoff Calculator"
+    },
+    {
+      "href": "/debt-ratio-calculator.html",
+      "text": "Debt-to-Income (DTI) Ratio Calculator"
+    },
+    {
+      "href": "/fha-loan-calculator.html",
+      "text": "FHA Loan Calculator"
+    },
+    {
+      "href": "/va-mortgage-calculator.html",
+      "text": "VA Mortgage Calculator"
+    },
+    {
+      "href": "/rent-calculator.html",
+      "text": "Rent Calculator"
+    },
+    {
+      "href": "/loan-calculator.html",
+      "text": "Loan"
+    },
+    {
+      "href": "/auto-loan-calculator.html",
+      "text": "Auto Loan"
+    },
+    {
+      "href": "/interest-calculator.html",
+      "text": "Interest"
+    },
+    {
+      "href": "/payment-calculator.html",
+      "text": "Payment"
+    },
+    {
+      "href": "/retirement-calculator.html",
+      "text": "Retirement"
+    },
+    {
+      "href": "/amortization-calculator.html",
+      "text": "Amortization"
+    },
+    {
+      "href": "/investment-calculator.html",
+      "text": "Investment"
+    },
+    {
+      "href": "/currency-calculator.html",
+      "text": "Currency"
+    },
+    {
+      "href": "/inflation-calculator.html",
+      "text": "Inflation"
+    },
+    {
+      "href": "/finance-calculator.html",
+      "text": "Finance"
+    },
+    {
+      "href": "/tax-calculator.html",
+      "text": "Income Tax"
+    },
+    {
+      "href": "/compound-interest-calculator.html",
+      "text": "Compound Interest"
+    },
+    {
+      "href": "/salary-calculator.html",
+      "text": "Salary"
+    },
+    {
+      "href": "/401k-calculator.html",
+      "text": "401K"
+    },
+    {
+      "href": "/interest-rate-calculator.html",
+      "text": "Interest Rate"
+    },
+    {
+      "href": "/sales-tax-calculator.html",
+      "text": "Sales Tax"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    }
+  ],
+  "catalog_name": "House Affordability Calculator"
+}

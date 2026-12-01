@@ -1,0 +1,203 @@
+{
+  "path": "engine-horsepower-calculator.html",
+  "url": "https://www.calculator.net/engine-horsepower-calculator.html",
+  "status": 200,
+  "title": "Engine Horsepower Calculator",
+  "meta_description": "This free engine horsepower calculator estimates vehicle engine horsepower using two different methods: the elapsed time method and the trap-speed method.",
+  "h1": "Engine Horsepower Calculator",
+  "headings": [
+    "The Elapsed Time (ET) Method",
+    "The Trap-Speed Method",
+    "Precautions",
+    "What Is Horsepower?",
+    "Measuring Horsepower",
+    "Gross or Net Horsepower",
+    "Horsepower Versus Torque",
+    "Horsepower and Performance"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "v1weight",
+      "id": "",
+      "default": "5000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Vehicle Weight:"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "v1weightunit",
+      "id": "",
+      "default": "pound",
+      "options": [
+        "pound",
+        "ton",
+        "kilogram"
+      ],
+      "label": "Vehicle Weight:"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "v1time",
+      "id": "",
+      "default": "20",
+      "checked": false,
+      "placeholder": "",
+      "label": "Time to Finish Quarter Mile (ET):"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "v1timeunit",
+      "id": "",
+      "default": "second",
+      "options": [
+        "second",
+        "minute",
+        "hour",
+        "day"
+      ],
+      "label": "Time to Finish Quarter Mile (ET):"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "v2weight",
+      "id": "",
+      "default": "5000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Vehicle Weight:"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "v2weightunit",
+      "id": "",
+      "default": "pound",
+      "options": [
+        "pound",
+        "ton",
+        "kilogram"
+      ],
+      "label": "Vehicle Weight:"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "v2speed",
+      "id": "",
+      "default": "70",
+      "checked": false,
+      "placeholder": "",
+      "label": "Speed When Finishing Quarter Mile:"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "v2speedunit",
+      "id": "",
+      "default": "miles per hour",
+      "options": [
+        "miles per hour",
+        "kilometers per hour",
+        "meters per second"
+      ],
+      "label": "Speed When Finishing Quarter Mile:"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "miles per hour kilometers per hour meters per second"
+    }
+  ],
+  "related_links_count": 19,
+  "related_links": [
+    {
+      "href": "/other-calculator.html",
+      "text": "other"
+    },
+    {
+      "href": "/age-calculator.html",
+      "text": "Age"
+    },
+    {
+      "href": "/date-calculator.html",
+      "text": "Date"
+    },
+    {
+      "href": "/time-calculator.html",
+      "text": "Time"
+    },
+    {
+      "href": "/hours-calculator.html",
+      "text": "Hours"
+    },
+    {
+      "href": "/gpa-calculator.html",
+      "text": "GPA"
+    },
+    {
+      "href": "/grade-calculator.html",
+      "text": "Grade"
+    },
+    {
+      "href": "/height-calculator.html",
+      "text": "Height"
+    },
+    {
+      "href": "/concrete-calculator.html",
+      "text": "Concrete"
+    },
+    {
+      "href": "/ip-subnet-calculator.html",
+      "text": "IP Subnet"
+    },
+    {
+      "href": "/bra-size-calculator.html",
+      "text": "Bra Size"
+    },
+    {
+      "href": "/password-generator.html",
+      "text": "Password Generator"
+    },
+    {
+      "href": "/dice-roller.html",
+      "text": "Dice Roller"
+    },
+    {
+      "href": "/conversion-calculator.html",
+      "text": "Conversion"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Engine Horsepower Calculator"
+}

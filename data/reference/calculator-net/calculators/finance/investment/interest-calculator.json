@@ -1,0 +1,254 @@
+{
+  "path": "interest-calculator.html",
+  "url": "https://www.calculator.net/interest-calculator.html",
+  "status": 200,
+  "title": "Interest Calculator",
+  "meta_description": "Free compound interest calculator to find the interest, final balance, and schedule using either a fixed initial investment and/or periodic contributions.",
+  "h1": "Interest Calculator",
+  "headings": [
+    "Results",
+    "Accumulation Schedule",
+    "Simple Interest",
+    "Compound Interest",
+    "The Rule of 72",
+    "Fixed vs. Floating Interest Rate",
+    "Contributions",
+    "Tax Rate",
+    "Inflation Rate"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cstartingprinciple",
+      "id": "cstartingprinciple",
+      "default": "20000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Initial investment"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cannualaddition",
+      "id": "cannualaddition",
+      "default": "5000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Annual contribution"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cmonthlyaddition",
+      "id": "cmonthlyaddition",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Monthly contribution"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "cadditionat1",
+      "id": "cadditionat1",
+      "default": "beginning",
+      "checked": true,
+      "placeholder": "",
+      "label": "beginning"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "cadditionat1",
+      "id": "cadditionat2",
+      "default": "end",
+      "checked": false,
+      "placeholder": "",
+      "label": "end"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cinterestrate",
+      "id": "cinterestrate",
+      "default": "5",
+      "checked": false,
+      "placeholder": "",
+      "label": "Interest rate"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "ccompound",
+      "id": "ccompound",
+      "default": "annually",
+      "options": [
+        "annually",
+        "semiannually",
+        "quarterly",
+        "monthly",
+        "semimonthly",
+        "biweekly",
+        "weekly",
+        "daily",
+        "continuously"
+      ],
+      "label": "Compound"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cyears",
+      "id": "cyears",
+      "default": "5",
+      "checked": false,
+      "placeholder": "",
+      "label": "Investment length"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cmonths",
+      "id": "cmonths",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Investment length"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ctaxtrate",
+      "id": "ctaxtrate",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Tax rate"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cinflationrate",
+      "id": "cinflationrate",
+      "default": "3",
+      "checked": false,
+      "placeholder": "",
+      "label": "Inflation rate"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "= 9"
+    }
+  ],
+  "related_links_count": 25,
+  "related_links": [
+    {
+      "href": "/financial-calculator.html",
+      "text": "financial"
+    },
+    {
+      "href": "/investment-calculator.html",
+      "text": "Investment Calculator"
+    },
+    {
+      "href": "/average-return-calculator.html",
+      "text": "Average Return Calculator"
+    },
+    {
+      "href": "/roi-calculator.html",
+      "text": "ROI Calculator"
+    },
+    {
+      "href": "/inflation-calculator.html",
+      "text": "Inflation Calculator"
+    },
+    {
+      "href": "/mortgage-calculator.html",
+      "text": "Mortgage"
+    },
+    {
+      "href": "/loan-calculator.html",
+      "text": "Loan"
+    },
+    {
+      "href": "/auto-loan-calculator.html",
+      "text": "Auto Loan"
+    },
+    {
+      "href": "/payment-calculator.html",
+      "text": "Payment"
+    },
+    {
+      "href": "/retirement-calculator.html",
+      "text": "Retirement"
+    },
+    {
+      "href": "/amortization-calculator.html",
+      "text": "Amortization"
+    },
+    {
+      "href": "/currency-calculator.html",
+      "text": "Currency"
+    },
+    {
+      "href": "/finance-calculator.html",
+      "text": "Finance"
+    },
+    {
+      "href": "/mortgage-payoff-calculator.html",
+      "text": "Mortgage Payoff"
+    },
+    {
+      "href": "/tax-calculator.html",
+      "text": "Income Tax"
+    },
+    {
+      "href": "/compound-interest-calculator.html",
+      "text": "Compound Interest"
+    },
+    {
+      "href": "/salary-calculator.html",
+      "text": "Salary"
+    },
+    {
+      "href": "/401k-calculator.html",
+      "text": "401K"
+    },
+    {
+      "href": "/interest-rate-calculator.html",
+      "text": "Interest Rate"
+    },
+    {
+      "href": "/sales-tax-calculator.html",
+      "text": "Sales Tax"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Interest Calculator"
+}

@@ -1,0 +1,196 @@
+{
+  "path": "time-zone-calculator.html",
+  "url": "https://www.calculator.net/time-zone-calculator.html",
+  "status": 200,
+  "title": "Time Zone Calculator",
+  "meta_description": "This calculator converts between different time zones around the world using the GMT format and provides a map delineating standard time zones globally.",
+  "h1": "Time Zone Calculator",
+  "headings": [
+    "What is Time Zone",
+    "World Time Zone Map",
+    "U.S. Time Zone Map",
+    "Daylight Saving Time"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "tctime",
+      "id": "tctime",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Time:"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "tcfrom",
+      "id": "tcfrom",
+      "default": "(UTC-12) International Date Line West",
+      "options": [
+        "(UTC-12) International Date Line West",
+        "(UTC-11) Midway Island, Samoa",
+        "(UTC-10) Hawaii",
+        "(UTC-09) Alaska",
+        "(UTC-08) Pacific Time (US/Canada), Tijuana",
+        "(UTC-07) Mountain Time (US/Canada), Chihuahua, Mazatlan",
+        "(UTC-06) Central America, Central Time (US/Canada), Mexico City",
+        "(UTC-05) Eastern Time (US/Canada), Colombia, Peru, Cuba",
+        "(UTC-04) Atlantic Time (Canada), Caracas, La Paz, Santiago",
+        "(UTC-03) Newfoundland, Brasilia, Rio, Argentina, Greenland",
+        "(UTC-02) Mid-Atlantic",
+        "(UTC-01) Azores, Cape Verde Island",
+        "(UTC) United Kingdom, Iceland, Ghana, Senegal, Mali",
+        "(UTC+01) France, Germany, Central Europe Time, West Africa Time",
+        "(UTC+02) Eastern Europe Time, Central Africa Time, Greece, Egypt",
+        "(UTC+03) East Africa Time, Moscow, Iraq, Kuwait, Kenya",
+        "(UTC+03:30) Iran",
+        "(UTC+04) Armenia, Georgia, Oman, United Arab Emirates",
+        "(UTC+04:30) Afghanistan",
+        "(UTC+05) Pakistan, Kazakhstan (west), Uzbekistan",
+        "(UTC+05:30) India, Sri Lanka",
+        "(UTC+05:45) Nepal",
+        "(UTC+06) Bangladesh, Bhutan, Kazakhstan (most)",
+        "(UTC+06:30) Myanmar",
+        "(UTC+07) Cambodia, Jakarta, Thailand, Vietnam",
+        "(UTC+08) China, Malaysia, Philippines, Singapore",
+        "(UTC+09) Japan, Korea",
+        "(UTC+10) Sydney, Guam, Vladivostok, Melbourne",
+        "(UTC+11) Solomon Island, Vanuatu",
+        "(UTC+12) New Zealand (most), Fiji, Marshall Island"
+      ],
+      "label": "From:"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "tcto",
+      "id": "tcto",
+      "default": "(UTC-12) International Date Line West",
+      "options": [
+        "(UTC-12) International Date Line West",
+        "(UTC-11) Midway Island, Samoa",
+        "(UTC-10) Hawaii",
+        "(UTC-09) Alaska",
+        "(UTC-08) Pacific Time (US/Canada), Tijuana",
+        "(UTC-07) Mountain Time (US/Canada), Chihuahua, Mazatlan",
+        "(UTC-06) Central America, Central Time (US/Canada), Mexico City",
+        "(UTC-05) Eastern Time (US/Canada), Colombia, Peru, Cuba",
+        "(UTC-04) Atlantic Time (Canada), Caracas, La Paz, Santiago",
+        "(UTC-03) Newfoundland, Brasilia, Rio, Argentina, Greenland",
+        "(UTC-02) Mid-Atlantic",
+        "(UTC-01) Azores, Cape Verde Island",
+        "(UTC) United Kingdom, Iceland, Ghana, Senegal, Mali",
+        "(UTC+01) France, Germany, Central Europe Time, West Africa Time",
+        "(UTC+02) Eastern Europe Time, Central Africa Time, Greece, Egypt",
+        "(UTC+03) East Africa Time, Moscow, Iraq, Kuwait, Kenya",
+        "(UTC+03:30) Iran",
+        "(UTC+04) Armenia, Georgia, Oman, United Arab Emirates",
+        "(UTC+04:30) Afghanistan",
+        "(UTC+05) Pakistan, Kazakhstan (west), Uzbekistan",
+        "(UTC+05:30) India, Sri Lanka",
+        "(UTC+05:45) Nepal",
+        "(UTC+06) Bangladesh, Bhutan, Kazakhstan (most)",
+        "(UTC+06:30) Myanmar",
+        "(UTC+07) Cambodia, Jakarta, Thailand, Vietnam",
+        "(UTC+08) China, Malaysia, Philippines, Singapore",
+        "(UTC+09) Japan, Korea",
+        "(UTC+10) Sydney, Guam, Vladivostok, Melbourne",
+        "(UTC+11) Solomon Island, Vanuatu",
+        "(UTC+12) New Zealand (most), Fiji, Marshall Island"
+      ],
+      "label": "To:"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "(UTC-12) International Date Line West (UTC-11) Midway Island, Samoa (UTC-10) Haw"
+    }
+  ],
+  "related_links_count": 19,
+  "related_links": [
+    {
+      "href": "/other-calculator.html",
+      "text": "other"
+    },
+    {
+      "href": "/time-calculator.html",
+      "text": "Time Calculator"
+    },
+    {
+      "href": "/date-calculator.html",
+      "text": "Date Calculator"
+    },
+    {
+      "href": "/age-calculator.html",
+      "text": "Age"
+    },
+    {
+      "href": "/hours-calculator.html",
+      "text": "Hours"
+    },
+    {
+      "href": "/gpa-calculator.html",
+      "text": "GPA"
+    },
+    {
+      "href": "/grade-calculator.html",
+      "text": "Grade"
+    },
+    {
+      "href": "/height-calculator.html",
+      "text": "Height"
+    },
+    {
+      "href": "/concrete-calculator.html",
+      "text": "Concrete"
+    },
+    {
+      "href": "/ip-subnet-calculator.html",
+      "text": "IP Subnet"
+    },
+    {
+      "href": "/bra-size-calculator.html",
+      "text": "Bra Size"
+    },
+    {
+      "href": "/password-generator.html",
+      "text": "Password Generator"
+    },
+    {
+      "href": "/dice-roller.html",
+      "text": "Dice Roller"
+    },
+    {
+      "href": "/conversion-calculator.html",
+      "text": "Conversion"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Time Zone Calculator"
+}

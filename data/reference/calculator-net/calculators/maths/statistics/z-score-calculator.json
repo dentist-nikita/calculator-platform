@@ -1,0 +1,192 @@
+{
+  "path": "z-score-calculator.html",
+  "url": "https://www.calculator.net/z-score-calculator.html",
+  "status": 200,
+  "title": "Z-score Calculator",
+  "meta_description": "Calculator to find out the z-score of a normal distribution, convert between z-score and probability, and find the probability between 2 z-scores.",
+  "h1": "Z-score Calculator",
+  "headings": [
+    "Z-score and Probability Converter",
+    "Probability between Two Z-scores",
+    "What is z-score?",
+    "Z-table"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c1raw",
+      "id": "",
+      "default": "5",
+      "checked": false,
+      "placeholder": "",
+      "label": "Raw Score, x"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c1mean",
+      "id": "",
+      "default": "3",
+      "checked": false,
+      "placeholder": "",
+      "label": "Population Mean, \u03bc"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c1sd",
+      "id": "",
+      "default": "2",
+      "checked": false,
+      "placeholder": "",
+      "label": "Standard Deviation, \u03c3"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c2z",
+      "id": "",
+      "default": "2",
+      "checked": false,
+      "placeholder": "",
+      "label": "Z-score, Z"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c2p",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Probability, P(x<Z)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c2pg",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Probability, P(x>Z)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c2p0",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Probability, P(0 to Z or Z to 0)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c2pin",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Probability, P(-Z<x<Z)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c2pout",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Probability, P(x<-Z or x>Z)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c3z1",
+      "id": "",
+      "default": "-1",
+      "checked": false,
+      "placeholder": "",
+      "label": "Left Bound, Z1"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "c3z2",
+      "id": "",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Right Bound, Z2"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "0.49998"
+    }
+  ],
+  "related_links_count": 13,
+  "related_links": [
+    {
+      "href": "/math-calculator.html",
+      "text": "math"
+    },
+    {
+      "href": "/standard-deviation-calculator.html",
+      "text": "Standard Deviation Calculator"
+    },
+    {
+      "href": "/scientific-calculator.html",
+      "text": "Scientific"
+    },
+    {
+      "href": "/fraction-calculator.html",
+      "text": "Fraction"
+    },
+    {
+      "href": "/percent-calculator.html",
+      "text": "Percentage"
+    },
+    {
+      "href": "/triangle-calculator.html",
+      "text": "Triangle"
+    },
+    {
+      "href": "/volume-calculator.html",
+      "text": "Volume"
+    },
+    {
+      "href": "/random-number-generator.html",
+      "text": "Random Number Generator"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Z-score Calculator"
+}

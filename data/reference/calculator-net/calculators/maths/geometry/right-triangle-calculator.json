@@ -1,0 +1,188 @@
+{
+  "path": "right-triangle-calculator.html",
+  "url": "https://www.calculator.net/right-triangle-calculator.html",
+  "status": 200,
+  "title": "Right Triangle Calculator",
+  "meta_description": "Right triangle calculator to compute side length, angle, height, area, and perimeter of a right triangle given any 2 values. It gives the calculation steps.",
+  "h1": "Right Triangle Calculator",
+  "headings": [
+    "Right triangle",
+    "Special Right Triangles"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "av",
+      "id": "",
+      "default": "3",
+      "checked": false,
+      "placeholder": "",
+      "label": "a ="
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "alphav",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "\u2220\u03b1 ="
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "alphaunit",
+      "id": "",
+      "default": "degree",
+      "options": [
+        "degree",
+        "radian"
+      ],
+      "label": "\u2220\u03b1 ="
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "bv",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "b ="
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "betav",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "\u2220\u03b2 ="
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "betaunit",
+      "id": "",
+      "default": "degree",
+      "options": [
+        "degree",
+        "radian"
+      ],
+      "label": "\u2220\u03b2 ="
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cv",
+      "id": "",
+      "default": "5",
+      "checked": false,
+      "placeholder": "",
+      "label": "c ="
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "hv",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "h ="
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "areav",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "A ="
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "perimeterv",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "P ="
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "\u221a2"
+    }
+  ],
+  "related_links_count": 14,
+  "related_links": [
+    {
+      "href": "/math-calculator.html",
+      "text": "math"
+    },
+    {
+      "href": "/triangle-calculator.html",
+      "text": "Triangle Calculator"
+    },
+    {
+      "href": "/pythagorean-theorem-calculator.html",
+      "text": "Pythagorean Theorem Calculator"
+    },
+    {
+      "href": "/scientific-calculator.html",
+      "text": "Scientific"
+    },
+    {
+      "href": "/fraction-calculator.html",
+      "text": "Fraction"
+    },
+    {
+      "href": "/percent-calculator.html",
+      "text": "Percentage"
+    },
+    {
+      "href": "/volume-calculator.html",
+      "text": "Volume"
+    },
+    {
+      "href": "/standard-deviation-calculator.html",
+      "text": "Standard Deviation"
+    },
+    {
+      "href": "/random-number-generator.html",
+      "text": "Random Number Generator"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Right Triangle Calculator"
+}

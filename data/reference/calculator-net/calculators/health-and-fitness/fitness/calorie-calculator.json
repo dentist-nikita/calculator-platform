@@ -1,0 +1,294 @@
+{
+  "path": "calorie-calculator.html",
+  "url": "https://www.calculator.net/calorie-calculator.html",
+  "status": 200,
+  "title": "Calorie Calculator",
+  "meta_description": "This calorie calculator estimates the number of calories needed each day to maintain, lose, or gain weight. Learn the kinds of calories and their effects.",
+  "h1": "Calorie Calculator",
+  "headings": [
+    "Food Energy Converter",
+    "Calorie Counting as a Means for Weight Loss",
+    "Zigzag Calorie Cycling",
+    "How Many Calories Do You Need?",
+    "Calories: Different Kinds and Their Effects",
+    "Calories in Common Foods",
+    "2000, 1500, and 1200 Calorie Sample Meal Plans",
+    "Calories Burned from Common Exercises:",
+    "Energy from Common Food Components"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cage",
+      "id": "cage",
+      "default": "25",
+      "checked": false,
+      "placeholder": "",
+      "label": "Age"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "csex",
+      "id": "csex1",
+      "default": "m",
+      "checked": true,
+      "placeholder": "",
+      "label": "male"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "csex",
+      "id": "csex2",
+      "default": "f",
+      "checked": false,
+      "placeholder": "",
+      "label": "female"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cheightfeet",
+      "id": "cheightfeet",
+      "default": "5",
+      "checked": false,
+      "placeholder": "",
+      "label": "Height"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cheightinch",
+      "id": "cheightinch",
+      "default": "10",
+      "checked": false,
+      "placeholder": "",
+      "label": "feet"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cpound",
+      "id": "cpound",
+      "default": "165",
+      "checked": false,
+      "placeholder": "",
+      "label": "Weight"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cheightmeter",
+      "id": "cheightmeter",
+      "default": "180",
+      "checked": false,
+      "placeholder": "",
+      "label": "Height"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ckg",
+      "id": "ckg",
+      "default": "65",
+      "checked": false,
+      "placeholder": "",
+      "label": "Weight"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cactivity",
+      "id": "cactivity",
+      "default": "Moderate: exercise 4-5 times/week",
+      "options": [
+        "Basal Metabolic Rate (BMR)",
+        "Sedentary: little or no exercise",
+        "Light: exercise 1-3 times/week",
+        "Moderate: exercise 4-5 times/week",
+        "Active: daily exercise or intense exercise 3-4 times/week",
+        "Very Active: intense exercise 6-7 times/week",
+        "Extra Active: very intense exercise daily, or physical job"
+      ],
+      "label": "Activity"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "coutunit",
+      "id": "coutunit1",
+      "default": "c",
+      "checked": true,
+      "placeholder": "",
+      "label": "Calories"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "coutunit",
+      "id": "coutunit2",
+      "default": "j",
+      "checked": false,
+      "placeholder": "",
+      "label": "Kilojoules"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "cformula",
+      "id": "cformula1",
+      "default": "m",
+      "checked": true,
+      "placeholder": "",
+      "label": "Mifflin St Jeor"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "cformula",
+      "id": "cformula3",
+      "default": "h",
+      "checked": false,
+      "placeholder": "",
+      "label": "Revised Harris-Benedict"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "cformula",
+      "id": "cformula2",
+      "default": "k",
+      "checked": false,
+      "placeholder": "",
+      "label": "Katch-McArdle"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cfatpct",
+      "id": "",
+      "default": "20",
+      "checked": false,
+      "placeholder": "",
+      "label": "Basal Metabolic Rate (BMR) Sedentary: little or no exercise Light: exercise 1-3 "
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cinevalue",
+      "id": "cinevalue",
+      "default": "1",
+      "checked": false,
+      "placeholder": "",
+      "label": "+ Settings Results unit: Calories Kilojoules BMR estimation formula: Mifflin St "
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cineunit",
+      "id": "cineunit",
+      "default": "Calorie [Nutritional, kcal]",
+      "options": [
+        "Calorie [Nutritional, kcal]",
+        "calorie [cal]",
+        "Kilojoules [kJ]",
+        "joules [J]"
+      ],
+      "label": "+ Settings Results unit: Calories Kilojoules BMR estimation formula: Mifflin St "
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "couteunit",
+      "id": "couteunit",
+      "default": "Kilojoules [kJ]",
+      "options": [
+        "Calorie [Nutritional, kcal]",
+        "calorie [cal]",
+        "Kilojoules [kJ]",
+        "joules [J]"
+      ],
+      "label": "4.1868"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "68"
+    }
+  ],
+  "related_links_count": 16,
+  "related_links": [
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "fitness & health"
+    },
+    {
+      "href": "/body-fat-calculator.html",
+      "text": "Body Fat:"
+    },
+    {
+      "href": "/bmi-calculator.html",
+      "text": "BMI Calculator"
+    },
+    {
+      "href": "/ideal-weight-calculator.html",
+      "text": "Ideal Weight Calculator"
+    },
+    {
+      "href": "/bmr-calculator.html",
+      "text": "BMR"
+    },
+    {
+      "href": "/macro-calculator.html",
+      "text": "Macro"
+    },
+    {
+      "href": "/pregnancy-calculator.html",
+      "text": "Pregnancy"
+    },
+    {
+      "href": "/pregnancy-weight-gain-calculator.html",
+      "text": "Pregnancy Weight Gain"
+    },
+    {
+      "href": "/pregnancy-conception-calculator.html",
+      "text": "Pregnancy Conception"
+    },
+    {
+      "href": "/due-date-calculator.html",
+      "text": "Due Date"
+    },
+    {
+      "href": "/pace-calculator.html",
+      "text": "Pace"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Calorie Calculator"
+}

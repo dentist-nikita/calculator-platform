@@ -1,0 +1,346 @@
+{
+  "path": "student-loan-calculator.html",
+  "url": "https://www.calculator.net/student-loan-calculator.html",
+  "status": 200,
+  "title": "Student Loan Calculator",
+  "meta_description": "Free calculator to evaluate student loans by estimating the interest cost, helping to understand the balance, and evaluating pay-off options.",
+  "h1": "Student Loan Calculator",
+  "headings": [
+    "Simple Student Loan Calculator",
+    "Result",
+    "Student Loan Repayment Calculator",
+    "Pay off in 6 years and 2 months",
+    "Student Loan Projection Calculator",
+    "Result",
+    "Federal Student Loan",
+    "State Student Loan",
+    "Private Student Loan",
+    "Student Loan Repayment Options"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cloanamount1",
+      "id": "cloanamount1",
+      "default": "30000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Loan Balance"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cloanterm1",
+      "id": "",
+      "default": "10",
+      "checked": false,
+      "placeholder": "",
+      "label": "Remaining Term"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cinterestrate1",
+      "id": "",
+      "default": "6.8",
+      "checked": false,
+      "placeholder": "",
+      "label": "Interest Rate"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cmonthlypay1",
+      "id": "cmonthlypay1",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Monthly Payment"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cloanamount3",
+      "id": "cloanamount3",
+      "default": "30000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Loan Balance"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cmonthlypay3",
+      "id": "cmonthlypay3",
+      "default": "350",
+      "checked": false,
+      "placeholder": "",
+      "label": "Monthly Payment"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cinterestrate3",
+      "id": "",
+      "default": "6.8",
+      "checked": false,
+      "placeholder": "",
+      "label": "Interest Rate"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "cpayoffoption",
+      "id": "cpayoff1",
+      "default": "together",
+      "checked": false,
+      "placeholder": "",
+      "label": "Payoff altogether"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "cpayoffoption",
+      "id": "cpayoff2",
+      "default": "extra",
+      "checked": true,
+      "placeholder": "",
+      "label": "Repayment with extra payments"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cadditionalmonth",
+      "id": "cadditionalmonth",
+      "default": "150",
+      "checked": false,
+      "placeholder": "",
+      "label": "Interest Rate"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cadditionalyear",
+      "id": "cadditionalyear",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Interest Rate"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cadditionalonetime",
+      "id": "cadditionalonetime",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Interest Rate"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "cpayoffoption",
+      "id": "cpayoff4",
+      "default": "original",
+      "checked": false,
+      "placeholder": "",
+      "label": "Normal repayment"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cgraduate",
+      "id": "cgraduate",
+      "default": "2",
+      "checked": false,
+      "placeholder": "",
+      "label": "To Graduate In"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cannualamount",
+      "id": "cannualamount",
+      "default": "10000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Estimated Loan Amount"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cloanamount",
+      "id": "cloanamount",
+      "default": "20000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Current Balance"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cloanterm",
+      "id": "cloanterm",
+      "default": "10",
+      "checked": false,
+      "placeholder": "",
+      "label": "Loan Term"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cgraceperiod",
+      "id": "cgraceperiod",
+      "default": "6",
+      "checked": false,
+      "placeholder": "",
+      "label": "Grace Period"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cinterestrate",
+      "id": "cinterestrate",
+      "default": "6.8",
+      "checked": false,
+      "placeholder": "",
+      "label": "Interest Rate"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "cpayinterest",
+      "id": "cpayinterest1",
+      "default": "yes",
+      "checked": false,
+      "placeholder": "",
+      "label": "Yes"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "cpayinterest",
+      "id": "cpayinterest2",
+      "default": "no",
+      "checked": true,
+      "placeholder": "",
+      "label": "No"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "No"
+    }
+  ],
+  "related_links_count": 25,
+  "related_links": [
+    {
+      "href": "/financial-calculator.html",
+      "text": "financial"
+    },
+    {
+      "href": "/college-cost-calculator.html",
+      "text": "College Cost Calculator"
+    },
+    {
+      "href": "/loan-calculator.html",
+      "text": "Loan Calculator"
+    },
+    {
+      "href": "/mortgage-calculator.html",
+      "text": "Mortgage"
+    },
+    {
+      "href": "/auto-loan-calculator.html",
+      "text": "Auto Loan"
+    },
+    {
+      "href": "/interest-calculator.html",
+      "text": "Interest"
+    },
+    {
+      "href": "/payment-calculator.html",
+      "text": "Payment"
+    },
+    {
+      "href": "/retirement-calculator.html",
+      "text": "Retirement"
+    },
+    {
+      "href": "/amortization-calculator.html",
+      "text": "Amortization"
+    },
+    {
+      "href": "/investment-calculator.html",
+      "text": "Investment"
+    },
+    {
+      "href": "/currency-calculator.html",
+      "text": "Currency"
+    },
+    {
+      "href": "/inflation-calculator.html",
+      "text": "Inflation"
+    },
+    {
+      "href": "/finance-calculator.html",
+      "text": "Finance"
+    },
+    {
+      "href": "/mortgage-payoff-calculator.html",
+      "text": "Mortgage Payoff"
+    },
+    {
+      "href": "/tax-calculator.html",
+      "text": "Income Tax"
+    },
+    {
+      "href": "/compound-interest-calculator.html",
+      "text": "Compound Interest"
+    },
+    {
+      "href": "/salary-calculator.html",
+      "text": "Salary"
+    },
+    {
+      "href": "/401k-calculator.html",
+      "text": "401K"
+    },
+    {
+      "href": "/interest-rate-calculator.html",
+      "text": "Interest Rate"
+    },
+    {
+      "href": "/sales-tax-calculator.html",
+      "text": "Sales Tax"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Student Loan Calculator"
+}

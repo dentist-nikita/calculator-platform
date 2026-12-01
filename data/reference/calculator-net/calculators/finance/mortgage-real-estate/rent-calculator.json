@@ -1,0 +1,165 @@
+{
+  "path": "rent-calculator.html",
+  "url": "https://www.calculator.net/rent-calculator.html",
+  "status": 200,
+  "title": "Rent Calculator - How Much Rent Can I Afford?",
+  "meta_description": "Free rent calculator to estimate the range of affordable monthly rent based on income and debt. Also, explore ideas for decreasing rental costs.",
+  "h1": "Rent Calculator",
+  "headings": [
+    "How Much Rent Can I Afford?",
+    "What is Rent?",
+    "The Renting Process",
+    "Rent vs. Buy",
+    "Important Considerations When Renting",
+    "Ways to Reduce the Amount Spent on Rent",
+    "Practical Renting Pointers"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "income",
+      "id": "income",
+      "default": "80000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Your pre-tax income"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "incomeunit",
+      "id": "",
+      "default": "per year",
+      "options": [
+        "per year",
+        "per month"
+      ],
+      "label": "Your pre-tax income"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "monthlydebt",
+      "id": "monthlydebt",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Your monthly debt payback"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "car/student loan, credit cards, etc"
+    }
+  ],
+  "related_links_count": 30,
+  "related_links": [
+    {
+      "href": "/financial-calculator.html",
+      "text": "financial"
+    },
+    {
+      "href": "/rent-vs-buy-calculator.html",
+      "text": "Rent vs. Buy Calculator"
+    },
+    {
+      "href": "/tax-calculator.html",
+      "text": "Income Tax Calculator"
+    },
+    {
+      "href": "/budget-calculator.html",
+      "text": "Budget Calculator"
+    },
+    {
+      "href": "/lease-calculator.html",
+      "text": "Lease Calculator"
+    },
+    {
+      "href": "/rental-property-calculator.html",
+      "text": "Rental Property Calculator"
+    },
+    {
+      "href": "/house-affordability-calculator.html",
+      "text": "House Affordability Calculator"
+    },
+    {
+      "href": "/mortgage-calculator.html",
+      "text": "Mortgage Calculator"
+    },
+    {
+      "href": "/debt-ratio-calculator.html",
+      "text": "Debt-to-Income Ratio Calculator"
+    },
+    {
+      "href": "/loan-calculator.html",
+      "text": "Loan"
+    },
+    {
+      "href": "/auto-loan-calculator.html",
+      "text": "Auto Loan"
+    },
+    {
+      "href": "/interest-calculator.html",
+      "text": "Interest"
+    },
+    {
+      "href": "/payment-calculator.html",
+      "text": "Payment"
+    },
+    {
+      "href": "/retirement-calculator.html",
+      "text": "Retirement"
+    },
+    {
+      "href": "/amortization-calculator.html",
+      "text": "Amortization"
+    },
+    {
+      "href": "/investment-calculator.html",
+      "text": "Investment"
+    },
+    {
+      "href": "/currency-calculator.html",
+      "text": "Currency"
+    },
+    {
+      "href": "/inflation-calculator.html",
+      "text": "Inflation"
+    },
+    {
+      "href": "/finance-calculator.html",
+      "text": "Finance"
+    },
+    {
+      "href": "/mortgage-payoff-calculator.html",
+      "text": "Mortgage Payoff"
+    },
+    {
+      "href": "/compound-interest-calculator.html",
+      "text": "Compound Interest"
+    },
+    {
+      "href": "/salary-calculator.html",
+      "text": "Salary"
+    },
+    {
+      "href": "/401k-calculator.html",
+      "text": "401K"
+    },
+    {
+      "href": "/interest-rate-calculator.html",
+      "text": "Interest Rate"
+    },
+    {
+      "href": "/sales-tax-calculator.html",
+      "text": "Sales Tax"
+    }
+  ],
+  "catalog_name": "Rent Calculator"
+}

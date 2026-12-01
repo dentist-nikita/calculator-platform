@@ -1,0 +1,231 @@
+{
+  "path": "savings-calculator.html",
+  "url": "https://www.calculator.net/savings-calculator.html",
+  "status": 200,
+  "title": "Savings Calculator",
+  "meta_description": "Free calculator to find out the balance and interest of a savings account while accounting for tax, periodic contributions, compounding frequency.",
+  "h1": "Savings Calculator",
+  "headings": [
+    "Results",
+    "Accumulation Schedule",
+    "Savings Accounts",
+    "Money Market Accounts",
+    "Contributions",
+    "Saving Too Much?"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cstartingprinciple",
+      "id": "cstartingprinciple",
+      "default": "20000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Initial deposit"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cannualaddition",
+      "id": "cannualaddition",
+      "default": "5000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Annual contribution"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cannualadditionincrease",
+      "id": "cannualadditionincrease",
+      "default": "3",
+      "checked": false,
+      "placeholder": "",
+      "label": "increase"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cmonthlyaddition",
+      "id": "cmonthlyaddition",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Monthly contribution"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cmonthlyadditionincrease",
+      "id": "cmonthlyadditionincrease",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "increase"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cinterestrate",
+      "id": "cinterestrate",
+      "default": "3",
+      "checked": false,
+      "placeholder": "",
+      "label": "Interest rate"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "ccompound",
+      "id": "ccompound",
+      "default": "annually",
+      "options": [
+        "annually",
+        "semiannually",
+        "quarterly",
+        "monthly",
+        "semimonthly",
+        "biweekly",
+        "weekly",
+        "daily",
+        "continuously"
+      ],
+      "label": "Compound"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cyears",
+      "id": "cyears",
+      "default": "10",
+      "checked": false,
+      "placeholder": "",
+      "label": "Years to save"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ctaxtrate",
+      "id": "ctaxtrate",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Tax rate"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "$92,116.99"
+    }
+  ],
+  "related_links_count": 27,
+  "related_links": [
+    {
+      "href": "/financial-calculator.html",
+      "text": "financial"
+    },
+    {
+      "href": "/investment-calculator.html",
+      "text": "Investment Calculator"
+    },
+    {
+      "href": "/average-return-calculator.html",
+      "text": "Average Return Calculator"
+    },
+    {
+      "href": "/roi-calculator.html",
+      "text": "ROI Calculator"
+    },
+    {
+      "href": "/cd-calculator.html",
+      "text": "Certificates of Deposit (CD)"
+    },
+    {
+      "href": "/mortgage-calculator.html",
+      "text": "Mortgage"
+    },
+    {
+      "href": "/loan-calculator.html",
+      "text": "Loan"
+    },
+    {
+      "href": "/auto-loan-calculator.html",
+      "text": "Auto Loan"
+    },
+    {
+      "href": "/interest-calculator.html",
+      "text": "Interest"
+    },
+    {
+      "href": "/payment-calculator.html",
+      "text": "Payment"
+    },
+    {
+      "href": "/retirement-calculator.html",
+      "text": "Retirement"
+    },
+    {
+      "href": "/amortization-calculator.html",
+      "text": "Amortization"
+    },
+    {
+      "href": "/currency-calculator.html",
+      "text": "Currency"
+    },
+    {
+      "href": "/inflation-calculator.html",
+      "text": "Inflation"
+    },
+    {
+      "href": "/finance-calculator.html",
+      "text": "Finance"
+    },
+    {
+      "href": "/mortgage-payoff-calculator.html",
+      "text": "Mortgage Payoff"
+    },
+    {
+      "href": "/tax-calculator.html",
+      "text": "Income Tax"
+    },
+    {
+      "href": "/compound-interest-calculator.html",
+      "text": "Compound Interest"
+    },
+    {
+      "href": "/salary-calculator.html",
+      "text": "Salary"
+    },
+    {
+      "href": "/401k-calculator.html",
+      "text": "401K"
+    },
+    {
+      "href": "/interest-rate-calculator.html",
+      "text": "Interest Rate"
+    },
+    {
+      "href": "/sales-tax-calculator.html",
+      "text": "Sales Tax"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    }
+  ],
+  "catalog_name": "Savings Calculator"
+}

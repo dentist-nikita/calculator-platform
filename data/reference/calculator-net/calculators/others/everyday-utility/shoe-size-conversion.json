@@ -1,0 +1,218 @@
+{
+  "path": "shoe-size-conversion.html",
+  "url": "https://www.calculator.net/shoe-size-conversion.html",
+  "status": 200,
+  "title": "Shoe Size Conversion",
+  "meta_description": "This free tool converts between shoe sizes used in the U.S., Canada, UK, India, EU, Japan, Mexico, and China and can also convert between shoe sizes in these countries and foot length.",
+  "h1": "Shoe Size Conversion",
+  "headings": [
+    "Shoe Size Calculation Formulas",
+    "Shoe Size Chart",
+    "Foot measurement systems"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "ac",
+      "id": "ac1",
+      "default": "a",
+      "checked": true,
+      "placeholder": "",
+      "label": "Adults"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "ac",
+      "id": "ac2",
+      "default": "k",
+      "checked": false,
+      "placeholder": "",
+      "label": "Kids (age 5-12)"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "ac",
+      "id": "ac3",
+      "default": "i",
+      "checked": false,
+      "placeholder": "",
+      "label": "Infants/Toddlers (age 0-4)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "usw",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "US/Canada women"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "usm",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "US/Canada men"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "uk",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "UK/India"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "eu",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "EU"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "jp",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Japan/Mexico"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cn",
+      "id": "",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "China"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "fl",
+      "id": "",
+      "default": "25",
+      "checked": false,
+      "placeholder": "",
+      "label": "Foot length"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "flu",
+      "id": "",
+      "default": "cm",
+      "options": [
+        "cm",
+        "mm",
+        "inches"
+      ],
+      "label": "Foot length"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "25.2"
+    }
+  ],
+  "related_links_count": 19,
+  "related_links": [
+    {
+      "href": "/other-calculator.html",
+      "text": "other"
+    },
+    {
+      "href": "/age-calculator.html",
+      "text": "Age"
+    },
+    {
+      "href": "/date-calculator.html",
+      "text": "Date"
+    },
+    {
+      "href": "/time-calculator.html",
+      "text": "Time"
+    },
+    {
+      "href": "/hours-calculator.html",
+      "text": "Hours"
+    },
+    {
+      "href": "/gpa-calculator.html",
+      "text": "GPA"
+    },
+    {
+      "href": "/grade-calculator.html",
+      "text": "Grade"
+    },
+    {
+      "href": "/height-calculator.html",
+      "text": "Height"
+    },
+    {
+      "href": "/concrete-calculator.html",
+      "text": "Concrete"
+    },
+    {
+      "href": "/ip-subnet-calculator.html",
+      "text": "IP Subnet"
+    },
+    {
+      "href": "/bra-size-calculator.html",
+      "text": "Bra Size"
+    },
+    {
+      "href": "/password-generator.html",
+      "text": "Password Generator"
+    },
+    {
+      "href": "/dice-roller.html",
+      "text": "Dice Roller"
+    },
+    {
+      "href": "/conversion-calculator.html",
+      "text": "Conversion"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Shoe Size Conversion"
+}

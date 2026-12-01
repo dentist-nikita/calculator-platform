@@ -1,0 +1,205 @@
+{
+  "path": "annuity-calculator.html",
+  "url": "https://www.calculator.net/annuity-calculator.html",
+  "status": 200,
+  "title": "Annuity Calculator",
+  "meta_description": "Free annuity calculator to forecast the growth of an annuity with optional annual or monthly additions using either annuity due or immediate annuity.",
+  "h1": "Annuity Calculator",
+  "headings": [
+    "Results",
+    "Accumulation Schedule",
+    "General Annuity Information",
+    "Quick Pros and Cons of Annuities",
+    "Fixed vs. Variable Annuities",
+    "Immediate vs. Deferred Annuities",
+    "Surrendering an Annuity",
+    "Annuity Fees",
+    "Rolling 401(k)s or IRAs Into Annuities"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cstartingprinciple",
+      "id": "cstartingprinciple",
+      "default": "20000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Starting principal"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cannualaddition",
+      "id": "cannualaddition",
+      "default": "10000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Annual addition"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cmonthlyaddition",
+      "id": "cmonthlyaddition",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Monthly addition"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "cadditionat1",
+      "id": "cadditionat1",
+      "default": "beginning",
+      "checked": true,
+      "placeholder": "",
+      "label": "beginning (annuity due)"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "cadditionat1",
+      "id": "cadditionat2",
+      "default": "end",
+      "checked": false,
+      "placeholder": "",
+      "label": "end (ordinary/immediate annuity)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cinterestrate",
+      "id": "cinterestrate",
+      "default": "6",
+      "checked": false,
+      "placeholder": "",
+      "label": "Annual growth rate"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cyears",
+      "id": "cyears",
+      "default": "10",
+      "checked": false,
+      "placeholder": "",
+      "label": "After"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "$175,533.38"
+    }
+  ],
+  "related_links_count": 27,
+  "related_links": [
+    {
+      "href": "/financial-calculator.html",
+      "text": "financial"
+    },
+    {
+      "href": "/annuity-payout-calculator.html",
+      "text": "Annuity Payout Calculator"
+    },
+    {
+      "href": "/retirement-calculator.html",
+      "text": "Retirement Calculator"
+    },
+    {
+      "href": "/roth-ira-calculator.html",
+      "text": "Roth IRA Calculator"
+    },
+    {
+      "href": "/ira-calculator.html",
+      "text": "IRA Calculator"
+    },
+    {
+      "href": "/401k-calculator.html",
+      "text": "401K Calculator"
+    },
+    {
+      "href": "/mortgage-calculator.html",
+      "text": "Mortgage"
+    },
+    {
+      "href": "/loan-calculator.html",
+      "text": "Loan"
+    },
+    {
+      "href": "/auto-loan-calculator.html",
+      "text": "Auto Loan"
+    },
+    {
+      "href": "/interest-calculator.html",
+      "text": "Interest"
+    },
+    {
+      "href": "/payment-calculator.html",
+      "text": "Payment"
+    },
+    {
+      "href": "/amortization-calculator.html",
+      "text": "Amortization"
+    },
+    {
+      "href": "/investment-calculator.html",
+      "text": "Investment"
+    },
+    {
+      "href": "/currency-calculator.html",
+      "text": "Currency"
+    },
+    {
+      "href": "/inflation-calculator.html",
+      "text": "Inflation"
+    },
+    {
+      "href": "/finance-calculator.html",
+      "text": "Finance"
+    },
+    {
+      "href": "/mortgage-payoff-calculator.html",
+      "text": "Mortgage Payoff"
+    },
+    {
+      "href": "/tax-calculator.html",
+      "text": "Income Tax"
+    },
+    {
+      "href": "/compound-interest-calculator.html",
+      "text": "Compound Interest"
+    },
+    {
+      "href": "/salary-calculator.html",
+      "text": "Salary"
+    },
+    {
+      "href": "/interest-rate-calculator.html",
+      "text": "Interest Rate"
+    },
+    {
+      "href": "/sales-tax-calculator.html",
+      "text": "Sales Tax"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    }
+  ],
+  "catalog_name": "Annuity Calculator"
+}

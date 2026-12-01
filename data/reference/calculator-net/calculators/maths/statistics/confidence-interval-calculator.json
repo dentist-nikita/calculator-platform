@@ -1,0 +1,119 @@
+{
+  "path": "confidence-interval-calculator.html",
+  "url": "https://www.calculator.net/confidence-interval-calculator.html",
+  "status": 200,
+  "title": "Confidence Interval Calculator",
+  "meta_description": "Calculator to compute the confidence interval or margin of error of a sample based on the desired confidence level. It also provides an error bar diagram.",
+  "h1": "Confidence Interval Calculator",
+  "headings": [
+    "What is the confidence interval?"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "size",
+      "id": "",
+      "default": "50",
+      "checked": false,
+      "placeholder": "",
+      "label": "Sample size (amount), n"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "mean",
+      "id": "",
+      "default": "20.6",
+      "checked": false,
+      "placeholder": "",
+      "label": "Sample Mean (average), X\u0304"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "sd",
+      "id": "",
+      "default": "3.2",
+      "checked": false,
+      "placeholder": "",
+      "label": "Standard Deviation, \u03c3 or s"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cl",
+      "id": "",
+      "default": "95",
+      "checked": false,
+      "placeholder": "",
+      "label": "Confidence Level"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "4.417"
+    }
+  ],
+  "related_links_count": 13,
+  "related_links": [
+    {
+      "href": "/math-calculator.html",
+      "text": "math"
+    },
+    {
+      "href": "/standard-deviation-calculator.html",
+      "text": "Standard Deviation Calculator"
+    },
+    {
+      "href": "/scientific-calculator.html",
+      "text": "Scientific"
+    },
+    {
+      "href": "/fraction-calculator.html",
+      "text": "Fraction"
+    },
+    {
+      "href": "/percent-calculator.html",
+      "text": "Percentage"
+    },
+    {
+      "href": "/triangle-calculator.html",
+      "text": "Triangle"
+    },
+    {
+      "href": "/volume-calculator.html",
+      "text": "Volume"
+    },
+    {
+      "href": "/random-number-generator.html",
+      "text": "Random Number Generator"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Confidence Interval Calculator"
+}

@@ -1,0 +1,402 @@
+{
+  "path": "take-home-pay-calculator.html",
+  "url": "https://www.calculator.net/take-home-pay-calculator.html",
+  "status": 200,
+  "title": "Take-Home-Paycheck Calculator",
+  "meta_description": "Free calculator to find the actual paycheck amount taken home after taxes and deductions from salary, or to learn more about income tax in the U.S.",
+  "h1": "Take-Home-Paycheck Calculator",
+  "headings": [
+    "Income Tax",
+    "FICA Tax",
+    "Take Home Pay",
+    "How to Increase a Take Home Paycheck",
+    "2026 Tax Brackets",
+    "2025 Tax Brackets",
+    "2024 Tax Brackets",
+    "2023 Tax Brackets",
+    "2022 Tax Brackets",
+    "2021 Tax Brackets",
+    "2020 Tax Brackets",
+    "2019 Tax Brackets",
+    "2018 Tax Brackets",
+    "2017 Tax Brackets"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cannualincome",
+      "id": "cannualincome",
+      "default": "80000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Your job income (salary)"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cpayfrequency",
+      "id": "",
+      "default": "Bi-weekly",
+      "options": [
+        "Daily",
+        "Weekly",
+        "Bi-weekly",
+        "Semi-monthly",
+        "Monthly",
+        "Quarterly",
+        "Semi-Annually",
+        "Annually"
+      ],
+      "label": "Pay frequency"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cfilestatus",
+      "id": "",
+      "default": "Single",
+      "options": [
+        "Single",
+        "Filing Jointly or Qualified Widow",
+        "Married Filing Separately",
+        "Head of Household"
+      ],
+      "label": "File status"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cchildren",
+      "id": "",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Number of children under age 17"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cotherdep",
+      "id": "",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Number of other dependents"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cnonjobincome",
+      "id": "cnonjobincome",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Other income (not from jobs)"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "chelddeduction",
+      "id": "chelddeduction",
+      "default": "6000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Pretax deductions withheld"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cnothelddeduction",
+      "id": "cnothelddeduction",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Deductions not withheld"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "citemdeduction",
+      "id": "citemdeduction",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Itemized deductions"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "chasotherjobincome",
+      "id": "chasotherjobincome1",
+      "default": "yes",
+      "checked": false,
+      "placeholder": "",
+      "label": "Yes"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "chasotherjobincome",
+      "id": "chasotherjobincome2",
+      "default": "no",
+      "checked": true,
+      "placeholder": "",
+      "label": "No"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cjobincome2",
+      "id": "cjobincome2",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Income #2"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cjobincome3",
+      "id": "cjobincome3",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Income #3"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cstatetax",
+      "id": "cstatetax",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "State income tax rate"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ccitytax",
+      "id": "ccitytax",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "City income tax rate"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "cage65",
+      "id": "cage651",
+      "default": "yes",
+      "checked": false,
+      "placeholder": "",
+      "label": "Yes"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "cage65",
+      "id": "cage652",
+      "default": "no",
+      "checked": true,
+      "placeholder": "",
+      "label": "No"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "cspouse65",
+      "id": "cspouse651",
+      "default": "yes",
+      "checked": false,
+      "placeholder": "",
+      "label": "Yes"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "cspouse65",
+      "id": "cspouse652",
+      "default": "no",
+      "checked": true,
+      "placeholder": "",
+      "label": "No"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ctips",
+      "id": "",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Qualified tips income"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "covertime",
+      "id": "",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Qualified overtime compensation"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cloaninterest",
+      "id": "",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Qualified passenger vehicle loan interest"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cgifts",
+      "id": "",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Cash gifts to charities"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "cselfemployed",
+      "id": "cselfemployed1",
+      "default": "yes",
+      "checked": false,
+      "placeholder": "",
+      "label": "Yes"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "cselfemployed",
+      "id": "cselfemployed2",
+      "default": "no",
+      "checked": true,
+      "placeholder": "",
+      "label": "No"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "$410,150"
+    }
+  ],
+  "related_links_count": 27,
+  "related_links": [
+    {
+      "href": "/financial-calculator.html",
+      "text": "financial"
+    },
+    {
+      "href": "/tax-calculator.html",
+      "text": "Income Tax Calculator"
+    },
+    {
+      "href": "/budget-calculator.html",
+      "text": "Budget Calculator"
+    },
+    {
+      "href": "/social-security-calculator.html",
+      "text": "Social Security Calculator"
+    },
+    {
+      "href": "/salary-calculator.html",
+      "text": "Salary Calculator"
+    },
+    {
+      "href": "/time-card-calculator.html",
+      "text": "Time Card Calculator"
+    },
+    {
+      "href": "/mortgage-calculator.html",
+      "text": "Mortgage"
+    },
+    {
+      "href": "/loan-calculator.html",
+      "text": "Loan"
+    },
+    {
+      "href": "/auto-loan-calculator.html",
+      "text": "Auto Loan"
+    },
+    {
+      "href": "/interest-calculator.html",
+      "text": "Interest"
+    },
+    {
+      "href": "/payment-calculator.html",
+      "text": "Payment"
+    },
+    {
+      "href": "/retirement-calculator.html",
+      "text": "Retirement"
+    },
+    {
+      "href": "/amortization-calculator.html",
+      "text": "Amortization"
+    },
+    {
+      "href": "/investment-calculator.html",
+      "text": "Investment"
+    },
+    {
+      "href": "/currency-calculator.html",
+      "text": "Currency"
+    },
+    {
+      "href": "/inflation-calculator.html",
+      "text": "Inflation"
+    },
+    {
+      "href": "/finance-calculator.html",
+      "text": "Finance"
+    },
+    {
+      "href": "/mortgage-payoff-calculator.html",
+      "text": "Mortgage Payoff"
+    },
+    {
+      "href": "/compound-interest-calculator.html",
+      "text": "Compound Interest"
+    },
+    {
+      "href": "/401k-calculator.html",
+      "text": "401K"
+    },
+    {
+      "href": "/interest-rate-calculator.html",
+      "text": "Interest Rate"
+    },
+    {
+      "href": "/sales-tax-calculator.html",
+      "text": "Sales Tax"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    }
+  ],
+  "catalog_name": "Take-Home-Paycheck Calculator"
+}

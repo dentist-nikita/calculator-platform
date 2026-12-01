@@ -1,0 +1,268 @@
+{
+  "path": "personal-loan-calculator.html",
+  "url": "https://www.calculator.net/personal-loan-calculator.html",
+  "status": 200,
+  "title": "Personal Loan Calculator",
+  "meta_description": "Free personal loan calculator that returns the monthly payment, real loan cost, and the APR after considering the fee, insurance, interest of a personal loan.",
+  "h1": "Personal Loan Calculator",
+  "headings": [
+    "Monthly pay: $424.94",
+    "Amortization schedule",
+    "What are Personal Loans?",
+    "Why Use Personal Loans?",
+    "Personal Loans and Creditworthiness",
+    "Personal Loan Application",
+    "Personal Loan Fees",
+    "Personal Loan Alternatives"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cloanamount",
+      "id": "cloanamount",
+      "default": "20000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Loan amount"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cinterestrate",
+      "id": "cinterestrate",
+      "default": "10",
+      "checked": false,
+      "placeholder": "",
+      "label": "Interest rate"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cyears",
+      "id": "cyears",
+      "default": "5",
+      "checked": false,
+      "placeholder": "",
+      "label": "Loan term"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cmonths",
+      "id": "cmonths",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Loan term"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cstartmonth",
+      "id": "cstartmonth",
+      "default": "Dec",
+      "options": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+      ],
+      "label": "Start date"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cstartyear",
+      "id": "cstartyear",
+      "default": "2026",
+      "checked": false,
+      "placeholder": "",
+      "label": "Start date"
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "name": "caddoptional",
+      "id": "caddoptional",
+      "default": "1",
+      "checked": false,
+      "placeholder": "",
+      "label": "Add fee and insurance"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "corigamount",
+      "id": "corigamount",
+      "default": "5",
+      "checked": false,
+      "placeholder": "",
+      "label": "Amount"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "corigisa",
+      "id": "",
+      "default": "%",
+      "options": [
+        "%",
+        "$"
+      ],
+      "label": "Amount"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "corigpaid",
+      "id": "corigpaid2",
+      "default": "deduct",
+      "checked": true,
+      "placeholder": "",
+      "label": "deducted from loan"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "corigpaid",
+      "id": "corigpaid1",
+      "default": "upfront",
+      "checked": false,
+      "placeholder": "",
+      "label": "paid upfront"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cinsurance",
+      "id": "cinsurance",
+      "default": "0",
+      "checked": false,
+      "placeholder": "",
+      "label": "Insurance"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "$0.00"
+    }
+  ],
+  "related_links_count": 26,
+  "related_links": [
+    {
+      "href": "/financial-calculator.html",
+      "text": "financial"
+    },
+    {
+      "href": "/credit-card-calculator.html",
+      "text": "Credit Card Calculator"
+    },
+    {
+      "href": "/loan-calculator.html",
+      "text": "Loan Calculator"
+    },
+    {
+      "href": "/debt-consolidation-calculator.html",
+      "text": "Debt Consolidation Calculator"
+    },
+    {
+      "href": "/mortgage-calculator.html",
+      "text": "Mortgage"
+    },
+    {
+      "href": "/auto-loan-calculator.html",
+      "text": "Auto Loan"
+    },
+    {
+      "href": "/interest-calculator.html",
+      "text": "Interest"
+    },
+    {
+      "href": "/payment-calculator.html",
+      "text": "Payment"
+    },
+    {
+      "href": "/retirement-calculator.html",
+      "text": "Retirement"
+    },
+    {
+      "href": "/amortization-calculator.html",
+      "text": "Amortization"
+    },
+    {
+      "href": "/investment-calculator.html",
+      "text": "Investment"
+    },
+    {
+      "href": "/currency-calculator.html",
+      "text": "Currency"
+    },
+    {
+      "href": "/inflation-calculator.html",
+      "text": "Inflation"
+    },
+    {
+      "href": "/finance-calculator.html",
+      "text": "Finance"
+    },
+    {
+      "href": "/mortgage-payoff-calculator.html",
+      "text": "Mortgage Payoff"
+    },
+    {
+      "href": "/tax-calculator.html",
+      "text": "Income Tax"
+    },
+    {
+      "href": "/compound-interest-calculator.html",
+      "text": "Compound Interest"
+    },
+    {
+      "href": "/salary-calculator.html",
+      "text": "Salary"
+    },
+    {
+      "href": "/401k-calculator.html",
+      "text": "401K"
+    },
+    {
+      "href": "/interest-rate-calculator.html",
+      "text": "Interest Rate"
+    },
+    {
+      "href": "/sales-tax-calculator.html",
+      "text": "Sales Tax"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    }
+  ],
+  "catalog_name": "Personal Loan Calculator"
+}

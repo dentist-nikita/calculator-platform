@@ -1,0 +1,312 @@
+{
+  "path": "depreciation-calculator.html",
+  "url": "https://www.calculator.net/depreciation-calculator.html",
+  "status": 200,
+  "title": "Depreciation Calculator",
+  "meta_description": "Free depreciation calculator using the straight line, declining balance, or sum of the year's digits methods with the option of partial year depreciation.",
+  "h1": "Depreciation Calculator",
+  "headings": [
+    "Depreciation",
+    "Methods of Depreciation",
+    "Straight-Line Depreciation Method",
+    "Declining Balance Depreciation Method",
+    "Sum of the Years' Digits Depreciation Method",
+    "Units of Production Depreciation Method",
+    "Partial Year Depreciation",
+    "Salvage Value"
+  ],
+  "inputs": [
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cmethod",
+      "id": "",
+      "default": "Straight Line",
+      "options": [
+        "Straight Line",
+        "Declining Balance",
+        "Sum of the Year's Digits"
+      ],
+      "label": "Depreciation method"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "ccost",
+      "id": "ccost",
+      "default": "11000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Asset cost"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "csalvage",
+      "id": "csalvage",
+      "default": "1000",
+      "checked": false,
+      "placeholder": "",
+      "label": "Salvage value"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cyears",
+      "id": "cyears",
+      "default": "5",
+      "checked": false,
+      "placeholder": "",
+      "label": "Depreciation years"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "cfactor",
+      "id": "cfactor",
+      "default": "2",
+      "checked": false,
+      "placeholder": "",
+      "label": "Depreciation factor"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "cround",
+      "id": "cround1",
+      "default": "yes",
+      "checked": true,
+      "placeholder": "",
+      "label": "Yes"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "cround",
+      "id": "cround2",
+      "default": "no",
+      "checked": false,
+      "placeholder": "",
+      "label": "No"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "cpartical",
+      "id": "cpartical1",
+      "default": "yes",
+      "checked": false,
+      "placeholder": "",
+      "label": "Yes"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "name": "cpartical",
+      "id": "cpartical2",
+      "default": "no",
+      "checked": true,
+      "placeholder": "",
+      "label": "No"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cparticalmethod",
+      "id": "",
+      "default": "Half-Month",
+      "options": [
+        "Count Every Day",
+        "Half-Month",
+        "Full-Month",
+        "Half-Quarter",
+        "Full-Quarter",
+        "Half-Year"
+      ],
+      "label": "Convention"
+    },
+    {
+      "tag": "input",
+      "type": "date",
+      "name": "startday",
+      "id": "",
+      "default": "2026-12-01",
+      "checked": false,
+      "placeholder": "",
+      "label": "Start of asset service"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "caymonth",
+      "id": "",
+      "default": "January",
+      "options": [
+        "January",
+        "February",
+        "March",
+        "April",
+        "May",
+        "June",
+        "July",
+        "August",
+        "September",
+        "October",
+        "November",
+        "December"
+      ],
+      "label": "Start of accounting year"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "cayday",
+      "id": "",
+      "default": "1",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "21",
+        "22",
+        "23",
+        "24",
+        "25",
+        "26",
+        "27",
+        "28",
+        "29",
+        "30",
+        "31"
+      ],
+      "label": "Start of accounting year"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Estimated Total Production in Life Time"
+    }
+  ],
+  "related_links_count": 24,
+  "related_links": [
+    {
+      "href": "/financial-calculator.html",
+      "text": "financial"
+    },
+    {
+      "href": "/mortgage-calculator.html",
+      "text": "Mortgage"
+    },
+    {
+      "href": "/loan-calculator.html",
+      "text": "Loan"
+    },
+    {
+      "href": "/auto-loan-calculator.html",
+      "text": "Auto Loan"
+    },
+    {
+      "href": "/interest-calculator.html",
+      "text": "Interest"
+    },
+    {
+      "href": "/payment-calculator.html",
+      "text": "Payment"
+    },
+    {
+      "href": "/retirement-calculator.html",
+      "text": "Retirement"
+    },
+    {
+      "href": "/amortization-calculator.html",
+      "text": "Amortization"
+    },
+    {
+      "href": "/investment-calculator.html",
+      "text": "Investment"
+    },
+    {
+      "href": "/currency-calculator.html",
+      "text": "Currency"
+    },
+    {
+      "href": "/inflation-calculator.html",
+      "text": "Inflation"
+    },
+    {
+      "href": "/finance-calculator.html",
+      "text": "Finance"
+    },
+    {
+      "href": "/mortgage-payoff-calculator.html",
+      "text": "Mortgage Payoff"
+    },
+    {
+      "href": "/tax-calculator.html",
+      "text": "Income Tax"
+    },
+    {
+      "href": "/compound-interest-calculator.html",
+      "text": "Compound Interest"
+    },
+    {
+      "href": "/salary-calculator.html",
+      "text": "Salary"
+    },
+    {
+      "href": "/401k-calculator.html",
+      "text": "401K"
+    },
+    {
+      "href": "/interest-rate-calculator.html",
+      "text": "Interest Rate"
+    },
+    {
+      "href": "/sales-tax-calculator.html",
+      "text": "Sales Tax"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/other-calculator.html",
+      "text": "Other"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Depreciation Calculator"
+}

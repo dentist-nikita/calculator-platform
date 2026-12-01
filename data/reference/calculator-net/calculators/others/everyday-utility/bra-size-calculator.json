@@ -1,0 +1,181 @@
+{
+  "path": "bra-size-calculator.html",
+  "url": "https://www.calculator.net/bra-size-calculator.html",
+  "status": 200,
+  "title": "Bra Size Calculator",
+  "meta_description": "This calculator estimates bra size based on bust size, frame size, and common measurement standards. Also, convert bra sizes in the US, UK, EU, and Australia.",
+  "h1": "Bra Size Calculator",
+  "headings": [
+    "Bra Size Converter",
+    "Incorrect bra fit",
+    "Bra size"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "bustsize",
+      "id": "",
+      "default": "95",
+      "checked": false,
+      "placeholder": "",
+      "label": "Bust Size"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "bustsizeunit",
+      "id": "",
+      "default": "centimeters",
+      "options": [
+        "inches",
+        "centimeters"
+      ],
+      "label": "Bust Size"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "framesize",
+      "id": "",
+      "default": "85",
+      "checked": false,
+      "placeholder": "",
+      "label": "Band Size"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "framesizeunit",
+      "id": "",
+      "default": "centimeters",
+      "options": [
+        "inches",
+        "centimeters"
+      ],
+      "label": "Band Size"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "bclocation",
+      "id": "",
+      "default": "US/CA",
+      "options": [
+        "US/CA",
+        "UK",
+        "EU (EN 13402)",
+        "FR/BE/ES",
+        "Australia/New Zealand",
+        "US/CA (Underbust +4)",
+        "UK (Underbust +4)",
+        "UK Dress Code"
+      ],
+      "label": "Location"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "bcsize",
+      "id": "",
+      "default": "",
+      "options": [],
+      "label": "Size"
+    },
+    {
+      "tag": "select",
+      "type": "select",
+      "name": "bccup",
+      "id": "",
+      "default": "",
+      "options": [],
+      "label": "Cup"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "K"
+    }
+  ],
+  "related_links_count": 18,
+  "related_links": [
+    {
+      "href": "/other-calculator.html",
+      "text": "other"
+    },
+    {
+      "href": "/age-calculator.html",
+      "text": "Age"
+    },
+    {
+      "href": "/date-calculator.html",
+      "text": "Date"
+    },
+    {
+      "href": "/time-calculator.html",
+      "text": "Time"
+    },
+    {
+      "href": "/hours-calculator.html",
+      "text": "Hours"
+    },
+    {
+      "href": "/gpa-calculator.html",
+      "text": "GPA"
+    },
+    {
+      "href": "/grade-calculator.html",
+      "text": "Grade"
+    },
+    {
+      "href": "/height-calculator.html",
+      "text": "Height"
+    },
+    {
+      "href": "/concrete-calculator.html",
+      "text": "Concrete"
+    },
+    {
+      "href": "/ip-subnet-calculator.html",
+      "text": "IP Subnet"
+    },
+    {
+      "href": "/password-generator.html",
+      "text": "Password Generator"
+    },
+    {
+      "href": "/dice-roller.html",
+      "text": "Dice Roller"
+    },
+    {
+      "href": "/conversion-calculator.html",
+      "text": "Conversion"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "Bra Size Calculator"
+}

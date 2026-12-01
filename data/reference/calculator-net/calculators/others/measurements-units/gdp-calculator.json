@@ -1,0 +1,239 @@
+{
+  "path": "gdp-calculator.html",
+  "url": "https://www.calculator.net/gdp-calculator.html",
+  "status": 200,
+  "title": "GDP Calculator",
+  "meta_description": "This free GDP calculator computes GDP using both the expenditure approach as well as the resource cost-income approach.",
+  "h1": "GDP Calculator",
+  "headings": [
+    "Expenditure Approach",
+    "Resource Cost-Income Approach",
+    "Gross Domestic Product",
+    "Measuring GDP",
+    "Expenditure Approach:",
+    "Resource Cost-Income approach:",
+    "Gross domestic product as a comparison of living standards"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "personalconsumption",
+      "id": "personalconsumption",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Personal Consumption"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "grossinvestment",
+      "id": "grossinvestment",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Gross Investment"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "governmentconsumption",
+      "id": "governmentconsumption",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Government Consumption"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "exportv",
+      "id": "exportv",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Exports"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "importv",
+      "id": "importv",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Imports"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "employeecompensation",
+      "id": "employeecompensation",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Employee Compensation"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "proprietorsincome",
+      "id": "proprietorsincome",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Proprietors' Income"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "rents",
+      "id": "rents",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Rental Income"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "corporateprofits",
+      "id": "corporateprofits",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Corporate Profits"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "interestincome",
+      "id": "interestincome",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Interest Income"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "indirectbusinesstaxes",
+      "id": "indirectbusinesstaxes",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Indirect Business Taxes"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "depreciation",
+      "id": "depreciation",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Depreciation"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "netincomeofforeigners",
+      "id": "netincomeofforeigners",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "Net Income of Foreigners*"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "name": "calcSearchTerm",
+      "id": "calcSearchTerm",
+      "default": "",
+      "checked": false,
+      "placeholder": "",
+      "label": "GNP + indirect business taxes + depreciation + net income of foreigners"
+    }
+  ],
+  "related_links_count": 19,
+  "related_links": [
+    {
+      "href": "/other-calculator.html",
+      "text": "other"
+    },
+    {
+      "href": "/age-calculator.html",
+      "text": "Age"
+    },
+    {
+      "href": "/date-calculator.html",
+      "text": "Date"
+    },
+    {
+      "href": "/time-calculator.html",
+      "text": "Time"
+    },
+    {
+      "href": "/hours-calculator.html",
+      "text": "Hours"
+    },
+    {
+      "href": "/gpa-calculator.html",
+      "text": "GPA"
+    },
+    {
+      "href": "/grade-calculator.html",
+      "text": "Grade"
+    },
+    {
+      "href": "/height-calculator.html",
+      "text": "Height"
+    },
+    {
+      "href": "/concrete-calculator.html",
+      "text": "Concrete"
+    },
+    {
+      "href": "/ip-subnet-calculator.html",
+      "text": "IP Subnet"
+    },
+    {
+      "href": "/bra-size-calculator.html",
+      "text": "Bra Size"
+    },
+    {
+      "href": "/password-generator.html",
+      "text": "Password Generator"
+    },
+    {
+      "href": "/dice-roller.html",
+      "text": "Dice Roller"
+    },
+    {
+      "href": "/conversion-calculator.html",
+      "text": "Conversion"
+    },
+    {
+      "href": "/financial-calculator.html",
+      "text": "Financial"
+    },
+    {
+      "href": "/fitness-and-health-calculator.html",
+      "text": "Fitness and Health"
+    },
+    {
+      "href": "/math-calculator.html",
+      "text": "Math"
+    },
+    {
+      "href": "/about-us.html",
+      "text": "about us"
+    },
+    {
+      "href": "/sitemap.html",
+      "text": "sitemap"
+    }
+  ],
+  "catalog_name": "GDP Calculator"
+}
