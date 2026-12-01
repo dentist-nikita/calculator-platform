@@ -1,6 +1,6 @@
 # Loan Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented / ready for review  
 **Section:** [Finance](../README.md)  
 **Subsection:** [Other](README.md)
 
@@ -10,108 +10,83 @@
 - **Display name:** Loan Calculator
 - **Primary category / parent navigation:** Finance → Other
 - **Code catalog ID:** `financial-other`
-- **Lifecycle status:** `draft`
+- **Lifecycle status:** `active`
 - **Risk tier:** A (deterministic definition — authoritative formula, independent fixtures, units/rounding review)
-- **Supported geography/language:** `en-US` initial target (confirm against decision `D-01` before launch)
-- **Canonical URL:** `/loan-calculator.html` (candidate)
+- **Supported geography/language:** `en-US`
+- **Canonical URL:** `/loan-calculator.html`
 - **Reference inventory source:** [https://www.calculator.net/loan-calculator.html](https://www.calculator.net/loan-calculator.html)
-- **Owner / reviewer:** Unassigned (required before implementation/publication)
 
 ## User task and SEO hypothesis
 
-- **Job the user is trying to complete:** Loan Calculator task under Finance → Other.
+- **Job the user is trying to complete:** Calculate periodic payments, total interest, maturity lump sum, or bond present value across amortized loans, deferred-payment loans, and predetermined-maturity bonds with configurable compounding and payment frequencies.
 - **Primary query intent hypothesis:** `loan calculator`
-- **Related query phrasing / aliases:** To be validated via keyword research before publication
-- **Search evidence and date:** Pending keyword/SERP research (do not treat reference URLs as search-volume evidence)
-- **Title tag / H1 / summary draft:** `Loan Calculator` (reference H1: `Loan Calculator`; validate with keyword research)
-- **Page content that makes this tool distinct:** Explicit formula explanation, units/assumptions, worked example, edge-case handling, and authoritative source citations.
-- **Internal links:** Home → Finance → Other → Loan Calculator; related tools in `Other`.
-- **Indexation/canonical policy:** `noindex` until formula review, golden fixtures, accessibility/UX check, and SEO review pass.
-- **Structured data, if appropriate:** `WebApplication` / `SoftwareApplication` only if validated and eligible; omit if not applicable.
+- **Title tag / H1 / summary draft:** `Loan Calculator`
+- **Internal links:** Home → Financial Calculators → Loan Calculator.
+- **Structured data:** `WebApplication` (`FinanceApplication`, free `USD` offer).
 
 ## Inputs
 
-> **Reference observation (not final contract):** Fields below were observed on the reference page and must be confirmed against the approved formula and locale before implementation.
+All inputs are `en-US`, validated client-side with inline field errors and no silent clamping. Max input length: 32 characters.
 
-| Field ID | Label/help | Required condition | Type/range | Unit/locale | Default | Validation/error | Privacy class |
-|---|---|---|---|---|---|---|---|
-| `cloanamount` | Loan Amount | Observed (confirm) | text | Confirm unit/locale | `100000` | Inline error, no silent clamp | Local-only by default |
-| `cloanterm` | Loan Term | Observed (confirm) | text | Confirm unit/locale | `10` | Inline error, no silent clamp | Local-only by default |
-| `cloantermmonth` | Loan Term | Observed (confirm) | text | Confirm unit/locale | `0` | Inline error, no silent clamp | Local-only by default |
-| `cinterestrate` | Interest Rate | Observed (confirm) | text | Confirm unit/locale | `6` | Inline error, no silent clamp | Local-only by default |
-| `ccompound` | Compound | Observed (confirm) | select (Annually (APY), Semi-annually, Quarterly, Monthly (APR), Semi-monthly, Biweekly (+3 more)) | Confirm unit/locale | `Monthly (APR)` | Inline error, no silent clamp | Local-only by default |
-| `cpayback` | Pay Back | Observed (confirm) | select (Every Day, Every Week, Every 2 Weeks, Every Half Month, Every Month, Every Quarter (+2 more)) | Confirm unit/locale | `Every Month` | Inline error, no silent clamp | Local-only by default |
-| `c2loanamount` | Loan Amount | Observed (confirm) | text | Confirm unit/locale | `100000` | Inline error, no silent clamp | Local-only by default |
-| `c2loanterm` | Loan Term | Observed (confirm) | text | Confirm unit/locale | `10` | Inline error, no silent clamp | Local-only by default |
-| `c2loantermmonth` | Loan Term | Observed (confirm) | text | Confirm unit/locale | `0` | Inline error, no silent clamp | Local-only by default |
-| `c2interestrate` | Interest Rate | Observed (confirm) | text | Confirm unit/locale | `6` | Inline error, no silent clamp | Local-only by default |
-| `c2compound` | Compound | Observed (confirm) | select (Annually (APY), Semi-annually, Quarterly, Monthly (APR), Semi-monthly, Biweekly (+3 more)) | Confirm unit/locale | `Annually (APY)` | Inline error, no silent clamp | Local-only by default |
-| `c3loanamount` | PredeterminedDue Amount | Observed (confirm) | text | Confirm unit/locale | `100000` | Inline error, no silent clamp | Local-only by default |
-| `c3loanterm` | Loan Term | Observed (confirm) | text | Confirm unit/locale | `10` | Inline error, no silent clamp | Local-only by default |
-| `c3loantermmonth` | Loan Term | Observed (confirm) | text | Confirm unit/locale | `0` | Inline error, no silent clamp | Local-only by default |
-| `c3interestrate` | Interest Rate | Observed (confirm) | text | Confirm unit/locale | `6` | Inline error, no silent clamp | Local-only by default |
-| `c3compound` | Compound | Observed (confirm) | select (Annually (APY), Semi-annually, Quarterly, Monthly (APR), Semi-monthly, Biweekly (+3 more)) | Confirm unit/locale | `Annually (APY)` | Inline error, no silent clamp | Local-only by default |
+### Mode 1: Amortized Loan (`amortized`)
+| Field ID | Label | Type / Bounds | Default |
+|---|---|---|---|
+| `loanAmount` | Loan Amount ($) | Decimal, `0 < x <= 100,000,000` | `100000` |
+| `termYears` | Loan Term (Years) | Integer, `0 <= x <= 100` | `10` |
+| `termMonths` | Loan Term (Months) | Integer, `0 <= x <= 1199` (total term `1..1200` months) | `0` |
+| `interestRate` | Interest Rate (% APR) | Decimal, `0 <= x <= 100` | `6` |
+| `compounding` | Compounding Frequency | Select: `annually` (1), `semiannually` (2), `quarterly` (4), `monthly` (12), `semimonthly` (24), `biweekly` (26), `weekly` (52), `daily` (365), `continuously` | `monthly` |
+| `payback` | Payment Frequency | Select: `daily` (365), `weekly` (52), `biweekly` (26), `semimonthly` (24), `monthly` (12), `quarterly` (4), `semiannually` (2), `annually` (1) | `monthly` |
 
-- **Modes / solve-for options:** Define explicit modes before coding; do not mix incompatible models silently.
-- **Defaults and assumptions exposed to user:** Expose all assumed rates, constants, periods, or population defaults visibly.
-- **Unit conversion rules:** Preserve significant digits; distinguish exact vs approximate conversions.
-- **Input combinations that are invalid or ambiguous:** Reject zero denominators, non-finite inputs, out-of-range values, and impossible domain combinations with clear inline messages.
+### Mode 2: Deferred Payment Loan (`deferred`)
+| Field ID | Label | Type / Bounds | Default |
+|---|---|---|---|
+| `loanAmount` | Loan Amount ($) | Decimal, `0 < x <= 100,000,000` | `100000` |
+| `termYears` | Loan Term (Years) | Integer, `0 <= x <= 100` | `10` |
+| `termMonths` | Loan Term (Months) | Integer, `0 <= x <= 1199` (total term `1..1200` months) | `0` |
+| `interestRate` | Interest Rate (%) | Decimal, `0 <= x <= 100` | `6` |
+| `compounding` | Compounding Frequency | Same 9 options as Mode 1 | `annually` |
+
+### Mode 3: Bond / Predetermined Due (`bond`)
+| Field ID | Label | Type / Bounds | Default |
+|---|---|---|---|
+| `dueAmount` | Predetermined Amount Due ($) | Decimal, `0 < x <= 100,000,000` | `100000` |
+| `termYears` | Loan Term (Years) | Integer, `0 <= x <= 100` | `10` |
+| `termMonths` | Loan Term (Months) | Integer, `0 <= x <= 1199` (total term `1..1200` months) | `0` |
+| `interestRate` | Interest Rate (%) | Decimal, `0 <= x <= 100` | `6` |
+| `compounding` | Compounding Frequency | Same 9 options as Mode 1 | `annually` |
 
 ## Formula, data, and results
 
-- **Formula/model family and named method:** Individual financial domains: amortization/discounting, exchange rates with source/timestamp, CPI adjustment, sales tax/VAT, debt payoff, depreciation, margin/markup, and budgeting.
-- **Reference headings / topics observed:** Amortized Loan: Paying Back a Fixed Amount Periodically; Results:; Deferred Payment Loan: Paying Back a Lump Sum Due at Maturity; Results:; Bond: Paying Back a Predetermined Amount Due at Loan Maturity; Results:; Amortized Loan: Fixed Amount Paid Periodically; Deferred Payment Loan: Single Lump Sum Due at Loan Maturity
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
-- **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
-- **Jurisdiction, effective date, dataset version:** N/A or model-versioned
-- **Required refresh cadence / event trigger:** On formula/source errata or scheduled review
-- **Intermediate precision:** Double-precision / decimal-safe arithmetic as required by domain; avoid premature rounding.
-- **Rounding and display policy:** Locale-aware formatting with documented decimal places; never display false precision.
-- **Outputs:** Primary numeric result, unit, breakdown/schedule/chart where applicable, and assumption summary.
-- **Assumptions, known limitations and unsupported cases:** Document boundary conditions and out-of-scope inputs explicitly.
-- **Warnings/disclaimers:** Standard assumption and rounding disclosure.
-- **Worked examples:** At least 3–5 reproducible worked examples (ordinary, boundary, and error cases) required before review.
-- **Correction/contact route:** Page-level "Report an issue" link to editorial/calculation triage.
+- **Authoritative primary sources:**
+  - Consumer Financial Protection Bureau (CFPB), Regulation Z (12 CFR Part 1026, Appendix J) — fixed-rate periodic amortization and APR/compounding conventions.
+  - Standard Time Value of Money (TVM) compounding and discounting equations (CFA Institute / Federal Reserve conventions).
+
+### Equations
+Let $r = \text{interestRate} / 100$ and $T = \text{termYears} + \text{termMonths} / 12$.
+- **Effective Annual Rate (EAR):**
+  - Discrete ($c$ compoundings/year): $\text{EAR} = (1 + r/c)^c - 1$
+  - Continuous: $\text{EAR} = e^r - 1$
+- **Amortized Loan:**
+  - Number of payments: $N = \max(1, \text{round}(T \times p))$ where $p$ is payments/year.
+  - Periodic rate: $i = r / p$ when discrete and $c = p$; otherwise $i = (1 + \text{EAR})^{1/p} - 1$.
+  - Periodic payment: $P = L / N$ if $i = 0$, else $P = L \cdot \frac{i(1+i)^N}{(1+i)^N - 1}$.
+  - Total payments $= P \times N$; Total interest $= P \times N - L$.
+- **Deferred Payment Loan:**
+  - Amount due at maturity: $A = L \cdot e^{rT}$ (continuous) or $A = L \cdot (1 + r/c)^{cT}$ (discrete).
+  - Total interest $= A - L$.
+- **Bond (Predetermined Amount Due):**
+  - Present value (initial loan amount): $PV = FV / e^{rT}$ (continuous) or $PV = FV / (1 + r/c)^{cT}$ (discrete).
+  - Total interest $= FV - PV$.
+
+### Worked Examples
+1. **Ordinary (Amortized):** $L = \$100{,}000$, $10\text{ yr } 0\text{ mo}$, $6\%$ APR, Monthly compounding, Monthly payback → $i = 0.005$, $N = 120$, Monthly payment $= \$1{,}110.21$, Total payments $= \$133{,}224.60$, Total interest $= \$33{,}224.60$.
+2. **Ordinary (Deferred Lump Sum):** $L = \$100{,}000$, $10\text{ yr}$, $6\%$, Annually (APY) → Amount due at maturity $= \$179{,}084.77$, Total interest $= \$79{,}084.77$.
+3. **Ordinary (Bond):** $FV = \$100{,}000$, $10\text{ yr}$, $6\%$, Annually (APY) → Present value $= \$55{,}839.48$, Total interest $= \$44{,}160.52$.
+4. **Boundary (0% APR Amortized):** $L = \$24{,}000$, $2\text{ yr}$, $0\%$ APR, Monthly → Monthly payment $= \$1{,}000.00$, Total interest $= \$0.00$.
+5. **Invalid:** `loanAmount = "0"` or `termYears = "0", termMonths = "0"` → Rejected with field-specific inline error.
 
 ## UX and accessibility
 
-- **UX archetype:** `schedule`
-- **Subsection UX guidance:** Show assumptions, compounding/payment timing, and source/effective date for rate- or CPI-dependent tools.
-- **Layout:** Core inputs first, progressive disclosure for optional/advanced fields, accessible result hierarchy.
-- **Mobile behavior:** Single-column reflow, appropriate mobile keyboard hints (`inputmode`), no horizontal scroll.
-- **Keyboard and screen reader behavior:** Semantic `<label>` associations, `aria-describedby` for help/errors, full keyboard operability.
-- **Error and empty states:** Preserve entered values on error; clear inline correction guidance; no destructive reset.
-- **Print/share/export needs:** Print-friendly summary/schedule where helpful; no raw sensitive inputs in shareable URLs.
-- **Optional data/ads/analytics dependencies:** Calculation runs 100% client-side; never blocked by ads, analytics, or network.
-
-## Implementation and quality contract
-
-- **Calculation package/function:** Shared TypeScript engine module under `src/lib/calculators/`
-- **Input/output schema version:** `1.0.0` (draft)
-- **Golden fixtures:** Ordinary, boundary, invalid, locale/unit, and precision test vectors required before merge.
-- **Expression parser constraints (if applicable):** Allowlisted grammar only; no `eval` or arbitrary code execution.
-- **Independent verification:** Hand derivation or authoritative reference cross-check required.
-- **Browser/API/MCP parity cases:** Required if exposed via REST API or MCP in a later milestone.
-- **Performance limits:** Instant client-side evaluation (< 50 ms); bounded input length and iteration counts.
-- **Owner, review date, next review trigger:** Pending assignment.
-
-## AI exposure
-
-- **MCP/API status:** `not-exposed` (pending web engine verification and API/MCP release gate)
-- **Required disambiguation questions:** Clarify units, mode, and jurisdiction/assumptions if exposed to AI clients.
-- **AI-safe input subset:** Strictly schema-validated bounded inputs only.
-- **Structured output fields:** `result`, `unit`, `formulaVersion`, `source`, `assumptions`, `limitations`, `warnings`
-- **Client-specific UI need:** `none` (standard structured output; optional MCP Apps UI later if justified)
-
-## Approval checklist
-
-- [ ] User task and distinct canonical intent confirmed
-- [ ] Formula/source rights and reviewer recorded
-- [ ] Required/optional/conditional fields independently verified
-- [ ] Golden cases and edge behavior approved
-- [ ] Category-specific UX and accessibility reviewed
-- [ ] SEO title/content/link plan approved; no thin/duplicate page
-- [ ] Privacy/risk and AI exposure approved
-- [ ] Refresh owner and correction process assigned
-- [ ] Ready for publication review
+- **UX archetype:** `schedule` with `.mode-picker` for Amortized / Deferred / Bond modes and Annual / Periodic schedule toggle.
+- **Accessibility:** Semantic `<label htmlFor>`, `maxLength={32}`, `aria-invalid`, `aria-describedby`, `aria-live="polite"` on `.answer-panel` only. 100% client-side.

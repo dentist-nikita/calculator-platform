@@ -1,6 +1,6 @@
 # Date Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Others](../README.md)  
 **Subsection:** [Date and Time](README.md)
 
@@ -10,116 +10,69 @@
 - **Display name:** Date Calculator
 - **Primary category / parent navigation:** Others → Date and Time
 - **Code catalog ID:** `date-time`
-- **Lifecycle status:** `draft`
+- **Lifecycle status:** `implemented-local`
 - **Risk tier:** A (deterministic definition — authoritative formula, independent fixtures, units/rounding review)
-- **Supported geography/language:** `en-US` initial target (confirm against decision `D-01` before launch)
-- **Canonical URL:** `/date-calculator.html` (candidate)
+- **Supported geography/language:** `en-US`
+- **Canonical URL:** `/date-calculator.html`
 - **Reference inventory source:** [https://www.calculator.net/date-calculator.html](https://www.calculator.net/date-calculator.html)
-- **Owner / reviewer:** Unassigned (required before implementation/publication)
 
 ## User task and SEO hypothesis
 
-- **Job the user is trying to complete:** Date Calculator task under Others → Date and Time.
+- **Job the user is trying to complete:** Compute the exact calendar duration and business days between two dates, or add/subtract years, months, weeks, and days from a starting date.
 - **Primary query intent hypothesis:** `date calculator`
-- **Related query phrasing / aliases:** To be validated via keyword research before publication
-- **Search evidence and date:** Pending keyword/SERP research (do not treat reference URLs as search-volume evidence)
-- **Title tag / H1 / summary draft:** `Date Calculator` (reference H1: `Date Calculator`; validate with keyword research)
-- **Page content that makes this tool distinct:** Explicit formula explanation, units/assumptions, worked example, edge-case handling, and authoritative source citations.
-- **Internal links:** Home → Others → Date and Time → Date Calculator; related tools in `Date and Time`.
-- **Indexation/canonical policy:** `noindex` until formula review, golden fixtures, accessibility/UX check, and SEO review pass.
-- **Structured data, if appropriate:** `WebApplication` / `SoftwareApplication` only if validated and eligible; omit if not applicable.
+- **Title tag / H1 / summary:** `Date Calculator`
+- **Page content that makes this tool distinct:** Explicit mode separation (duration between dates vs. date offset arithmetic), O(1) weekday/business-day counting, inclusive end-day toggle, and month-end clamping rules.
+- **Internal links:** Home → Other Calculators (`/other-calculator.html`) → Date Calculator (`/date-calculator.html`).
+- **Structured data:** `WebApplication` JSON-LD with free `Offer`.
 
 ## Inputs
 
-> **Reference observation (not final contract):** Fields below were observed on the reference page and must be confirmed against the approved formula and locale before implementation.
-
+### Mode 1: `between` (Days Between Two Dates)
 | Field ID | Label/help | Required condition | Type/range | Unit/locale | Default | Validation/error | Privacy class |
 |---|---|---|---|---|---|---|---|
-| `addendday` | include end day (add 1 day) | Observed (confirm) | checkbox | Confirm unit/locale | `1` | Inline error, no silent clamp | Local-only by default |
-| `useholiday` | Do not count holidays | Observed (confirm) | radio (mode/option selector) | Confirm unit/locale | `0` | Inline error, no silent clamp | Local-only by default |
-| `hdny` | New Year's Day | Observed (confirm) | checkbox | Confirm unit/locale | `1` | Inline error, no silent clamp | Local-only by default |
-| `hdml` | M. L. King Day (US) | Observed (confirm) | checkbox | Confirm unit/locale | `1` | Inline error, no silent clamp | Local-only by default |
-| `hdpd` | President's Day (US) | Observed (confirm) | checkbox | Confirm unit/locale | `1` | Inline error, no silent clamp | Local-only by default |
-| `hdmd` | Memorial Day (US) | Observed (confirm) | checkbox | Confirm unit/locale | `1` | Inline error, no silent clamp | Local-only by default |
-| `hdjd` | Juneteenth Day (US) | Observed (confirm) | checkbox | Confirm unit/locale | `1` | Inline error, no silent clamp | Local-only by default |
-| `hdid` | Independence Day (US) | Observed (confirm) | checkbox | Confirm unit/locale | `1` | Inline error, no silent clamp | Local-only by default |
-| `hdld` | Labor Day (US) | Observed (confirm) | checkbox | Confirm unit/locale | `1` | Inline error, no silent clamp | Local-only by default |
-| `hdcd` | Columbus Day (US) | Observed (confirm) | checkbox | Confirm unit/locale | `1` | Inline error, no silent clamp | Local-only by default |
-| `hdvd` | Veteran's Day (US) | Observed (confirm) | checkbox | Confirm unit/locale | `1` | Inline error, no silent clamp | Local-only by default |
-| `hdtx` | Thanksgiving (US) | Observed (confirm) | checkbox | Confirm unit/locale | `1` | Inline error, no silent clamp | Local-only by default |
-| `hdbf` | Black Friday (US) | Observed (confirm) | checkbox | Confirm unit/locale | `1` | Inline error, no silent clamp | Local-only by default |
-| `hdxe` | Christmas Eve | Observed (confirm) | checkbox | Confirm unit/locale | `1` | Inline error, no silent clamp | Local-only by default |
-| `hdxm` | Christmas | Observed (confirm) | checkbox | Confirm unit/locale | `1` | Inline error, no silent clamp | Local-only by default |
-| `hdne` | New Year's Eve | Observed (confirm) | checkbox | Confirm unit/locale | `1` | Inline error, no silent clamp | Local-only by default |
-| `n0` | Day | Observed (confirm) | text | Confirm unit/locale | Empty | Inline error, no silent clamp | Local-only by default |
-| `m0` | Day | Observed (confirm) | select (--, Jan, Feb, Mar, Apr, May (+7 more)) | Confirm unit/locale | `--` | Inline error, no silent clamp | Local-only by default |
-| `d0` | --JanFebMarAprMayJunJulAugSepOctNovDec | Observed (confirm) | select (--, 1, 2, 3, 4, 5 (+26 more)) | Confirm unit/locale | `--` | Inline error, no silent clamp | Local-only by default |
-| `n1` | --12345678910111213141516171819202122232425262728293031 | Observed (confirm) | text | Confirm unit/locale | Empty | Inline error, no silent clamp | Local-only by default |
-| `m1` | --12345678910111213141516171819202122232425262728293031 | Observed (confirm) | select (--, Jan, Feb, Mar, Apr, May (+7 more)) | Confirm unit/locale | `--` | Inline error, no silent clamp | Local-only by default |
-| `d1` | --JanFebMarAprMayJunJulAugSepOctNovDec | Observed (confirm) | select (--, 1, 2, 3, 4, 5 (+26 more)) | Confirm unit/locale | `--` | Inline error, no silent clamp | Local-only by default |
-| `n2` | --12345678910111213141516171819202122232425262728293031 | Observed (confirm) | text | Confirm unit/locale | Empty | Inline error, no silent clamp | Local-only by default |
-| `m2` | --12345678910111213141516171819202122232425262728293031 | Observed (confirm) | select (--, Jan, Feb, Mar, Apr, May (+7 more)) | Confirm unit/locale | `--` | Inline error, no silent clamp | Local-only by default |
+| `startDate` | Start Date | Always | `YYYY-MM-DD`, `1800-01-01` to `2200-12-31` | Gregorian `en-US` | `2026-01-01` | Max 32 chars, valid calendar date | Local-only |
+| `endDate` | End Date | Always | `YYYY-MM-DD`, `1800-01-01` to `2200-12-31` | Gregorian `en-US` | `2026-12-31` | Max 32 chars, valid calendar date | Local-only |
+| `includeEndDay` | Include end day (+1 day) | Optional | `boolean` | Toggle | `false` | Boolean | Local-only |
 
-- **Modes / solve-for options:** Define explicit modes before coding; do not mix incompatible models silently.
-- **Defaults and assumptions exposed to user:** Expose all assumed rates, constants, periods, or population defaults visibly.
-- **Unit conversion rules:** Preserve significant digits; distinguish exact vs approximate conversions.
-- **Input combinations that are invalid or ambiguous:** Reject zero denominators, non-finite inputs, out-of-range values, and impossible domain combinations with clear inline messages.
+### Mode 2: `add-subtract` (Add or Subtract from a Date)
+| Field ID | Label/help | Required condition | Type/range | Unit/locale | Default | Validation/error | Privacy class |
+|---|---|---|---|---|---|---|---|
+| `baseDate` | Start Date | Always | `YYYY-MM-DD`, `1800-01-01` to `2200-12-31` | Gregorian `en-US` | `2026-01-01` | Max 32 chars, valid calendar date | Local-only |
+| `operation` | Operation | Always | `"add" \| "subtract"` | Mode toggle | `"add"` | Enum | Local-only |
+| `years` | Years | Optional (empty = 0) | Integer `0..1000` | Years | `"0"` | Non-negative integer, max 32 chars | Local-only |
+| `months` | Months | Optional (empty = 0) | Integer `0..12000` | Months | `"1"` | Non-negative integer, max 32 chars | Local-only |
+| `weeks` | Weeks | Optional (empty = 0) | Integer `0..52000` | Weeks | `"0"` | Non-negative integer, max 32 chars | Local-only |
+| `days` | Days | Optional (empty = 0) | Integer `0..365000` | Days | `"0"` | Non-negative integer, max 32 chars | Local-only |
 
 ## Formula, data, and results
 
-- **Formula/model family and named method:** Calendar arithmetic, elapsed durations, IANA timezone conversion with DST, timecard totals, and day/date mapping.
-- **Reference headings / topics observed:** Days Between Two Dates; Add to or Subtract from a Date; History of the Gregorian Calendar; Holidays
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
-- **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
-- **Jurisdiction, effective date, dataset version:** N/A or model-versioned
-- **Required refresh cadence / event trigger:** On formula/source errata or scheduled review
-- **Intermediate precision:** Double-precision / decimal-safe arithmetic as required by domain; avoid premature rounding.
-- **Rounding and display policy:** Locale-aware formatting with documented decimal places; never display false precision.
-- **Outputs:** Primary numeric result, unit, breakdown/schedule/chart where applicable, and assumption summary.
-- **Assumptions, known limitations and unsupported cases:** Document boundary conditions and out-of-scope inputs explicitly.
-- **Warnings/disclaimers:** Standard assumption and rounding disclosure.
-- **Worked examples:** At least 3–5 reproducible worked examples (ordinary, boundary, and error cases) required before review.
-- **Correction/contact route:** Page-level "Report an issue" link to editorial/calculation triage.
+- **Formula/model family:** Proleptic Gregorian calendar arithmetic using UTC date-only timestamps (`86,400,000 ms/day`).
+- **Authoritative primary source(s):** ISO 8601 / Proleptic Gregorian calendar rules.
+- **Derivation/specification:**
+  1. **Between two dates (`between`):**
+     - `rawDays = |UTC(endDate) - UTC(startDate)| / 86,400,000`.
+     - `totalDays = rawDays + (includeEndDay ? 1 : 0)`.
+     - `weeks = Math.floor(totalDays / 7)`, `remainingDays = totalDays % 7`.
+     - `businessDays` (Monday–Friday): $\lfloor \text{totalDays} / 7 \rfloor \times 5$ plus the count of Mon–Fri days in the remaining $\text{totalDays} \bmod 7$ days starting from the earlier date's day of week.
+     - `weekendDays = totalDays - businessDays`.
+  2. **Add/subtract (`add-subtract`):**
+     - Apply signed years and months first (`years * 12 + months`), clamping the day of month to `daysInMonth(targetYear, targetMonth)` (e.g., `2026-01-31` + 1 month = `2026-02-28`).
+     - Then add/subtract `(weeks * 7 + days) * 86,400,000 ms` in UTC.
+- **Worked examples:**
+  1. **Between (ordinary):** `2026-01-01` to `2026-12-31`, `includeEndDay = false` → `364 days` (`52 weeks, 0 days`), `260` weekdays (excluding end day), `104` weekend days. With `includeEndDay = true` → `365 days`, `261` weekdays.
+  2. **Add/subtract (month-end boundary):** `2024-01-31` + `1 month` → `2024-02-29` (Thursday, leap year). `2026-01-31` + `1 month` → `2026-02-28` (Saturday, non-leap year).
+  3. **Same-day boundary:** `2026-06-15` to `2026-06-15`, `includeEndDay = false` → `0 days`, `0` business days.
+  4. **Invalid input:** `startDate = 2025-02-29` → inline error `"Enter a valid calendar date in YYYY-MM-DD format."`
 
 ## UX and accessibility
 
 - **UX archetype:** `date-time`
-- **Subsection UX guidance:** Clearly show inclusive/exclusive endpoint choice, timezone and UTC offset, DST edge-case handling, and date format.
-- **Layout:** Core inputs first, progressive disclosure for optional/advanced fields, accessible result hierarchy.
-- **Mobile behavior:** Single-column reflow, appropriate mobile keyboard hints (`inputmode`), no horizontal scroll.
-- **Keyboard and screen reader behavior:** Semantic `<label>` associations, `aria-describedby` for help/errors, full keyboard operability.
-- **Error and empty states:** Preserve entered values on error; clear inline correction guidance; no destructive reset.
-- **Print/share/export needs:** Print-friendly summary/schedule where helpful; no raw sensitive inputs in shareable URLs.
-- **Optional data/ads/analytics dependencies:** Calculation runs 100% client-side; never blocked by ads, analytics, or network.
+- **Keyboard and screen reader behavior:** Semantic `<label htmlFor>`, `maxLength={32}`, `aria-invalid`, `aria-describedby` on all inputs; `aria-live="polite"` on `.answer-panel` only.
+- **Optional data/ads/analytics dependencies:** 100% client-side in browser.
 
 ## Implementation and quality contract
 
-- **Calculation package/function:** Shared TypeScript engine module under `src/lib/calculators/`
-- **Input/output schema version:** `1.0.0` (draft)
-- **Golden fixtures:** Ordinary, boundary, invalid, locale/unit, and precision test vectors required before merge.
-- **Expression parser constraints (if applicable):** Allowlisted grammar only; no `eval` or arbitrary code execution.
-- **Independent verification:** Hand derivation or authoritative reference cross-check required.
-- **Browser/API/MCP parity cases:** Required if exposed via REST API or MCP in a later milestone.
-- **Performance limits:** Instant client-side evaluation (< 50 ms); bounded input length and iteration counts.
-- **Owner, review date, next review trigger:** Pending assignment.
-
-## AI exposure
-
-- **MCP/API status:** `not-exposed` (pending web engine verification and API/MCP release gate)
-- **Required disambiguation questions:** Clarify units, mode, and jurisdiction/assumptions if exposed to AI clients.
-- **AI-safe input subset:** Strictly schema-validated bounded inputs only.
-- **Structured output fields:** `result`, `unit`, `formulaVersion`, `source`, `assumptions`, `limitations`, `warnings`
-- **Client-specific UI need:** `none` (standard structured output; optional MCP Apps UI later if justified)
-
-## Approval checklist
-
-- [ ] User task and distinct canonical intent confirmed
-- [ ] Formula/source rights and reviewer recorded
-- [ ] Required/optional/conditional fields independently verified
-- [ ] Golden cases and edge behavior approved
-- [ ] Category-specific UX and accessibility reviewed
-- [ ] SEO title/content/link plan approved; no thin/duplicate page
-- [ ] Privacy/risk and AI exposure approved
-- [ ] Refresh owner and correction process assigned
-- [ ] Ready for publication review
+- **Engine:** `src/lib/calculators/date.ts`
+- **Tests:** `src/lib/calculators/date.test.ts`
+- **UI:** `src/components/date-calculator.tsx`
+- **Page:** `src/app/date-calculator.html/page.tsx`

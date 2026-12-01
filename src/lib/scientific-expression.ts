@@ -1,4 +1,5 @@
 export type AngleMode = "deg" | "rad";
+export type ExpressionContext = { ans?: number };
 
 type Token = { type: "number" | "identifier" | "operator" | "left" | "right" | "comma"; value: string };
 
@@ -53,6 +54,18 @@ function checked(value: number): number {
   return value;
 }
 
+function factorial(value: number): number {
+  if (!Number.isInteger(value) || value < 0) {
+    throw new Error("Factorial requires a non-negative integer.");
+  }
+  if (value > 170) {
+    throw new Error("Factorial is supported for integers up to 170.");
+  }
+  let result = 1;
+  for (let i = 2; i <= value; i++) result *= i;
+  return result;
+}
+
 type MathFunction = { min: number; max: number; run: (args: number[]) => number };
 
 function makeFunctions(mode: AngleMode): Record<string, MathFunction> {
@@ -66,6 +79,8 @@ function makeFunctions(mode: AngleMode): Record<string, MathFunction> {
     acos: { min: 1, max: 1, run: ([x]) => fromRadians(Math.acos(x)) },
     atan: { min: 1, max: 1, run: ([x]) => fromRadians(Math.atan(x)) },
     sqrt: { min: 1, max: 1, run: ([x]) => Math.sqrt(x) },
+    cbrt: { min: 1, max: 1, run: ([x]) => Math.cbrt(x) },
+    fact: { min: 1, max: 1, run: ([x]) => factorial(x) },
     abs: { min: 1, max: 1, run: ([x]) => Math.abs(x) },
     ln: { min: 1, max: 1, run: ([x]) => Math.log(x) },
     log: { min: 1, max: 1, run: ([x]) => Math.log10(x) },
@@ -84,8 +99,11 @@ class ExpressionParser {
   private nesting = 0;
   private readonly functions: Record<string, MathFunction>;
 
-  constructor(private readonly tokens: Token[], mode: AngleMode) {
+  private readonly ans: number;
+
+  constructor(private readonly tokens: Token[], mode: AngleMode, context?: ExpressionContext) {
     this.functions = makeFunctions(mode);
+    this.ans = context?.ans ?? 0;
   }
 
   parse(): number {
@@ -161,6 +179,7 @@ class ExpressionParser {
       this.position++;
       if (number.value === "pi") return Math.PI;
       if (number.value === "e") return Math.E;
+      if (number.value === "ans") return checked(this.ans);
       const fn = this.functions[number.value];
       if (!fn) throw new Error(`Unknown function or constant: ${number.value}`);
       this.require("left");
@@ -182,6 +201,6 @@ class ExpressionParser {
   }
 }
 
-export function evaluateScientificExpression(expression: string, mode: AngleMode): number {
-  return new ExpressionParser(tokenize(expression), mode).parse();
+export function evaluateScientificExpression(expression: string, mode: AngleMode, context?: ExpressionContext): number {
+  return new ExpressionParser(tokenize(expression), mode, context).parse();
 }

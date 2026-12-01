@@ -1,6 +1,6 @@
 # Age Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Others](../README.md)  
 **Subsection:** [Date and Time](README.md)
 
@@ -10,91 +10,61 @@
 - **Display name:** Age Calculator
 - **Primary category / parent navigation:** Others → Date and Time
 - **Code catalog ID:** `date-time`
-- **Lifecycle status:** `draft`
+- **Lifecycle status:** `implemented-local`
 - **Risk tier:** A (deterministic definition — authoritative formula, independent fixtures, units/rounding review)
-- **Supported geography/language:** `en-US` initial target (confirm against decision `D-01` before launch)
-- **Canonical URL:** `/age-calculator.html` (candidate)
+- **Supported geography/language:** `en-US`
+- **Canonical URL:** `/age-calculator.html`
 - **Reference inventory source:** [https://www.calculator.net/age-calculator.html](https://www.calculator.net/age-calculator.html)
-- **Owner / reviewer:** Unassigned (required before implementation/publication)
 
 ## User task and SEO hypothesis
 
-- **Job the user is trying to complete:** Age Calculator task under Others → Date and Time.
+- **Job the user is trying to complete:** Calculate exact chronological age in years, months, and days between a date of birth and a target date, plus total elapsed months, weeks, days, hours, and countdown to the next birthday.
 - **Primary query intent hypothesis:** `age calculator`
-- **Related query phrasing / aliases:** To be validated via keyword research before publication
-- **Search evidence and date:** Pending keyword/SERP research (do not treat reference URLs as search-volume evidence)
-- **Title tag / H1 / summary draft:** `Age Calculator` (reference H1: `Age Calculator`; validate with keyword research)
-- **Page content that makes this tool distinct:** Explicit formula explanation, units/assumptions, worked example, edge-case handling, and authoritative source citations.
-- **Internal links:** Home → Others → Date and Time → Age Calculator; related tools in `Date and Time`.
-- **Indexation/canonical policy:** `noindex` until formula review, golden fixtures, accessibility/UX check, and SEO review pass.
-- **Structured data, if appropriate:** `WebApplication` / `SoftwareApplication` only if validated and eligible; omit if not applicable.
+- **Title tag / H1 / summary:** `Age Calculator`
+- **Page content that makes this tool distinct:** Explicit Gregorian calendar age algorithm, leap-year (Feb 29) and month-end clamping rules, worked examples, and 100% client-side calculation.
+- **Internal links:** Home → Other Calculators (`/other-calculator.html`) → Age Calculator (`/age-calculator.html`).
+- **Structured data:** `WebApplication` JSON-LD with free `Offer`.
 
 ## Inputs
 
 | Field ID | Label/help | Required condition | Type/range | Unit/locale | Default | Validation/error | Privacy class |
 |---|---|---|---|---|---|---|---|
-| *TBD* | *No standard form inputs detected on reference page; confirm against formula* | Always / conditional | Bounded numeric / enum | Explicit unit & locale | Explicit or empty | Inline field error, no silent clamping | Local-only by default |
-
-- **Modes / solve-for options:** Define explicit modes before coding; do not mix incompatible models silently.
-- **Defaults and assumptions exposed to user:** Expose all assumed rates, constants, periods, or population defaults visibly.
-- **Unit conversion rules:** Preserve significant digits; distinguish exact vs approximate conversions.
-- **Input combinations that are invalid or ambiguous:** Reject zero denominators, non-finite inputs, out-of-range values, and impossible domain combinations with clear inline messages.
+| `birthDate` | Date of Birth | Always | `YYYY-MM-DD`, `1800-01-01` to `2200-12-31` | Gregorian `en-US` | `1995-06-15` | Max 32 chars, valid calendar date; must be `<= asOfDate` | Local-only |
+| `asOfDate` | Age at the Date of | Always | `YYYY-MM-DD`, `1800-01-01` to `2200-12-31` | Gregorian `en-US` | Today (local) | Max 32 chars, valid calendar date; must be `>= birthDate` | Local-only |
 
 ## Formula, data, and results
 
-- **Formula/model family and named method:** Calendar arithmetic, elapsed durations, IANA timezone conversion with DST, timecard totals, and day/date mapping.
-- **Reference headings / topics observed:** None captured
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
-- **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
-- **Jurisdiction, effective date, dataset version:** N/A or model-versioned
-- **Required refresh cadence / event trigger:** On formula/source errata or scheduled review
-- **Intermediate precision:** Double-precision / decimal-safe arithmetic as required by domain; avoid premature rounding.
-- **Rounding and display policy:** Locale-aware formatting with documented decimal places; never display false precision.
-- **Outputs:** Primary numeric result, unit, breakdown/schedule/chart where applicable, and assumption summary.
-- **Assumptions, known limitations and unsupported cases:** Document boundary conditions and out-of-scope inputs explicitly.
-- **Warnings/disclaimers:** Standard assumption and rounding disclosure.
-- **Worked examples:** At least 3–5 reproducible worked examples (ordinary, boundary, and error cases) required before review.
-- **Correction/contact route:** Page-level "Report an issue" link to editorial/calculation triage.
+- **Formula/model family:** Proleptic Gregorian calendar arithmetic using UTC date-only timestamps (`86,400,000 ms/day`) to avoid Daylight Saving Time (DST) drift.
+- **Authoritative primary source(s):** ISO 8601 / Proleptic Gregorian calendar rules (NIST / US Naval Observatory calendar standards).
+- **Derivation/specification:**
+  1. **Leap year rule:** A year $Y$ is a leap year if $(Y \bmod 4 = 0 \land Y \bmod 100 \neq 0) \lor (Y \bmod 400 = 0)$.
+  2. **Exact calendar age `(years, months, days)`:**
+     - Find the largest non-negative integer $M_{\text{total}}$ such that adding $M_{\text{total}}$ calendar months to `birthDate` (clamping the day of month to $\text{daysInMonth}(Y_{\text{target}}, M_{\text{target}})$) produces a date $\le \text{asOfDate}$.
+     - $\text{years} = \lfloor M_{\text{total}} / 12 \rfloor$, $\text{months} = M_{\text{total}} \bmod 12$.
+     - $\text{days}$ is the exact UTC day difference between that clamped anniversary date and `asOfDate`.
+  3. **Elapsed totals:**
+     - `totalDays` = $(\text{UTC}(\text{asOfDate}) - \text{UTC}(\text{birthDate})) / 86{,}400{,}000$.
+     - `totalMonths` = $M_{\text{total}}$ (with `days` remainder).
+     - `totalWeeks` = $\lfloor \text{totalDays} / 7 \rfloor$ (with $\text{totalDays} \bmod 7$ remaining days).
+     - `totalHours` = $\text{totalDays} \times 24$.
+  4. **Next birthday countdown:**
+     - If `months === 0 && days === 0`, `daysUntilNextBirthday = 0` (birthday is today).
+     - Otherwise, find the next occurrence of `(birthMonth, birthDay)` strictly after `asOfDate`, clamping Feb 29 to Feb 28 in non-leap years.
+- **Worked examples:**
+  1. **Ordinary:** `birthDate = 1995-06-15`, `asOfDate = 2026-12-01` → `31 years, 5 months, 16 days` (`377 months, 16 days`; `11,492 days`; `1,641 weeks, 5 days`; `275,808 hours`; next birthday `2027-06-15` in `196 days`).
+  2. **Leap-year (Feb 29) & month-end boundary:** `birthDate = 2000-02-29`, `asOfDate = 2025-02-28` → `25 years, 0 months, 0 days` (observed Feb 28 in non-leap year 2025; `9,131 days`). On `2024-02-29` → `24 years, 0 months, 0 days`.
+  3. **Same-day boundary:** `birthDate = 2020-05-10`, `asOfDate = 2020-05-10` → `0 years, 0 months, 0 days`, `0 days`, `daysUntilNextBirthday = 0`.
+  4. **Invalid input:** `birthDate = 2026-05-01`, `asOfDate = 2026-04-01` → inline error on `asOfDate`: `"Age-at date must be on or after the date of birth."`
 
 ## UX and accessibility
 
 - **UX archetype:** `date-time`
-- **Subsection UX guidance:** Clearly show inclusive/exclusive endpoint choice, timezone and UTC offset, DST edge-case handling, and date format.
-- **Layout:** Core inputs first, progressive disclosure for optional/advanced fields, accessible result hierarchy.
-- **Mobile behavior:** Single-column reflow, appropriate mobile keyboard hints (`inputmode`), no horizontal scroll.
-- **Keyboard and screen reader behavior:** Semantic `<label>` associations, `aria-describedby` for help/errors, full keyboard operability.
-- **Error and empty states:** Preserve entered values on error; clear inline correction guidance; no destructive reset.
-- **Print/share/export needs:** Print-friendly summary/schedule where helpful; no raw sensitive inputs in shareable URLs.
-- **Optional data/ads/analytics dependencies:** Calculation runs 100% client-side; never blocked by ads, analytics, or network.
+- **Keyboard and screen reader behavior:** Semantic `<label htmlFor>`, `maxLength={32}`, `aria-invalid`, `aria-describedby` on all inputs; `aria-live="polite"` on `.answer-panel` only.
+- **Optional data/ads/analytics dependencies:** 100% client-side in browser.
 
 ## Implementation and quality contract
 
-- **Calculation package/function:** Shared TypeScript engine module under `src/lib/calculators/`
-- **Input/output schema version:** `1.0.0` (draft)
-- **Golden fixtures:** Ordinary, boundary, invalid, locale/unit, and precision test vectors required before merge.
-- **Expression parser constraints (if applicable):** Allowlisted grammar only; no `eval` or arbitrary code execution.
-- **Independent verification:** Hand derivation or authoritative reference cross-check required.
-- **Browser/API/MCP parity cases:** Required if exposed via REST API or MCP in a later milestone.
-- **Performance limits:** Instant client-side evaluation (< 50 ms); bounded input length and iteration counts.
-- **Owner, review date, next review trigger:** Pending assignment.
-
-## AI exposure
-
-- **MCP/API status:** `not-exposed` (pending web engine verification and API/MCP release gate)
-- **Required disambiguation questions:** Clarify units, mode, and jurisdiction/assumptions if exposed to AI clients.
-- **AI-safe input subset:** Strictly schema-validated bounded inputs only.
-- **Structured output fields:** `result`, `unit`, `formulaVersion`, `source`, `assumptions`, `limitations`, `warnings`
-- **Client-specific UI need:** `none` (standard structured output; optional MCP Apps UI later if justified)
-
-## Approval checklist
-
-- [ ] User task and distinct canonical intent confirmed
-- [ ] Formula/source rights and reviewer recorded
-- [ ] Required/optional/conditional fields independently verified
-- [ ] Golden cases and edge behavior approved
-- [ ] Category-specific UX and accessibility reviewed
-- [ ] SEO title/content/link plan approved; no thin/duplicate page
-- [ ] Privacy/risk and AI exposure approved
-- [ ] Refresh owner and correction process assigned
-- [ ] Ready for publication review
+- **Engine:** `src/lib/calculators/age.ts`
+- **Tests:** `src/lib/calculators/age.test.ts`
+- **UI:** `src/components/age-calculator.tsx`
+- **Page:** `src/app/age-calculator.html/page.tsx`

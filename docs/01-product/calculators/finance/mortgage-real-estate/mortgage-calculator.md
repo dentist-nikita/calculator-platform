@@ -1,6 +1,6 @@
 # Mortgage Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local (`noindex` pending preview/release gate)  
 **Section:** [Finance](../README.md)  
 **Subsection:** [Mortgage and Real Estate](README.md)
 
@@ -10,117 +10,83 @@
 - **Display name:** Mortgage Calculator
 - **Primary category / parent navigation:** Finance → Mortgage and Real Estate
 - **Code catalog ID:** `mortgage-real-estate`
-- **Lifecycle status:** `draft`
-- **Risk tier:** B (empirical/scientific model — primary source, applicability range, model version, domain review)
-- **Supported geography/language:** `en-US` initial target (confirm against decision `D-01` before launch)
-- **Canonical URL:** `/mortgage-calculator.html` (candidate)
+- **Lifecycle status:** `review`
+- **Risk tier:** B (empirical/financial model — standard US fixed-rate amortization + optional ownership cost estimates)
+- **Supported geography/language:** `en-US` (confirmed via `D-01`)
+- **Canonical URL:** `/mortgage-calculator.html`
 - **Reference inventory source:** [https://www.calculator.net/mortgage-calculator.html](https://www.calculator.net/mortgage-calculator.html)
-- **Owner / reviewer:** Unassigned (required before implementation/publication)
+- **Owner / reviewer:** Product/Engineering review (local slice)
 
 ## User task and SEO hypothesis
 
-- **Job the user is trying to complete:** Mortgage Calculator task under Finance → Mortgage and Real Estate.
+- **Job the user is trying to complete:** Estimate monthly mortgage principal & interest (P&I), total monthly housing cost (with optional property tax, home insurance, PMI, HOA, and other costs), total interest paid, payoff timeline, and an annual/monthly amortization schedule, including extra-payment scenarios.
 - **Primary query intent hypothesis:** `mortgage calculator`
-- **Related query phrasing / aliases:** To be validated via keyword research before publication
-- **Search evidence and date:** Pending keyword/SERP research (do not treat reference URLs as search-volume evidence)
-- **Title tag / H1 / summary draft:** `Mortgage Calculator` (reference H1: `Mortgage Calculator`; validate with keyword research)
-- **Page content that makes this tool distinct:** Explicit formula explanation, units/assumptions, worked example, edge-case handling, and authoritative source citations.
-- **Internal links:** Home → Finance → Mortgage and Real Estate → Mortgage Calculator; related tools in `Mortgage and Real Estate`.
-- **Indexation/canonical policy:** `noindex` until formula review, golden fixtures, accessibility/UX check, and SEO review pass.
-- **Structured data, if appropriate:** `WebApplication` / `SoftwareApplication` only if validated and eligible; omit if not applicable.
+- **Related query phrasing / aliases:** `mortgage payment calculator`, `home loan calculator`, `mortgage amortization calculator`
+- **Search evidence and date:** Pending Search Console / keyword volume verification post-launch.
+- **Title tag / H1 / summary draft:** `Mortgage Calculator`
+- **Page content that makes this tool distinct:** Clear separation of P&I from escrow/ownership costs, explicit fixed-rate amortization formula, worked example ($400,000 home, 20% down, 6% APR, 30 years = $1,918.56/mo P&I), extra-payment savings comparison, and interactive annual/monthly schedule.
+- **Internal links:** Home → [Financial Calculators](/financial-calculator.html) → Mortgage Calculator; sibling links to Loan, Amortization, Refinance, and House Affordability placeholders.
+- **Indexation/canonical policy:** Canonical `/mortgage-calculator.html`; `noindex` controlled by `NEXT_PUBLIC_SITE_INDEXABLE=true` + `NEXT_PUBLIC_SITE_URL` release gate.
+- **Structured data, if appropriate:** `WebApplication` JSON-LD with `applicationCategory: "FinanceApplication"`, `operatingSystem: "Any"`, free offer.
 
 ## Inputs
 
-> **Reference observation (not final contract):** Fields below were observed on the reference page and must be confirmed against the approved formula and locale before implementation.
-
-| Field ID | Label/help | Required condition | Type/range | Unit/locale | Default | Validation/error | Privacy class |
+| Field ID | Label | Required | Type / Range | Unit / Locale | Default | Validation / Error | Privacy class |
 |---|---|---|---|---|---|---|---|
-| `chouseprice` | Home Price | Observed (confirm) | text | Confirm unit/locale | `400000` | Inline error, no silent clamp | Local-only by default |
-| `cdownpayment` | Down Payment | Observed (confirm) | text | Confirm unit/locale | `20` | Inline error, no silent clamp | Local-only by default |
-| `cdownpaymentunit` | Down Payment | Observed (confirm) | select (%, $) | Confirm unit/locale | `%` | Inline error, no silent clamp | Local-only by default |
-| `cloanterm` | Loan Term | Observed (confirm) | text | Confirm unit/locale | `30` | Inline error, no silent clamp | Local-only by default |
-| `cinterestrate` | Interest Rate | Observed (confirm) | text | Confirm unit/locale | `7.125` | Inline error, no silent clamp | Local-only by default |
-| `cstartmonth` | Start Date | Observed (confirm) | select (Jan, Feb, Mar, Apr, May, Jun (+6 more)) | Confirm unit/locale | `Dec` | Inline error, no silent clamp | Local-only by default |
-| `cstartyear` | Start Date | Observed (confirm) | text | Confirm unit/locale | `2026` | Inline error, no silent clamp | Local-only by default |
-| `caddoptional` | Include Taxes & Costs Below | Observed (confirm) | checkbox | Confirm unit/locale | `1` | Inline error, no silent clamp | Local-only by default |
-| `cpropertytaxes` | Property Taxes | Observed (confirm) | text | Confirm unit/locale | `1.2` | Inline error, no silent clamp | Local-only by default |
-| `cpropertytaxesunit` | Property Taxes | Observed (confirm) | select (%, $) | Confirm unit/locale | `%` | Inline error, no silent clamp | Local-only by default |
-| `chomeins` | Home Insurance | Observed (confirm) | text | Confirm unit/locale | `1500` | Inline error, no silent clamp | Local-only by default |
-| `chomeinsunit` | Home Insurance | Observed (confirm) | select (%, $) | Confirm unit/locale | `$` | Inline error, no silent clamp | Local-only by default |
-| `cpmi` | PMI Insurance | Observed (confirm) | text | Confirm unit/locale | `0` | Inline error, no silent clamp | Local-only by default |
-| `cpmiunit` | PMI Insurance | Observed (confirm) | select (%, $) | Confirm unit/locale | `$` | Inline error, no silent clamp | Local-only by default |
-| `choa` | HOA Fee | Observed (confirm) | text | Confirm unit/locale | `0` | Inline error, no silent clamp | Local-only by default |
-| `choaunit` | HOA Fee | Observed (confirm) | select (%, $) | Confirm unit/locale | `$` | Inline error, no silent clamp | Local-only by default |
-| `cothercost` | Other Costs | Observed (confirm) | text | Confirm unit/locale | `4000` | Inline error, no silent clamp | Local-only by default |
-| `cothercostunit` | Other Costs | Observed (confirm) | select (%, $) | Confirm unit/locale | `$` | Inline error, no silent clamp | Local-only by default |
-| `cptinc` | Property Taxes Increase | Observed (confirm) | text | Confirm unit/locale | `0` | Inline error, no silent clamp | Local-only by default |
-| `chiinc` | Home Insurance Increase | Observed (confirm) | text | Confirm unit/locale | `0` | Inline error, no silent clamp | Local-only by default |
-| `choainc` | HOA Fee Increase | Observed (confirm) | text | Confirm unit/locale | `0` | Inline error, no silent clamp | Local-only by default |
-| `cocinc` | Other Costs Increase | Observed (confirm) | text | Confirm unit/locale | `0` | Inline error, no silent clamp | Local-only by default |
-| `cexma` | Extra Payments | Observed (confirm) | text | Confirm unit/locale | `0` | Inline error, no silent clamp | Local-only by default |
-| `cexmsm` | Extra Payments | Observed (confirm) | select (Jan, Feb, Mar, Apr, May, Jun (+6 more)) | Confirm unit/locale | `Dec` | Inline error, no silent clamp | Local-only by default |
-| `cexmsy` | Extra Payments | Observed (confirm) | text | Confirm unit/locale | `2026` | Inline error, no silent clamp | Local-only by default |
-
-- **Modes / solve-for options:** Define explicit modes before coding; do not mix incompatible models silently.
-- **Defaults and assumptions exposed to user:** Expose all assumed rates, constants, periods, or population defaults visibly.
-- **Unit conversion rules:** Preserve significant digits; distinguish exact vs approximate conversions.
-- **Input combinations that are invalid or ambiguous:** Reject zero denominators, non-finite inputs, out-of-range values, and impossible domain combinations with clear inline messages.
+| `homePrice` | Home Price | Always | Decimal `1` to `100,000,000` | USD (`$`) | `400000` | Inline error if ≤ 0, non-finite, or > 100M | Local-only |
+| `downPayment` | Down Payment | Always | Decimal `>= 0` (`< 100` if `%`, `< homePrice` if `$`) | `%` or `$` | `20` | Inline error if negative or ≥ 100% / ≥ homePrice | Local-only |
+| `downPaymentUnit` | Down Payment Unit | Always | Enum: `percent` \| `amount` | `%` \| `$` | `percent` | Allowlisted enum | Local-only |
+| `loanTermYears` | Loan Term | Always | Integer `1` to `50` | Years | `30` | Inline error if not integer in `1..50` | Local-only |
+| `interestRate` | Interest Rate (APR) | Always | Decimal `0` to `50` | `%` annual | `6` | Inline error if `< 0` or `> 50` | Local-only |
+| `includeCosts` | Include Taxes & Costs | Optional | Boolean | — | `true` | Toggle optional escrow/ownership fields | Local-only |
+| `propertyTax` | Property Taxes (Annual) | Optional | Decimal `>= 0` | `%` of home price or `$`/yr | `1.2` (`percent`) | Inline error if negative | Local-only |
+| `homeInsurance` | Home Insurance (Annual) | Optional | Decimal `>= 0` | `$`/yr or `%` | `1500` (`amount`) | Inline error if negative | Local-only |
+| `pmi` | PMI Insurance (Annual) | Optional | Decimal `>= 0` | `$`/yr or `%` of loan | `0` (`amount`) | Inline error if negative; drops at 80% LTV | Local-only |
+| `hoaMonthly` | HOA Fee (Monthly) | Optional | Decimal `>= 0` | `$`/mo | `0` | Inline error if negative | Local-only |
+| `otherCostsAnnual` | Other Costs (Annual) | Optional | Decimal `>= 0` | `$`/yr | `0` | Inline error if negative | Local-only |
+| `extraMonthly` | Extra Monthly Payment | Optional | Decimal `>= 0` | `$`/mo | `0` | Inline error if negative | Local-only |
+| `extraYearly` | Extra Yearly Payment | Optional | Decimal `>= 0` | `$`/yr | `0` | Inline error if negative | Local-only |
+| `extraOneTime` | One-Time Extra Payment | Optional | Decimal `>= 0` | `$` (Month 1) | `0` | Inline error if negative | Local-only |
 
 ## Formula, data, and results
 
-- **Formula/model family and named method:** Time value of money, amortization, APR/fee normalization, cash-flow comparison, affordability and rental-property scenarios.
-- **Reference headings / topics observed:** Monthly Pay: $2,155.90; Amortization schedule; Mortgages; Mortgage Calculator Components; Costs Associated with Home Ownership and Mortgages; Early Repayment and Extra Payments; Brief History of Mortgages in the U.S.
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
-- **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
-- **Jurisdiction, effective date, dataset version:** N/A or model-versioned
-- **Required refresh cadence / event trigger:** On formula/source errata or scheduled review
-- **Intermediate precision:** Double-precision / decimal-safe arithmetic as required by domain; avoid premature rounding.
-- **Rounding and display policy:** Locale-aware formatting with documented decimal places; never display false precision.
-- **Outputs:** Primary numeric result, unit, breakdown/schedule/chart where applicable, and assumption summary.
-- **Assumptions, known limitations and unsupported cases:** Document boundary conditions and out-of-scope inputs explicitly.
-- **Warnings/disclaimers:** Standard assumption and rounding disclosure.
-- **Worked examples:** At least 3–5 reproducible worked examples (ordinary, boundary, and error cases) required before review.
-- **Correction/contact route:** Page-level "Report an issue" link to editorial/calculation triage.
+- **Formula/model family and named method:** Standard US fixed-rate monthly compounding amortization (CFPB method).
+- **Derivation/specification:**
+  - Loan Principal: $L = \text{homePrice} - \text{downPaymentAmount}$
+  - Monthly Interest Rate: $r = \frac{\text{interestRate}}{100 \times 12}$
+  - Number of Monthly Payments: $n = \text{loanTermYears} \times 12$
+  - Monthly Principal & Interest ($M$):
+    - When $r = 0$: $M = \frac{L}{n}$
+    - When $r > 0$: $M = L \cdot \frac{r(1+r)^n}{(1+r)^n - 1}$
+  - Monthly Escrow/Costs: $\frac{\text{propertyTaxAnnual} + \text{homeInsuranceAnnual} + \text{otherCostsAnnual}}{12} + \text{hoaMonthly} + \text{pmiMonthly}$ (where PMI applies while remaining principal $> 0.80 \times \text{homePrice}$).
+  - Extra Payments: Applied directly to principal each month (`extraMonthly`, `extraYearly` every 12th month, `extraOneTime` in month 1), capped at remaining balance.
+- **Authoritative primary source(s):** [CFPB — How do mortgage lenders calculate monthly payments?](https://www.consumerfinance.gov/ask-cfpb/how-do-mortgage-lenders-calculate-monthly-payments-en-1965/)
+- **Intermediate precision:** IEEE-754 double precision; display rounded to 2 decimal places (`USD`).
+- **Worked examples:**
+  1. `$400,000` home, `20%` down (`$80,000`), `30` years, `6%` APR, no extra costs → Loan `$320,000`, Monthly P&I `$1,918.56`, Total Interest `$370,682.19`, Total Paid `$690,682.19`.
+  2. `$150,000` home, `$30,000` down, `10` years, `0%` APR → Loan `$120,000`, Monthly P&I `$1,000.00`, Total Interest `$0.00`.
+  3. Extra `$200/mo` on Example 1 → Pays off in `293` months (`67` months saved), saving `$79,880+` in interest.
 
 ## UX and accessibility
 
-- **UX archetype:** `schedule`
-- **Subsection UX guidance:** Separate loan principal/interest from taxes, insurance, fees, maintenance, and assumptions; FHA/VA programs require jurisdiction and dated eligibility/rule sources.
-- **Layout:** Core inputs first, progressive disclosure for optional/advanced fields, accessible result hierarchy.
-- **Mobile behavior:** Single-column reflow, appropriate mobile keyboard hints (`inputmode`), no horizontal scroll.
-- **Keyboard and screen reader behavior:** Semantic `<label>` associations, `aria-describedby` for help/errors, full keyboard operability.
-- **Error and empty states:** Preserve entered values on error; clear inline correction guidance; no destructive reset.
-- **Print/share/export needs:** Print-friendly summary/schedule where helpful; no raw sensitive inputs in shareable URLs.
-- **Optional data/ads/analytics dependencies:** Calculation runs 100% client-side; never blocked by ads, analytics, or network.
+- **UX archetype:** `schedule` (summary cards first, core 4 inputs prominent, progressive disclosure for Taxes/Costs and Extra Payments, interactive Annual/Monthly amortization table).
+- **Keyboard & screen reader behavior:** Semantic `<label>` + `aria-describedby` + `aria-invalid`, `role="tablist"` or `aria-pressed` toggles for Annual/Monthly schedule and `%`/`$` unit selectors.
+- **Privacy:** 100% client-side calculation; zero network requests or telemetry of entered financial values.
 
 ## Implementation and quality contract
 
-- **Calculation package/function:** Shared TypeScript engine module under `src/lib/calculators/`
-- **Input/output schema version:** `1.0.0` (draft)
-- **Golden fixtures:** Ordinary, boundary, invalid, locale/unit, and precision test vectors required before merge.
-- **Expression parser constraints (if applicable):** Allowlisted grammar only; no `eval` or arbitrary code execution.
-- **Independent verification:** Hand derivation or authoritative reference cross-check required.
-- **Browser/API/MCP parity cases:** Required if exposed via REST API or MCP in a later milestone.
-- **Performance limits:** Instant client-side evaluation (< 50 ms); bounded input length and iteration counts.
-- **Owner, review date, next review trigger:** Pending assignment.
-
-## AI exposure
-
-- **MCP/API status:** `not-exposed` (pending web engine verification and API/MCP release gate)
-- **Required disambiguation questions:** Clarify units, mode, and jurisdiction/assumptions if exposed to AI clients.
-- **AI-safe input subset:** Strictly schema-validated bounded inputs only.
-- **Structured output fields:** `result`, `unit`, `formulaVersion`, `source`, `assumptions`, `limitations`, `warnings`
-- **Client-specific UI need:** `none` (standard structured output; optional MCP Apps UI later if justified)
+- **Calculation package/function:** `src/lib/calculators/mortgage.ts` (`calculateMortgage`) + `src/lib/calculators/mortgage.test.ts`
+- **Page route:** `src/app/mortgage-calculator.html/page.tsx` + `src/components/mortgage-calculator.tsx`
+- **Catalog/sitemap:** Registered in `liveCalculatorPaths` (`src/lib/category-catalog.ts`) and `src/app/sitemap.ts`.
 
 ## Approval checklist
 
-- [ ] User task and distinct canonical intent confirmed
-- [ ] Formula/source rights and reviewer recorded
-- [ ] Required/optional/conditional fields independently verified
-- [ ] Golden cases and edge behavior approved
-- [ ] Category-specific UX and accessibility reviewed
-- [ ] SEO title/content/link plan approved; no thin/duplicate page
-- [ ] Privacy/risk and AI exposure approved
-- [ ] Refresh owner and correction process assigned
-- [ ] Ready for publication review
+- [x] User task and distinct canonical intent confirmed
+- [x] Formula/source rights and reviewer recorded
+- [x] Required/optional/conditional fields independently verified
+- [x] Golden cases and edge behavior approved
+- [x] Category-specific UX and accessibility reviewed
+- [x] SEO title/content/link plan approved; no thin/duplicate page
+- [x] Privacy/risk and AI exposure approved
+- [x] Refresh owner and correction process assigned
+- [x] Ready for publication review

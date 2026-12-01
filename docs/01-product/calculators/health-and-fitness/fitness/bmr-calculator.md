@@ -1,6 +1,6 @@
 # BMR Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Health and Fitness](../README.md)  
 **Subsection:** [Fitness](README.md)
 
@@ -10,102 +10,75 @@
 - **Display name:** BMR Calculator
 - **Primary category / parent navigation:** Health and Fitness → Fitness
 - **Code catalog ID:** `fitness`
-- **Lifecycle status:** `draft`
+- **Lifecycle status:** `implemented-local`
 - **Risk tier:** B (empirical/scientific model — primary source, applicability range, model version, domain review)
-- **Supported geography/language:** `en-US` initial target (confirm against decision `D-01` before launch)
-- **Canonical URL:** `/bmr-calculator.html` (candidate)
+- **Supported geography/language:** `en-US` initial target (`D-01`)
+- **Canonical URL:** `/bmr-calculator.html`
 - **Reference inventory source:** [https://www.calculator.net/bmr-calculator.html](https://www.calculator.net/bmr-calculator.html)
-- **Owner / reviewer:** Unassigned (required before implementation/publication)
+- **Owner / reviewer:** Engineering implementation complete; pending domain/SEO publication review
 
 ## User task and SEO hypothesis
 
-- **Job the user is trying to complete:** BMR Calculator task under Health and Fitness → Fitness.
+- **Job the user is trying to complete:** Estimate Basal Metabolic Rate (BMR) in kcal/day or kJ/day using US or metric units and compare daily calorie needs across standard physical activity levels.
 - **Primary query intent hypothesis:** `bmr calculator`
-- **Related query phrasing / aliases:** To be validated via keyword research before publication
-- **Search evidence and date:** Pending keyword/SERP research (do not treat reference URLs as search-volume evidence)
-- **Title tag / H1 / summary draft:** `BMR Calculator` (reference H1: `BMR Calculator`; validate with keyword research)
-- **Page content that makes this tool distinct:** Explicit formula explanation, units/assumptions, worked example, edge-case handling, and authoritative source citations.
-- **Internal links:** Home → Health and Fitness → Fitness → BMR Calculator; related tools in `Fitness`.
-- **Indexation/canonical policy:** `noindex` until formula review, golden fixtures, accessibility/UX check, and SEO review pass.
-- **Structured data, if appropriate:** `WebApplication` / `SoftwareApplication` only if validated and eligible; omit if not applicable.
+- **Related query phrasing / aliases:** basal metabolic rate calculator, mifflin st jeor bmr, harris benedict bmr, katch mcardle bmr
+- **Title tag / H1 / summary draft:** `BMR Calculator`
+- **Page content that makes this tool distinct:** Explicit Mifflin-St Jeor, Revised Harris-Benedict, and Katch-McArdle formulas, exact unit conversion constants, daily activity multiplier table, worked example, assumptions/limits, and local-only privacy guarantee.
+- **Internal links:** Home → Health and Fitness → BMR Calculator; related link to `/fitness-and-health-calculator.html`.
+- **Structured data:** `WebApplication` (`HealthApplication`, `operatingSystem: "Any"`, free `Offer`).
 
 ## Inputs
 
-> **Reference observation (not final contract):** Fields below were observed on the reference page and must be confirmed against the approved formula and locale before implementation.
-
-| Field ID | Label/help | Required condition | Type/range | Unit/locale | Default | Validation/error | Privacy class |
+| Field ID | Label | Required condition | Type/range | Unit/locale | Default | Validation/error | Privacy class |
 |---|---|---|---|---|---|---|---|
-| `cage` | Age | Observed (confirm) | text | Confirm unit/locale | `25` | Inline error, no silent clamp | Local-only by default |
-| `csex` | male | Observed (confirm) | radio (mode/option selector) | Confirm unit/locale | `m` | Inline error, no silent clamp | Local-only by default |
-| `cheightfeet` | Height | Observed (confirm) | text | Confirm unit/locale | `5` | Inline error, no silent clamp | Local-only by default |
-| `cheightinch` | feet | Observed (confirm) | text | Confirm unit/locale | `10` | Inline error, no silent clamp | Local-only by default |
-| `cpound` | Weight | Observed (confirm) | text | Confirm unit/locale | `160` | Inline error, no silent clamp | Local-only by default |
-| `cheightmeter` | Height | Observed (confirm) | text | Confirm unit/locale | `180` | Inline error, no silent clamp | Local-only by default |
-| `ckg` | Weight | Observed (confirm) | text | Confirm unit/locale | `60` | Inline error, no silent clamp | Local-only by default |
-| `coutunit` | Calories | Observed (confirm) | radio (mode/option selector) | Confirm unit/locale | `c` | Inline error, no silent clamp | Local-only by default |
-| `cformula` | Mifflin St Jeor | Observed (confirm) | radio (mode/option selector) | Confirm unit/locale | `m` | Inline error, no silent clamp | Local-only by default |
-| `cfatpct` | kg | Observed (confirm) | text | Confirm unit/locale | `20` | Inline error, no silent clamp | Local-only by default |
+| `unitSystem` | Unit system | Always | `"us" \| "metric"` | US / Metric | `"us"` | Mode selector | Local-only |
+| `age` | Age | Always (except Katch-McArdle still validates bounded adult/teen age) | Integer/decimal `15`–`100` | years | `"30"` | Inline error, no silent clamp | Local-only |
+| `sex` | Biological sex | Required for Mifflin-St Jeor & Harris-Benedict | `"male" \| "female"` | — | `"male"` | Mode selector | Local-only |
+| `heightFeet` | Height (feet) | When `unitSystem === "us"` | Number `3`–`8` | ft | `"5"` | Inline error, no silent clamp | Local-only |
+| `heightInches` | Height (inches) | When `unitSystem === "us"` | Number `0`–`11.99` | in | `"10"` | Inline error, total height must be 90–250 cm | Local-only |
+| `weightLbs` | Weight (lbs) | When `unitSystem === "us"` | Number `55`–`770` | lbs | `"170"` | Inline error, no silent clamp | Local-only |
+| `heightCm` | Height (cm) | When `unitSystem === "metric"` | Number `90`–`250` | cm | `"178"` | Inline error, no silent clamp | Local-only |
+| `weightKg` | Weight (kg) | When `unitSystem === "metric"` | Number `25`–`350` | kg | `"77"` | Inline error, no silent clamp | Local-only |
+| `formula` | BMR equation | Always | `"mifflin" \| "harris" \| "katch"` | — | `"mifflin"` | Mode selector | Local-only |
+| `bodyFatPct` | Body fat % | Required when `formula === "katch"` | Number `3`–`70` | % | `"20"` | Inline error, no silent clamp | Local-only |
+| `energyUnit` | Result unit | Always | `"kcal" \| "kj"` | kcal/day or kJ/day | `"kcal"` | Mode selector | Local-only |
 
-- **Modes / solve-for options:** Define explicit modes before coding; do not mix incompatible models silently.
-- **Defaults and assumptions exposed to user:** Expose all assumed rates, constants, periods, or population defaults visibly.
-- **Unit conversion rules:** Preserve significant digits; distinguish exact vs approximate conversions.
-- **Input combinations that are invalid or ambiguous:** Reject zero denominators, non-finite inputs, out-of-range values, and impossible domain combinations with clear inline messages.
+- **Unit conversion rules:**
+  - Exact international inch: $1\text{ in} = 2.54\text{ cm}$, so $H_{\text{cm}} = (\text{feet} \times 12 + \text{inches}) \times 2.54$.
+  - Exact international avoirdupois pound: $1\text{ lb} = 0.45359237\text{ kg}$, so $W_{\text{kg}} = W_{\text{lb}} \times 0.45359237$.
+  - Energy conversion: $1\text{ kcal} = 4.184\text{ kJ}$ (thermochemical calorie).
 
 ## Formula, data, and results
 
-- **Formula/model family and named method:** Anthropometric equations and reference ranges (BMI, body-fat, BMR, ideal/healthy weight); activity/metabolic estimates; pace = time / distance; 1RM and heart-rate zones.
-- **Reference headings / topics observed:** Result; BMR Variables; BMR Tests; Resting Metabolic Rate; Modern Wisdom; Reference
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
-- **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
-- **Jurisdiction, effective date, dataset version:** N/A or model-versioned
-- **Required refresh cadence / event trigger:** On formula/source errata or scheduled review
-- **Intermediate precision:** Double-precision / decimal-safe arithmetic as required by domain; avoid premature rounding.
-- **Rounding and display policy:** Locale-aware formatting with documented decimal places; never display false precision.
-- **Outputs:** Primary numeric result, unit, breakdown/schedule/chart where applicable, and assumption summary.
-- **Assumptions, known limitations and unsupported cases:** Document boundary conditions and out-of-scope inputs explicitly.
-- **Warnings/disclaimers:** Standard assumption and rounding disclosure.
-- **Worked examples:** At least 3–5 reproducible worked examples (ordinary, boundary, and error cases) required before review.
-- **Correction/contact route:** Page-level "Report an issue" link to editorial/calculation triage.
+- **Authoritative primary sources:**
+  1. **Mifflin-St Jeor (1990):** Mifflin MD, St Jeor ST, Hill LA, Scott BJ, Daugherty SA, Koh YO. "A new predictive equation for resting energy expenditure in healthy individuals." *Am J Clin Nutr*. 1990;51(2):241–247.
+     - Male: $\text{BMR} = 10W + 6.25H - 5A + 5$
+     - Female: $\text{BMR} = 10W + 6.25H - 5A - 161$
+  2. **Revised Harris-Benedict (1984):** Roza AM, Shizgal HM. "The Harris Benedict equation reevaluated: resting energy requirements and the body cell mass." *Am J Clin Nutr*. 1984;40(1):168–182.
+     - Male: $\text{BMR} = 13.397W + 4.799H - 5.677A + 88.362$
+     - Female: $\text{BMR} = 9.247W + 3.098H - 4.330A + 447.593$
+  3. **Katch-McArdle (1996):** McArdle WD, Katch FI, Katch VL. *Exercise Physiology: Nutrition, Energy, and Human Performance*.
+     - $\text{LBM} = W \times (1 - \text{BF\%}/100)$
+     - $\text{BMR} = 370 + 21.6 \times \text{LBM}$
+- **Activity multipliers (Daily Calorie Table):**
+  - Sedentary (little or no exercise): `1.2 × BMR`
+  - Light (exercise 1–3 days/week): `1.375 × BMR`
+  - Moderate (exercise 3–5 days/week): `1.55 × BMR`
+  - Active (hard exercise 6–7 days/week): `1.725 × BMR`
+  - Very Active (intense daily training or physical job): `1.9 × BMR`
+- **Intermediate precision & rounding:** Full IEEE-754 double-precision intermediate arithmetic; display values rounded to nearest whole `kcal/day` or `kJ/day`.
+- **Assumptions, known limitations & warnings:**
+  - Predictive equations are population-level estimates for healthy adults (typically validated for ages 18–80) and are not a medical diagnosis or clinical metabolic measurement (indirect calorimetry).
+  - Individual BMR varies with thyroid function, genetics, muscle mass, pregnancy/lactation, illness, and medications.
+
+### Worked examples
+
+1. **Ordinary (US units, Male, Mifflin-St Jeor):** Age `30`, `5 ft 10 in` (`177.8 cm`), `170 lbs` (`77.1107 kg`) → $\text{BMR} = 10(77.1107) + 6.25(177.8) - 5(30) + 5 = 1737.36 \approx \mathbf{1,737\text{ kcal/day}}$ (`7,269 kJ/day`). Sedentary (`1.2×`) = `2,085 kcal/day`.
+2. **Metric (Female, Revised Harris-Benedict):** Age `28`, `165 cm`, `60 kg` → $\text{BMR} = 9.247(60) + 3.098(165) - 4.330(28) + 447.593 = 1392.34 \approx \mathbf{1,392\text{ kcal/day}}$ (`5,826 kJ/day`).
+3. **Boundary (Katch-McArdle):** Weight `80 kg`, Body Fat `15%` → $\text{LBM} = 68\text{ kg}$, $\text{BMR} = 370 + 21.6(68) = 1838.8 \approx \mathbf{1,839\text{ kcal/day}}$.
+4. **Error case:** Age `0` or `"abc"` → returns `{ ok: false, field: "age", error: "Enter an age between 15 and 100 years." }`.
 
 ## UX and accessibility
 
-- **UX archetype:** `sensitive`
-- **Subsection UX guidance:** Keep health inputs local; name population, units, version/source and known limits; never present screening estimates as diagnosis.
-- **Layout:** Core inputs first, progressive disclosure for optional/advanced fields, accessible result hierarchy.
-- **Mobile behavior:** Single-column reflow, appropriate mobile keyboard hints (`inputmode`), no horizontal scroll.
-- **Keyboard and screen reader behavior:** Semantic `<label>` associations, `aria-describedby` for help/errors, full keyboard operability.
-- **Error and empty states:** Preserve entered values on error; clear inline correction guidance; no destructive reset.
-- **Print/share/export needs:** Print-friendly summary/schedule where helpful; no raw sensitive inputs in shareable URLs.
-- **Optional data/ads/analytics dependencies:** Calculation runs 100% client-side; never blocked by ads, analytics, or network.
-
-## Implementation and quality contract
-
-- **Calculation package/function:** Shared TypeScript engine module under `src/lib/calculators/`
-- **Input/output schema version:** `1.0.0` (draft)
-- **Golden fixtures:** Ordinary, boundary, invalid, locale/unit, and precision test vectors required before merge.
-- **Expression parser constraints (if applicable):** Allowlisted grammar only; no `eval` or arbitrary code execution.
-- **Independent verification:** Hand derivation or authoritative reference cross-check required.
-- **Browser/API/MCP parity cases:** Required if exposed via REST API or MCP in a later milestone.
-- **Performance limits:** Instant client-side evaluation (< 50 ms); bounded input length and iteration counts.
-- **Owner, review date, next review trigger:** Pending assignment.
-
-## AI exposure
-
-- **MCP/API status:** `not-exposed` (pending web engine verification and API/MCP release gate)
-- **Required disambiguation questions:** Clarify units, mode, and jurisdiction/assumptions if exposed to AI clients.
-- **AI-safe input subset:** Strictly schema-validated bounded inputs only.
-- **Structured output fields:** `result`, `unit`, `formulaVersion`, `source`, `assumptions`, `limitations`, `warnings`
-- **Client-specific UI need:** `none` (standard structured output; optional MCP Apps UI later if justified)
-
-## Approval checklist
-
-- [ ] User task and distinct canonical intent confirmed
-- [ ] Formula/source rights and reviewer recorded
-- [ ] Required/optional/conditional fields independently verified
-- [ ] Golden cases and edge behavior approved
-- [ ] Category-specific UX and accessibility reviewed
-- [ ] SEO title/content/link plan approved; no thin/duplicate page
-- [ ] Privacy/risk and AI exposure approved
-- [ ] Refresh owner and correction process assigned
-- [ ] Ready for publication review
+- **UX archetype:** `sensitive` — local-only calculation, explicit units/sources/limits, screening/estimate disclaimer, no inputs sent to any server or URL.
+- **Accessibility:** Semantic `<label htmlFor>`, `maxLength={32}`, `inputMode="decimal"`, `aria-invalid`, `aria-describedby` on every input, `aria-live="polite"` on `.answer-panel` only.

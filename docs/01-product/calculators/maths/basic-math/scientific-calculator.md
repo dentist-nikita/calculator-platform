@@ -1,6 +1,6 @@
 # Scientific Calculator Specification
 
-**Status:** draft / planned  
+**Status:** ready for implementation review  
 **Section:** [Maths](../README.md)  
 **Subsection:** [Basic Math](README.md)
 
@@ -12,91 +12,74 @@
 - **Code catalog ID:** `basic-math`
 - **Lifecycle status:** `draft`
 - **Risk tier:** A (deterministic definition — authoritative formula, independent fixtures, units/rounding review)
-- **Supported geography/language:** `en-US` initial target (confirm against decision `D-01` before launch)
-- **Canonical URL:** `/scientific-calculator.html` (candidate)
+- **Supported geography/language:** `en-US`
+- **Canonical URL:** `/scientific-calculator.html`
 - **Reference inventory source:** [https://www.calculator.net/scientific-calculator.html](https://www.calculator.net/scientific-calculator.html)
-- **Owner / reviewer:** Unassigned (required before implementation/publication)
+- **Owner / reviewer:** Calculator Platform Engineering
 
 ## User task and SEO hypothesis
 
-- **Job the user is trying to complete:** Scientific Calculator task under Maths → Basic Math.
+- **Job the user is trying to complete:** Evaluate arithmetic, trigonometric, inverse trigonometric, logarithmic, exponential, root, power, and factorial expressions in degrees or radians with memory and previous-answer (`Ans`) support.
 - **Primary query intent hypothesis:** `scientific calculator`
-- **Related query phrasing / aliases:** To be validated via keyword research before publication
-- **Search evidence and date:** Pending keyword/SERP research (do not treat reference URLs as search-volume evidence)
-- **Title tag / H1 / summary draft:** `Scientific Calculator` (reference H1: `Scientific Calculator`; validate with keyword research)
-- **Page content that makes this tool distinct:** Explicit formula explanation, units/assumptions, worked example, edge-case handling, and authoritative source citations.
-- **Internal links:** Home → Maths → Basic Math → Scientific Calculator; related tools in `Basic Math`.
-- **Indexation/canonical policy:** `noindex` until formula review, golden fixtures, accessibility/UX check, and SEO review pass.
-- **Structured data, if appropriate:** `WebApplication` / `SoftwareApplication` only if validated and eligible; omit if not applicable.
+- **Related query phrasing / aliases:** `online scientific calculator`, `trig calculator deg rad`, `scientific expression calculator`
+- **Title tag / H1 / summary draft:** `Scientific Calculator`
+- **Page content that makes this tool distinct:** Explicit operator precedence, degree/radian conversion formulas, memory & `Ans` workflow, worked examples, domain/range limits, and 100% client-side bounded parsing without `eval`.
+- **Internal links:** Home → Math → Scientific Calculator.
+- **Structured data:** `WebApplication` JSON-LD (`applicationCategory: "EducationalApplication"`, `operatingSystem: "Any"`, `price: "0"`, `priceCurrency: "USD"`).
 
 ## Inputs
 
-> **Reference observation (not final contract):** Fields below were observed on the reference page and must be confirmed against the approved formula and locale before implementation.
-
 | Field ID | Label/help | Required condition | Type/range | Unit/locale | Default | Validation/error | Privacy class |
 |---|---|---|---|---|---|---|---|
-| `scirdsetting` | Deg | Observed (confirm) | radio (mode/option selector) | Confirm unit/locale | `deg` | Inline error, no silent clamp | Local-only by default |
+| `expression` | Mathematical expression | Required | Text string, 1–160 characters, max 64 tokens, max 20 nested groups | `en-US` decimal point (`.`) | `sin(30) + sqrt(16)` | Inline error for empty input, unsupported character, syntax error, division by zero, domain error (`NaN`), or magnitude `> 1e100` | Local-only by default |
+| `angleMode` | Angle unit (`DEG` / `RAD`) | Required | Enum: `"deg" \| "rad"` | Degrees or Radians | `"deg"` | Toggle button group | Local-only by default |
+| `ans` | Previous answer register (`Ans`) | Optional (stateful) | Finite number, `\|x\| <= 1e100` | Same as result | `0` | Updated on successful evaluation; reset on Clear All | Local-only by default |
+| `memory` | Memory register (`MC`, `MR`, `M+`, `M-`) | Optional (stateful) | Finite number, `\|x\| <= 1e100` | Same as result | `0` | Rejects overflow beyond `1e100` | Local-only by default |
 
-- **Modes / solve-for options:** Define explicit modes before coding; do not mix incompatible models silently.
-- **Defaults and assumptions exposed to user:** Expose all assumed rates, constants, periods, or population defaults visibly.
-- **Unit conversion rules:** Preserve significant digits; distinguish exact vs approximate conversions.
-- **Input combinations that are invalid or ambiguous:** Reject zero denominators, non-finite inputs, out-of-range values, and impossible domain combinations with clear inline messages.
+- **Supported operators (highest to lowest precedence):**
+  1. Parentheses `( ... )` and function calls `fn(...)`
+  2. Exponentiation `^` (right-associative: `2^3^2 = 2^(3^2) = 512`)
+  3. Unary `+` and `-`
+  4. Multiplication `*`, division `/`, modulo `%` (left-associative)
+  5. Addition `+`, subtraction `-` (left-associative)
+- **Supported constants & variables:** `pi` ($\pi \approx 3.141592653589793$), `e` ($e \approx 2.718281828459045$), `ans` (last calculated value).
+- **Supported functions:**
+  - Trigonometric: `sin(x)`, `cos(x)`, `tan(x)`
+  - Inverse trigonometric: `asin(x)`, `acos(x)`, `atan(x)` (domain for `asin`/`acos`: $[-1, 1]$)
+  - Roots & powers: `sqrt(x)` ($x \ge 0$), `cbrt(x)`, `pow(x, y)`, `exp(x)` ($e^x$)
+  - Logarithms: `ln(x)` ($\log_e x$, $x > 0$), `log(x)` ($\log_{10} x$, $x > 0$)
+  - Rounding & combinatorics: `abs(x)`, `floor(x)`, `ceil(x)`, `round(x)`, `fact(n)` (integer $0 \le n \le 170$), `min(a, b, ...)`, `max(a, b, ...)` (2–8 arguments)
 
 ## Formula, data, and results
 
-- **Formula/model family and named method:** Arithmetic operators, percentages, fractions, ratios, rounding, exponents, roots, logarithms, base conversions, and symbolic algebra.
-- **Reference headings / topics observed:** None captured
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
-- **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
-- **Jurisdiction, effective date, dataset version:** N/A or model-versioned
-- **Required refresh cadence / event trigger:** On formula/source errata or scheduled review
-- **Intermediate precision:** Double-precision / decimal-safe arithmetic as required by domain; avoid premature rounding.
-- **Rounding and display policy:** Locale-aware formatting with documented decimal places; never display false precision.
-- **Outputs:** Primary numeric result, unit, breakdown/schedule/chart where applicable, and assumption summary.
-- **Assumptions, known limitations and unsupported cases:** Document boundary conditions and out-of-scope inputs explicitly.
-- **Warnings/disclaimers:** Standard assumption and rounding disclosure.
-- **Worked examples:** At least 3–5 reproducible worked examples (ordinary, boundary, and error cases) required before review.
-- **Correction/contact route:** Page-level "Report an issue" link to editorial/calculation triage.
+- **Formula/model family and named method:** Recursive-descent arithmetic & scientific expression parser over IEEE 754 double-precision floating-point arithmetic.
+- **Angle conversions:**
+  - Degrees to radians: $\theta_{\text{rad}} = \theta_{\text{deg}} \times \frac{\pi}{180}$
+  - Radians to degrees: $\theta_{\text{deg}} = \theta_{\text{rad}} \times \frac{180}{\pi}$
+- **Factorial:** $n! = \prod_{k=1}^{n} k$ for integer $0 \le n \le 170$, with $0! = 1$ (since $171! > 1.79769 \times 10^{308}$ overflows IEEE 754 double precision).
+- **Authoritative primary source(s):**
+  - IEEE Std 754-2019 (IEEE Standard for Floating-Point Arithmetic)
+  - NIST Digital Library of Mathematical Functions (DLMF), Chapter 4 (Elementary Functions)
+- **Intermediate precision:** Full IEEE 754 double precision (64-bit float).
+- **Rounding and display policy:** Formatted to 12 significant digits (`Number(value.toPrecision(12))`) with `-0` normalized to `0`.
+- **Assumptions, known limitations and unsupported cases:**
+  - Complex numbers are not supported (e.g., `sqrt(-1)` or `asin(2)` returns a domain error).
+  - Transcendental values like `sin(180°)` or `cos(90°)` reflect IEEE 754 representation of $\pi$ (e.g., $\sim 1.22 \times 10^{-16}$ rather than exact `0`).
+  - Input is bounded to 160 characters, 64 tokens, 20 nested groups, and result magnitude $\le 10^{100}$.
+
+### Worked examples
+
+1. **Ordinary (Degrees + Root):** `sin(30) + sqrt(16)` in `DEG` mode  
+   - $\sin(30^\circ) = \sin(\pi / 6) = 0.5$, $\sqrt{16} = 4$ → Result: `4.5`
+2. **Radians + Logarithm:** `ln(e^3) + cos(pi)` in `RAD` mode  
+   - $\ln(e^3) = 3$, $\cos(\pi) = -1$ → Result: `2`
+3. **Boundary (Factorial & Power Precedence):** `fact(0) + 2^3^2`  
+   - $0! = 1$, $2^{(3^2)} = 2^9 = 512$ → Result: `513`
+4. **Error case (Division by zero / Domain):** `10 / (5 - 5)` or `sqrt(-4)`  
+   - Returns inline error without crashing or clearing the user's expression.
 
 ## UX and accessibility
 
-- **UX archetype:** `quick-input`
-- **Subsection UX guidance:** Formula-first simple inputs, inline result, explicit denominator/base, and bounded allowlisted parsing (no eval).
-- **Layout:** Core inputs first, progressive disclosure for optional/advanced fields, accessible result hierarchy.
-- **Mobile behavior:** Single-column reflow, appropriate mobile keyboard hints (`inputmode`), no horizontal scroll.
-- **Keyboard and screen reader behavior:** Semantic `<label>` associations, `aria-describedby` for help/errors, full keyboard operability.
-- **Error and empty states:** Preserve entered values on error; clear inline correction guidance; no destructive reset.
-- **Print/share/export needs:** Print-friendly summary/schedule where helpful; no raw sensitive inputs in shareable URLs.
-- **Optional data/ads/analytics dependencies:** Calculation runs 100% client-side; never blocked by ads, analytics, or network.
-
-## Implementation and quality contract
-
-- **Calculation package/function:** Shared TypeScript engine module under `src/lib/calculators/`
-- **Input/output schema version:** `1.0.0` (draft)
-- **Golden fixtures:** Ordinary, boundary, invalid, locale/unit, and precision test vectors required before merge.
-- **Expression parser constraints (if applicable):** Allowlisted grammar only; no `eval` or arbitrary code execution.
-- **Independent verification:** Hand derivation or authoritative reference cross-check required.
-- **Browser/API/MCP parity cases:** Required if exposed via REST API or MCP in a later milestone.
-- **Performance limits:** Instant client-side evaluation (< 50 ms); bounded input length and iteration counts.
-- **Owner, review date, next review trigger:** Pending assignment.
-
-## AI exposure
-
-- **MCP/API status:** `not-exposed` (pending web engine verification and API/MCP release gate)
-- **Required disambiguation questions:** Clarify units, mode, and jurisdiction/assumptions if exposed to AI clients.
-- **AI-safe input subset:** Strictly schema-validated bounded inputs only.
-- **Structured output fields:** `result`, `unit`, `formulaVersion`, `source`, `assumptions`, `limitations`, `warnings`
-- **Client-specific UI need:** `none` (standard structured output; optional MCP Apps UI later if justified)
-
-## Approval checklist
-
-- [ ] User task and distinct canonical intent confirmed
-- [ ] Formula/source rights and reviewer recorded
-- [ ] Required/optional/conditional fields independently verified
-- [ ] Golden cases and edge behavior approved
-- [ ] Category-specific UX and accessibility reviewed
-- [ ] SEO title/content/link plan approved; no thin/duplicate page
-- [ ] Privacy/risk and AI exposure approved
-- [ ] Refresh owner and correction process assigned
-- [ ] Ready for publication review
+- **UX archetype:** `quick-input` with interactive keypad + keyboard expression bar.
+- **Keyboard and screen reader behavior:** Explicit `<label htmlFor>`, `aria-describedby` for hints/errors, `aria-invalid` on invalid expression, `aria-pressed` on `DEG`/`RAD` toggle, `aria-live="polite"` on `.answer-panel` only.
+- **Security:** Allowlisted tokenizer + recursive-descent parser; zero `eval`, `Function`, or dynamic code execution.

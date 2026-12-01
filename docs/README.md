@@ -40,6 +40,8 @@ Implementation has started. A local Next.js prototype includes a browser-only ad
 - [Security and privacy](12-security/security-and-privacy.md)
 - [Dependencies and risks](10-planning/dependency-and-risk-map.md)
 - [Implementation plan and stories](09-planning/implementation-plan-and-stories.md)
+- [Calculator development & monetization strategy](09-planning/calculator-development-strategy.md)
+- [Calculator build playbook](09-planning/calculator-build-playbook.md)
 - [Progress and next steps](09-planning/progress-and-next-steps.md)
 - [Release phases and gates](13-release/phases-and-gates.md)
 

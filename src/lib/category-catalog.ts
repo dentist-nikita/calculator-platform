@@ -9,7 +9,24 @@ function parseTools(rows: string): CategoryTool[] {
   });
 }
 
-export const liveCalculatorPaths = new Set(["/percent-calculator.html"]);
+export const liveCalculatorPaths = new Set([
+  "/percent-calculator.html",
+  "/mortgage-calculator.html",
+  "/loan-calculator.html",
+  "/auto-loan-calculator.html",
+  "/amortization-calculator.html",
+  "/compound-interest-calculator.html",
+  "/interest-calculator.html",
+  "/credit-card-payoff-calculator.html",
+  "/salary-calculator.html",
+  "/calorie-calculator.html",
+  "/bmr-calculator.html",
+  "/scientific-calculator.html",
+  "/fraction-calculator.html",
+  "/age-calculator.html",
+  "/date-calculator.html",
+  "/tip-calculator.html",
+]);
 
 export const categoryRoutes: Record<string, string> = {
   math: "/math",
