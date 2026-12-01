@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ScientificCalculator } from "@/components/scientific-calculator";
+import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Scientific Calculator" },
@@ -52,6 +53,7 @@ export default function ScientificCalculatorPage() {
           f(x)
         </span>
       </header>
+      <PageAdRailLayout>
 
       <ScientificCalculator />
 
@@ -165,6 +167,7 @@ export default function ScientificCalculatorPage() {
         <span aria-hidden="true">◎</span> Your expressions are evaluated in this browser and are not
         sent to a server.
       </p>
+      </PageAdRailLayout>
     </div>
   );
 }

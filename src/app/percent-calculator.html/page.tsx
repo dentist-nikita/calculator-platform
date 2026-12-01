@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { PercentageCalculator } from "@/components/percentage-calculator";
+import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
 
 export const metadata = {
   title: { absolute: "Percentage Calculator" },
@@ -19,6 +20,7 @@ export default function PercentagePage() {
         </div>
         <span className="intro-mark" aria-hidden="true">%</span>
       </header>
+      <PageAdRailLayout>
       <PercentageCalculator />
       <div className="content-grid">
         <article className="content-card">
@@ -37,6 +39,7 @@ export default function PercentagePage() {
       </div>
       <section className="related-section" aria-labelledby="related-heading"><div className="section-heading section-heading--simple"><div><p className="eyebrow">KEEP EXPLORING</p><h2 id="related-heading">Related math tools</h2></div></div><div className="related-card"><span className="tool-card__icon tool-card__icon--blue" aria-hidden="true">∑</span><div><strong>Math Calculators</strong><p>Browse the math tools currently available.</p></div><Link href="/math" aria-label="Browse math calculators">View tools <span aria-hidden="true">→</span></Link></div></section>
       <p className="privacy-note"><span aria-hidden="true">◎</span> Your inputs are calculated in this browser and are not sent to a server.</p>
+      </PageAdRailLayout>
     </div>
   );
 }

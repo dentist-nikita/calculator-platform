@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { CreditCardPayoffCalculator } from "@/components/credit-card-payoff-calculator";
+import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Credit Cards Payoff Calculator" },
@@ -50,6 +51,7 @@ export default function CreditCardPayoffCalculatorPage() {
         </div>
         <span className="intro-mark" aria-hidden="true">$</span>
       </header>
+      <PageAdRailLayout>
 
       <CreditCardPayoffCalculator />
 
@@ -144,6 +146,7 @@ export default function CreditCardPayoffCalculatorPage() {
       <p className="privacy-note">
         <span aria-hidden="true">◎</span> Your financial inputs are calculated in this browser and are never sent to a server or ad network.
       </p>
+      </PageAdRailLayout>
     </div>
   );
 }

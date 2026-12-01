@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { FractionCalculator } from "@/components/fraction-calculator";
+import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Fraction Calculator" },
@@ -52,6 +53,7 @@ export default function FractionCalculatorPage() {
           a/b
         </span>
       </header>
+      <PageAdRailLayout>
 
       <FractionCalculator />
 
@@ -159,6 +161,7 @@ export default function FractionCalculatorPage() {
         <span aria-hidden="true">◎</span> Your inputs are calculated in this browser and are not
         sent to a server.
       </p>
+      </PageAdRailLayout>
     </div>
   );
 }

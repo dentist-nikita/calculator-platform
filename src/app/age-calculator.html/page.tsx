@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { AgeCalculator } from "@/components/age-calculator";
+import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Age Calculator" },
@@ -52,6 +53,7 @@ export default function AgeCalculatorPage() {
           ⏱
         </span>
       </header>
+      <PageAdRailLayout>
 
       <AgeCalculator />
 
@@ -153,6 +155,7 @@ export default function AgeCalculatorPage() {
         <span aria-hidden="true">◎</span> Your dates are calculated locally in this browser and are
         never sent to a server.
       </p>
+      </PageAdRailLayout>
     </div>
   );
 }

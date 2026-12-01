@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { BmrCalculator } from "@/components/bmr-calculator";
+import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "BMR Calculator" },
@@ -50,6 +51,7 @@ export default function BmrCalculatorPage() {
         </div>
         <span className="intro-mark" aria-hidden="true">♥</span>
       </header>
+      <PageAdRailLayout>
 
       <BmrCalculator />
 
@@ -146,6 +148,7 @@ export default function BmrCalculatorPage() {
       <p className="privacy-note">
         <span aria-hidden="true">◎</span> Your body measurements are calculated locally in this browser and are never sent to a server or ad network.
       </p>
+      </PageAdRailLayout>
     </div>
   );
 }

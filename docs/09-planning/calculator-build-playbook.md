@@ -37,12 +37,13 @@ Use this 7-step playbook whenever building a new calculator from the `191`-tool 
   - Use `<details>` for optional/advanced sections and a scrollable `.table-scroll` wrapper for tables so mobile never scrolls horizontally.
   - Include a `Reset defaults` button and `Calculated on this device` badge.
 
-## 5. Implement SEO-optimized static page
+## 5. Implement SEO-optimized static page with consistent ad rail
 
 - Create `src/app/<slug>.html/page.tsx`:
   - `export const metadata: Metadata` with exact `title: { absolute: "<Calculator Name>" }`, concise task-focused `description`, and `alternates: { canonical: "/<slug>.html" }`.
   - Include `WebApplication` JSON-LD (`applicationCategory`, `operatingSystem: "Any"`, free `Offer`).
-  - Render breadcrumbs (`Home / <Category> / <Calculator Name>`), `<h1>` matching the exact calculator name, `<CalculatorComponent />`, server-rendered formula explanation, worked example, assumptions/limits, related category link, and privacy note.
+  - Render breadcrumbs (`Home / <Category> / <Calculator Name>`) and `<h1>` matching the exact calculator name.
+  - Wrap the main calculator, server-rendered formula explanation, worked example, assumptions/limits, related category link, and privacy note inside `<PageAdRailLayout>` (`src/components/page-ad-rail-layout.tsx`). This places page content in the left ~2/3 area and reserves the `290px` right rail for optional page-specific top-right content (`railTop`) above `<AdPlaceholder />` (or `<AdPlaceholder />` at top-right when `railTop` is omitted), matching the category hub experience.
 
 ## 6. Register route & sitemap
 

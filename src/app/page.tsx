@@ -1,5 +1,6 @@
 import { AdvancedCalculator } from "@/components/advanced-calculator";
 import { HomepageDirectory } from "@/components/homepage-directory";
+import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
 
 export const metadata = {
   title: "Free Online Calculators",
@@ -10,15 +11,17 @@ export const metadata = {
 export default function HomePage() {
   return (
     <div className="page-shell home-page">
-      <section className="home-calculator" aria-labelledby="home-calculator-title">
-        <header className="home-calculator__intro">
-          <p className="eyebrow">EVERYDAY CALCULATORS</p>
-          <h1 id="home-calculator-title">Advanced Calculator</h1>
-          <p>Calculate expressions with scientific functions, powers, and parentheses.</p>
-        </header>
-        <AdvancedCalculator />
-      </section>
-      <HomepageDirectory />
+      <PageAdRailLayout>
+        <section className="home-calculator" aria-labelledby="home-calculator-title">
+          <header className="home-calculator__intro">
+            <p className="eyebrow">EVERYDAY CALCULATORS</p>
+            <h1 id="home-calculator-title">Advanced Calculator</h1>
+            <p>Calculate expressions with scientific functions, powers, and parentheses.</p>
+          </header>
+          <AdvancedCalculator />
+        </section>
+        <HomepageDirectory />
+      </PageAdRailLayout>
     </div>
   );
 }

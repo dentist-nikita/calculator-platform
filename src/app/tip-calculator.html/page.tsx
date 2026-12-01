@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { TipCalculator } from "@/components/tip-calculator";
+import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Tip Calculator" },
@@ -52,6 +53,7 @@ export default function TipCalculatorPage() {
           $
         </span>
       </header>
+      <PageAdRailLayout>
 
       <TipCalculator />
 
@@ -153,6 +155,7 @@ export default function TipCalculatorPage() {
         <span aria-hidden="true">◎</span> Your bill details are calculated locally in this browser
         and are never sent to a server.
       </p>
+      </PageAdRailLayout>
     </div>
   );
 }

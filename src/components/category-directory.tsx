@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { BasicCalculator } from "@/components/basic-calculator";
+import { AdPlaceholder } from "@/components/page-ad-rail-layout";
 import { CategoryCatalog, liveCalculatorPaths } from "@/lib/category-catalog";
 
 export function CategoryDirectory({ category }: { category: CategoryCatalog }) {
@@ -36,7 +37,7 @@ export function CategoryDirectory({ category }: { category: CategoryCatalog }) {
         </div>
         <aside className="math-library-rail" aria-label={showBasicCalculator ? "Quick calculator and advertising" : "Advertising space"}>
           {showBasicCalculator && <BasicCalculator />}
-          <div className="ad-placeholder" aria-label="Advertising space reserved"><span>Advertisement</span><p>Space reserved for an ad placement</p></div>
+          <AdPlaceholder />
         </aside>
       </div>
     </div>

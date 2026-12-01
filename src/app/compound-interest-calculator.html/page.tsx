@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { CompoundInterestCalculator } from "@/components/compound-interest-calculator";
+import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Compound Interest Calculator" },
@@ -50,6 +51,7 @@ export default function CompoundInterestCalculatorPage() {
         </div>
         <span className="intro-mark" aria-hidden="true">%</span>
       </header>
+      <PageAdRailLayout>
 
       <CompoundInterestCalculator />
 
@@ -149,6 +151,7 @@ export default function CompoundInterestCalculatorPage() {
         <span aria-hidden="true">◎</span> Your financial inputs are calculated in this browser and
         are never sent to a server or ad network.
       </p>
+      </PageAdRailLayout>
     </div>
   );
 }

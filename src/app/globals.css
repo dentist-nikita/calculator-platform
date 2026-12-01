@@ -369,3 +369,10 @@ a.tool-card:hover { transform: translateY(-2px); border-color: #c5dcd1; box-shad
 @media (max-width: 640px) {
   .mortgage-summary-grid { grid-template-columns: 1fr; }
 }
+
+.page-rail-layout { display: grid; grid-template-columns: minmax(0, 1fr) 290px; align-items: start; gap: 24px; }
+.page-rail-layout__main { min-width: 0; }
+.page-rail-layout__rail { display: grid; gap: 16px; }
+@media (max-width: 900px) {
+  .page-rail-layout { grid-template-columns: 1fr; }
+}

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { CalorieCalculator } from "@/components/calorie-calculator";
+import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Calorie Calculator" },
@@ -50,6 +51,7 @@ export default function CalorieCalculatorPage() {
         </div>
         <span className="intro-mark" aria-hidden="true">♥</span>
       </header>
+      <PageAdRailLayout>
 
       <CalorieCalculator />
 
@@ -158,6 +160,7 @@ export default function CalorieCalculatorPage() {
       <p className="privacy-note">
         <span aria-hidden="true">◎</span> Your health inputs are calculated locally in this browser and are never sent to a server, URL query string, or ad network.
       </p>
+      </PageAdRailLayout>
     </div>
   );
 }

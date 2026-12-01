@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { DateCalculator } from "@/components/date-calculator";
+import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Date Calculator" },
@@ -52,6 +53,7 @@ export default function DateCalculatorPage() {
           📅
         </span>
       </header>
+      <PageAdRailLayout>
 
       <DateCalculator />
 
@@ -152,6 +154,7 @@ export default function DateCalculatorPage() {
         <span aria-hidden="true">◎</span> Your dates are calculated locally in this browser and are
         never sent to a server.
       </p>
+      </PageAdRailLayout>
     </div>
   );
 }
