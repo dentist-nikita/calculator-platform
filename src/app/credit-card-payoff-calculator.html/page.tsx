@@ -51,7 +51,7 @@ export default function CreditCardPayoffCalculatorPage() {
         </div>
         <span className="intro-mark" aria-hidden="true">$</span>
       </header>
-      <PageAdRailLayout>
+      <PageAdRailLayout categoryId="financial" currentPath="credit-card-payoff-calculator.html">
 
       <CreditCardPayoffCalculator />
 

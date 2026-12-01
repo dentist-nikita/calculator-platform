@@ -53,7 +53,7 @@ export default function DateCalculatorPage() {
           📅
         </span>
       </header>
-      <PageAdRailLayout>
+      <PageAdRailLayout categoryId="other" currentPath="date-calculator.html">
 
       <DateCalculator />
 

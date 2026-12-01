@@ -53,7 +53,7 @@ export default function ScientificCalculatorPage() {
           f(x)
         </span>
       </header>
-      <PageAdRailLayout>
+      <PageAdRailLayout categoryId="math" currentPath="scientific-calculator.html">
 
       <ScientificCalculator />
 

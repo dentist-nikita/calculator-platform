@@ -43,7 +43,7 @@ Use this 7-step playbook whenever building a new calculator from the `191`-tool 
   - `export const metadata: Metadata` with exact `title: { absolute: "<Calculator Name>" }`, concise task-focused `description`, and `alternates: { canonical: "/<slug>.html" }`.
   - Include `WebApplication` JSON-LD (`applicationCategory`, `operatingSystem: "Any"`, free `Offer`).
   - Render breadcrumbs (`Home / <Category> / <Calculator Name>`) and `<h1>` matching the exact calculator name.
-  - Wrap the main calculator, server-rendered formula explanation, worked example, assumptions/limits, related category link, and privacy note inside `<PageAdRailLayout>` (`src/components/page-ad-rail-layout.tsx`). This places page content in the left ~2/3 area and reserves the `290px` right rail for optional page-specific top-right content (`railTop`) above `<AdPlaceholder />` (or `<AdPlaceholder />` at top-right when `railTop` is omitted), matching the category hub experience.
+  - Wrap the main calculator, server-rendered formula explanation, worked example, assumptions/limits, related category link, and privacy note inside `<PageAdRailLayout categoryId="<financial|health|math|other>" currentPath="<slug>.html">` (`src/components/page-ad-rail-layout.tsx`). This places page content in the left ~2/3 area, reserves the `290px` right rail for `<AdPlaceholder />` at top-right (below any optional `railTop`), and renders the sibling calculators list for that section directly below the ad placeholder.
 
 ## 6. Register route & sitemap
 

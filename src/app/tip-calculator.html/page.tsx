@@ -53,7 +53,7 @@ export default function TipCalculatorPage() {
           $
         </span>
       </header>
-      <PageAdRailLayout>
+      <PageAdRailLayout categoryId="other" currentPath="tip-calculator.html">
 
       <TipCalculator />
 

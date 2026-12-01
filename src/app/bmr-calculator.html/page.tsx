@@ -51,7 +51,7 @@ export default function BmrCalculatorPage() {
         </div>
         <span className="intro-mark" aria-hidden="true">♥</span>
       </header>
-      <PageAdRailLayout>
+      <PageAdRailLayout categoryId="health" currentPath="bmr-calculator.html">
 
       <BmrCalculator />
 

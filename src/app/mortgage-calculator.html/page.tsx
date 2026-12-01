@@ -51,7 +51,7 @@ export default function MortgageCalculatorPage() {
         </div>
         <span className="intro-mark" aria-hidden="true">$</span>
       </header>
-      <PageAdRailLayout>
+      <PageAdRailLayout categoryId="financial" currentPath="mortgage-calculator.html">
 
       <MortgageCalculator />
 

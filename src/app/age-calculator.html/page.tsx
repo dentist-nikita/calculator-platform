@@ -53,7 +53,7 @@ export default function AgeCalculatorPage() {
           ⏱
         </span>
       </header>
-      <PageAdRailLayout>
+      <PageAdRailLayout categoryId="other" currentPath="age-calculator.html">
 
       <AgeCalculator />
 

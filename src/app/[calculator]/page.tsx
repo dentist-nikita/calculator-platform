@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { type CategoryId, PageAdRailLayout } from "@/components/page-ad-rail-layout";
 import { categoryRoutes, getCatalogCalculator, getPlannedCalculatorPaths } from "@/lib/category-catalog";
 
 type CalculatorPageProps = { params: Promise<{ calculator: string }> };
@@ -42,7 +42,7 @@ export default async function PlannedCalculatorPage({ params }: CalculatorPagePr
           <p>This calculator is in the catalog and will be implemented after its formula, inputs, and examples are reviewed.</p>
         </div>
       </header>
-      <PageAdRailLayout>
+      <PageAdRailLayout categoryId={entry.category.id as CategoryId} currentPath={entry.calculator.path}>
         <section className="content-card planned-calculator-card" aria-labelledby="planned-status-heading">
           <h2 id="planned-status-heading">This calculator is coming soon</h2>
           <p>The page and address are reserved, but calculation results are not available yet.</p>

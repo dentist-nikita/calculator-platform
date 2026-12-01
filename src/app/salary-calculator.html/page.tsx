@@ -51,7 +51,7 @@ export default function SalaryCalculatorPage() {
         </div>
         <span className="intro-mark" aria-hidden="true">$</span>
       </header>
-      <PageAdRailLayout>
+      <PageAdRailLayout categoryId="financial" currentPath="salary-calculator.html">
 
       <SalaryCalculator />
 

@@ -373,6 +373,16 @@ a.tool-card:hover { transform: translateY(-2px); border-color: #c5dcd1; box-shad
 .page-rail-layout { display: grid; grid-template-columns: minmax(0, 1fr) 290px; align-items: start; gap: 24px; }
 .page-rail-layout__main { min-width: 0; }
 .page-rail-layout__rail { display: grid; gap: 16px; }
+.rail-category-card { padding: 16px 18px; border: 1px solid #e5eae6; border-radius: 13px; background: #fff; display: grid; gap: 12px; }
+.rail-category-card__title { font-size: 15px; font-weight: 700; color: var(--green-dark); letter-spacing: -.2px; }
+.rail-category-card__title:hover { color: var(--green); text-decoration: underline; text-underline-offset: 3px; }
+.rail-category-card__list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px 10px; }
+.rail-category-card__list a { display: block; font-size: 12px; line-height: 1.4; color: #34483f; }
+.rail-category-card__list a:hover { color: var(--green-dark); text-decoration: underline; text-underline-offset: 2px; }
+.rail-category-card__list a.is-current { font-weight: 700; color: var(--green-dark); }
+.rail-category-card__list a.is-planned { color: #5f6c66; }
+.rail-category-card__more { font-size: 12px; font-weight: 700; color: #275c45; padding-top: 8px; border-top: 1px solid #edf0ed; }
+.rail-category-card__more:hover { color: var(--green-dark); text-decoration: underline; text-underline-offset: 3px; }
 @media (max-width: 900px) {
   .page-rail-layout { grid-template-columns: 1fr; }
 }

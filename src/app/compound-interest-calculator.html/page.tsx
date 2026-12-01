@@ -51,7 +51,7 @@ export default function CompoundInterestCalculatorPage() {
         </div>
         <span className="intro-mark" aria-hidden="true">%</span>
       </header>
-      <PageAdRailLayout>
+      <PageAdRailLayout categoryId="financial" currentPath="compound-interest-calculator.html">
 
       <CompoundInterestCalculator />
 

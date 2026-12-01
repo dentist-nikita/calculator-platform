@@ -51,7 +51,7 @@ export default function AutoLoanCalculatorPage() {
         </div>
         <span className="intro-mark" aria-hidden="true">$</span>
       </header>
-      <PageAdRailLayout>
+      <PageAdRailLayout categoryId="financial" currentPath="auto-loan-calculator.html">
 
       <AutoLoanCalculator />
 

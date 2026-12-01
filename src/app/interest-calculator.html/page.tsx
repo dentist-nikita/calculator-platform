@@ -51,7 +51,7 @@ export default function InterestCalculatorPage() {
         </div>
         <span className="intro-mark" aria-hidden="true">$</span>
       </header>
-      <PageAdRailLayout>
+      <PageAdRailLayout categoryId="financial" currentPath="interest-calculator.html">
 
       <InterestCalculator />
 

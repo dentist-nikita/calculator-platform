@@ -51,7 +51,7 @@ export default function CalorieCalculatorPage() {
         </div>
         <span className="intro-mark" aria-hidden="true">♥</span>
       </header>
-      <PageAdRailLayout>
+      <PageAdRailLayout categoryId="health" currentPath="calorie-calculator.html">
 
       <CalorieCalculator />
 

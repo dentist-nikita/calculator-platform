@@ -53,7 +53,7 @@ export default function FractionCalculatorPage() {
           a/b
         </span>
       </header>
-      <PageAdRailLayout>
+      <PageAdRailLayout categoryId="math" currentPath="fraction-calculator.html">
 
       <FractionCalculator />
 

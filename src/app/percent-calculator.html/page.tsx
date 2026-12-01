@@ -20,7 +20,7 @@ export default function PercentagePage() {
         </div>
         <span className="intro-mark" aria-hidden="true">%</span>
       </header>
-      <PageAdRailLayout>
+      <PageAdRailLayout categoryId="math" currentPath="percent-calculator.html">
       <PercentageCalculator />
       <div className="content-grid">
         <article className="content-card">

@@ -51,7 +51,7 @@ export default function AmortizationCalculatorPage() {
         </div>
         <span className="intro-mark" aria-hidden="true">$</span>
       </header>
-      <PageAdRailLayout>
+      <PageAdRailLayout categoryId="financial" currentPath="amortization-calculator.html">
 
       <AmortizationCalculator />
 
