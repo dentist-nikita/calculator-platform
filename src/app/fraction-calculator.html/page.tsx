@@ -124,6 +124,99 @@ export default function FractionCalculatorPage() {
         </aside>
       </div>
 
+      <section className="seo-guide" aria-labelledby="fraction-guide-heading">
+        <div className="seo-guide__header">
+          <p className="eyebrow">FRACTION GUIDE</p>
+          <h2 id="fraction-guide-heading">Proper, improper &amp; mixed numbers, GCD reduction &amp; decimals</h2>
+        </div>
+
+        <div className="seo-guide__section">
+          <h3>Proper fractions vs. improper fractions vs. mixed numbers</h3>
+          <p>
+            A <strong>proper fraction</strong> has a numerator smaller in magnitude than its
+            denominator (such as <code>3/8</code>). An <strong>improper fraction</strong> has a
+            numerator greater than or equal to its denominator (such as <code>31/14</code>). Use{" "}
+            <strong>Mixed numbers</strong> mode to enter a whole integer alongside a fractional part
+            (such as <code>2 3/14</code>); for negative mixed numbers, place the minus sign on the
+            whole number (<code>−2 3/4</code> equals <code>−11/4</code>).
+          </p>
+        </div>
+
+        <div className="seo-guide__section">
+          <h3>How Euclidean GCD reduction simplifies fractions</h3>
+          <p>
+            Every result—whether from <strong>Fraction arithmetic</strong>,{" "}
+            <strong>Mixed numbers</strong>, or <strong>Simplify fraction</strong> mode—is reduced
+            to lowest terms using the Euclidean greatest common divisor (<code>GCD</code>)
+            algorithm. By dividing both numerator and denominator by <code>gcd(|N|, D)</code>, a
+            fraction like <code>21/98</code> simplifies cleanly to <code>3/14</code> without
+            floating-point rounding.
+          </p>
+        </div>
+
+        <div className="seo-guide__section">
+          <h3>Dividing fractions, zero denominators &amp; decimal conversion</h3>
+          <ul>
+            <li>
+              <strong>Reciprocal multiplication:</strong> Dividing <code>a/b</code> by{" "}
+              <code>c/d</code> is identical to multiplying <code>a/b × d/c</code>. Both
+              denominators (<code>b</code> and <code>d</code>) must be non-zero, and when dividing,
+              the second fraction&apos;s value (<code>c</code>) cannot be zero.
+            </li>
+            <li>
+              <strong>Decimal equivalents:</strong> After reduction, a fraction produces an exact
+              terminating decimal whenever the simplified denominator&apos;s prime factors are only{" "}
+              <code>2</code> and <code>5</code> (for example, <code>3/8 = 0.375</code>). Other
+              denominators produce repeating decimals, which are rounded to 10 decimal places and
+              prefixed with <code>≈</code>.
+            </li>
+          </ul>
+          <p>
+            Want to express a fraction as a percentage or compare proportional parts? Use our{" "}
+            <Link href="/percent-calculator.html">Percentage Calculator</Link> or{" "}
+            <Link href="/ratio-calculator.html">Ratio Calculator</Link>. To find common denominators
+            manually across multiple integers, visit the{" "}
+            <Link href="/lcm-calculator.html">LCM Calculator</Link>.
+          </p>
+        </div>
+
+        <div className="seo-guide__section">
+          <h3>Frequently asked questions</h3>
+          <div className="faq-list">
+            <details>
+              <summary>How do I enter a negative mixed number?</summary>
+              <p>
+                Put the negative sign on the <strong>Whole</strong> field only (for example,{" "}
+                <code>-2</code> in Whole, <code>3</code> in Numerator, and <code>4</code> in
+                Denominator represents <code>−2 3/4 = −11/4</code>).
+              </p>
+            </details>
+            <details>
+              <summary>Why is dividing by 0/5 rejected?</summary>
+              <p>
+                Even though <code>0/5</code> is a valid fraction equal to <code>0</code>, dividing
+                by it requires taking its reciprocal (<code>5/0</code>), which is undefined.
+              </p>
+            </details>
+            <details>
+              <summary>When does a fraction convert to an exact decimal vs. an approximation?</summary>
+              <p>
+                In lowest terms, denominators made only of factors of 2 and 5 (like 2, 4, 5, 8, 10,
+                20) terminate exactly. Fractions with factors like 3, 7, or 11 repeat infinitely and
+                are displayed with <code>≈</code>.
+              </p>
+            </details>
+            <details>
+              <summary>What happens if I enter an improper fraction in Simplify fraction mode?</summary>
+              <p>
+                The calculator reduces the improper fraction by its GCD and displays both the
+                simplified improper fraction and its equivalent mixed number and decimal.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+
       <section className="related-section" aria-labelledby="related-heading">
         <div className="section-heading section-heading--simple">
           <div>

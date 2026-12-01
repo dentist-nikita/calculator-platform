@@ -117,6 +117,96 @@ export default function DateCalculatorPage() {
         </aside>
       </div>
 
+      <section className="seo-guide" aria-labelledby="date-guide-heading">
+        <div className="seo-guide__header">
+          <p className="eyebrow">DATE ARITHMETIC GUIDE</p>
+          <h2 id="date-guide-heading">How date differences, business days, and offsets work</h2>
+        </div>
+
+        <div className="seo-guide__section">
+          <h3>Days Between Two Dates vs. Add/Subtract Duration</h3>
+          <p>
+            Use the mode picker to switch between measuring the span between a{" "}
+            <strong>Start Date</strong> and <strong>End Date</strong>, or shifting a{" "}
+            <strong>Start Date</strong> forward or backward by years, months, weeks, and days. In
+            difference mode, you get the exact calendar span in days, weeks, weekdays, and weekend
+            days. In add/subtract mode, you get the resulting target calendar date and day of the
+            week.
+          </p>
+        </div>
+
+        <div className="seo-guide__section">
+          <h3>How &ldquo;Include end day&rdquo; and business-day counting work</h3>
+          <ul>
+            <li>
+              <strong>Exclusive vs. inclusive counts:</strong> Leaving{" "}
+              <strong>Include end day</strong> unchecked measures elapsed nights or intervals (for
+              example, Jan 1 to Jan 2 is 1 day). Checking <strong>Include end day</strong> counts
+              both the start and end dates (Jan 1 to Jan 2 becomes 2 days), which is standard for
+              PTO, billing days, or multi-day events.
+            </li>
+            <li>
+              <strong>Business days (Mon–Fri):</strong> Weekday counts include every Monday through
+              Friday in the span and separate out Saturdays and Sundays. Regional or federal public
+              holidays are not automatically deducted.
+            </li>
+            <li>
+              <strong>Month-end clamping:</strong> When adding or subtracting months or years, a
+              day like the 31st clamps to the last valid day of the target month (for example, Jan 31
+              + 1 month lands on Feb 28 in a common year or Feb 29 in a leap year).
+            </li>
+          </ul>
+        </div>
+
+        <div className="seo-guide__section">
+          <h3>Related date and scheduling calculators</h3>
+          <p>
+            Need to calculate someone&apos;s exact chronological age and next birthday countdown?
+            Try our <Link href="/age-calculator.html">Age Calculator</Link>. For a quick countdown or
+            day-of-year lookup, use the <Link href="/day-counter.html">Day Counter</Link>. If you
+            are totaling weekly shift hours and breaks rather than calendar days, switch to our{" "}
+            <Link href="/time-card-calculator.html">Time Card Calculator</Link>.
+          </p>
+        </div>
+
+        <div className="seo-guide__section">
+          <h3>Frequently asked questions</h3>
+          <div className="faq-list">
+            <details>
+              <summary>When should I check &ldquo;Include end day&rdquo;?</summary>
+              <p>
+                Check <strong>Include end day</strong> when both the first and last dates are active
+                days in your count—such as a 5-day conference from Monday through Friday or paid time
+                off dates. Leave it unchecked for hotel nights or elapsed intervals.
+              </p>
+            </details>
+            <details>
+              <summary>Does the business-day count exclude public holidays?</summary>
+              <p>
+                No. Business days count all Monday–Friday weekdays in your selected range. Because
+                holiday calendars vary by country, state, and employer, subtract any applicable
+                holidays manually from the weekday total.
+              </p>
+            </details>
+            <details>
+              <summary>What happens if I add 1 month to January 31?</summary>
+              <p>
+                Because February does not have 31 days, the calculator clamps the result to the end
+                of February—February 28 in standard years or February 29 in leap years.
+              </p>
+            </details>
+            <details>
+              <summary>What if my End Date is earlier than my Start Date?</summary>
+              <p>
+                The calculator automatically takes the absolute span between the two dates, so you
+                still receive accurate total days, weeks, and weekday counts without needing to
+                swap the inputs.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+
       <section className="related-section" aria-labelledby="related-heading">
         <div className="section-heading section-heading--simple">
           <div>

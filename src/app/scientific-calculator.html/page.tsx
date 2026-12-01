@@ -130,6 +130,110 @@ export default function ScientificCalculatorPage() {
         </aside>
       </div>
 
+      <section className="seo-guide" aria-labelledby="scientific-guide-heading">
+        <div className="seo-guide__header">
+          <p className="eyebrow">SCIENTIFIC CALCULATOR GUIDE</p>
+          <h2 id="scientific-guide-heading">Angle modes, precedence, memory &amp; supported functions</h2>
+        </div>
+
+        <div className="seo-guide__section">
+          <h3>Degrees (DEG) vs. Radians (RAD) for trigonometry</h3>
+          <p>
+            Before evaluating <code>sin</code>, <code>cos</code>, <code>tan</code>, or their
+            inverses (<code>asin</code>, <code>acos</code>, <code>atan</code>), check the{" "}
+            <strong>DEG</strong> / <strong>RAD</strong> toggle. Use <strong>DEG</strong> for
+            geometry, navigation, and surveying problems measured in 360-degree circles (for
+            example, <code>sin(30) = 0.5</code>). Switch to <strong>RAD</strong> for calculus,
+            physics, and wave equations where angles are expressed in multiples of <code>pi</code>{" "}
+            (for example, <code>sin(pi/6) = 0.5</code>).
+          </p>
+        </div>
+
+        <div className="seo-guide__section">
+          <h3>Order of operations (PEMDAS / BODMAS) &amp; supported functions</h3>
+          <p>
+            Expressions follow standard algebraic precedence: parentheses and functions first,
+            right-associative exponents (<code>^</code>) second, unary plus/minus third,
+            multiplication/division/modulo (<code>*</code>, <code>/</code>, <code>%</code>) fourth,
+            and addition/subtraction last. Key built-in functions include:
+          </p>
+          <ul>
+            <li>
+              <strong>Trigonometric:</strong> <code>sin</code>, <code>cos</code>, <code>tan</code>{" "}
+              and inverse functions <code>asin</code>, <code>acos</code>, <code>atan</code>.
+            </li>
+            <li>
+              <strong>Logarithms &amp; exponentials:</strong> <code>ln</code> (natural log, base{" "}
+              <code>e</code>), <code>log</code> (common log, base 10), <code>exp(x)</code>, and{" "}
+              <code>10^x</code>.
+            </li>
+            <li>
+              <strong>Roots, powers &amp; factorials:</strong> <code>sqrt</code> (square root),{" "}
+              <code>cbrt</code> (cube root), <code>^</code> (power), <code>abs</code> (absolute
+              value), and <code>fact(n)</code> for integer factorials from <code>0</code> to{" "}
+              <code>170</code>.
+            </li>
+          </ul>
+        </div>
+
+        <div className="seo-guide__section">
+          <h3>Using Ans and Memory (M+, M−, MR, MC)</h3>
+          <p>
+            Every valid evaluation stores its numeric result in <code>Ans</code>, which you can
+            insert into the next expression by clicking <strong>Ans</strong> or typing{" "}
+            <code>ans</code>. To hold a separate running total across multiple calculations, use{" "}
+            <strong>M+</strong> to add the current result to memory, <strong>M−</strong> to
+            subtract it, <strong>MR</strong> to insert the stored memory value into your expression,
+            and <strong>MC</strong> to clear memory back to zero.
+          </p>
+          <p>
+            For exact rational arithmetic, try our{" "}
+            <Link href="/fraction-calculator.html">Fraction Calculator</Link>; for quick ratio-based
+            comparisons, visit the <Link href="/percent-calculator.html">Percentage Calculator</Link>
+            ; or explore dedicated power rules with the{" "}
+            <Link href="/exponent-calculator.html">Exponent Calculator</Link>.
+          </p>
+        </div>
+
+        <div className="seo-guide__section">
+          <h3>Frequently asked questions</h3>
+          <div className="faq-list">
+            <details>
+              <summary>Why did sin(30) return −0.988 instead of 0.5?</summary>
+              <p>
+                The calculator is in <strong>RAD</strong> mode, so it evaluated{" "}
+                <code>sin(30 radians)</code>. Switch the angle toggle to <strong>DEG</strong> to
+                evaluate <code>sin(30°) = 0.5</code>.
+              </p>
+            </details>
+            <details>
+              <summary>What is the difference between ln and log on this calculator?</summary>
+              <p>
+                <code>ln(x)</code> computes the natural logarithm (base <code>e ≈ 2.71828</code>),
+                while <code>log(x)</code> computes the common base-10 logarithm (so{" "}
+                <code>log(100) = 2</code>).
+              </p>
+            </details>
+            <details>
+              <summary>How does 2^3^2 evaluate?</summary>
+              <p>
+                Exponents are right-associative, matching standard mathematical notation: first{" "}
+                <code>3^2 = 9</code>, then <code>2^9 = 512</code>. Use parentheses like{" "}
+                <code>(2^3)^2</code> if you want left-to-right grouping (<code>64</code>).
+              </p>
+            </details>
+            <details>
+              <summary>Why does fact(171) or sqrt(-1) show an error?</summary>
+              <p>
+                <code>171!</code> exceeds IEEE 754 double-precision finite limits, and{" "}
+                <code>sqrt(-1)</code> is not a real number. This calculator evaluates real-valued
+                expressions only and reports domain or overflow limits inline.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+
       <section className="related-section" aria-labelledby="related-heading">
         <div className="section-heading section-heading--simple">
           <div>

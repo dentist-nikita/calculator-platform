@@ -118,6 +118,86 @@ export default function TipCalculatorPage() {
         </aside>
       </div>
 
+      <section className="seo-guide" aria-labelledby="tip-guide-heading">
+        <div className="seo-guide__header">
+          <p className="eyebrow">TIPPING &amp; BILL-SPLITTING GUIDE</p>
+          <h2 id="tip-guide-heading">US tipping conventions, pre-tax tipping, and group splits</h2>
+        </div>
+
+        <div className="seo-guide__section">
+          <h3>Standard US tipping percentages</h3>
+          <p>
+            Enter your <strong>Bill Amount ($)</strong> and pick a quick preset (10%, 15%, 18%, 20%,
+            or 25%) or type any custom rate in <strong>Tip Percentage (%)</strong>. In the United
+            States, 15% to 20% is the standard range for sit-down restaurant service, with 18%–20%
+            common for attentive table service and 20%+ for exceptional service or large-party
+            dining. Counter service, takeout, or delivery orders often use 10%–15% depending on
+            effort and distance.
+          </p>
+        </div>
+
+        <div className="seo-guide__section">
+          <h3>Pre-tax vs. post-tax tipping</h3>
+          <p>
+            Etiquette guides generally recommend calculating gratuity on the pre-tax food and
+            beverage subtotal rather than on sales tax. If your <strong>Bill Amount ($)</strong>{" "}
+            already includes tax, check the pre-tax option and enter the{" "}
+            <strong>Included Sales Tax ($)</strong> from your receipt. The calculator subtracts
+            that tax before applying your <strong>Tip Percentage (%)</strong>, then adds the tip
+            back to the full bill so your final total is exact.
+          </p>
+        </div>
+
+        <div className="seo-guide__section">
+          <h3>Splitting the check and related everyday tools</h3>
+          <p>
+            Set <strong>Split Between (People)</strong> from 1 to 100 to divide both the tip and
+            the grand total evenly per diner. For general percentage increases or decreases, visit
+            our <Link href="/percent-calculator.html">Percent Calculator</Link>. To check markdowns
+            before dining or shopping, use the{" "}
+            <Link href="/discount-calculator.html">Discount Calculator</Link>, or estimate state and
+            local tax rates with our{" "}
+            <Link href="/sales-tax-calculator.html">Sales Tax Calculator</Link>.
+          </p>
+        </div>
+
+        <div className="seo-guide__section">
+          <h3>Frequently asked questions</h3>
+          <div className="faq-list">
+            <details>
+              <summary>Should I tip on the pre-tax or post-tax bill?</summary>
+              <p>
+                Tipping on the pre-tax subtotal is the traditional US convention. Use the{" "}
+                <strong>Included Sales Tax ($)</strong> option whenever your receipt lists tax
+                separately and you want the tip percentage applied only to the subtotal.
+              </p>
+            </details>
+            <details>
+              <summary>What is a standard restaurant tip percentage in the US?</summary>
+              <p>
+                Most diners tip between 15% and 20% for standard table service, 20% to 25% for
+                outstanding service, and 10% to 15% for takeout or counter-service orders.
+              </p>
+            </details>
+            <details>
+              <summary>How does splitting between people handle rounding?</summary>
+              <p>
+                Both tip per person and total per person are divided equally by{" "}
+                <strong>Split Between (People)</strong> and rounded to the nearest cent ($0.01) for
+                clean display.
+              </p>
+            </details>
+            <details>
+              <summary>Can I enter a custom tip percentage outside the presets?</summary>
+              <p>
+                Yes. While the preset buttons cover 10%, 15%, 18%, 20%, and 25%, you can type any
+                custom value from 0% to 100% directly into <strong>Tip Percentage (%)</strong>.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+
       <section className="related-section" aria-labelledby="related-heading">
         <div className="section-heading section-heading--simple">
           <div>

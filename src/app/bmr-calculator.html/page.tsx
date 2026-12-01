@@ -116,6 +116,108 @@ export default function BmrCalculatorPage() {
         </aside>
       </div>
 
+      <section className="seo-guide" aria-labelledby="bmr-guide-heading">
+        <div className="seo-guide__header">
+          <p className="eyebrow">BMR GUIDE</p>
+          <h2 id="bmr-guide-heading">What Basal Metabolic Rate measures and how equations differ</h2>
+        </div>
+
+        <div className="seo-guide__section">
+          <h3>Resting energy (BMR) vs. total daily calorie expenditure</h3>
+          <p>
+            <strong>Basal Metabolic Rate (BMR)</strong> estimates the energy your body requires over
+            24 hours strictly to sustain vital physiological processes—breathing, circulation, cell
+            repair, and temperature regulation—at complete rest. It is not your full daily calorie
+            budget, because it excludes walking, work, exercise, and digesting food. After
+            calculating your resting baseline using <strong>Age (years)</strong>,{" "}
+            <strong>Biological sex</strong>, <strong>Height</strong>, and <strong>Weight</strong>{" "}
+            (in <strong>kcal</strong> or <strong>kJ</strong>), you can multiply by an activity
+            factor on our <Link href="/calorie-calculator.html">Calorie Calculator</Link> or{" "}
+            <Link href="/tdee-calculator.html">TDEE Calculator</Link> to estimate total daily
+            maintenance energy.
+          </p>
+        </div>
+
+        <div className="seo-guide__section">
+          <h3>How Mifflin-St Jeor, Harris-Benedict, and Katch-McArdle compare</h3>
+          <p>
+            Different BMR formulas weight body size and composition slightly differently:
+          </p>
+          <ul>
+            <li>
+              <strong>Mifflin-St Jeor (1990 — Default):</strong> Uses weight, height, age, and
+              biological sex; it is widely favored for healthy adults because it tends to match
+              modern indirect calorimetry studies more closely than older formulas.
+            </li>
+            <li>
+              <strong>Revised Harris-Benedict (1984):</strong> Uses the same four inputs with
+              different regression coefficients and often predicts a slightly higher BMR for larger
+              or younger adults.
+            </li>
+            <li>
+              <strong>Katch-McArdle (1996):</strong> Calculates BMR solely from Lean Body Mass using
+              your weight and <strong>Body fat (%)</strong> input, ignoring age and biological sex.
+              If you do not know your body fat percentage, you can estimate it first with our{" "}
+              <Link href="/body-fat-calculator.html">Body Fat Calculator</Link>.
+            </li>
+          </ul>
+        </div>
+
+        <div className="seo-guide__section">
+          <h3>Key factors that influence your BMR</h3>
+          <p>
+            Because lean tissue is more metabolically active at rest than fat tissue,{" "}
+            <strong>lean body mass</strong> is one of the strongest drivers of BMR—which is why
+            taller or heavier individuals typically have higher resting energy needs.{" "}
+            <strong>Age</strong> also plays a role, as resting metabolic rate tends to decline
+            gradually over adulthood alongside shifts in muscle mass, while{" "}
+            <strong>biological sex</strong> reflects average differences in body composition. Keep
+            in mind that predictive equations provide population-level wellness estimates rather
+            than a clinical diagnosis; genetics, thyroid function, illness, pregnancy, and
+            medications can shift true resting energy expenditure above or below any formula.
+          </p>
+        </div>
+
+        <div className="seo-guide__section">
+          <h3>Frequently asked questions</h3>
+          <div className="faq-list">
+            <details>
+              <summary>Should I eat at my BMR to lose weight?</summary>
+              <p>
+                Usually no. Eating only your BMR ignores the calories burned by everyday movement
+                and exercise, which can create a larger deficit than intended. Most people plan
+                targets around their TDEE on the{" "}
+                <Link href="/calorie-calculator.html">Calorie Calculator</Link> instead.
+              </p>
+            </details>
+            <details>
+              <summary>When is Katch-McArdle better than Mifflin-St Jeor?</summary>
+              <p>
+                <strong>Katch-McArdle</strong> is most useful when you have a reliable body fat
+                percentage estimate and carry noticeably more muscle—or noticeably less—than an
+                average adult of the same height and weight.
+              </p>
+            </details>
+            <details>
+              <summary>Why does BMR decrease as age increases in the calculator?</summary>
+              <p>
+                Both <strong>Mifflin-St Jeor</strong> and <strong>Revised Harris-Benedict</strong>{" "}
+                subtract a small amount for each year of <strong>Age (years)</strong> to reflect the
+                typical gradual decline in lean mass and resting metabolic rate across adulthood.
+              </p>
+            </details>
+            <details>
+              <summary>What is the difference between kcal and kJ output units?</summary>
+              <p>
+                Food calories in the United States are kilocalories (<strong>kcal</strong>), whereas
+                many international nutrition labels use kilojoules (<strong>kJ</strong>). One kcal
+                equals 4.184 kJ, so switching units converts the exact same energy estimate.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+
       <section className="related-section" aria-labelledby="related-heading">
         <div className="section-heading section-heading--simple">
           <div>
