@@ -89,7 +89,9 @@ export function CalorieCalculator() {
         ))}
       </div>
 
-      <div className="input-grid">
+      <div className="calculator-workbench">
+        <div className="calculator-workbench__inputs">
+          <div className="input-grid">
         <div className="field">
           <label htmlFor="cal-age">Age (years)</label>
           <span className="field__hint" id="cal-age-hint">
@@ -312,7 +314,7 @@ export function CalorieCalculator() {
         </div>
       </div>
 
-      <details className="mortgage-disclosure" open={form.formula === "katch"}>
+      <details className="mortgage-disclosure">
         <summary>Equation &amp; output units (Mifflin-St Jeor, Harris-Benedict, Katch-McArdle)</summary>
         <div className="mortgage-disclosure__body">
           <div className="input-grid">
@@ -406,64 +408,69 @@ export function CalorieCalculator() {
           </div>
         </div>
       </details>
+        </div>
 
-      <div
-        className={`answer-panel${res ? " answer-panel--success" : ""}`}
-        aria-live="polite"
-      >
-        {res ? (
-          <>
-            <p className="answer-panel__label">ESTIMATED MAINTENANCE CALORIES (TDEE)</p>
-            <p className="answer-panel__value">
-              {res.maintenanceDisplay.toLocaleString("en-US")} <span>{res.unitLabel}</span>
-            </p>
-            <p className="answer-panel__explanation">
-              Based on {res.bmr.formulaLabel} BMR ({res.bmr.displayValue.toLocaleString("en-US")}{" "}
-              {res.unitLabel}) × {res.activityMultiplier} ({res.activityLabel}). General wellness
-              estimate only—not a medical prescription.
-            </p>
-          </>
-        ) : (
-          <>
-            <p className="answer-panel__label">CHECK YOUR INPUT</p>
-            <p className="answer-panel__explanation">
-              {!calculation.ok ? calculation.error : "Enter valid measurements to estimate calories."}
-            </p>
-          </>
-        )}
-      </div>
-
-      {res && (
-        <>
-          <p className="formula-caption">
-            <span>Equation:</span>
-            {res.bmr.equationSummary} · Activity ×{res.activityMultiplier}
-          </p>
-
-          <div className="mortgage-results">
-            <div className="mortgage-summary-grid">
-              {res.goals
-                .filter((g) => g.id !== "maintenance")
-                .map((goal) => (
-                  <div key={goal.id} className="mortgage-stat">
-                    <span className="mortgage-stat__label">{goal.label}</span>
-                    <strong className="mortgage-stat__value">
-                      {goal.displayValue.toLocaleString("en-US")} {res.unitLabel}
-                    </strong>
-                    <span className="mortgage-stat__sub">
-                      {goal.weeklyRateLabel} ({goal.deltaKcal > 0 ? `+${goal.deltaKcal}` : goal.deltaKcal} kcal/day)
-                    </span>
-                  </div>
-                ))}
-            </div>
-
-            {res.belowMinimumThreshold && (
-              <p className="field__error" role="note" style={{ marginTop: 0 }}>
-                Note: The moderate weight-loss estimate falls below {res.minimumThresholdKcal.toLocaleString("en-US")} kcal/day. Very low-calorie diets should only be undertaken with guidance from a physician or registered dietitian.
-              </p>
+        <div className="calculator-workbench__result">
+          <div
+            className={`answer-panel${res ? " answer-panel--success" : ""}`}
+            aria-live="polite"
+          >
+            {res ? (
+              <>
+                <p className="answer-panel__label">ESTIMATED MAINTENANCE CALORIES (TDEE)</p>
+                <p className="answer-panel__value">
+                  {res.maintenanceDisplay.toLocaleString("en-US")} <span>{res.unitLabel}</span>
+                </p>
+                <p className="answer-panel__explanation">
+                  Based on {res.bmr.formulaLabel} BMR ({res.bmr.displayValue.toLocaleString("en-US")}{" "}
+                  {res.unitLabel}) × {res.activityMultiplier} ({res.activityLabel}). General wellness
+                  estimate only—not a medical prescription.
+                </p>
+              </>
+            ) : (
+              <>
+                <p className="answer-panel__label">CHECK YOUR INPUT</p>
+                <p className="answer-panel__explanation">
+                  {!calculation.ok ? calculation.error : "Enter valid measurements to estimate calories."}
+                </p>
+              </>
             )}
           </div>
-        </>
+
+          {res && (
+            <>
+              <p className="formula-caption">
+                <span>Equation:</span>
+                {res.bmr.equationSummary} · Activity ×{res.activityMultiplier}
+              </p>
+
+              <div className="calculator-workbench__stats">
+                {res.goals
+                  .filter((g) => g.id !== "maintenance")
+                  .slice(0, 4)
+                  .map((goal) => (
+                    <div key={goal.id} className="mortgage-stat">
+                      <span className="mortgage-stat__label">{goal.label}</span>
+                      <strong className="mortgage-stat__value">
+                        {goal.displayValue.toLocaleString("en-US")} {res.unitLabel}
+                      </strong>
+                      <span className="mortgage-stat__sub">
+                        {goal.weeklyRateLabel} ({goal.deltaKcal > 0 ? `+${goal.deltaKcal}` : goal.deltaKcal} kcal/day)
+                      </span>
+                    </div>
+                  ))}
+              </div>
+            </>
+          )}
+        </div>
+      </div>
+
+      {res && res.belowMinimumThreshold && (
+        <div className="mortgage-results">
+          <p className="field__error" role="note" style={{ marginTop: 0 }}>
+            Note: The moderate weight-loss estimate falls below {res.minimumThresholdKcal.toLocaleString("en-US")} kcal/day. Very low-calorie diets should only be undertaken with guidance from a physician or registered dietitian.
+          </p>
+        </div>
       )}
     </section>
   );

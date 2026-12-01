@@ -85,7 +85,9 @@ export function DateCalculator() {
         </button>
       </div>
 
-      {mode === "between" ? (
+      <div className="calculator-workbench">
+        <div className="calculator-workbench__inputs">
+          {mode === "between" ? (
         <>
           <div className="input-grid">
             <div className="field">
@@ -237,89 +239,88 @@ export function DateCalculator() {
           })}
         </div>
       )}
+        </div>
 
-      <div
-        className={`answer-panel${res ? " answer-panel--success" : ""}`}
-        aria-live="polite"
-        aria-atomic="true"
-      >
-        {res && res.mode === "between" ? (
-          <>
-            <p className="answer-panel__label">DURATION BETWEEN DATES</p>
-            <p className="answer-panel__value">
-              {nf.format(res.totalDays)} <span>{res.totalDays === 1 ? "day" : "days"}</span>
-            </p>
-            <p className="answer-panel__explanation">
-              {nf.format(res.weeks)} {res.weeks === 1 ? "week" : "weeks"} and {res.remainingDays}{" "}
-              {res.remainingDays === 1 ? "day" : "days"}.
-              {res.includeEndDay ? " End day included." : " End day excluded."}
-              {res.isReversed ? " Note: End date is earlier than start date (showing absolute span)." : ""}
-            </p>
-          </>
-        ) : res && res.mode === "add-subtract" ? (
-          <>
-            <p className="answer-panel__label">RESULTING DATE</p>
-            <p className="answer-panel__value">
-              {res.formattedResultDate} <span>({res.dayOfWeek})</span>
-            </p>
-            <p className="answer-panel__explanation">
-              ISO date: {res.resultDate} ({res.totalDaysDelta >= 0 ? "+" : ""}
-              {nf.format(res.totalDaysDelta)} days from {res.baseDate}).
-            </p>
-          </>
-        ) : (
-          <>
-            <p className="answer-panel__label">CHECK YOUR INPUT</p>
-            <p className="answer-panel__explanation">{!calculation.ok ? calculation.error : ""}</p>
-          </>
-        )}
-      </div>
-
-      {res && res.mode === "between" && (
-        <>
-          <div className="mortgage-results">
-            <div className="mortgage-summary-grid">
-              <div className="mortgage-stat mortgage-stat--primary">
-                <span className="mortgage-stat__label">Calendar Span</span>
-                <strong className="mortgage-stat__value">
-                  {res.calendarYears}y {res.calendarMonths}m {res.calendarDays}d
-                </strong>
-                <span className="mortgage-stat__sub">Exact years, months, and days</span>
+        <div className="calculator-workbench__result">
+          {res && res.mode === "between" ? (
+            <>
+              <div
+                className="answer-panel answer-panel--success"
+                aria-live="polite"
+                aria-atomic="true"
+              >
+                <p className="answer-panel__label">DURATION BETWEEN DATES</p>
+                <p className="answer-panel__value">
+                  {nf.format(res.totalDays)} <span>{res.totalDays === 1 ? "day" : "days"}</span>
+                </p>
+                <p className="answer-panel__explanation">
+                  {nf.format(res.weeks)} {res.weeks === 1 ? "week" : "weeks"} and {res.remainingDays}{" "}
+                  {res.remainingDays === 1 ? "day" : "days"}.
+                  {res.includeEndDay ? " End day included." : " End day excluded."}
+                  {res.isReversed ? " Note: End date is earlier than start date (showing absolute span)." : ""}
+                </p>
               </div>
+              <p className="formula-caption">
+                <span>Method</span> UTC calendar arithmetic with O(1) weekday/weekend counting.
+              </p>
+              <div className="calculator-workbench__stats">
+                <div className="mortgage-stat">
+                  <span className="mortgage-stat__label">Calendar Span</span>
+                  <strong className="mortgage-stat__value">
+                    {res.calendarYears}y {res.calendarMonths}m {res.calendarDays}d
+                  </strong>
+                  <span className="mortgage-stat__sub">Exact years, months, and days</span>
+                </div>
 
-              <div className="mortgage-stat">
-                <span className="mortgage-stat__label">Business Days (Mon–Fri)</span>
-                <strong className="mortgage-stat__value">{nf.format(res.businessDays)}</strong>
-                <span className="mortgage-stat__sub">Excludes Saturdays &amp; Sundays (excludes public holidays)</span>
-              </div>
+                <div className="mortgage-stat">
+                  <span className="mortgage-stat__label">Business Days (Mon–Fri)</span>
+                  <strong className="mortgage-stat__value">{nf.format(res.businessDays)}</strong>
+                  <span className="mortgage-stat__sub">Excludes Saturdays &amp; Sundays (excludes public holidays)</span>
+                </div>
 
-              <div className="mortgage-stat">
-                <span className="mortgage-stat__label">Weekend Days</span>
-                <strong className="mortgage-stat__value">{nf.format(res.weekendDays)}</strong>
-                <span className="mortgage-stat__sub">Saturdays and Sundays in span</span>
-              </div>
+                <div className="mortgage-stat">
+                  <span className="mortgage-stat__label">Weekend Days</span>
+                  <strong className="mortgage-stat__value">{nf.format(res.weekendDays)}</strong>
+                  <span className="mortgage-stat__sub">Saturdays and Sundays in span</span>
+                </div>
 
-              <div className="mortgage-stat">
-                <span className="mortgage-stat__label">Weeks + Days</span>
-                <strong className="mortgage-stat__value">
-                  {nf.format(res.weeks)} wk, {res.remainingDays} d
-                </strong>
-                <span className="mortgage-stat__sub">Total {nf.format(res.totalDays)} calendar days</span>
+                <div className="mortgage-stat">
+                  <span className="mortgage-stat__label">Weeks + Days</span>
+                  <strong className="mortgage-stat__value">
+                    {nf.format(res.weeks)} wk, {res.remainingDays} d
+                  </strong>
+                  <span className="mortgage-stat__sub">Total {nf.format(res.totalDays)} calendar days</span>
+                </div>
               </div>
+            </>
+          ) : res && res.mode === "add-subtract" ? (
+            <>
+              <div
+                className="answer-panel answer-panel--success"
+                aria-live="polite"
+                aria-atomic="true"
+              >
+                <p className="answer-panel__label">RESULTING DATE</p>
+                <p className="answer-panel__value">
+                  {res.formattedResultDate} <span>({res.dayOfWeek})</span>
+                </p>
+                <p className="answer-panel__explanation">
+                  ISO date: {res.resultDate} ({res.totalDaysDelta >= 0 ? "+" : ""}
+                  {nf.format(res.totalDaysDelta)} days from {res.baseDate}).
+                </p>
+              </div>
+              <p className="formula-caption">
+                <span>Method</span> Years and months are applied first (clamped to month-end), followed by weeks and days.
+              </p>
+            </>
+          ) : (
+            <div className="answer-panel" aria-live="polite" aria-atomic="true">
+              <p className="answer-panel__label">CHECK YOUR INPUT</p>
+              <p className="answer-panel__explanation">{!calculation.ok ? calculation.error : ""}</p>
             </div>
-          </div>
-
-          <p className="formula-caption">
-            <span>Method</span> UTC calendar arithmetic with O(1) weekday/weekend counting.
-          </p>
-        </>
-      )}
-
-      {res && res.mode === "add-subtract" && (
-        <p className="formula-caption">
-          <span>Method</span> Years and months are applied first (clamped to month-end), followed by weeks and days.
-        </p>
-      )}
+          )}
+        </div>
+      </div>
     </section>
   );
 }

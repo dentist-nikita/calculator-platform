@@ -132,7 +132,9 @@ export function CreditCardPayoffCalculator() {
         </button>
       </div>
 
-      {form.paymentMode === "budget" && (
+      <div className="calculator-workbench">
+        <div className="calculator-workbench__inputs">
+          {form.paymentMode === "budget" && (
         <div className="input-grid" style={{ marginTop: "1rem" }}>
           <div className="field">
             <label htmlFor="cc-monthly-budget">Total Monthly Payment Budget ($)</label>
@@ -312,77 +314,90 @@ export function CreditCardPayoffCalculator() {
           </div>
         )}
       </div>
+        </div>
 
-      {res && displayedStrategy ? (
+        <div className="calculator-workbench__result">
+          {res && displayedStrategy ? (
+            <>
+              <div className="answer-panel answer-panel--success" aria-live="polite" aria-atomic="true">
+                <p className="answer-panel__label">
+                  {res.recommendedStrategy === "avalanche"
+                    ? "DEBT AVALANCHE PAYOFF (LOWEST INTEREST)"
+                    : res.recommendedStrategy === "snowball"
+                      ? "DEBT SNOWBALL PAYOFF"
+                      : "DEBT-FREE TIMELINE (AVALANCHE & SNOWBALL TIE)"}
+                </p>
+                <p className="answer-panel__value">
+                  {res.avalanche.payoffMonths} months ({formatMonthsAsYearsMonths(res.avalanche.payoffMonths)})
+                </p>
+                <p className="answer-panel__explanation">
+                  Paying {formatCurrency(res.effectiveMonthlyBudget)}/mo toward{" "}
+                  {formatCurrency(res.totalStartingBalance)} total debt incurs{" "}
+                  {formatCurrency(res.avalanche.totalInterest)} in interest with Avalanche
+                  {res.interestSavedWithAvalanche > 0.01
+                    ? ` — saving ${formatCurrency(res.interestSavedWithAvalanche)} compared to Snowball (${formatCurrency(res.snowball.totalInterest)}).`
+                    : ` (Snowball total interest: ${formatCurrency(res.snowball.totalInterest)}).`}
+                </p>
+              </div>
+
+              <p className="formula-caption">
+                <span>Method</span> Monthly compounding: r = APR ÷ 12 · Extra cash above minimums targets{" "}
+                {activeStrategy === "avalanche" ? "highest APR first" : "lowest balance first"}
+              </p>
+
+              <div className="calculator-workbench__stats">
+                <div className="mortgage-stat">
+                  <span className="mortgage-stat__label">Avalanche Payoff</span>
+                  <strong className="mortgage-stat__value">
+                    {res.avalanche.payoffMonths} mo ({formatMonthsAsYearsMonths(res.avalanche.payoffMonths)})
+                  </strong>
+                  <span className="mortgage-stat__sub">
+                    Total interest: {formatCurrency(res.avalanche.totalInterest)}
+                  </span>
+                </div>
+
+                <div className="mortgage-stat">
+                  <span className="mortgage-stat__label">Snowball Payoff</span>
+                  <strong className="mortgage-stat__value">
+                    {res.snowball.payoffMonths} mo ({formatMonthsAsYearsMonths(res.snowball.payoffMonths)})
+                  </strong>
+                  <span className="mortgage-stat__sub">
+                    Total interest: {formatCurrency(res.snowball.totalInterest)}
+                  </span>
+                </div>
+
+                <div className="mortgage-stat">
+                  <span className="mortgage-stat__label">Starting Debt</span>
+                  <strong className="mortgage-stat__value">
+                    {formatCurrency(res.totalStartingBalance)}
+                  </strong>
+                  <span className="mortgage-stat__sub">
+                    Weighted avg APR: {res.weightedAverageApr.toFixed(2)}%
+                  </span>
+                </div>
+
+                <div className="mortgage-stat">
+                  <span className="mortgage-stat__label">First-Month Interest</span>
+                  <strong className="mortgage-stat__value">
+                    {formatCurrency(res.firstMonthInterest)}
+                  </strong>
+                  <span className="mortgage-stat__sub">
+                    Min payments sum: {formatCurrency(res.totalMinimumPayments)}
+                  </span>
+                </div>
+              </div>
+            </>
+          ) : (
+            <div className="answer-panel" aria-live="polite" aria-atomic="true">
+              <p className="answer-panel__label">CHECK YOUR INPUT</p>
+              <p className="answer-panel__explanation">{!calculation.ok ? calculation.error : ""}</p>
+            </div>
+          )}
+        </div>
+      </div>
+
+      {res && displayedStrategy && (
         <div className="mortgage-results">
-          <div className="answer-panel answer-panel--success" aria-live="polite" aria-atomic="true">
-            <p className="answer-panel__label">
-              {res.recommendedStrategy === "avalanche"
-                ? "DEBT AVALANCHE PAYOFF (LOWEST INTEREST)"
-                : res.recommendedStrategy === "snowball"
-                  ? "DEBT SNOWBALL PAYOFF"
-                  : "DEBT-FREE TIMELINE (AVALANCHE & SNOWBALL TIE)"}
-            </p>
-            <p className="answer-panel__value">
-              {res.avalanche.payoffMonths} months ({formatMonthsAsYearsMonths(res.avalanche.payoffMonths)})
-            </p>
-            <p className="answer-panel__explanation">
-              Paying {formatCurrency(res.effectiveMonthlyBudget)}/mo toward{" "}
-              {formatCurrency(res.totalStartingBalance)} total debt incurs{" "}
-              {formatCurrency(res.avalanche.totalInterest)} in interest with Avalanche
-              {res.interestSavedWithAvalanche > 0.01
-                ? ` — saving ${formatCurrency(res.interestSavedWithAvalanche)} compared to Snowball (${formatCurrency(res.snowball.totalInterest)}).`
-                : ` (Snowball total interest: ${formatCurrency(res.snowball.totalInterest)}).`}
-            </p>
-          </div>
-
-          <p className="formula-caption">
-            <span>Method</span> Monthly compounding: r = APR ÷ 12 · Extra cash above minimums targets{" "}
-            {activeStrategy === "avalanche" ? "highest APR first" : "lowest balance first"}
-          </p>
-
-          <div className="mortgage-summary-grid">
-            <div className="mortgage-stat">
-              <span className="mortgage-stat__label">Avalanche Payoff</span>
-              <strong className="mortgage-stat__value">
-                {res.avalanche.payoffMonths} mo ({formatMonthsAsYearsMonths(res.avalanche.payoffMonths)})
-              </strong>
-              <span className="mortgage-stat__sub">
-                Total interest: {formatCurrency(res.avalanche.totalInterest)}
-              </span>
-            </div>
-
-            <div className="mortgage-stat">
-              <span className="mortgage-stat__label">Snowball Payoff</span>
-              <strong className="mortgage-stat__value">
-                {res.snowball.payoffMonths} mo ({formatMonthsAsYearsMonths(res.snowball.payoffMonths)})
-              </strong>
-              <span className="mortgage-stat__sub">
-                Total interest: {formatCurrency(res.snowball.totalInterest)}
-              </span>
-            </div>
-
-            <div className="mortgage-stat">
-              <span className="mortgage-stat__label">Starting Debt</span>
-              <strong className="mortgage-stat__value">
-                {formatCurrency(res.totalStartingBalance)}
-              </strong>
-              <span className="mortgage-stat__sub">
-                Weighted avg APR: {res.weightedAverageApr.toFixed(2)}%
-              </span>
-            </div>
-
-            <div className="mortgage-stat">
-              <span className="mortgage-stat__label">First-Month Interest</span>
-              <strong className="mortgage-stat__value">
-                {formatCurrency(res.firstMonthInterest)}
-              </strong>
-              <span className="mortgage-stat__sub">
-                Min payments sum: {formatCurrency(res.totalMinimumPayments)}
-              </span>
-            </div>
-          </div>
-
           <div className="mortgage-schedule">
             <div className="mortgage-schedule__header">
               <h3>Payoff order &amp; monthly schedule</h3>
@@ -458,11 +473,6 @@ export function CreditCardPayoffCalculator() {
               </table>
             </div>
           </div>
-        </div>
-      ) : (
-        <div className="answer-panel" aria-live="polite" aria-atomic="true">
-          <p className="answer-panel__label">CHECK YOUR INPUT</p>
-          <p className="answer-panel__explanation">{!calculation.ok ? calculation.error : ""}</p>
         </div>
       )}
     </section>

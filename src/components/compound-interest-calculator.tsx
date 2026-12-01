@@ -123,7 +123,9 @@ export function CompoundInterestCalculator() {
 
       {mode === "growth" ? (
         <>
-          <div className="input-grid">
+          <div className="calculator-workbench">
+            <div className="calculator-workbench__inputs">
+              <div className="input-grid">
             <div className="field">
               <label htmlFor="ci-principal">Initial Principal ($)</label>
               <span className="field__hint" id="ci-principal-hint">
@@ -224,7 +226,7 @@ export function CompoundInterestCalculator() {
             </div>
           </div>
 
-          <details className="mortgage-disclosure" open>
+          <details className="mortgage-disclosure">
             <summary>Monthly contribution (optional)</summary>
             <div className="mortgage-disclosure__body">
               <div className="input-grid">
@@ -261,104 +263,112 @@ export function CompoundInterestCalculator() {
               </div>
             </div>
           </details>
+            </div>
 
-          {growthCalc.ok ? (
-            <div className="mortgage-results">
-              <div
-                className="answer-panel answer-panel--success"
-                aria-live="polite"
-                aria-atomic="true"
-              >
-                <p className="answer-panel__label">PROJECTED ENDING BALANCE</p>
-                <p className="answer-panel__value">
-                  {formatCurrency(growthCalc.result.endingBalance)}
-                </p>
-                <p className="answer-panel__explanation">
-                  Effective annual yield (APY):{" "}
-                  {formatPercent(growthCalc.result.effectiveAnnualRatePercent)} · Total compound
-                  interest earned: {formatCurrency(growthCalc.result.totalInterest)}.
-                </p>
-              </div>
-              <p className="formula-caption">
-                <span>Formula</span> FV = P(1 + r/n)^(nt) + C × [((1 + rₘ)^M − 1) ÷ rₘ]
-              </p>
-
-              <div className="mortgage-summary-grid">
-                <div className="mortgage-stat">
-                  <span className="mortgage-stat__label">Total Principal &amp; Deposits</span>
-                  <strong className="mortgage-stat__value">
-                    {formatCurrency(growthCalc.result.totalContributions)}
-                  </strong>
-                  <span className="mortgage-stat__sub">
-                    Initial {formatCurrency(growthCalc.result.principal)} +{" "}
-                    {formatCurrency(
-                      growthCalc.result.totalContributions - growthCalc.result.principal
-                    )}{" "}
-                    deposits
-                  </span>
-                </div>
-                <div className="mortgage-stat">
-                  <span className="mortgage-stat__label">Total Compound Interest</span>
-                  <strong className="mortgage-stat__value">
-                    {formatCurrency(growthCalc.result.totalInterest)}
-                  </strong>
-                  <span className="mortgage-stat__sub">
-                    {growthCalc.result.endingBalance > 0
-                      ? `${((growthCalc.result.totalInterest / growthCalc.result.endingBalance) * 100).toFixed(1)}% of ending balance`
-                      : "0.0% of ending balance"}
-                  </span>
-                </div>
-                <div className="mortgage-stat">
-                  <span className="mortgage-stat__label">Effective Annual Yield (APY)</span>
-                  <strong className="mortgage-stat__value">
-                    {formatPercent(growthCalc.result.effectiveAnnualRatePercent)}
-                  </strong>
-                  <span className="mortgage-stat__sub">
-                    Equivalent annual rate after compounding
-                  </span>
-                </div>
-              </div>
-
-              {growthCalc.result.annualSchedule.length > 0 && (
-                <div className="mortgage-schedule">
-                  <div className="mortgage-schedule__header">
-                    <h3>Annual growth breakdown</h3>
+            <div className="calculator-workbench__result">
+              {growthCalc.ok ? (
+                <>
+                  <div
+                    className="answer-panel answer-panel--success"
+                    aria-live="polite"
+                    aria-atomic="true"
+                  >
+                    <p className="answer-panel__label">PROJECTED ENDING BALANCE</p>
+                    <p className="answer-panel__value">
+                      {formatCurrency(growthCalc.result.endingBalance)}
+                    </p>
+                    <p className="answer-panel__explanation">
+                      Effective annual yield (APY):{" "}
+                      {formatPercent(growthCalc.result.effectiveAnnualRatePercent)} · Total compound
+                      interest earned: {formatCurrency(growthCalc.result.totalInterest)}.
+                    </p>
                   </div>
-                  <div className="table-scroll">
-                    <table className="schedule-table">
-                      <thead>
-                        <tr>
-                          <th scope="col">Year</th>
-                          <th scope="col">Cumulative Deposits</th>
-                          <th scope="col">Cumulative Interest</th>
-                          <th scope="col">Ending Balance</th>
-                        </tr>
-                      </thead>
-                      <tbody>
-                        {growthCalc.result.annualSchedule.map((row) => (
-                          <tr key={row.year}>
-                            <td>Year {row.year}</td>
-                            <td>{formatCurrency(row.contributions)}</td>
-                            <td>{formatCurrency(row.interestEarned)}</td>
-                            <td>{formatCurrency(row.endingBalance)}</td>
-                          </tr>
-                        ))}
-                      </tbody>
-                    </table>
+                  <p className="formula-caption">
+                    <span>Formula</span> FV = P(1 + r/n)^(nt) + C × [((1 + rₘ)^M − 1) ÷ rₘ]
+                  </p>
+
+                  <div className="calculator-workbench__stats">
+                    <div className="mortgage-stat">
+                      <span className="mortgage-stat__label">Total Principal &amp; Deposits</span>
+                      <strong className="mortgage-stat__value">
+                        {formatCurrency(growthCalc.result.totalContributions)}
+                      </strong>
+                      <span className="mortgage-stat__sub">
+                        Initial {formatCurrency(growthCalc.result.principal)} +{" "}
+                        {formatCurrency(
+                          growthCalc.result.totalContributions - growthCalc.result.principal
+                        )}{" "}
+                        deposits
+                      </span>
+                    </div>
+                    <div className="mortgage-stat">
+                      <span className="mortgage-stat__label">Total Compound Interest</span>
+                      <strong className="mortgage-stat__value">
+                        {formatCurrency(growthCalc.result.totalInterest)}
+                      </strong>
+                      <span className="mortgage-stat__sub">
+                        {growthCalc.result.endingBalance > 0
+                          ? `${((growthCalc.result.totalInterest / growthCalc.result.endingBalance) * 100).toFixed(1)}% of ending balance`
+                          : "0.0% of ending balance"}
+                      </span>
+                    </div>
+                    <div className="mortgage-stat">
+                      <span className="mortgage-stat__label">Effective Annual Yield (APY)</span>
+                      <strong className="mortgage-stat__value">
+                        {formatPercent(growthCalc.result.effectiveAnnualRatePercent)}
+                      </strong>
+                      <span className="mortgage-stat__sub">
+                        Equivalent annual rate after compounding
+                      </span>
+                    </div>
                   </div>
+                </>
+              ) : (
+                <div className="answer-panel" aria-live="polite" aria-atomic="true">
+                  <p className="answer-panel__label">CHECK YOUR INPUT</p>
+                  <p className="answer-panel__explanation">{growthCalc.error}</p>
                 </div>
               )}
             </div>
-          ) : (
-            <div className="answer-panel" aria-live="polite" aria-atomic="true">
-              <p className="answer-panel__label">CHECK YOUR INPUT</p>
-              <p className="answer-panel__explanation">{growthCalc.error}</p>
+          </div>
+
+          {growthCalc.ok && growthCalc.result.annualSchedule.length > 0 && (
+            <div className="mortgage-results">
+              <div className="mortgage-schedule">
+                <div className="mortgage-schedule__header">
+                  <h3>Annual growth breakdown</h3>
+                </div>
+                <div className="table-scroll">
+                  <table className="schedule-table">
+                    <thead>
+                      <tr>
+                        <th scope="col">Year</th>
+                        <th scope="col">Cumulative Deposits</th>
+                        <th scope="col">Cumulative Interest</th>
+                        <th scope="col">Ending Balance</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {growthCalc.result.annualSchedule.map((row) => (
+                        <tr key={row.year}>
+                          <td>Year {row.year}</td>
+                          <td>{formatCurrency(row.contributions)}</td>
+                          <td>{formatCurrency(row.interestEarned)}</td>
+                          <td>{formatCurrency(row.endingBalance)}</td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              </div>
             </div>
           )}
         </>
       ) : (
         <>
-          <div className="input-grid">
+          <div className="calculator-workbench">
+            <div className="calculator-workbench__inputs">
+              <div className="input-grid">
             <div className="field">
               <label htmlFor="ci-convert-rate">Input Interest Rate (%)</label>
               <span className="field__hint" id="ci-convert-rate-hint">
@@ -431,71 +441,75 @@ export function CompoundInterestCalculator() {
                 </select>
               </div>
             </div>
+              </div>
+            </div>
+
+            <div className="calculator-workbench__result">
+              {convertCalc.ok ? (
+                <>
+                  <div
+                    className="answer-panel answer-panel--success"
+                    aria-live="polite"
+                    aria-atomic="true"
+                  >
+                    <p className="answer-panel__label">EQUIVALENT INTEREST RATE</p>
+                    <p className="answer-panel__value">
+                      {formatPercent(convertCalc.result.convertedRatePercent)}
+                    </p>
+                    <p className="answer-panel__explanation">
+                      {formatPercent(convertCalc.result.inputRatePercent, 4)} compounded {fromLabel} is
+                      equivalent to {formatPercent(convertCalc.result.convertedRatePercent)} compounded{" "}
+                      {toLabel}.
+                    </p>
+                  </div>
+                  <p className="formula-caption">
+                    <span>Formula</span> APY = (1 + r/n)^n − 1 · r_target = n_out × [(1 + APY)^(1/n_out) − 1]
+                  </p>
+
+                  <div className="calculator-workbench__stats">
+                    <div className="mortgage-stat">
+                      <span className="mortgage-stat__label">Effective Annual Yield (APY)</span>
+                      <strong className="mortgage-stat__value">
+                        {formatPercent(convertCalc.result.effectiveAnnualRatePercent)}
+                      </strong>
+                      <span className="mortgage-stat__sub">True 1-year return with compounding</span>
+                    </div>
+                    <div className="mortgage-stat">
+                      <span className="mortgage-stat__label">Target Periodic Rate</span>
+                      <strong className="mortgage-stat__value">
+                        {convertCalc.result.periodicRatePercent !== null
+                          ? formatPercent(convertCalc.result.periodicRatePercent)
+                          : "Continuous"}
+                      </strong>
+                      <span className="mortgage-stat__sub">
+                        {convertCalc.result.periodicRatePercent !== null
+                          ? `Rate applied per ${toLabel.toLowerCase()} period`
+                          : "Instantaneous continuous compounding"}
+                      </span>
+                    </div>
+                    <div className="mortgage-stat">
+                      <span className="mortgage-stat__label">Exact Doubling Time</span>
+                      <strong className="mortgage-stat__value">
+                        {convertCalc.result.doublingTimeYears !== null
+                          ? `${convertCalc.result.doublingTimeYears.toFixed(2)} yr`
+                          : "N/A"}
+                      </strong>
+                      <span className="mortgage-stat__sub">
+                        {convertCalc.result.ruleOf72Years !== null
+                          ? `Rule of 72 estimate: ${convertCalc.result.ruleOf72Years.toFixed(2)} yr`
+                          : "Requires rate > 0%"}
+                      </span>
+                    </div>
+                  </div>
+                </>
+              ) : (
+                <div className="answer-panel" aria-live="polite" aria-atomic="true">
+                  <p className="answer-panel__label">CHECK YOUR INPUT</p>
+                  <p className="answer-panel__explanation">{convertCalc.error}</p>
+                </div>
+              )}
+            </div>
           </div>
-
-          {convertCalc.ok ? (
-            <div className="mortgage-results">
-              <div
-                className="answer-panel answer-panel--success"
-                aria-live="polite"
-                aria-atomic="true"
-              >
-                <p className="answer-panel__label">EQUIVALENT INTEREST RATE</p>
-                <p className="answer-panel__value">
-                  {formatPercent(convertCalc.result.convertedRatePercent)}
-                </p>
-                <p className="answer-panel__explanation">
-                  {formatPercent(convertCalc.result.inputRatePercent, 4)} compounded {fromLabel} is
-                  equivalent to {formatPercent(convertCalc.result.convertedRatePercent)} compounded{" "}
-                  {toLabel}.
-                </p>
-              </div>
-              <p className="formula-caption">
-                <span>Formula</span> APY = (1 + r/n)^n − 1 · r_target = n_out × [(1 + APY)^(1/n_out) − 1]
-              </p>
-
-              <div className="mortgage-summary-grid">
-                <div className="mortgage-stat">
-                  <span className="mortgage-stat__label">Effective Annual Yield (APY)</span>
-                  <strong className="mortgage-stat__value">
-                    {formatPercent(convertCalc.result.effectiveAnnualRatePercent)}
-                  </strong>
-                  <span className="mortgage-stat__sub">True 1-year return with compounding</span>
-                </div>
-                <div className="mortgage-stat">
-                  <span className="mortgage-stat__label">Target Periodic Rate</span>
-                  <strong className="mortgage-stat__value">
-                    {convertCalc.result.periodicRatePercent !== null
-                      ? formatPercent(convertCalc.result.periodicRatePercent)
-                      : "Continuous"}
-                  </strong>
-                  <span className="mortgage-stat__sub">
-                    {convertCalc.result.periodicRatePercent !== null
-                      ? `Rate applied per ${toLabel.toLowerCase()} period`
-                      : "Instantaneous continuous compounding"}
-                  </span>
-                </div>
-                <div className="mortgage-stat">
-                  <span className="mortgage-stat__label">Exact Doubling Time</span>
-                  <strong className="mortgage-stat__value">
-                    {convertCalc.result.doublingTimeYears !== null
-                      ? `${convertCalc.result.doublingTimeYears.toFixed(2)} yr`
-                      : "N/A"}
-                  </strong>
-                  <span className="mortgage-stat__sub">
-                    {convertCalc.result.ruleOf72Years !== null
-                      ? `Rule of 72 estimate: ${convertCalc.result.ruleOf72Years.toFixed(2)} yr`
-                      : "Requires rate > 0%"}
-                  </span>
-                </div>
-              </div>
-            </div>
-          ) : (
-            <div className="answer-panel" aria-live="polite" aria-atomic="true">
-              <p className="answer-panel__label">CHECK YOUR INPUT</p>
-              <p className="answer-panel__explanation">{convertCalc.error}</p>
-            </div>
-          )}
         </>
       )}
     </section>

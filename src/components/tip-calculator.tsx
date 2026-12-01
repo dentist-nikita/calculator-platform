@@ -54,7 +54,9 @@ export function TipCalculator() {
         </div>
       </div>
 
-      <div className="input-grid" style={{ marginTop: "20px" }}>
+      <div className="calculator-workbench">
+        <div className="calculator-workbench__inputs">
+          <div className="input-grid">
         <div className="field">
           <label htmlFor="tip-billAmount">Bill Amount ($)</label>
           <span className="field__hint" id="tip-billAmount-hint">
@@ -195,78 +197,74 @@ export function TipCalculator() {
           )}
         </div>
       </details>
+        </div>
 
-      <div
-        className={`answer-panel${res ? " answer-panel--success" : ""}`}
-        aria-live="polite"
-        aria-atomic="true"
-      >
-        {res ? (
-          <>
-            <p className="answer-panel__label">
-              {res.splitCount > 1 ? `TOTAL PER PERSON (${res.splitCount} PEOPLE)` : "TOTAL BILL WITH TIP"}
-            </p>
-            <p className="answer-panel__value">
-              {formatCurrency(res.splitCount > 1 ? res.totalPerPerson : res.totalBill)}
-            </p>
-            <p className="answer-panel__explanation">
-              Tip: {formatCurrency(res.tipAmount)} · Total bill: {formatCurrency(res.totalBill)}
-              {res.excludeTaxFromTip && res.taxAmount > 0
-                ? ` (tip calculated on ${formatCurrency(res.tipBase)} pre-tax; ${res.effectiveTipPercent.toFixed(1)}% of total bill)`
-                : ""}
-              .
-            </p>
-          </>
-        ) : (
-          <>
-            <p className="answer-panel__label">CHECK YOUR INPUT</p>
-            <p className="answer-panel__explanation">{!calculation.ok ? calculation.error : ""}</p>
-          </>
-        )}
-      </div>
-
-      {res && (
-        <>
-          <div className="mortgage-results">
-            <div className="mortgage-summary-grid">
-              <div className="mortgage-stat mortgage-stat--primary">
-                <span className="mortgage-stat__label">Tip Amount</span>
-                <strong className="mortgage-stat__value">{formatCurrency(res.tipAmount)}</strong>
-                <span className="mortgage-stat__sub">
-                  {res.tipPercent}% of {formatCurrency(res.tipBase)}
-                </span>
+        <div className="calculator-workbench__result">
+          {res ? (
+            <>
+              <div
+                className="answer-panel answer-panel--success"
+                aria-live="polite"
+                aria-atomic="true"
+              >
+                <p className="answer-panel__label">
+                  {res.splitCount > 1 ? `TOTAL PER PERSON (${res.splitCount} PEOPLE)` : "TOTAL BILL WITH TIP"}
+                </p>
+                <p className="answer-panel__value">
+                  {formatCurrency(res.splitCount > 1 ? res.totalPerPerson : res.totalBill)}
+                </p>
+                <p className="answer-panel__explanation">
+                  Tip: {formatCurrency(res.tipAmount)} · Total bill: {formatCurrency(res.totalBill)}
+                  {res.excludeTaxFromTip && res.taxAmount > 0
+                    ? ` (tip calculated on ${formatCurrency(res.tipBase)} pre-tax; ${res.effectiveTipPercent.toFixed(1)}% of total bill)`
+                    : ""}
+                  .
+                </p>
               </div>
+              <p className="formula-caption">
+                <span>Formula</span>{" "}
+                {res.excludeTaxFromTip
+                  ? "Tip = (Bill − Tax) × (Tip % ÷ 100); Per-Person = (Bill + Tip) ÷ Split"
+                  : "Tip = Bill × (Tip % ÷ 100); Per-Person = (Bill + Tip) ÷ Split"}
+              </p>
+              <div className="calculator-workbench__stats">
+                <div className="mortgage-stat">
+                  <span className="mortgage-stat__label">Tip Amount</span>
+                  <strong className="mortgage-stat__value">{formatCurrency(res.tipAmount)}</strong>
+                  <span className="mortgage-stat__sub">
+                    {res.tipPercent}% of {formatCurrency(res.tipBase)}
+                  </span>
+                </div>
 
-              <div className="mortgage-stat">
-                <span className="mortgage-stat__label">Total Bill</span>
-                <strong className="mortgage-stat__value">{formatCurrency(res.totalBill)}</strong>
-                <span className="mortgage-stat__sub">Bill + tip</span>
-              </div>
+                <div className="mortgage-stat">
+                  <span className="mortgage-stat__label">Total Bill</span>
+                  <strong className="mortgage-stat__value">{formatCurrency(res.totalBill)}</strong>
+                  <span className="mortgage-stat__sub">Bill + tip</span>
+                </div>
 
-              <div className="mortgage-stat">
-                <span className="mortgage-stat__label">Tip per Person</span>
-                <strong className="mortgage-stat__value">{formatCurrency(res.tipPerPerson)}</strong>
-                <span className="mortgage-stat__sub">
-                  Split across {res.splitCount} {res.splitCount === 1 ? "person" : "people"}
-                </span>
-              </div>
+                <div className="mortgage-stat">
+                  <span className="mortgage-stat__label">Tip per Person</span>
+                  <strong className="mortgage-stat__value">{formatCurrency(res.tipPerPerson)}</strong>
+                  <span className="mortgage-stat__sub">
+                    Split across {res.splitCount} {res.splitCount === 1 ? "person" : "people"}
+                  </span>
+                </div>
 
-              <div className="mortgage-stat">
-                <span className="mortgage-stat__label">Total per Person</span>
-                <strong className="mortgage-stat__value">{formatCurrency(res.totalPerPerson)}</strong>
-                <span className="mortgage-stat__sub">Equal share of total bill</span>
+                <div className="mortgage-stat">
+                  <span className="mortgage-stat__label">Total per Person</span>
+                  <strong className="mortgage-stat__value">{formatCurrency(res.totalPerPerson)}</strong>
+                  <span className="mortgage-stat__sub">Equal share of total bill</span>
+                </div>
               </div>
+            </>
+          ) : (
+            <div className="answer-panel" aria-live="polite" aria-atomic="true">
+              <p className="answer-panel__label">CHECK YOUR INPUT</p>
+              <p className="answer-panel__explanation">{!calculation.ok ? calculation.error : ""}</p>
             </div>
-          </div>
-
-          <p className="formula-caption">
-            <span>Formula</span>{" "}
-            {res.excludeTaxFromTip
-              ? "Tip = (Bill − Tax) × (Tip % ÷ 100); Per-Person = (Bill + Tip) ÷ Split"
-              : "Tip = Bill × (Tip % ÷ 100); Per-Person = (Bill + Tip) ÷ Split"}
-          </p>
-        </>
-      )}
+          )}
+        </div>
+      </div>
     </section>
   );
 }

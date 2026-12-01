@@ -80,7 +80,9 @@ export function BmrCalculator() {
         ))}
       </div>
 
-      <div className="input-grid">
+      <div className="calculator-workbench">
+        <div className="calculator-workbench__inputs">
+          <div className="input-grid">
         <div className="field">
           <label htmlFor="bmr-age">Age (years)</label>
           <span className="field__hint" id="bmr-age-hint">
@@ -268,7 +270,7 @@ export function BmrCalculator() {
         )}
       </div>
 
-      <details className="mortgage-disclosure" open={form.formula === "katch"}>
+      <details className="mortgage-disclosure">
         <summary>Equation &amp; output units (Mifflin-St Jeor, Harris-Benedict, Katch-McArdle)</summary>
         <div className="mortgage-disclosure__body">
           <div className="input-grid">
@@ -362,68 +364,83 @@ export function BmrCalculator() {
           </div>
         </div>
       </details>
+        </div>
 
-      <div
-        className={`answer-panel${res ? " answer-panel--success" : ""}`}
-        aria-live="polite"
-      >
-        {res ? (
-          <>
-            <p className="answer-panel__label">ESTIMATED BASAL METABOLIC RATE (BMR)</p>
-            <p className="answer-panel__value">
-              {res.displayValue.toLocaleString("en-US")} <span>{res.unitLabel}</span>
-            </p>
-            <p className="answer-panel__explanation">
-              Estimated using {res.formulaLabel}. This is the energy your body uses at complete rest
-              for breathing, circulation, and cellular maintenance. Population estimate only—not a
-              medical diagnosis.
-            </p>
-          </>
-        ) : (
-          <>
-            <p className="answer-panel__label">CHECK YOUR INPUT</p>
-            <p className="answer-panel__explanation">
-              {!calculation.ok ? calculation.error : "Enter valid measurements to estimate BMR."}
-            </p>
-          </>
-        )}
+        <div className="calculator-workbench__result">
+          {res ? (
+            <>
+              <div
+                className="answer-panel answer-panel--success"
+                aria-live="polite"
+                aria-atomic="true"
+              >
+                <p className="answer-panel__label">ESTIMATED BASAL METABOLIC RATE (BMR)</p>
+                <p className="answer-panel__value">
+                  {res.displayValue.toLocaleString("en-US")} <span>{res.unitLabel}</span>
+                </p>
+                <p className="answer-panel__explanation">
+                  Estimated using {res.formulaLabel}. This is the energy your body uses at complete rest
+                  for breathing, circulation, and cellular maintenance. Population estimate only—not a
+                  medical diagnosis.
+                </p>
+              </div>
+              <p className="formula-caption">
+                <span>Equation:</span>
+                {res.equationSummary} ({res.citation})
+              </p>
+              <div className="calculator-workbench__stats">
+                {res.activityTable
+                  .filter((row) => ["sedentary", "light", "moderate", "active"].includes(row.id))
+                  .map((row) => (
+                    <div className="mortgage-stat" key={row.id}>
+                      <span className="mortgage-stat__label">{row.shortLabel}</span>
+                      <strong className="mortgage-stat__value">
+                        {row.displayValue.toLocaleString("en-US")} {res.unitLabel}
+                      </strong>
+                      <span className="mortgage-stat__sub">{row.multiplier}× BMR</span>
+                    </div>
+                  ))}
+              </div>
+            </>
+          ) : (
+            <div className="answer-panel" aria-live="polite" aria-atomic="true">
+              <p className="answer-panel__label">CHECK YOUR INPUT</p>
+              <p className="answer-panel__explanation">
+                {!calculation.ok ? calculation.error : "Enter valid measurements to estimate BMR."}
+              </p>
+            </div>
+          )}
+        </div>
       </div>
 
       {res && (
-        <>
-          <p className="formula-caption">
-            <span>Equation:</span>
-            {res.equationSummary} ({res.citation})
-          </p>
-
-          <div className="mortgage-results">
-            <div className="mortgage-schedule">
-              <div className="mortgage-schedule__header">
-                <h3>Daily calorie needs by activity level</h3>
-              </div>
-              <div className="table-scroll">
-                <table className="schedule-table">
-                  <thead>
-                    <tr>
-                      <th scope="col">Activity level</th>
-                      <th scope="col">Multiplier</th>
-                      <th scope="col">Daily energy ({res.unitLabel})</th>
+        <div className="mortgage-results">
+          <div className="mortgage-schedule">
+            <div className="mortgage-schedule__header">
+              <h3>Daily calorie needs by activity level</h3>
+            </div>
+            <div className="table-scroll">
+              <table className="schedule-table">
+                <thead>
+                  <tr>
+                    <th scope="col">Activity level</th>
+                    <th scope="col">Multiplier</th>
+                    <th scope="col">Daily energy ({res.unitLabel})</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {res.activityTable.map((row) => (
+                    <tr key={row.id}>
+                      <td>{row.shortLabel} — {row.description}</td>
+                      <td>{row.multiplier}×</td>
+                      <td>{row.displayValue.toLocaleString("en-US")}</td>
                     </tr>
-                  </thead>
-                  <tbody>
-                    {res.activityTable.map((row) => (
-                      <tr key={row.id}>
-                        <td>{row.shortLabel} — {row.description}</td>
-                        <td>{row.multiplier}×</td>
-                        <td>{row.displayValue.toLocaleString("en-US")}</td>
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
-              </div>
+                  ))}
+                </tbody>
+              </table>
             </div>
           </div>
-        </>
+        </div>
       )}
     </section>
   );

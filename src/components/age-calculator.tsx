@@ -65,7 +65,9 @@ export function AgeCalculator() {
         </div>
       </div>
 
-      <div className="input-grid" style={{ marginTop: "20px" }}>
+      <div className="calculator-workbench">
+        <div className="calculator-workbench__inputs">
+          <div className="input-grid">
         <div className="field">
           <label htmlFor="age-birthDate">Date of Birth</label>
           <span className="field__hint" id="age-birthDate-hint">
@@ -120,75 +122,71 @@ export function AgeCalculator() {
             </p>
           )}
         </div>
-      </div>
-
-      <div
-        className={`answer-panel${res ? " answer-panel--success" : ""}`}
-        aria-live="polite"
-        aria-atomic="true"
-      >
-        {res ? (
-          <>
-            <p className="answer-panel__label">EXACT CALENDAR AGE</p>
-            <p className="answer-panel__value">
-              {res.years} <span>{res.years === 1 ? "year" : "years"}</span>, {res.months}{" "}
-              <span>{res.months === 1 ? "month" : "months"}</span>, {res.days}{" "}
-              <span>{res.days === 1 ? "day" : "days"}</span>
-            </p>
-            <p className="answer-panel__explanation">
-              {res.isBirthdayToday
-                ? `Happy Birthday! As of ${formatReadableDate(res.asOfDate)}, your next birthday is today.`
-                : `Next birthday is ${formatReadableDate(res.nextBirthdayDate)} (in ${nf.format(res.daysUntilNextBirthday)} ${res.daysUntilNextBirthday === 1 ? "day" : "days"}).`}
-              {res.feb29Adjusted ? " Feb 29 birthdates are observed on Feb 28 in non-leap years." : ""}
-            </p>
-          </>
-        ) : (
-          <>
-            <p className="answer-panel__label">CHECK YOUR INPUT</p>
-            <p className="answer-panel__explanation">{!calculation.ok ? calculation.error : ""}</p>
-          </>
-        )}
-      </div>
-
-      {res && (
-        <>
-          <div className="mortgage-results">
-            <div className="mortgage-summary-grid">
-              <div className="mortgage-stat mortgage-stat--primary">
-                <span className="mortgage-stat__label">Total Months</span>
-                <strong className="mortgage-stat__value">
-                  {nf.format(res.totalMonths)} mo, {res.days} d
-                </strong>
-                <span className="mortgage-stat__sub">Calendar months elapsed</span>
-              </div>
-
-              <div className="mortgage-stat">
-                <span className="mortgage-stat__label">Total Weeks</span>
-                <strong className="mortgage-stat__value">
-                  {nf.format(res.totalWeeks)} wk, {res.remainingWeekDays} d
-                </strong>
-                <span className="mortgage-stat__sub">7-day weeks elapsed</span>
-              </div>
-
-              <div className="mortgage-stat">
-                <span className="mortgage-stat__label">Total Days</span>
-                <strong className="mortgage-stat__value">{nf.format(res.totalDays)}</strong>
-                <span className="mortgage-stat__sub">Exact UTC calendar days</span>
-              </div>
-
-              <div className="mortgage-stat">
-                <span className="mortgage-stat__label">Total Hours</span>
-                <strong className="mortgage-stat__value">{nf.format(res.totalHours)}</strong>
-                <span className="mortgage-stat__sub">{nf.format(res.totalMinutes)} minutes</span>
-              </div>
-            </div>
           </div>
+        </div>
 
-          <p className="formula-caption">
-            <span>Method</span> Proleptic Gregorian calendar arithmetic with month-end clamping and UTC day counts.
-          </p>
-        </>
-      )}
+        <div className="calculator-workbench__result">
+          {res ? (
+            <>
+              <div
+                className="answer-panel answer-panel--success"
+                aria-live="polite"
+                aria-atomic="true"
+              >
+                <p className="answer-panel__label">EXACT CALENDAR AGE</p>
+                <p className="answer-panel__value">
+                  {res.years} <span>{res.years === 1 ? "year" : "years"}</span>, {res.months}{" "}
+                  <span>{res.months === 1 ? "month" : "months"}</span>, {res.days}{" "}
+                  <span>{res.days === 1 ? "day" : "days"}</span>
+                </p>
+                <p className="answer-panel__explanation">
+                  {res.isBirthdayToday
+                    ? `Happy Birthday! As of ${formatReadableDate(res.asOfDate)}, your next birthday is today.`
+                    : `Next birthday is ${formatReadableDate(res.nextBirthdayDate)} (in ${nf.format(res.daysUntilNextBirthday)} ${res.daysUntilNextBirthday === 1 ? "day" : "days"}).`}
+                  {res.feb29Adjusted ? " Feb 29 birthdates are observed on Feb 28 in non-leap years." : ""}
+                </p>
+              </div>
+              <p className="formula-caption">
+                <span>Method</span> Proleptic Gregorian calendar arithmetic with month-end clamping and UTC day counts.
+              </p>
+              <div className="calculator-workbench__stats">
+                <div className="mortgage-stat">
+                  <span className="mortgage-stat__label">Total Months</span>
+                  <strong className="mortgage-stat__value">
+                    {nf.format(res.totalMonths)} mo, {res.days} d
+                  </strong>
+                  <span className="mortgage-stat__sub">Calendar months elapsed</span>
+                </div>
+
+                <div className="mortgage-stat">
+                  <span className="mortgage-stat__label">Total Weeks</span>
+                  <strong className="mortgage-stat__value">
+                    {nf.format(res.totalWeeks)} wk, {res.remainingWeekDays} d
+                  </strong>
+                  <span className="mortgage-stat__sub">7-day weeks elapsed</span>
+                </div>
+
+                <div className="mortgage-stat">
+                  <span className="mortgage-stat__label">Total Days</span>
+                  <strong className="mortgage-stat__value">{nf.format(res.totalDays)}</strong>
+                  <span className="mortgage-stat__sub">Exact UTC calendar days</span>
+                </div>
+
+                <div className="mortgage-stat">
+                  <span className="mortgage-stat__label">Total Hours</span>
+                  <strong className="mortgage-stat__value">{nf.format(res.totalHours)}</strong>
+                  <span className="mortgage-stat__sub">{nf.format(res.totalMinutes)} minutes</span>
+                </div>
+              </div>
+            </>
+          ) : (
+            <div className="answer-panel" aria-live="polite" aria-atomic="true">
+              <p className="answer-panel__label">CHECK YOUR INPUT</p>
+              <p className="answer-panel__explanation">{!calculation.ok ? calculation.error : ""}</p>
+            </div>
+          )}
+        </div>
+      </div>
     </section>
   );
 }

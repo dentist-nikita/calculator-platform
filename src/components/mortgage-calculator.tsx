@@ -91,7 +91,9 @@ export function MortgageCalculator() {
         </div>
       </div>
 
-      <div className="input-grid">
+      <div className="calculator-workbench">
+        <div className="calculator-workbench__inputs">
+          <div className="input-grid">
         <div className="field">
           <label htmlFor="mortgage-homePrice">Home Price ($)</label>
           <span className="field__hint" id="mortgage-homePrice-hint">Purchase price of the property.</span>
@@ -182,7 +184,7 @@ export function MortgageCalculator() {
         </div>
       </div>
 
-      <details className="mortgage-disclosure" open>
+      <details className="mortgage-disclosure">
         <summary>Taxes, insurance &amp; HOA costs (optional)</summary>
         <div className="mortgage-disclosure__body">
           <label className="checkbox-row">
@@ -358,60 +360,73 @@ export function MortgageCalculator() {
           </div>
         </div>
       </details>
+        </div>
 
-      {res ? (
+        <div className="calculator-workbench__result">
+          {res ? (
+            <>
+              <div className="answer-panel answer-panel--success" aria-live="polite" aria-atomic="true">
+                <p className="answer-panel__label">MONTHLY PRINCIPAL &amp; INTEREST</p>
+                <p className="answer-panel__value">{formatCurrency(res.monthlyPI)}</p>
+                <p className="answer-panel__explanation">
+                  {form.includeCosts
+                    ? `Est. total monthly with taxes & fees: ${formatCurrency(res.totalMonthlyPayment)}.`
+                    : `${formatCurrency(res.loanAmount)} loan · ${form.loanTermYears} yr · ${form.interestRate}% APR.`}
+                </p>
+              </div>
+              <p className="formula-caption">
+                <span>Formula</span> M = L × [r(1 + r)^n] ÷ [(1 + r)^n − 1]
+              </p>
+              <div className="calculator-workbench__stats">
+                <div className="mortgage-stat">
+                  <span className="mortgage-stat__label">Loan Amount</span>
+                  <strong className="mortgage-stat__value">{formatCurrency(res.loanAmount)}</strong>
+                  <span className="mortgage-stat__sub">
+                    Down: {formatCurrency(res.downPaymentAmount)} ({res.downPaymentPercent.toFixed(1)}%)
+                  </span>
+                </div>
+                <div className="mortgage-stat">
+                  <span className="mortgage-stat__label">Total Interest</span>
+                  <strong className="mortgage-stat__value">{formatCurrency(res.totalInterest)}</strong>
+                  <span className="mortgage-stat__sub">
+                    {res.interestSaved > 0.01
+                      ? `Saves ${formatCurrency(res.interestSaved)}`
+                      : `Total P&I: ${formatCurrency(res.totalPaidPI)}`}
+                  </span>
+                </div>
+                <div className="mortgage-stat">
+                  <span className="mortgage-stat__label">Payoff Time</span>
+                  <strong className="mortgage-stat__value">
+                    {Math.floor(res.payoffMonths / 12)} yr {res.payoffMonths % 12} mo
+                  </strong>
+                  <span className="mortgage-stat__sub">
+                    {res.monthsSaved > 0
+                      ? `${res.monthsSaved} mo faster`
+                      : `${res.payoffMonths} payments`}
+                  </span>
+                </div>
+                <div className="mortgage-stat">
+                  <span className="mortgage-stat__label">Total Monthly</span>
+                  <strong className="mortgage-stat__value">
+                    {formatCurrency(form.includeCosts ? res.totalMonthlyPayment : res.monthlyPI)}
+                  </strong>
+                  <span className="mortgage-stat__sub">
+                    {form.includeCosts ? "P&I + escrow/HOA" : "P&I only"}
+                  </span>
+                </div>
+              </div>
+            </>
+          ) : (
+            <div className="answer-panel" aria-live="polite" aria-atomic="true">
+              <p className="answer-panel__label">CHECK YOUR INPUT</p>
+              <p className="answer-panel__explanation">{!calculation.ok ? calculation.error : ""}</p>
+            </div>
+          )}
+        </div>
+      </div>
+
+      {res && (
         <div className="mortgage-results">
-          <div className="answer-panel answer-panel--success" aria-live="polite" aria-atomic="true">
-            <p className="answer-panel__label">MONTHLY PRINCIPAL &amp; INTEREST</p>
-            <p className="answer-panel__value">{formatCurrency(res.monthlyPI)}</p>
-            <p className="answer-panel__explanation">
-              {form.includeCosts
-                ? `Estimated total monthly payment with taxes, insurance & fees: ${formatCurrency(res.totalMonthlyPayment)}.`
-                : `For a ${formatCurrency(res.loanAmount)} loan over ${form.loanTermYears} years at ${form.interestRate}% APR.`}
-            </p>
-          </div>
-          <p className="formula-caption">
-            <span>Formula</span> M = L × [r(1 + r)^n] ÷ [(1 + r)^n − 1]
-          </p>
-
-          <div className="mortgage-summary-grid">
-            <div className="mortgage-stat">
-              <span className="mortgage-stat__label">Loan Amount</span>
-              <strong className="mortgage-stat__value">{formatCurrency(res.loanAmount)}</strong>
-              <span className="mortgage-stat__sub">
-                Down payment: {formatCurrency(res.downPaymentAmount)} ({res.downPaymentPercent.toFixed(1)}%)
-              </span>
-            </div>
-            <div className="mortgage-stat">
-              <span className="mortgage-stat__label">Total Interest Paid</span>
-              <strong className="mortgage-stat__value">{formatCurrency(res.totalInterest)}</strong>
-              <span className="mortgage-stat__sub">
-                {res.interestSaved > 0.01
-                  ? `Saves ${formatCurrency(res.interestSaved)} vs. baseline`
-                  : `Total P&I paid: ${formatCurrency(res.totalPaidPI)}`}
-              </span>
-            </div>
-            <div className="mortgage-stat">
-              <span className="mortgage-stat__label">Payoff Timeline</span>
-              <strong className="mortgage-stat__value">
-                {Math.floor(res.payoffMonths / 12)} yr {res.payoffMonths % 12} mo
-              </strong>
-              <span className="mortgage-stat__sub">
-                {res.monthsSaved > 0
-                  ? `${res.monthsSaved} months faster`
-                  : `${res.payoffMonths} monthly payments`}
-              </span>
-            </div>
-            <div className="mortgage-stat">
-              <span className="mortgage-stat__label">Total P&amp;I Paid</span>
-              <strong className="mortgage-stat__value">{formatCurrency(res.totalPaidPI)}</strong>
-              <span className="mortgage-stat__sub">
-                {form.includeCosts
-                  ? `Est. ownership costs: ${formatCurrency(res.totalOwnershipCosts)}`
-                  : "Principal + interest over loan life"}
-              </span>
-            </div>
-          </div>
 
           {form.includeCosts && (
             <div className="mortgage-breakdown">
@@ -486,11 +501,6 @@ export function MortgageCalculator() {
               </table>
             </div>
           </div>
-        </div>
-      ) : (
-        <div className="answer-panel" aria-live="polite" aria-atomic="true">
-          <p className="answer-panel__label">CHECK YOUR INPUT</p>
-          <p className="answer-panel__explanation">{!calculation.ok ? calculation.error : ""}</p>
         </div>
       )}
     </section>

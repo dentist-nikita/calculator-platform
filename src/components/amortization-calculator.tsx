@@ -53,7 +53,9 @@ export function AmortizationCalculator() {
         </div>
       </div>
 
-      <div className="input-grid">
+      <div className="calculator-workbench">
+        <div className="calculator-workbench__inputs">
+          <div className="input-grid">
         <div className="field">
           <label htmlFor="amort-loanAmount">Loan Amount ($)</label>
           <span className="field__hint" id="amort-loanAmount-hint">Total principal borrowed.</span>
@@ -208,57 +210,70 @@ export function AmortizationCalculator() {
           </div>
         </div>
       </details>
+        </div>
 
-      {res ? (
+        <div className="calculator-workbench__result">
+          {res ? (
+            <>
+              <div className="answer-panel answer-panel--success" aria-live="polite" aria-atomic="true">
+                <p className="answer-panel__label">MONTHLY PAYMENT</p>
+                <p className="answer-panel__value">{formatCurrency(res.monthlyPayment)}</p>
+                <p className="answer-panel__explanation">
+                  For a {formatCurrency(res.loanAmount)} loan over {form.loanTermYears} yr {form.loanTermMonths} mo at {form.interestRate}% APR.
+                </p>
+              </div>
+              <p className="formula-caption">
+                <span>Formula</span> M = L × [r(1 + r)^n] ÷ [(1 + r)^n − 1]
+              </p>
+
+              <div className="calculator-workbench__stats">
+                <div className="mortgage-stat">
+                  <span className="mortgage-stat__label">Total Interest</span>
+                  <strong className="mortgage-stat__value">{formatCurrency(res.totalInterest)}</strong>
+                  <span className="mortgage-stat__sub">
+                    {res.interestSaved > 0.01
+                      ? `Saves ${formatCurrency(res.interestSaved)} vs. baseline`
+                      : "Interest paid over loan life"}
+                  </span>
+                </div>
+                <div className="mortgage-stat">
+                  <span className="mortgage-stat__label">Total of {res.payoffMonths} Payments</span>
+                  <strong className="mortgage-stat__value">{formatCurrency(res.totalPaid)}</strong>
+                  <span className="mortgage-stat__sub">Principal + interest combined</span>
+                </div>
+                <div className="mortgage-stat">
+                  <span className="mortgage-stat__label">Payoff Timeline</span>
+                  <strong className="mortgage-stat__value">
+                    {Math.floor(res.payoffMonths / 12)} yr {res.payoffMonths % 12} mo
+                  </strong>
+                  <span className="mortgage-stat__sub">
+                    {res.monthsSaved > 0
+                      ? `${res.monthsSaved} months faster`
+                      : `${res.payoffMonths} monthly payments`}
+                  </span>
+                </div>
+                <div className="mortgage-stat">
+                  <span className="mortgage-stat__label">Principal Share</span>
+                  <strong className="mortgage-stat__value">
+                    {((res.loanAmount / res.totalPaid) * 100).toFixed(1)}%
+                  </strong>
+                  <span className="mortgage-stat__sub">
+                    Interest share: {((res.totalInterest / res.totalPaid) * 100).toFixed(1)}%
+                  </span>
+                </div>
+              </div>
+            </>
+          ) : (
+            <div className="answer-panel" aria-live="polite" aria-atomic="true">
+              <p className="answer-panel__label">CHECK YOUR INPUT</p>
+              <p className="answer-panel__explanation">{!calculation.ok ? calculation.error : ""}</p>
+            </div>
+          )}
+        </div>
+      </div>
+
+      {res && (
         <div className="mortgage-results">
-          <div className="answer-panel answer-panel--success" aria-live="polite" aria-atomic="true">
-            <p className="answer-panel__label">MONTHLY PAYMENT</p>
-            <p className="answer-panel__value">{formatCurrency(res.monthlyPayment)}</p>
-            <p className="answer-panel__explanation">
-              For a {formatCurrency(res.loanAmount)} loan over {form.loanTermYears} yr {form.loanTermMonths} mo at {form.interestRate}% APR.
-            </p>
-          </div>
-          <p className="formula-caption">
-            <span>Formula</span> M = L × [r(1 + r)^n] ÷ [(1 + r)^n − 1]
-          </p>
-
-          <div className="mortgage-summary-grid">
-            <div className="mortgage-stat">
-              <span className="mortgage-stat__label">Total Interest</span>
-              <strong className="mortgage-stat__value">{formatCurrency(res.totalInterest)}</strong>
-              <span className="mortgage-stat__sub">
-                {res.interestSaved > 0.01
-                  ? `Saves ${formatCurrency(res.interestSaved)} vs. baseline`
-                  : "Interest paid over loan life"}
-              </span>
-            </div>
-            <div className="mortgage-stat">
-              <span className="mortgage-stat__label">Total of {res.payoffMonths} Payments</span>
-              <strong className="mortgage-stat__value">{formatCurrency(res.totalPaid)}</strong>
-              <span className="mortgage-stat__sub">Principal + interest combined</span>
-            </div>
-            <div className="mortgage-stat">
-              <span className="mortgage-stat__label">Payoff Timeline</span>
-              <strong className="mortgage-stat__value">
-                {Math.floor(res.payoffMonths / 12)} yr {res.payoffMonths % 12} mo
-              </strong>
-              <span className="mortgage-stat__sub">
-                {res.monthsSaved > 0
-                  ? `${res.monthsSaved} months faster`
-                  : `${res.payoffMonths} monthly payments`}
-              </span>
-            </div>
-            <div className="mortgage-stat">
-              <span className="mortgage-stat__label">Principal Share</span>
-              <strong className="mortgage-stat__value">
-                {((res.loanAmount / res.totalPaid) * 100).toFixed(1)}%
-              </strong>
-              <span className="mortgage-stat__sub">
-                Interest share: {((res.totalInterest / res.totalPaid) * 100).toFixed(1)}%
-              </span>
-            </div>
-          </div>
-
           <div className="mortgage-schedule">
             <div className="mortgage-schedule__header">
               <h3>Amortization schedule</h3>
@@ -317,11 +332,6 @@ export function AmortizationCalculator() {
               </table>
             </div>
           </div>
-        </div>
-      ) : (
-        <div className="answer-panel" aria-live="polite" aria-atomic="true">
-          <p className="answer-panel__label">CHECK YOUR INPUT</p>
-          <p className="answer-panel__explanation">{!calculation.ok ? calculation.error : ""}</p>
         </div>
       )}
     </section>

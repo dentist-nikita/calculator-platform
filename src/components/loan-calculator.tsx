@@ -97,7 +97,9 @@ export function LoanCalculator() {
         ))}
       </div>
 
-      <div className="input-grid">
+      <div className="calculator-workbench">
+        <div className="calculator-workbench__inputs">
+          <div className="input-grid">
         {form.mode === "bond" ? (
           <div className="field">
             <label htmlFor="loan-dueAmount">Predetermined Amount Due ($)</label>
@@ -247,49 +249,130 @@ export function LoanCalculator() {
           </div>
         )}
       </div>
+        </div>
 
-      {res ? (
-        <div className="mortgage-results">
-          {res.mode === "amortized" && (
+        <div className="calculator-workbench__result">
+          {res ? (
             <>
-              <div className="answer-panel answer-panel--success" aria-live="polite" aria-atomic="true">
-                <p className="answer-panel__label">PAYMENT ({PAYBACK_LABELS[form.payback].toUpperCase()})</p>
-                <p className="answer-panel__value">{formatCurrency(res.periodicPayment)}</p>
-                <p className="answer-panel__explanation">
-                  {res.totalPaymentsCount} payments over {form.termYears} yr {form.termMonths} mo at{" "}
-                  {(res.effectiveAnnualRate * 100).toFixed(3)}% effective annual rate.
-                </p>
-              </div>
-              <p className="formula-caption">
-                <span>Formula</span> P = L × [i(1 + i)^N] ÷ [(1 + i)^N − 1]
-              </p>
+              {res.mode === "amortized" && (
+                <>
+                  <div className="answer-panel answer-panel--success" aria-live="polite" aria-atomic="true">
+                    <p className="answer-panel__label">PAYMENT ({PAYBACK_LABELS[form.payback].toUpperCase()})</p>
+                    <p className="answer-panel__value">{formatCurrency(res.periodicPayment)}</p>
+                    <p className="answer-panel__explanation">
+                      {res.totalPaymentsCount} payments over {form.termYears} yr {form.termMonths} mo at{" "}
+                      {(res.effectiveAnnualRate * 100).toFixed(3)}% effective annual rate.
+                    </p>
+                  </div>
+                  <p className="formula-caption">
+                    <span>Formula</span> P = L × [i(1 + i)^N] ÷ [(1 + i)^N − 1]
+                  </p>
 
-              <div className="mortgage-summary-grid">
-                <div className="mortgage-stat">
-                  <span className="mortgage-stat__label">Loan Principal</span>
-                  <strong className="mortgage-stat__value">{formatCurrency(res.loanAmount)}</strong>
-                  <span className="mortgage-stat__sub">Original borrowed amount</span>
-                </div>
-                <div className="mortgage-stat">
-                  <span className="mortgage-stat__label">Total Interest</span>
-                  <strong className="mortgage-stat__value">{formatCurrency(res.totalInterest)}</strong>
-                  <span className="mortgage-stat__sub">
-                    {((res.totalInterest / res.totalPayments) * 100).toFixed(1)}% of total paid
-                  </span>
-                </div>
-                <div className="mortgage-stat">
-                  <span className="mortgage-stat__label">Total of {res.totalPaymentsCount} Payments</span>
-                  <strong className="mortgage-stat__value">{formatCurrency(res.totalPayments)}</strong>
-                  <span className="mortgage-stat__sub">Principal + interest combined</span>
-                </div>
-                <div className="mortgage-stat">
-                  <span className="mortgage-stat__label">Effective Annual Rate</span>
-                  <strong className="mortgage-stat__value">{(res.effectiveAnnualRate * 100).toFixed(3)}%</strong>
-                  <span className="mortgage-stat__sub">{COMPOUNDING_LABELS[form.compounding]}</span>
-                </div>
-              </div>
+                  <div className="calculator-workbench__stats">
+                    <div className="mortgage-stat">
+                      <span className="mortgage-stat__label">Loan Principal</span>
+                      <strong className="mortgage-stat__value">{formatCurrency(res.loanAmount)}</strong>
+                      <span className="mortgage-stat__sub">Original borrowed amount</span>
+                    </div>
+                    <div className="mortgage-stat">
+                      <span className="mortgage-stat__label">Total Interest</span>
+                      <strong className="mortgage-stat__value">{formatCurrency(res.totalInterest)}</strong>
+                      <span className="mortgage-stat__sub">
+                        {((res.totalInterest / res.totalPayments) * 100).toFixed(1)}% of total paid
+                      </span>
+                    </div>
+                    <div className="mortgage-stat">
+                      <span className="mortgage-stat__label">Total of {res.totalPaymentsCount} Payments</span>
+                      <strong className="mortgage-stat__value">{formatCurrency(res.totalPayments)}</strong>
+                      <span className="mortgage-stat__sub">Principal + interest combined</span>
+                    </div>
+                    <div className="mortgage-stat">
+                      <span className="mortgage-stat__label">Effective Annual Rate</span>
+                      <strong className="mortgage-stat__value">{(res.effectiveAnnualRate * 100).toFixed(3)}%</strong>
+                      <span className="mortgage-stat__sub">{COMPOUNDING_LABELS[form.compounding]}</span>
+                    </div>
+                  </div>
+                </>
+              )}
 
-              <div className="mortgage-schedule">
+              {res.mode === "deferred" && (
+                <>
+                  <div className="answer-panel answer-panel--success" aria-live="polite" aria-atomic="true">
+                    <p className="answer-panel__label">AMOUNT DUE AT MATURITY</p>
+                    <p className="answer-panel__value">{formatCurrency(res.amountDueAtMaturity)}</p>
+                    <p className="answer-panel__explanation">
+                      Lump sum due after {form.termYears} yr {form.termMonths} mo with {COMPOUNDING_LABELS[form.compounding].toLowerCase()} compounding.
+                    </p>
+                  </div>
+                  <p className="formula-caption">
+                    <span>Formula</span> A = L × (1 + r ÷ c)^(c × T)
+                  </p>
+
+                  <div className="calculator-workbench__stats">
+                    <div className="mortgage-stat">
+                      <span className="mortgage-stat__label">Initial Principal</span>
+                      <strong className="mortgage-stat__value">{formatCurrency(res.loanAmount)}</strong>
+                      <span className="mortgage-stat__sub">Borrowed at start</span>
+                    </div>
+                    <div className="mortgage-stat">
+                      <span className="mortgage-stat__label">Total Interest Accrued</span>
+                      <strong className="mortgage-stat__value">{formatCurrency(res.totalInterest)}</strong>
+                      <span className="mortgage-stat__sub">Compounded over {res.totalTermMonths} months</span>
+                    </div>
+                    <div className="mortgage-stat">
+                      <span className="mortgage-stat__label">Effective Annual Rate</span>
+                      <strong className="mortgage-stat__value">{(res.effectiveAnnualRate * 100).toFixed(3)}%</strong>
+                      <span className="mortgage-stat__sub">{COMPOUNDING_LABELS[form.compounding]}</span>
+                    </div>
+                  </div>
+                </>
+              )}
+
+              {res.mode === "bond" && (
+                <>
+                  <div className="answer-panel answer-panel--success" aria-live="polite" aria-atomic="true">
+                    <p className="answer-panel__label">INITIAL LOAN / BOND PRESENT VALUE</p>
+                    <p className="answer-panel__value">{formatCurrency(res.presentValue)}</p>
+                    <p className="answer-panel__explanation">
+                      Amount received today for a {formatCurrency(res.dueAmount)} maturity obligation in {form.termYears} yr {form.termMonths} mo.
+                    </p>
+                  </div>
+                  <p className="formula-caption">
+                    <span>Formula</span> PV = FV ÷ (1 + r ÷ c)^(c × T)
+                  </p>
+
+                  <div className="calculator-workbench__stats">
+                    <div className="mortgage-stat">
+                      <span className="mortgage-stat__label">Predetermined Amount Due</span>
+                      <strong className="mortgage-stat__value">{formatCurrency(res.dueAmount)}</strong>
+                      <span className="mortgage-stat__sub">Payable at maturity</span>
+                    </div>
+                    <div className="mortgage-stat">
+                      <span className="mortgage-stat__label">Total Interest (Discount)</span>
+                      <strong className="mortgage-stat__value">{formatCurrency(res.totalInterest)}</strong>
+                      <span className="mortgage-stat__sub">Difference between due and PV</span>
+                    </div>
+                    <div className="mortgage-stat">
+                      <span className="mortgage-stat__label">Effective Annual Rate</span>
+                      <strong className="mortgage-stat__value">{(res.effectiveAnnualRate * 100).toFixed(3)}%</strong>
+                      <span className="mortgage-stat__sub">{COMPOUNDING_LABELS[form.compounding]}</span>
+                    </div>
+                  </div>
+                </>
+              )}
+            </>
+          ) : (
+            <div className="answer-panel" aria-live="polite" aria-atomic="true">
+              <p className="answer-panel__label">CHECK YOUR INPUT</p>
+              <p className="answer-panel__explanation">{!calculation.ok ? calculation.error : ""}</p>
+            </div>
+          )}
+        </div>
+      </div>
+
+      {res && res.mode === "amortized" && (
+        <div className="mortgage-results">
+          <div className="mortgage-schedule">
                 <div className="mortgage-schedule__header">
                   <h3>Repayment schedule</h3>
                   <div className="mode-picker" role="group" aria-label="Schedule granularity">
@@ -347,79 +430,6 @@ export function LoanCalculator() {
                   </table>
                 </div>
               </div>
-            </>
-          )}
-
-          {res.mode === "deferred" && (
-            <>
-              <div className="answer-panel answer-panel--success" aria-live="polite" aria-atomic="true">
-                <p className="answer-panel__label">AMOUNT DUE AT MATURITY</p>
-                <p className="answer-panel__value">{formatCurrency(res.amountDueAtMaturity)}</p>
-                <p className="answer-panel__explanation">
-                  Lump sum due after {form.termYears} yr {form.termMonths} mo with {COMPOUNDING_LABELS[form.compounding].toLowerCase()} compounding.
-                </p>
-              </div>
-              <p className="formula-caption">
-                <span>Formula</span> A = L × (1 + r ÷ c)^(c × T)
-              </p>
-
-              <div className="mortgage-summary-grid">
-                <div className="mortgage-stat">
-                  <span className="mortgage-stat__label">Initial Principal</span>
-                  <strong className="mortgage-stat__value">{formatCurrency(res.loanAmount)}</strong>
-                  <span className="mortgage-stat__sub">Borrowed at start</span>
-                </div>
-                <div className="mortgage-stat">
-                  <span className="mortgage-stat__label">Total Interest Accrued</span>
-                  <strong className="mortgage-stat__value">{formatCurrency(res.totalInterest)}</strong>
-                  <span className="mortgage-stat__sub">Compounded over {res.totalTermMonths} months</span>
-                </div>
-                <div className="mortgage-stat">
-                  <span className="mortgage-stat__label">Effective Annual Rate</span>
-                  <strong className="mortgage-stat__value">{(res.effectiveAnnualRate * 100).toFixed(3)}%</strong>
-                  <span className="mortgage-stat__sub">{COMPOUNDING_LABELS[form.compounding]}</span>
-                </div>
-              </div>
-            </>
-          )}
-
-          {res.mode === "bond" && (
-            <>
-              <div className="answer-panel answer-panel--success" aria-live="polite" aria-atomic="true">
-                <p className="answer-panel__label">INITIAL LOAN / BOND PRESENT VALUE</p>
-                <p className="answer-panel__value">{formatCurrency(res.presentValue)}</p>
-                <p className="answer-panel__explanation">
-                  Amount received today for a {formatCurrency(res.dueAmount)} maturity obligation in {form.termYears} yr {form.termMonths} mo.
-                </p>
-              </div>
-              <p className="formula-caption">
-                <span>Formula</span> PV = FV ÷ (1 + r ÷ c)^(c × T)
-              </p>
-
-              <div className="mortgage-summary-grid">
-                <div className="mortgage-stat">
-                  <span className="mortgage-stat__label">Predetermined Amount Due</span>
-                  <strong className="mortgage-stat__value">{formatCurrency(res.dueAmount)}</strong>
-                  <span className="mortgage-stat__sub">Payable at maturity</span>
-                </div>
-                <div className="mortgage-stat">
-                  <span className="mortgage-stat__label">Total Interest (Discount)</span>
-                  <strong className="mortgage-stat__value">{formatCurrency(res.totalInterest)}</strong>
-                  <span className="mortgage-stat__sub">Difference between due and PV</span>
-                </div>
-                <div className="mortgage-stat">
-                  <span className="mortgage-stat__label">Effective Annual Rate</span>
-                  <strong className="mortgage-stat__value">{(res.effectiveAnnualRate * 100).toFixed(3)}%</strong>
-                  <span className="mortgage-stat__sub">{COMPOUNDING_LABELS[form.compounding]}</span>
-                </div>
-              </div>
-            </>
-          )}
-        </div>
-      ) : (
-        <div className="answer-panel" aria-live="polite" aria-atomic="true">
-          <p className="answer-panel__label">CHECK YOUR INPUT</p>
-          <p className="answer-panel__explanation">{!calculation.ok ? calculation.error : ""}</p>
         </div>
       )}
     </section>

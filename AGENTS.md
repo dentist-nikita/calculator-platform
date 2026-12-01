@@ -5,6 +5,7 @@
 - Product and architecture documents are plans until implementation is merged and release gates are complete.
 - Calculator results must be deterministic, unit-explicit, explainable, and covered by reviewed examples. Preserve formula provenance and version.
 - Keep calculations in the browser by default. Do not collect calculator inputs unless a user-requested feature needs persistence and its privacy contract is approved.
+- Keep calculator UIs compact and above-the-fold: place primary results (`.answer-panel`) beside the core inputs via `.calculator-workbench` on desktop and keep optional `<details>` collapsed by default so users see results without scrolling.
 - Keep static SEO pages independent of the AI integrations. MCP/OpenAPI integrations must use the same calculation core as the website.
 - Do not publish pages, register or purchase a domain, enable paid services, or submit marketplace listings without explicit owner authorization.
 - Do not commit credentials, private analytics, personal data, or legal/clinical claims without review.

@@ -56,7 +56,9 @@ export function AutoLoanCalculator() {
         </div>
       </div>
 
-      <div className="input-grid">
+      <div className="calculator-workbench">
+        <div className="calculator-workbench__inputs">
+          <div className="input-grid">
         <div className="field">
           <label htmlFor="auto-vehiclePrice">Auto Price ($)</label>
           <span className="field__hint" id="auto-vehiclePrice-hint">Negotiated vehicle purchase price.</span>
@@ -263,50 +265,63 @@ export function AutoLoanCalculator() {
           </div>
         </div>
       </details>
+        </div>
 
-      {res ? (
+        <div className="calculator-workbench__result">
+          {res ? (
+            <>
+              <div className="answer-panel answer-panel--success" aria-live="polite" aria-atomic="true">
+                <p className="answer-panel__label">ESTIMATED MONTHLY PAYMENT</p>
+                <p className="answer-panel__value">{formatCurrency(res.monthlyPayment)}</p>
+                <p className="answer-panel__explanation">
+                  For a {formatCurrency(res.loanAmount)} auto loan over {res.loanTermMonths} months at {form.interestRate}% APR{" "}
+                  ({form.includeTaxesAndFees ? "taxes & fees financed" : "taxes & fees paid upfront"}).
+                </p>
+              </div>
+              <p className="formula-caption">
+                <span>Formula</span> M = L × [r(1 + r)^n] ÷ [(1 + r)^n − 1]
+              </p>
+
+              <div className="calculator-workbench__stats">
+                <div className="mortgage-stat">
+                  <span className="mortgage-stat__label">Total Loan Amount</span>
+                  <strong className="mortgage-stat__value">{formatCurrency(res.loanAmount)}</strong>
+                  <span className="mortgage-stat__sub">
+                    {form.includeTaxesAndFees ? "Includes sales tax & fees" : "Excludes upfront tax & fees"}
+                  </span>
+                </div>
+                <div className="mortgage-stat">
+                  <span className="mortgage-stat__label">Upfront Cash Due</span>
+                  <strong className="mortgage-stat__value">{formatCurrency(res.upfrontPayment)}</strong>
+                  <span className="mortgage-stat__sub">
+                    Sales tax: {formatCurrency(res.salesTaxAmount)} · Fees: {formatCurrency(res.titleAndFees)}
+                  </span>
+                </div>
+                <div className="mortgage-stat">
+                  <span className="mortgage-stat__label">Total Loan Interest</span>
+                  <strong className="mortgage-stat__value">{formatCurrency(res.totalInterest)}</strong>
+                  <span className="mortgage-stat__sub">
+                    Total of {res.loanTermMonths} payments: {formatCurrency(res.totalLoanPayments)}
+                  </span>
+                </div>
+                <div className="mortgage-stat">
+                  <span className="mortgage-stat__label">Total Out-of-Pocket</span>
+                  <strong className="mortgage-stat__value">{formatCurrency(res.totalOutOfPocketCost)}</strong>
+                  <span className="mortgage-stat__sub">Upfront cash + all loan payments</span>
+                </div>
+              </div>
+            </>
+          ) : (
+            <div className="answer-panel" aria-live="polite" aria-atomic="true">
+              <p className="answer-panel__label">CHECK YOUR INPUT</p>
+              <p className="answer-panel__explanation">{!calculation.ok ? calculation.error : ""}</p>
+            </div>
+          )}
+        </div>
+      </div>
+
+      {res && (
         <div className="mortgage-results">
-          <div className="answer-panel answer-panel--success" aria-live="polite" aria-atomic="true">
-            <p className="answer-panel__label">ESTIMATED MONTHLY PAYMENT</p>
-            <p className="answer-panel__value">{formatCurrency(res.monthlyPayment)}</p>
-            <p className="answer-panel__explanation">
-              For a {formatCurrency(res.loanAmount)} auto loan over {res.loanTermMonths} months at {form.interestRate}% APR{" "}
-              ({form.includeTaxesAndFees ? "taxes & fees financed" : "taxes & fees paid upfront"}).
-            </p>
-          </div>
-          <p className="formula-caption">
-            <span>Formula</span> M = L × [r(1 + r)^n] ÷ [(1 + r)^n − 1]
-          </p>
-
-          <div className="mortgage-summary-grid">
-            <div className="mortgage-stat">
-              <span className="mortgage-stat__label">Total Loan Amount</span>
-              <strong className="mortgage-stat__value">{formatCurrency(res.loanAmount)}</strong>
-              <span className="mortgage-stat__sub">
-                {form.includeTaxesAndFees ? "Includes sales tax & fees" : "Excludes upfront tax & fees"}
-              </span>
-            </div>
-            <div className="mortgage-stat">
-              <span className="mortgage-stat__label">Upfront Cash Due</span>
-              <strong className="mortgage-stat__value">{formatCurrency(res.upfrontPayment)}</strong>
-              <span className="mortgage-stat__sub">
-                Sales tax: {formatCurrency(res.salesTaxAmount)} · Fees: {formatCurrency(res.titleAndFees)}
-              </span>
-            </div>
-            <div className="mortgage-stat">
-              <span className="mortgage-stat__label">Total Loan Interest</span>
-              <strong className="mortgage-stat__value">{formatCurrency(res.totalInterest)}</strong>
-              <span className="mortgage-stat__sub">
-                Total of {res.loanTermMonths} payments: {formatCurrency(res.totalLoanPayments)}
-              </span>
-            </div>
-            <div className="mortgage-stat">
-              <span className="mortgage-stat__label">Total Out-of-Pocket</span>
-              <strong className="mortgage-stat__value">{formatCurrency(res.totalOutOfPocketCost)}</strong>
-              <span className="mortgage-stat__sub">Upfront cash + all loan payments</span>
-            </div>
-          </div>
-
           <div className="mortgage-schedule">
             <div className="mortgage-schedule__header">
               <h3>Amortization schedule</h3>
@@ -365,11 +380,6 @@ export function AutoLoanCalculator() {
               </table>
             </div>
           </div>
-        </div>
-      ) : (
-        <div className="answer-panel" aria-live="polite" aria-atomic="true">
-          <p className="answer-panel__label">CHECK YOUR INPUT</p>
-          <p className="answer-panel__explanation">{!calculation.ok ? calculation.error : ""}</p>
         </div>
       )}
     </section>

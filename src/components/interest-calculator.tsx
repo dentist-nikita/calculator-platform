@@ -70,7 +70,9 @@ export function InterestCalculator() {
         </div>
       </div>
 
-      <div className="input-grid">
+      <div className="calculator-workbench">
+        <div className="calculator-workbench__inputs">
+          <div className="input-grid">
         <div className="field">
           <label htmlFor="int-initialInvestment">Initial Investment ($)</label>
           <span className="field__hint" id="int-initialInvestment-hint">
@@ -282,7 +284,7 @@ export function InterestCalculator() {
         </div>
       </div>
 
-      <details className="mortgage-disclosure" open>
+      <details className="mortgage-disclosure">
         <summary>Tax &amp; inflation adjustments (optional)</summary>
         <div className="mortgage-disclosure__body">
           <div className="input-grid">
@@ -342,54 +344,67 @@ export function InterestCalculator() {
           </div>
         </div>
       </details>
+        </div>
 
-      {res ? (
+        <div className="calculator-workbench__result">
+          {res ? (
+            <>
+              <div className="answer-panel answer-panel--success" aria-live="polite" aria-atomic="true">
+                <p className="answer-panel__label">ENDING BALANCE</p>
+                <p className="answer-panel__value">{formatCurrency(res.endingBalance)}</p>
+                <p className="answer-panel__explanation">
+                  Inflation-adjusted purchasing power: {formatCurrency(res.purchasingPower)} · Effective
+                  annual yield (APY): {formatPercent(res.effectiveAnnualRatePercent)}.
+                </p>
+              </div>
+              <p className="formula-caption">
+                <span>Formula</span> r_m = (1 + APY)^(1/12) − 1 · Real Value = Ending Balance ÷ (1 + π)^t
+              </p>
+
+              <div className="calculator-workbench__stats">
+                <div className="mortgage-stat">
+                  <span className="mortgage-stat__label">Total Principal &amp; Deposits</span>
+                  <strong className="mortgage-stat__value">
+                    {formatCurrency(res.totalPrincipalAndContributions)}
+                  </strong>
+                  <span className="mortgage-stat__sub">
+                    Initial {formatCurrency(res.initialInvestment)} +{" "}
+                    {formatCurrency(res.totalContributions)} contributions
+                  </span>
+                </div>
+                <div className="mortgage-stat">
+                  <span className="mortgage-stat__label">Total Net Interest</span>
+                  <strong className="mortgage-stat__value">
+                    {formatCurrency(res.totalNetInterest)}
+                  </strong>
+                  <span className="mortgage-stat__sub">
+                    {res.totalTaxPaid > 0
+                      ? `After ${formatCurrency(res.totalTaxPaid)} in interest taxes`
+                      : `Gross interest before tax: ${formatCurrency(res.totalGrossInterest)}`}
+                  </span>
+                </div>
+                <div className="mortgage-stat">
+                  <span className="mortgage-stat__label">Buying Power (Real Value)</span>
+                  <strong className="mortgage-stat__value">
+                    {formatCurrency(res.purchasingPower)}
+                  </strong>
+                  <span className="mortgage-stat__sub">
+                    In today&apos;s dollars at {form.inflationRate || "0"}% annual inflation
+                  </span>
+                </div>
+              </div>
+            </>
+          ) : (
+            <div className="answer-panel" aria-live="polite" aria-atomic="true">
+              <p className="answer-panel__label">CHECK YOUR INPUT</p>
+              <p className="answer-panel__explanation">{!calculation.ok ? calculation.error : ""}</p>
+            </div>
+          )}
+        </div>
+      </div>
+
+      {res && (
         <div className="mortgage-results">
-          <div className="answer-panel answer-panel--success" aria-live="polite" aria-atomic="true">
-            <p className="answer-panel__label">ENDING BALANCE</p>
-            <p className="answer-panel__value">{formatCurrency(res.endingBalance)}</p>
-            <p className="answer-panel__explanation">
-              Inflation-adjusted purchasing power: {formatCurrency(res.purchasingPower)} · Effective
-              annual yield (APY): {formatPercent(res.effectiveAnnualRatePercent)}.
-            </p>
-          </div>
-          <p className="formula-caption">
-            <span>Formula</span> r_m = (1 + APY)^(1/12) − 1 · Real Value = Ending Balance ÷ (1 + π)^t
-          </p>
-
-          <div className="mortgage-summary-grid">
-            <div className="mortgage-stat">
-              <span className="mortgage-stat__label">Total Principal &amp; Deposits</span>
-              <strong className="mortgage-stat__value">
-                {formatCurrency(res.totalPrincipalAndContributions)}
-              </strong>
-              <span className="mortgage-stat__sub">
-                Initial {formatCurrency(res.initialInvestment)} +{" "}
-                {formatCurrency(res.totalContributions)} contributions
-              </span>
-            </div>
-            <div className="mortgage-stat">
-              <span className="mortgage-stat__label">Total Net Interest</span>
-              <strong className="mortgage-stat__value">
-                {formatCurrency(res.totalNetInterest)}
-              </strong>
-              <span className="mortgage-stat__sub">
-                {res.totalTaxPaid > 0
-                  ? `After ${formatCurrency(res.totalTaxPaid)} in interest taxes`
-                  : `Gross interest before tax: ${formatCurrency(res.totalGrossInterest)}`}
-              </span>
-            </div>
-            <div className="mortgage-stat">
-              <span className="mortgage-stat__label">Buying Power (Real Value)</span>
-              <strong className="mortgage-stat__value">
-                {formatCurrency(res.purchasingPower)}
-              </strong>
-              <span className="mortgage-stat__sub">
-                In today&apos;s dollars at {form.inflationRate || "0"}% annual inflation
-              </span>
-            </div>
-          </div>
-
           <div className="mortgage-schedule">
             <div className="mortgage-schedule__header">
               <h3>Annual accumulation schedule</h3>
@@ -419,11 +434,6 @@ export function InterestCalculator() {
               </table>
             </div>
           </div>
-        </div>
-      ) : (
-        <div className="answer-panel" aria-live="polite" aria-atomic="true">
-          <p className="answer-panel__label">CHECK YOUR INPUT</p>
-          <p className="answer-panel__explanation">{!calculation.ok ? calculation.error : ""}</p>
         </div>
       )}
     </section>

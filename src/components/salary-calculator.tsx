@@ -62,7 +62,9 @@ export function SalaryCalculator() {
         </div>
       </div>
 
-      <div className="input-grid">
+      <div className="calculator-workbench">
+        <div className="calculator-workbench__inputs">
+          <div className="input-grid">
         <div className="field">
           <label htmlFor="salary-amount">Salary Amount ($)</label>
           <span className="field__hint" id="salary-amount-hint">
@@ -219,62 +221,75 @@ export function SalaryCalculator() {
             </p>
           )}
         </div>
+          </div>
+        </div>
+
+        <div className="calculator-workbench__result">
+          {res ? (
+            <>
+              <div className="answer-panel answer-panel--success" aria-live="polite" aria-atomic="true">
+                <p className="answer-panel__label">UNADJUSTED ANNUAL GROSS PAY</p>
+                <p className="answer-panel__value">{formatCurrency(res.unadjustedAnnual)}</p>
+                <p className="answer-panel__explanation">
+                  Based on {formatCurrency(res.inputAmount)} {SALARY_PERIOD_LABELS[res.inputPeriod].toLowerCase()} across{" "}
+                  {res.totalWorkDaysPerYear} workdays ({res.totalWorkHoursPerYear.toLocaleString("en-US")} hrs/yr).
+                  Adjusted for {res.holidaysPerYear + res.vacationDaysPerYear} days off:{" "}
+                  {formatCurrency(res.adjustedAnnual)}/year.
+                </p>
+              </div>
+
+              <p className="formula-caption">
+                <span>Formula</span> Adjusted = Unadjusted × (({res.totalWorkDaysPerYear} −{" "}
+                {res.holidaysPerYear + res.vacationDaysPerYear}) ÷ {res.totalWorkDaysPerYear})
+              </p>
+
+              <div className="calculator-workbench__stats">
+                <div className="mortgage-stat">
+                  <span className="mortgage-stat__label">Unadjusted Annual</span>
+                  <strong className="mortgage-stat__value">{formatCurrency(res.unadjustedAnnual)}</strong>
+                  <span className="mortgage-stat__sub">52-week full-year basis</span>
+                </div>
+
+                <div className="mortgage-stat">
+                  <span className="mortgage-stat__label">Adjusted Annual</span>
+                  <strong className="mortgage-stat__value">{formatCurrency(res.adjustedAnnual)}</strong>
+                  <span className="mortgage-stat__sub">
+                    {(res.adjustmentRatio * 100).toFixed(1)}% of full-year schedule
+                  </span>
+                </div>
+
+                <div className="mortgage-stat">
+                  <span className="mortgage-stat__label">Working Days / Year</span>
+                  <strong className="mortgage-stat__value">
+                    {res.adjustedWorkDaysPerYear} / {res.totalWorkDaysPerYear}
+                  </strong>
+                  <span className="mortgage-stat__sub">
+                    {res.holidaysPerYear} holidays + {res.vacationDaysPerYear} vacation
+                  </span>
+                </div>
+
+                <div className="mortgage-stat">
+                  <span className="mortgage-stat__label">Working Hours / Year</span>
+                  <strong className="mortgage-stat__value">
+                    {Math.round(res.adjustedWorkHoursPerYear).toLocaleString("en-US")} hrs
+                  </strong>
+                  <span className="mortgage-stat__sub">
+                    vs. {res.totalWorkHoursPerYear.toLocaleString("en-US")} unadjusted hrs
+                  </span>
+                </div>
+              </div>
+            </>
+          ) : (
+            <div className="answer-panel" aria-live="polite" aria-atomic="true">
+              <p className="answer-panel__label">CHECK YOUR INPUT</p>
+              <p className="answer-panel__explanation">{!calculation.ok ? calculation.error : ""}</p>
+            </div>
+          )}
+        </div>
       </div>
 
-      {res ? (
+      {res && (
         <div className="mortgage-results">
-          <div className="answer-panel answer-panel--success" aria-live="polite" aria-atomic="true">
-            <p className="answer-panel__label">UNADJUSTED ANNUAL GROSS PAY</p>
-            <p className="answer-panel__value">{formatCurrency(res.unadjustedAnnual)}</p>
-            <p className="answer-panel__explanation">
-              Based on {formatCurrency(res.inputAmount)} {SALARY_PERIOD_LABELS[res.inputPeriod].toLowerCase()} across{" "}
-              {res.totalWorkDaysPerYear} workdays ({res.totalWorkHoursPerYear.toLocaleString("en-US")} hrs/yr).
-              Adjusted for {res.holidaysPerYear + res.vacationDaysPerYear} days off:{" "}
-              {formatCurrency(res.adjustedAnnual)}/year.
-            </p>
-          </div>
-
-          <p className="formula-caption">
-            <span>Formula</span> Adjusted = Unadjusted × (({res.totalWorkDaysPerYear} −{" "}
-            {res.holidaysPerYear + res.vacationDaysPerYear}) ÷ {res.totalWorkDaysPerYear})
-          </p>
-
-          <div className="mortgage-summary-grid">
-            <div className="mortgage-stat">
-              <span className="mortgage-stat__label">Unadjusted Annual</span>
-              <strong className="mortgage-stat__value">{formatCurrency(res.unadjustedAnnual)}</strong>
-              <span className="mortgage-stat__sub">52-week full-year basis</span>
-            </div>
-
-            <div className="mortgage-stat">
-              <span className="mortgage-stat__label">Adjusted Annual</span>
-              <strong className="mortgage-stat__value">{formatCurrency(res.adjustedAnnual)}</strong>
-              <span className="mortgage-stat__sub">
-                {(res.adjustmentRatio * 100).toFixed(1)}% of full-year schedule
-              </span>
-            </div>
-
-            <div className="mortgage-stat">
-              <span className="mortgage-stat__label">Working Days / Year</span>
-              <strong className="mortgage-stat__value">
-                {res.adjustedWorkDaysPerYear} / {res.totalWorkDaysPerYear}
-              </strong>
-              <span className="mortgage-stat__sub">
-                {res.holidaysPerYear} holidays + {res.vacationDaysPerYear} vacation
-              </span>
-            </div>
-
-            <div className="mortgage-stat">
-              <span className="mortgage-stat__label">Working Hours / Year</span>
-              <strong className="mortgage-stat__value">
-                {Math.round(res.adjustedWorkHoursPerYear).toLocaleString("en-US")} hrs
-              </strong>
-              <span className="mortgage-stat__sub">
-                vs. {res.totalWorkHoursPerYear.toLocaleString("en-US")} unadjusted hrs
-              </span>
-            </div>
-          </div>
-
           <div className="mortgage-schedule">
             <div className="mortgage-schedule__header">
               <h3>Pay conversion across all frequencies</h3>
@@ -300,11 +315,6 @@ export function SalaryCalculator() {
               </table>
             </div>
           </div>
-        </div>
-      ) : (
-        <div className="answer-panel" aria-live="polite" aria-atomic="true">
-          <p className="answer-panel__label">CHECK YOUR INPUT</p>
-          <p className="answer-panel__explanation">{!calculation.ok ? calculation.error : ""}</p>
         </div>
       )}
     </section>
