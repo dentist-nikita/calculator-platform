@@ -1,6 +1,6 @@
 # Fat Intake Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Health and Fitness](../README.md)  
 **Subsection:** [Other](README.md)
 
@@ -53,10 +53,12 @@
 
 ## Formula, data, and results
 
-- **Formula/model family and named method:** Nutrient distribution from calorie/macronutrient targets; TDEE equations; clinical GFR; body-surface-area; BAC population estimates; body-type frameworks.
-- **Reference headings / topics observed:** Different Types of Fat; Unhealthy Dietary Fat; Healthier Dietary Fat; Daily Fat Intake
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
+- **Formula/model family and named method:** BMR × Activity + Goal → `Total Fat (g/day) = (Target Calories × Fat%) ÷ 9`; Saturated fat caps at `<10%` (USDA) and `<6%` (AHA).
+- **Authoritative primary source(s):** IOM DRI (AMDR `20%–35%` total fat, `9 kcal/g`); USDA Dietary Guidelines (`<10%` sat. fat); American Heart Association (`<6%` sat. fat).
+- **Worked examples:**
+  1. **Ordinary (2,000 kcal):** AMDR `20%–35%` = `44–78 g/day`; USDA sat. fat cap `22 g/day`; AHA `13 g/day`.
+  2. **Boundary (weight gain +500 kcal):** Target calories = `TDEE + 500`.
+  3. **Error:** Height `9` ft or metric weight `10` kg returns inline error.
 - **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
 - **Jurisdiction, effective date, dataset version:** N/A or model-versioned
 - **Required refresh cadence / event trigger:** On formula/source errata or scheduled review

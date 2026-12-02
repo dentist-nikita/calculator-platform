@@ -1,6 +1,6 @@
 # Estate Tax Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Finance](../README.md)  
 **Subsection:** [Tax and Salary](README.md)
 
@@ -10,8 +10,8 @@
 - **Display name:** Estate Tax Calculator
 - **Primary category / parent navigation:** Finance → Tax and Salary
 - **Code catalog ID:** `tax-salary`
-- **Lifecycle status:** `draft`
-- **Risk tier:** C (changing rules/data — named jurisdiction & effective period, official source, refresh owner/cadence)
+- **Lifecycle status:** `implemented-local`
+- **Risk tier:** C (changing rules/data — IRS Form 706, IRC § 2001(c), 2025 $13.99M IRS Rev. Proc. 2024-40 & 2026 $15.00M federal basic exclusion)
 - **Supported geography/language:** `en-US` initial target (confirm against decision `D-01` before launch)
 - **Canonical URL:** `/estate-tax-calculator.html` (candidate)
 - **Reference inventory source:** [https://www.calculator.net/estate-tax-calculator.html](https://www.calculator.net/estate-tax-calculator.html)
@@ -57,8 +57,19 @@
 
 - **Formula/model family and named method:** Progressive tax brackets, payroll calculations and take-home pay using dated jurisdictional rules.
 - **Reference headings / topics observed:** U.S. Estate and Gift Tax Exemptions and Tax Rates; Estate Tax; Inheritance Tax; Determining Taxable Value of an Estate; Reducing Estate Tax; Estate Planning
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
+- **Derivation/specification:**
+  - `grossEstate = residence + stocks + savings + vehicles + retirement + lifeInsurance + otherAssets`
+  - `totalDeductions = debts + funeralAndAdmin + charitable + stateEstateTax`
+  - `taxableEstate = max(0, grossEstate - totalDeductions)`
+  - `taxBase = taxableEstate + lifetimeGifted`
+  - `estimatedFederalEstateTax = max(0, tentativeTax(taxBase) - tentativeTax(exemptionAmount))` using IRC § 2001(c) progressive schedule (18%–40% over $1M) and `exemptionAmount` = `$13,990,000` (2025) or `$15,000,000` (2026).
+  - Input bounds: each dollar field `$0` to `$1,000,000,000,000` (blank treated as `$0`, max 32 chars).
+- **Authoritative primary source(s):** IRS Form 706, IRC § 2001(c), IRS Rev. Proc. 2024-40 (2025), 2026 $15.00M federal basic exclusion.
+- **Worked examples:**
+  1. Ordinary (2026): Gross `$18,000,000`, Deductions `$1,000,000`, Lifetime Gifts `$1,000,000` → Tax Base `$18,000,000` → Excess `$3,000,000` → Tax `$1,200,000`.
+  2. Ordinary (2025): Same inputs under `$13,990,000` exemption → Excess `$4,010,000` → Tax `$1,604,000`.
+  3. Boundary: Tax Base `$5,000,000` (below exemption) → Tax `$0`.
+  4. Error: Negative asset input (`-5000`) → inline error on `residence`.
 - **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
 - **Jurisdiction, effective date, dataset version:** Required (jurisdiction/date-dependent rules)
 - **Required refresh cadence / event trigger:** Annual / rule-change trigger with named owner

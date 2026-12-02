@@ -1,6 +1,6 @@
 # Heat Index Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Others](../README.md)  
 **Subsection:** [Weather](README.md)
 
@@ -52,8 +52,9 @@
 
 - **Formula/model family and named method:** Empirical meteorological equations (NWS Wind Chill, NWS Heat Index, Dew Point) with strict valid temperature/humidity/wind domains.
 - **Reference headings / topics observed:** Use Relative Humidity; Use Dew Point Temperature; What is Heat Index?; How to Calculate Heat Index?; Potential effects of heat index
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
+- **Derivation/specification:** NWS Rothfusz (1990) 9-term polynomial regression over $T$ (°F) and $RH$ (%), with Steadman high-humidity adjustment for $RH > 85\%$ and $80 \le T \le 87^\circ\text{F}$; dew point mode derives $RH$ via Magnus-Tetens. Valid strictly for $T \ge 80^\circ\text{F}$ ($26.7^\circ\text{C}$) and $RH \ge 40\%$.
+- **Authoritative primary source(s):** U.S. National Weather Service (NWS) / NOAA Rothfusz Regression (1990).
+- **Worked examples:** (1) $90^\circ\text{F}$, $65\%\text{ RH} \implies 102.7^\circ\text{F}$ (Extreme Caution); (2) $82^\circ\text{F}$, $90\%\text{ RH} \implies 92.0^\circ\text{F}$; (3) Error: $T = 75^\circ\text{F}$ or $RH = 35\%$ rejected.
 - **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
 - **Jurisdiction, effective date, dataset version:** N/A or model-versioned
 - **Required refresh cadence / event trigger:** On formula/source errata or scheduled review

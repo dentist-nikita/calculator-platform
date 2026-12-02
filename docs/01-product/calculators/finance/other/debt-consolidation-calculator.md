@@ -1,6 +1,6 @@
 # Debt Consolidation Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Finance](../README.md)  
 **Subsection:** [Other](README.md)
 
@@ -10,7 +10,7 @@
 - **Display name:** Debt Consolidation Calculator
 - **Primary category / parent navigation:** Finance → Other
 - **Code catalog ID:** `financial-other`
-- **Lifecycle status:** `draft`
+- **Lifecycle status:** `implemented-local`
 - **Risk tier:** A (deterministic definition — authoritative formula, independent fixtures, units/rounding review)
 - **Supported geography/language:** `en-US` initial target (confirm against decision `D-01` before launch)
 - **Canonical URL:** `/debt-consolidation-calculator.html` (candidate)
@@ -70,8 +70,16 @@
 
 - **Formula/model family and named method:** Individual financial domains: amortization/discounting, exchange rates with source/timestamp, CPI adjustment, sales tax/VAT, debt payoff, depreciation, margin/markup, and budgeting.
 - **Reference headings / topics observed:** Debt Consolidation; Considerations; Fix the Real Problem First
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
+- **Derivation/specification:**
+  - Existing debts: each debt amortized independently at its own monthly payment and APR (`minPayment > balance * APR / 1200`).
+  - Consolidation loan: `loanPrincipal = sum(existingBalances)`, `originationFeeAmount = loanPrincipal * fee% / 100`, `consolidatedMonthlyPayment = amortize(loanPrincipal, loanApr, loanTermMonths)`, `consolidatedTotalCost = consolidatedMonthlyPayment * loanTermMonths + originationFeeAmount`.
+  - Actuarial Real APR solved via bisection on net proceeds `loanPrincipal - originationFeeAmount`.
+  - Input bounds: `loanApr` `0%..100%`, `loanTermMonths` `1..360`, `originationFeePercent` `0%..25%`.
+- **Authoritative primary source(s):** Standard loan amortization + Truth in Lending Regulation Z actuarial APR.
+- **Worked examples:**
+  1. Ordinary: `$24,000` across 3 cards (`~18.9%` avg APR, `$630/mo`) consolidated at `10.5%` for `36` mo with `3%` fee (`$720`) → `$780.06/mo`, `>12%` Real APR, positive net savings.
+  2. Boundary (`0%` APR, `0%` fee): `$24,000` for `24` mo → `$1,000/mo`, `0%` Real APR, `$0` interest.
+  3. Error: Existing debt payment `<=` first-month interest → inline error on that debt's `minPayment`.
 - **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
 - **Jurisdiction, effective date, dataset version:** N/A or model-versioned
 - **Required refresh cadence / event trigger:** On formula/source errata or scheduled review

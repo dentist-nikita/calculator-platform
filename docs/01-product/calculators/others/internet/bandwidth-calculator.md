@@ -1,6 +1,6 @@
 # Bandwidth Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Others](../README.md)  
 **Subsection:** [Internet](README.md)
 

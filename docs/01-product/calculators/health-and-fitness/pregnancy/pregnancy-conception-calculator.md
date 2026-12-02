@@ -1,6 +1,6 @@
 # Pregnancy Conception Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Health and Fitness](../README.md)  
 **Subsection:** [Pregnancy](README.md)
 
@@ -47,10 +47,13 @@
 
 ## Formula, data, and results
 
-- **Formula/model family and named method:** Gestational date arithmetic from an explicitly selected reference date; cycle-length estimates; pregnancy weight-gain reference ranges.
-- **Reference headings / topics observed:** When Did I Conceive?; Fertilization, Conception, and Pregnancy
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
+- **Formula/model family and named method:** ACOG gestational date arithmetic (`280` days from 28-day LMP; `266` days from ovulation/conception; `14`-day luteal phase).
+- **Authoritative primary source(s):** ACOG Committee Opinion No. 700, "Methods for Estimating the Due Date" (2017).
+- **Modes:** `due-date` (`EDD − 266 days`), `lmp` (`LMP + (cycleLength − 14) days`, cycle `22–44`), `ultrasound` (`ultrasoundDate − (weeks*7 + days − 14) days`, `2w0d–42w0d`).
+- **Worked examples:**
+  1. **Ordinary (Due Date):** EDD `2026-12-06` → Conception `2026-03-15`, conception window `2026-03-13 – 2026-03-17`, intercourse window `2026-03-10 – 2026-03-16`.
+  2. **Boundary (LMP, 22-day & 44-day cycles):** LMP `2026-03-01`, `22` days → Conception `2026-03-09`; `44` days → Conception `2026-03-31`.
+  3. **Error:** Invalid date `2026-02-30`, cycle `21`, or ultrasound `< 2w0d` returns inline field error without clamping.
 - **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
 - **Jurisdiction, effective date, dataset version:** N/A or model-versioned
 - **Required refresh cadence / event trigger:** On formula/source errata or scheduled review

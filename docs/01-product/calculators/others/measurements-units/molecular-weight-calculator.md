@@ -1,6 +1,6 @@
 # Molecular Weight Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Others](../README.md)  
 **Subsection:** [Various Measurements/Units](README.md)
 
@@ -47,8 +47,13 @@
 
 - **Formula/model family and named method:** NIST/BIPM unit conversion and dimensional analysis, density = mass/volume, speed = distance/time, molarity, molecular weight, and Roman numerals.
 - **Reference headings / topics observed:** Term Definitions; Atomic Weight; Molecular Weight (relative molecular mass); Molar Mass; Molecular Mass; Calculate Molecular Weight and Molar Mass; Table of abridged standard atomic weights
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
+- **Derivation/specification:**
+  - Allowlisted recursive-descent chemical formula parser (max 32 chars, max nesting depth 8, multipliers `1–10000`) supporting elements 1–92, parentheses `(...)`, brackets `[...]`, and hydrate dots `.`, `·`, `*`. Computes `M_w = Σ count_i × A_r(i)`.
+- **Authoritative primary source(s):** IUPAC CIAAW Standard Atomic Weights.
+- **Worked examples (verified):**
+  1. Ordinary: `H2O` → `18.015 g/mol` (`3` atoms).
+  2. Ordinary (parens/hydrate): `Ca(OH)2` → `74.093 g/mol`; `CuSO4.5H2O` → `249.681 g/mol`.
+  3. Error: `Xx2O` (unknown element), `Ca(OH` (unclosed group), `()` (empty group) → rejected.
 - **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
 - **Jurisdiction, effective date, dataset version:** N/A or model-versioned
 - **Required refresh cadence / event trigger:** On formula/source errata or scheduled review

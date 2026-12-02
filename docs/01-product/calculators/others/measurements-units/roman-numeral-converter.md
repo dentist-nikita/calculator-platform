@@ -1,6 +1,6 @@
 # Roman Numeral Converter Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Others](../README.md)  
 **Subsection:** [Various Measurements/Units](README.md)
 
@@ -47,8 +47,13 @@
 
 - **Formula/model family and named method:** NIST/BIPM unit conversion and dimensional analysis, density = mass/volume, speed = distance/time, molarity, molecular weight, and Roman numerals.
 - **Reference headings / topics observed:** Roman Numeral Date Converter; How to read and write Roman numerals; Large numbers; How to convert between Roman and Arabic numerals; Dates in Roman numeral form
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
+- **Derivation/specification:**
+  - Bidirectional canonical subtractive Roman numeral conversion for integers `[1, 3999]` (`I` through `MMMCMXCIX`) plus calendar date conversion (`month 1–12`, `day 1–31`, `year 1–3999`). Decoding validates canonical form (`toRoman(parsed) === normalizedInput`).
+- **Authoritative primary source(s):** Standard subtractive Roman numeral notation (`I, IV, V, IX, X, XL, L, XC, C, CD, D, CM, M`).
+- **Worked examples (verified):**
+  1. Ordinary: `1994` ↔ `MCMXCIV`; `LXIII` → `63`.
+  2. Boundary: `1` → `I`; `3999` → `MMMCMXCIX`.
+  3. Error: `0`, `4000`, `IIII`, `IC` → rejected.
 - **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
 - **Jurisdiction, effective date, dataset version:** N/A or model-versioned
 - **Required refresh cadence / event trigger:** On formula/source errata or scheduled review

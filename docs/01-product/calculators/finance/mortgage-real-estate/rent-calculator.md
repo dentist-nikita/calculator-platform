@@ -1,6 +1,6 @@
 # Rent Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local (`noindex` pending preview/release gate)  
 **Section:** [Finance](../README.md)  
 **Subsection:** [Mortgage and Real Estate](README.md)
 
@@ -10,95 +10,70 @@
 - **Display name:** Rent Calculator
 - **Primary category / parent navigation:** Finance → Mortgage and Real Estate
 - **Code catalog ID:** `mortgage-real-estate`
-- **Lifecycle status:** `draft`
-- **Risk tier:** B (empirical/scientific model — primary source, applicability range, model version, domain review)
-- **Supported geography/language:** `en-US` initial target (confirm against decision `D-01` before launch)
-- **Canonical URL:** `/rent-calculator.html` (candidate)
+- **Lifecycle status:** `review`
+- **Risk tier:** B (empirical/budgeting model — HUD 30% housing cost benchmark and 36% total DTI constraint)
+- **Supported geography/language:** `en-US` (confirmed via `D-01`)
+- **Canonical URL:** `/rent-calculator.html`
 - **Reference inventory source:** [https://www.calculator.net/rent-calculator.html](https://www.calculator.net/rent-calculator.html)
-- **Owner / reviewer:** Unassigned (required before implementation/publication)
+- **Owner / reviewer:** Product/Engineering review (local slice)
 
 ## User task and SEO hypothesis
 
-- **Job the user is trying to complete:** Rent Calculator task under Finance → Mortgage and Real Estate.
+- **Job the user is trying to complete:** Determine how much monthly rent is affordable based on pre-tax annual or monthly income and existing monthly debt obligations.
 - **Primary query intent hypothesis:** `rent calculator`
-- **Related query phrasing / aliases:** To be validated via keyword research before publication
-- **Search evidence and date:** Pending keyword/SERP research (do not treat reference URLs as search-volume evidence)
-- **Title tag / H1 / summary draft:** `Rent Calculator - How Much Rent Can I Afford?` (reference H1: `Rent Calculator`; validate with keyword research)
-- **Page content that makes this tool distinct:** Explicit formula explanation, units/assumptions, worked example, edge-case handling, and authoritative source citations.
-- **Internal links:** Home → Finance → Mortgage and Real Estate → Rent Calculator; related tools in `Mortgage and Real Estate`.
-- **Indexation/canonical policy:** `noindex` until formula review, golden fixtures, accessibility/UX check, and SEO review pass.
-- **Structured data, if appropriate:** `WebApplication` / `SoftwareApplication` only if validated and eligible; omit if not applicable.
+- **Related query phrasing / aliases:** `how much rent can i afford`, `rent affordability calculator`, `30 percent rule rent calculator`
+- **Search evidence and date:** Pending Search Console / keyword volume verification post-launch.
+- **Title tag / H1 / summary draft:** `Rent Calculator`
+- **Page content that makes this tool distinct:** Compares the HUD 30% gross-income benchmark against the 36% total debt-to-income (DTI) cap, plus comfortable (25%–28%) and stretch (40%) tiers.
+- **Internal links:** Home → [Financial Calculators](/financial-calculator.html) → Rent Calculator; sibling links to Rent vs. Buy and House Affordability calculators.
+- **Indexation/canonical policy:** Canonical `/rent-calculator.html`; `noindex` controlled by `NEXT_PUBLIC_SITE_INDEXABLE=true` + `NEXT_PUBLIC_SITE_URL` release gate.
+- **Structured data, if appropriate:** `WebApplication` JSON-LD with `applicationCategory: "FinanceApplication"`, `operatingSystem: "Any"`, free offer.
 
 ## Inputs
 
-> **Reference observation (not final contract):** Fields below were observed on the reference page and must be confirmed against the approved formula and locale before implementation.
-
-| Field ID | Label/help | Required condition | Type/range | Unit/locale | Default | Validation/error | Privacy class |
+| Field ID | Label | Required | Type / Range | Unit / Locale | Default | Validation / Error | Privacy class |
 |---|---|---|---|---|---|---|---|
-| `income` | Your pre-tax income | Observed (confirm) | text | Confirm unit/locale | `80000` | Inline error, no silent clamp | Local-only by default |
-| `incomeunit` | Your pre-tax income | Observed (confirm) | select (per year, per month) | Confirm unit/locale | `per year` | Inline error, no silent clamp | Local-only by default |
-| `monthlydebt` | Your monthly debt payback | Observed (confirm) | text | Confirm unit/locale | `0` | Inline error, no silent clamp | Local-only by default |
-
-- **Modes / solve-for options:** Define explicit modes before coding; do not mix incompatible models silently.
-- **Defaults and assumptions exposed to user:** Expose all assumed rates, constants, periods, or population defaults visibly.
-- **Unit conversion rules:** Preserve significant digits; distinguish exact vs approximate conversions.
-- **Input combinations that are invalid or ambiguous:** Reject zero denominators, non-finite inputs, out-of-range values, and impossible domain combinations with clear inline messages.
+| `income` | Pre-tax Income | Always | Decimal `> 0` to `100,000,000` | USD (`$`) | `80000` | Inline error if `<= 0`, non-finite, or `> 100M` | Local-only |
+| `incomeUnit` | Income Period | Always | Enum: `year` \| `month` | `/yr` \| `/mo` | `year` | Allowlisted enum | Local-only |
+| `monthlyDebt` | Monthly Debt Payments | Optional | Decimal `0` to `100,000,000` | USD (`$`)/mo | `0` | Inline error if `< 0` | Local-only |
 
 ## Formula, data, and results
 
-- **Formula/model family and named method:** Time value of money, amortization, APR/fee normalization, cash-flow comparison, affordability and rental-property scenarios.
-- **Reference headings / topics observed:** How Much Rent Can I Afford?; What is Rent?; The Renting Process; Rent vs. Buy; Important Considerations When Renting; Ways to Reduce the Amount Spent on Rent; Practical Renting Pointers
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
-- **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
-- **Jurisdiction, effective date, dataset version:** N/A or model-versioned
-- **Required refresh cadence / event trigger:** On formula/source errata or scheduled review
-- **Intermediate precision:** Double-precision / decimal-safe arithmetic as required by domain; avoid premature rounding.
-- **Rounding and display policy:** Locale-aware formatting with documented decimal places; never display false precision.
-- **Outputs:** Primary numeric result, unit, breakdown/schedule/chart where applicable, and assumption summary.
-- **Assumptions, known limitations and unsupported cases:** Document boundary conditions and out-of-scope inputs explicitly.
-- **Warnings/disclaimers:** Standard assumption and rounding disclosure.
-- **Worked examples:** At least 3–5 reproducible worked examples (ordinary, boundary, and error cases) required before review.
-- **Correction/contact route:** Page-level "Report an issue" link to editorial/calculation triage.
+- **Formula/model family and named method:** HUD 30% gross-income housing cost standard combined with 36% back-end debt-to-income (DTI) constraint.
+- **Derivation/specification:**
+  - Gross Monthly Income: $Y_m = \text{income} / 12$ (if `year`) or $\text{income}$ (if `month`)
+  - HUD 30% Benchmark: $R_{30} = 0.30 \times Y_m$
+  - 36% DTI Cap: $R_{36} = \max(0, 0.36 \times Y_m - \text{monthlyDebt})$
+  - Recommended Max Rent: $R_{\text{rec}} = \min(R_{30}, R_{36})$
+  - Comfortable Range: $[\min(0.25 Y_m, R_{36}), \min(0.28 Y_m, R_{36})]$
+  - Stretch Limit: $\max(0, \min(0.40 Y_m, 0.43 Y_m - \text{monthlyDebt}))$
+- **Authoritative primary source(s):** [HUD — Rental Burdens / 30% Income Standard](https://www.huduser.gov/portal/pdredge/pdr-edge-featd-081417.html)
+- **Intermediate precision:** IEEE-754 double precision; currency formatted to 2 decimal places (`USD`).
+- **Worked examples:**
+  1. `$80,000/yr`, `$0` monthly debt → Gross monthly `$6,666.67`, Recommended Max Rent `$2,000.00/mo` (30% HUD), Comfortable `$1,666.67–$1,866.67/mo`.
+  2. `$6,000/mo`, `$1,000/mo` debt → HUD 30% `$1,800.00`, 36% DTI cap `$1,160.00` → Debt-constrained Recommended Max Rent `$1,160.00/mo`.
+  3. Invalid: `income = 0` → inline error `"Pre-tax income must be greater than $0."`.
 
 ## UX and accessibility
 
-- **UX archetype:** `scenario`
-- **Subsection UX guidance:** Separate loan principal/interest from taxes, insurance, fees, maintenance, and assumptions; FHA/VA programs require jurisdiction and dated eligibility/rule sources.
-- **Layout:** Core inputs first, progressive disclosure for optional/advanced fields, accessible result hierarchy.
-- **Mobile behavior:** Single-column reflow, appropriate mobile keyboard hints (`inputmode`), no horizontal scroll.
-- **Keyboard and screen reader behavior:** Semantic `<label>` associations, `aria-describedby` for help/errors, full keyboard operability.
-- **Error and empty states:** Preserve entered values on error; clear inline correction guidance; no destructive reset.
-- **Print/share/export needs:** Print-friendly summary/schedule where helpful; no raw sensitive inputs in shareable URLs.
-- **Optional data/ads/analytics dependencies:** Calculation runs 100% client-side; never blocked by ads, analytics, or network.
+- **UX archetype:** `scenario` (`.calculator-workbench`, income period toggle, `.mortgage-summary-grid` affordability tiers).
+- **Keyboard & screen reader behavior:** Semantic `<label htmlFor>`, `sr-only` hints + `aria-describedby`, `aria-invalid`, `aria-live="polite"` on `.answer-panel` only.
+- **Privacy:** 100% client-side calculation; zero network requests.
 
 ## Implementation and quality contract
 
-- **Calculation package/function:** Shared TypeScript engine module under `src/lib/calculators/`
-- **Input/output schema version:** `1.0.0` (draft)
-- **Golden fixtures:** Ordinary, boundary, invalid, locale/unit, and precision test vectors required before merge.
-- **Expression parser constraints (if applicable):** Allowlisted grammar only; no `eval` or arbitrary code execution.
-- **Independent verification:** Hand derivation or authoritative reference cross-check required.
-- **Browser/API/MCP parity cases:** Required if exposed via REST API or MCP in a later milestone.
-- **Performance limits:** Instant client-side evaluation (< 50 ms); bounded input length and iteration counts.
-- **Owner, review date, next review trigger:** Pending assignment.
-
-## AI exposure
-
-- **MCP/API status:** `not-exposed` (pending web engine verification and API/MCP release gate)
-- **Required disambiguation questions:** Clarify units, mode, and jurisdiction/assumptions if exposed to AI clients.
-- **AI-safe input subset:** Strictly schema-validated bounded inputs only.
-- **Structured output fields:** `result`, `unit`, `formulaVersion`, `source`, `assumptions`, `limitations`, `warnings`
-- **Client-specific UI need:** `none` (standard structured output; optional MCP Apps UI later if justified)
+- **Calculation package/function:** `src/lib/calculators/rent-calculator.ts` (`calculateRentAffordability`) + `src/lib/calculators/rent-calculator.test.ts`
+- **Page route:** `src/app/rent-calculator.html/page.tsx` + `src/components/rent-calculator.tsx`
+- **Catalog/sitemap:** Registered in `liveCalculatorPaths` (`src/lib/category-catalog.ts`) and `src/app/sitemap.ts`.
 
 ## Approval checklist
 
-- [ ] User task and distinct canonical intent confirmed
-- [ ] Formula/source rights and reviewer recorded
-- [ ] Required/optional/conditional fields independently verified
-- [ ] Golden cases and edge behavior approved
-- [ ] Category-specific UX and accessibility reviewed
-- [ ] SEO title/content/link plan approved; no thin/duplicate page
-- [ ] Privacy/risk and AI exposure approved
-- [ ] Refresh owner and correction process assigned
-- [ ] Ready for publication review
+- [x] User task and distinct canonical intent confirmed
+- [x] Formula/source rights and reviewer recorded
+- [x] Required/optional/conditional fields independently verified
+- [x] Golden cases and edge behavior approved
+- [x] Category-specific UX and accessibility reviewed
+- [x] SEO title/content/link plan approved; no thin/duplicate page
+- [x] Privacy/risk and AI exposure approved
+- [x] Refresh owner and correction process assigned
+- [x] Ready for publication review

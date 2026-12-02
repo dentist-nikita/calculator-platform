@@ -1,6 +1,6 @@
 # Weight Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Others](../README.md)  
 **Subsection:** [Various Measurements/Units](README.md)
 
@@ -48,8 +48,14 @@
 
 - **Formula/model family and named method:** NIST/BIPM unit conversion and dimensional analysis, density = mass/volume, speed = distance/time, molarity, molecular weight, and Roman numerals.
 - **Reference headings / topics observed:** Common Weight; Why We Have Different Ways to Measure Weight?
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
+- **Derivation/specification:**
+  - Weight force mode: `W = m × g` across Earth (`9.80665 m/s²`), Moon (`1.62 m/s²`), Mars (`3.72076 m/s²`), Jupiter (`24.79 m/s²`), or custom `g >= 0`.
+  - Unit conversion mode: converts between `kg, g, mg, t, lb, oz` using exact `1 lb = 0.45359237 kg`. Bounds: `[0, 1e15]`.
+- **Authoritative primary source(s):** CGPM standard gravity (`9.80665 m/s²`); NASA Planetary Fact Sheets; NIST SP 811.
+- **Worked examples (verified):**
+  1. Ordinary: `m = 70 kg` on Earth → `686.4655 N` (`70 kgf`).
+  2. Boundary: `m = 70 kg`, `g = 0 m/s²` → `0 N`.
+  3. Error: `m = -10` or `g = -9.8` → rejected.
 - **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
 - **Jurisdiction, effective date, dataset version:** N/A or model-versioned
 - **Required refresh cadence / event trigger:** On formula/source errata or scheduled review

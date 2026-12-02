@@ -1,6 +1,6 @@
 # HELOC Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Finance](../README.md)  
 **Subsection:** [Mortgage and Real Estate](README.md)
 
@@ -111,3 +111,13 @@
 - [ ] Privacy/risk and AI exposure approved
 - [ ] Refresh owner and correction process assigned
 - [ ] Ready for publication review
+
+## Verified Implementation Contract (`en-US`, v1.0.0)
+
+- **Authoritative Source:** CFPB "What You Should Know About Home Equity Lines of Credit" & Regulation Z (12 CFR § 1026.22).
+- **Inputs & Bounds:** `loanAmount` (`0 < x <= 100,000,000`, default `50000`), `interestRate` (`0 <= x <= 100`, default `8`), `drawPeriodYears` (integer `0..20`, default `5`), `repayPeriodYears` (integer `1..40`, default `15`), optional `closingCosts` (`2000`), `annualFee` (`50`), `homeValue` (`600000`), `mortgageBalance` (`250000`), `maxLtvPercent` (`80`).
+- **Formula:** Draw phase: `DrawPayment = L * (APR / 12)`. Repayment phase: `RepayPayment = L * [r(1+r)^n] / [(1+r)^n - 1]` (`L / n` when `r = 0`). `MaxCreditLine = max(0, HomeValue * MaxLTV% - MortgageBalance)`.
+- **Worked Examples:**
+  1. **Ordinary:** `$50,000`, `8%`, `5 yr` draw / `15 yr` repay -> `$333.33/mo` draw, `$477.83/mo` repay, `$56,008.69` total interest.
+  2. **With Fees:** Adding `$2,000` upfront closing costs + `$50/yr` annual fee raises effective APR above `8.4%` and total fees to `$1,000`.
+  3. **Boundary (`0 yr` draw, `0%` rate) & Error:** `$60,000`, `0%`, `0 yr` draw / `10 yr` repay -> `$0` draw, `$500.00/mo` repay. `repayPeriodYears = 0` -> inline error.

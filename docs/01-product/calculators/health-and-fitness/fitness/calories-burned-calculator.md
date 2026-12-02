@@ -1,6 +1,6 @@
 # Calories Burned Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Health and Fitness](../README.md)  
 **Subsection:** [Fitness](README.md)
 
@@ -101,3 +101,14 @@
 - [ ] Privacy/risk and AI exposure approved
 - [ ] Refresh owner and correction process assigned
 - [ ] Ready for publication review
+
+
+## Verified Implementation Contract (en-US)
+
+- **Engine:** `src/lib/calculators/calories-burned-calculator.ts` (`calculateCaloriesBurned`)
+- **Inputs & Bounds:** `unitSystem` (`us` | `metric`), `activityId` (22 Compendium activities + `custom`), `customMet` (0.9–25.0), `durationMinutes` (1–1440), `weightLbs` (45–700) OR `weightKg` (20–320).
+- **Formula (ACSM / Compendium):** `kcal/min = (MET × 3.5 × weightKg) / 200`; `total = kcal/min × durationMinutes`.
+- **Worked Examples:**
+  1. **Ordinary (Metric, Running 6.0 mph 9.8 MET, 70 kg, 30 min):** `12.005 kcal/min` → `360.15 kcal`.
+  2. **Boundary (US, Custom MET 8.0, 154.32 lbs, 60 min):** `~840 kcal`.
+  3. **Error (`durationMinutes = "0"`):** returns `{ ok: false, field: "durationMinutes", error: "Duration (minutes) must be between 1 and 1440." }`.

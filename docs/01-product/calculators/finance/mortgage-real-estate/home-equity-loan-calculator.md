@@ -1,6 +1,6 @@
 # Home Equity Loan Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Finance](../README.md)  
 **Subsection:** [Mortgage and Real Estate](README.md)
 
@@ -109,3 +109,13 @@
 - [ ] Privacy/risk and AI exposure approved
 - [ ] Refresh owner and correction process assigned
 - [ ] Ready for publication review
+
+## Verified Implementation Contract (`en-US`, v1.0.0)
+
+- **Authoritative Source:** CFPB Truth in Lending Act (Regulation Z, 12 CFR § 1026.22) for APR; standard fixed-rate mortgage amortization.
+- **Inputs & Bounds:** `loanAmount` (`0 < x <= 100,000,000`, default `150000`), `interestRate` (`0 <= x <= 100`, default `8`), `loanTermYears` (integer `1..40`, default `15`), optional `closingCosts` (`$0..100,000,000` or `0%..50%`, default `7500`), `closingCostMode` (`deduct | upfront | finance`), `homeValue` (`600000`), `mortgageBalance` (`250000`), `maxLtvPercent` (`80`).
+- **Formula:** `M = L * [r(1 + r)^n] / [(1 + r)^n - 1]` (`L / n` when `r = 0`). APR solved via bisection equating `NetAmountFinanced` to PV of `M`. `MaxEquity = max(0, HomeValue * MaxLTV% - MortgageBalance)`.
+- **Worked Examples:**
+  1. **Ordinary:** `$150,000`, `8%`, `15 yrs`, no closing costs -> `$1,433.48/mo`, `$108,026.07` total interest, `8.00%` APR.
+  2. **Closing Costs Deducted:** `$150,000`, `8%`, `15 yrs`, `$7,500` deducted -> `$142,500` net proceeds, `8.79%` effective APR.
+  3. **Boundary (`0%`) & Error:** `$120,000`, `0%`, `10 yrs` -> `$1,000.00/mo`, `$0` interest. `loanAmount = 0` -> inline error on `loanAmount`.

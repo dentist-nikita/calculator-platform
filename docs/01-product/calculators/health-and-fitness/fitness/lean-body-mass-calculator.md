@@ -1,6 +1,6 @@
 # Lean Body Mass Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Health and Fitness](../README.md)  
 **Subsection:** [Fitness](README.md)
 
@@ -106,3 +106,17 @@
 - [ ] Privacy/risk and AI exposure approved
 - [ ] Refresh owner and correction process assigned
 - [ ] Ready for publication review
+
+
+## Verified Implementation Contract (en-US)
+
+- **Engine:** `src/lib/calculators/lean-body-mass-calculator.ts` (`calculateLeanBodyMass`)
+- **Inputs & Bounds:** `unitSystem` (`us` | `metric`), `sex` (`male` | `female`), US `heightFeet` (4–8), `heightInches` (0–11.99), `weightLbs` (55–650) OR Metric `heightCm` (120–245), `weightKg` (25–300).
+- **Formulas (`W` in kg, `H` in cm):**
+  - Boer (1984): Male `0.407W + 0.267H - 19.2`; Female `0.252W + 0.473H - 48.3`
+  - James (1976): Male `1.1W - 128(W/H)²`; Female `1.07W - 148(W/H)²`
+  - Hume (1966): Male `0.32810W + 0.33929H - 29.5336`; Female `0.29569W + 0.41813H - 43.2933`
+- **Worked Examples:**
+  1. **Ordinary (Metric, Male, 178 cm, 72 kg):** Boer `57.63 kg`, James `58.25 kg`, Hume `54.48 kg`.
+  2. **Boundary (Metric, Female, 152 cm, 250 kg):** flags `jamesWarning: true` (`outOfDomain: true` for James).
+  3. **Error (`weightLbs = "10"`):** returns `{ ok: false, field: "weightLbs", error: "Weight (lbs) must be between 55 and 650." }`.

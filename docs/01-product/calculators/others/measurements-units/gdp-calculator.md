@@ -1,6 +1,6 @@
 # GDP Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Others](../README.md)  
 **Subsection:** [Various Measurements/Units](README.md)
 
@@ -58,8 +58,15 @@
 
 - **Formula/model family and named method:** NIST/BIPM unit conversion and dimensional analysis, density = mass/volume, speed = distance/time, molarity, molecular weight, and Roman numerals.
 - **Reference headings / topics observed:** Expenditure Approach; Resource Cost-Income Approach; Gross Domestic Product; Measuring GDP; Expenditure Approach:; Resource Cost-Income approach:; Gross domestic product as a comparison of living standards
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
+- **Derivation/specification:**
+  - Expenditure approach: `GDP = C + I + G + (X − M)` (`C, I, G, X, M` in `[0, 1e15]`).
+  - Resource Cost-Income approach: `NI = Employee Compensation + Proprietors' Income + Rental Income + Corporate Profits + Interest Income`; `GDP = NI + Indirect Business Taxes + Depreciation + Net Income of Foreigners`; `GNP = GDP − Net Income of Foreigners` (`Net Income of Foreigners` in `[-1e15, 1e15]`, all others `[0, 1e15]`).
+- **Authoritative primary source(s):** U.S. Bureau of Economic Analysis (BEA) NIPA Handbook; SNA 2008.
+- **Worked examples (verified):**
+  1. Ordinary (Expenditure): `C=18500, I=4800, G=4700, X=3000, M=3800` → `NX = -800`, `GDP = 27200`.
+  2. Ordinary (Income): `NI=20900, Taxes=1950, Dep=4400, NFI=-150` → `GDP = 27100`, `GNP = 27250`.
+  3. Boundary: All expenditure inputs `0` → `GDP = 0`, shares `0%`.
+  4. Error: `C = -10` → rejected (`Personal consumption (C) must be between 0 and 1e15.`).
 - **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
 - **Jurisdiction, effective date, dataset version:** N/A or model-versioned
 - **Required refresh cadence / event trigger:** On formula/source errata or scheduled review

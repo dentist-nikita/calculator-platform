@@ -1,6 +1,6 @@
 # Healthy Weight Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Health and Fitness](../README.md)  
 **Subsection:** [Fitness](README.md)
 
@@ -102,3 +102,14 @@
 - [ ] Privacy/risk and AI exposure approved
 - [ ] Refresh owner and correction process assigned
 - [ ] Ready for publication review
+
+
+## Verified Implementation Contract (en-US)
+
+- **Engine:** `src/lib/calculators/healthy-weight-calculator.ts` (`calculateHealthyWeight`)
+- **Inputs & Bounds:** `unitSystem` (`us` | `metric`), US `heightFeet` (2–8) + `heightInches` (0–11.99, total 36–96 in), Metric `heightCm` (90–245 cm).
+- **Formulas:** `Weight (kg) = BMI × (heightCm / 100)²` using CDC/WHO Healthy Weight BMI bounds `18.5` to `24.9` (midpoint `21.7`), plus full category thresholds (`<18.5`, `18.5–24.9`, `25.0–29.9`, `30.0–34.9`, `≥35.0`).
+- **Worked Examples:**
+  1. **Ordinary (US, 5 ft 10 in / 1.778 m):** Healthy range `58.5–78.7 kg` (`128.9–173.5 lbs`).
+  2. **Ordinary (Metric, 180 cm / 1.80 m):** `59.94–80.68 kg`.
+  3. **Error (`heightInches = "12"`):** returns `{ ok: false, field: "heightInches", error: "Height (inches) must be between 0 and 11.99." }`.

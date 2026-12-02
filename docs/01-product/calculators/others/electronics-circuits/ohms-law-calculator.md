@@ -1,6 +1,6 @@
 # Ohms Law Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Others](../README.md)  
 **Subsection:** [Electronics/Circuits](README.md)
 

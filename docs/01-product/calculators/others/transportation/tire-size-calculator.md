@@ -1,6 +1,6 @@
 # Tire Size Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Others](../README.md)  
 **Subsection:** [Transportation](README.md)
 
@@ -56,8 +56,9 @@
 
 - **Formula/model family and named method:** Fuel cost/consumption and efficiency conversions, distance/mileage, tire geometry, and empirical horsepower estimates.
 - **Reference headings / topics observed:** Tire Size Comparison Calculator; Tire code; How is tire size calculated?; What to consider when changing tire/wheel size?
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
+- **Derivation/specification:** $\text{Sidewall (in)} = (\text{Width (mm)} \times \text{Aspect\%} / 100) / 25.4$; $\text{Diameter (in)} = \text{Rim} + 2 \times \text{Sidewall}$; $\text{Circumference} = \pi \times \text{Diameter}$; $\text{Revs/mi} = 63360 / \text{Circumference}$; $\text{Actual Speed} = \text{Indicated} \times (D_2 / D_1)$.
+- **Authoritative primary source(s):** Tire and Rim Association (TRA) / ISO 4000-1 P-metric sizing geometry.
+- **Worked examples:** (1) `265/70R17` ($31.61\text{ in}$) vs `285/70R17` ($32.71\text{ in}$) $\implies +3.49\%$ diameter, $60\text{ mph} \to 62.1\text{ mph}$; (2) Identical `225/45R17` $\implies 0\%$ diff; (3) Error: width $50\text{ mm}$ rejected.
 - **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
 - **Jurisdiction, effective date, dataset version:** N/A or model-versioned
 - **Required refresh cadence / event trigger:** On formula/source errata or scheduled review

@@ -1,6 +1,6 @@
 # IRR Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Finance](../README.md)  
 **Subsection:** [Investment](README.md)
 
@@ -69,8 +69,14 @@
 
 - **Formula/model family and named method:** Simple/compound interest; periodic cash-flow future and present values; annualized return; ROI; IRR/NPV; bond and fund assumptions.
 - **Reference headings / topics observed:** IRR based on fixed cash flow; IRR based on irregular cash flow; What is the internal rate of return?; How is IRR calculated?; What is the use of IRR?; Limitations of IRR
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
+- **Derivation/specification:**
+  - Modes: `"irregular"` (`initialInvestment > 0`, 1–20 signed annual cash flows) and `"fixed"` (`initialInvestment > 0`, `holdingYears in [0, 80]`, `holdingMonths in [0, 11]`, `endingBalance >= 0`, `recurringType`, `recurringAmount >= 0`, `recurringFrequency`, `recurringTiming`).
+  - Solves `NPV(r) = sum(CF_j / (1 + r)^t_j) = 0` over `r in (-0.95, 10.0)` via grid-bracketed bisection to `1e-10`.
+- **Authoritative primary source(s):** CFA Institute Corporate Finance / Excel IRR & XIRR standard.
+- **Worked examples (verified):**
+  1. Irregular: `I_0 = $50,000`, `CF = [-10000, 30000, 50000]` → `IRR = 14.07%`, `Net Profit = $20,000.00`.
+  2. Fixed (0 recurring): `I_0 = $10,000`, `2 yr 0 mo`, `Ending = $12,100`, `recurring = 0` → `IRR = 10.00%` (exact CAGR).
+  3. Error: all negative cash flows `[-1000, -2000]` → inline error `"No valid IRR found. Ensure cumulative inflows can offset outflows."`.
 - **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
 - **Jurisdiction, effective date, dataset version:** N/A or model-versioned
 - **Required refresh cadence / event trigger:** On formula/source errata or scheduled review

@@ -1,6 +1,6 @@
 # Conception Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Health and Fitness](../README.md)  
 **Subsection:** [Pregnancy](README.md)
 
@@ -44,10 +44,13 @@
 
 ## Formula, data, and results
 
-- **Formula/model family and named method:** Gestational date arithmetic from an explicitly selected reference date; cycle-length estimates; pregnancy weight-gain reference ranges.
-- **Reference headings / topics observed:** The Fertile Window; Love and Childbearing; Making the Fertility Window Work for You; Follow Your Feelings
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
+- **Formula/model family and named method:** ASRM/ACOG 6-cycle fertile window projection (`ovulation = cycleStart + (cycleLength − 14) days`, 6-day fertile window `[ovulation − 5, ovulation]`, peak 3 days `[ovulation − 2, ovulation]`, EDD `ovulation + 266 days`).
+- **Authoritative primary source(s):** ASRM Practice Committee ("Optimizing Natural Fertility"); Wilcox et al., NEJM 1995.
+- **Inputs:** `lmpDate` (`YYYY-MM-DD`), `cycleLength` (`22–44` days, default `28`).
+- **Worked examples:**
+  1. **Ordinary:** LMP `2026-03-01`, `28` days → Cycle 1 ovulation `2026-03-15`, fertile window `2026-03-10 – 2026-03-15`, EDD `2026-12-06`.
+  2. **Boundary:** `22`-day cycle → Cycle Day 9 (`2026-03-09`); `44`-day cycle → Cycle Day 31 (`2026-03-31`).
+  3. **Error:** Invalid date (`2026-02-29`) or cycle `< 22` / `> 44` returns inline error.
 - **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
 - **Jurisdiction, effective date, dataset version:** N/A or model-versioned
 - **Required refresh cadence / event trigger:** On formula/source errata or scheduled review

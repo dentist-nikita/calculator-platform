@@ -1,6 +1,6 @@
 # Horsepower Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Others](../README.md)  
 **Subsection:** [Transportation](README.md)
 
@@ -54,8 +54,9 @@
 
 - **Formula/model family and named method:** Fuel cost/consumption and efficiency conversions, distance/mileage, tire geometry, and empirical horsepower estimates.
 - **Reference headings / topics observed:** Horsepower Calculation Based on Definition; Horsepower Converter; Horsepower; Watt; BTU; Different Horsepowers
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
+- **Derivation/specification:** Rotational mode: $P(\text{W}) = \tau(\text{N}\cdot\text{m}) \times 2\pi \times \text{RPM} / 60$ ($\text{HP} = \tau(\text{lb-ft}) \times \text{RPM} / 5252.113$). Linear mode: $P(\text{W}) = F(\text{N}) \times d(\text{m}) / t(\text{s})$. $1\text{ mechanical hp} = 745.69987158\text{ W}$.
+- **Authoritative primary source(s):** NIST / SI & SAE J1349 mechanical power definitions.
+- **Worked examples:** (1) $350\text{ lb-ft}$ at $5252.11\text{ RPM} \implies 350.00\text{ hp}$; (2) $550\text{ lbf}$ over $1\text{ ft}$ in $1\text{ s} \implies 1.00\text{ hp}$ ($745.7\text{ W}$); (3) Error: $t = 0$ rejected.
 - **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
 - **Jurisdiction, effective date, dataset version:** N/A or model-versioned
 - **Required refresh cadence / event trigger:** On formula/source errata or scheduled review

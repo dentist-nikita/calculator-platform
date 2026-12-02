@@ -1,6 +1,6 @@
 # Cash Back or Low Interest Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Finance](../README.md)  
 **Subsection:** [Auto](README.md)
 
@@ -110,3 +110,13 @@
 - [ ] Privacy/risk and AI exposure approved
 - [ ] Refresh owner and correction process assigned
 - [ ] Ready for publication review
+
+## Verified Implementation Contract (`en-US`, v1.0.0)
+
+- **Authoritative Source:** CFPB auto-financing comparison methodology & standard fixed-rate amortizing loan formula.
+- **Inputs & Bounds:** `cashBackAmount` (`0..10,000,000`, default `1000`), `highInterestRate` (`0..100`, default `5`), `lowInterestRate` (`0..100`, default `2`), `vehiclePrice` (`> 0..10,000,000`, default `50000`), `loanTermMonths` (`1..120`, default `60`), `downPayment` (`10000`), `tradeInValue` (`0`), `salesTaxRate` (`0..25`, default `7`), `titleAndFees` (`2000`), `includeFeesInLoan` (`true`).
+- **Formula:** Compares Offer A (rebate reduces taxable base & principal, financed at `highInterestRate`) vs. Offer B (`$0` rebate, financed at `lowInterestRate`). `TotalCost = UpfrontCash + TradeIn + TotalLoanPayments`.
+- **Worked Examples:**
+  1. **Low APR Wins:** `$50,000` car, `$1,000` rebate at `5%` vs. `2%` over `60 mos` -> Low APR saves `>$2,000`.
+  2. **Cash Back Wins:** `$5,000` rebate at `4.5%` vs. `3.9%` over `36 mos` -> Cash Back saves `>$3,000`.
+  3. **Boundary (`0%`) & Error:** `lowInterestRate = 0%` with `includeFeesInLoan = false` -> `$40,000` loan, `$0` interest, `$666.67/mo`. `downPayment >= vehiclePrice` -> inline error.

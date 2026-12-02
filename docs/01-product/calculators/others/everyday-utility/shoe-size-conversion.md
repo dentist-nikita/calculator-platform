@@ -1,6 +1,6 @@
 # Shoe Size Conversion Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Others](../README.md)  
 **Subsection:** [Everyday Utility](README.md)
 

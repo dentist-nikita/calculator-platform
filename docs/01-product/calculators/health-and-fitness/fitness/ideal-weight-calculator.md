@@ -1,6 +1,6 @@
 # Ideal Weight Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Health and Fitness](../README.md)  
 **Subsection:** [Fitness](README.md)
 
@@ -104,3 +104,19 @@
 - [ ] Privacy/risk and AI exposure approved
 - [ ] Refresh owner and correction process assigned
 - [ ] Ready for publication review
+
+
+## Verified Implementation Contract (en-US)
+
+- **Engine:** `src/lib/calculators/ideal-weight-calculator.ts` (`calculateIdealWeight`)
+- **Inputs & Bounds:** `unitSystem` (`us` | `metric`), `sex` (`male` | `female`), US height `heightFeet` (4–8) + `heightInches` (0–11.99, total 48–96 in), Metric height `heightCm` (120–245 cm). Max 32 chars, strict numeric parsing, no silent clamping.
+- **Formulas (`Δ = totalInches - 60`):**
+  - Robinson (1983): Male `52 + 1.9Δ` kg; Female `49 + 1.7Δ` kg
+  - Miller (1983): Male `56.2 + 1.41Δ` kg; Female `53.1 + 1.36Δ` kg
+  - Devine (1974): Male `50.0 + 2.3Δ` kg; Female `45.5 + 2.3Δ` kg
+  - Hamwi (1964): Male `48.0 + 2.7Δ` kg; Female `45.5 + 2.2Δ` kg
+  - Healthy BMI Range (CDC/WHO 18.5–24.9): `(18.5 to 24.9) × (heightCm / 100)²` kg
+- **Worked Examples:**
+  1. **Ordinary (US, Male, 5 ft 10 in):** `Δ = 10` → Robinson 71.0 kg, Miller 70.3 kg, Devine 73.0 kg, Hamwi 75.0 kg (Avg 72.3 kg / 159.4 lbs; Healthy BMI 58.5–78.7 kg).
+  2. **Boundary (US, Female, 4 ft 10 in):** `Δ = -2` → sets `belowFiveFeetWarning: true`, Robinson 45.6 kg, Miller 50.38 kg, Devine 40.9 kg, Hamwi 41.1 kg.
+  3. **Error (Metric, `heightCm = "abc"`):** returns `{ ok: false, field: "heightCm", error: "Enter a valid number for Height (cm)." }`.

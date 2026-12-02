@@ -1,6 +1,6 @@
 # Period Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Health and Fitness](../README.md)  
 **Subsection:** [Pregnancy](README.md)
 
@@ -45,10 +45,12 @@
 
 ## Formula, data, and results
 
-- **Formula/model family and named method:** Gestational date arithmetic from an explicitly selected reference date; cycle-length estimates; pregnancy weight-gain reference ranges.
-- **Reference headings / topics observed:** Menstrual cycle
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
+- **Formula/model family and named method:** 6-cycle menstrual period & ovulation projection (`periodStart = lmpDate + k * cycleLength`, `periodEnd = periodStart + (periodLength − 1)`, `ovulation = periodStart + (cycleLength − 14)`).
+- **Authoritative primary source(s):** ACOG menstrual cycle clinical reference (normal adult cycle 21–35 days; bleeding 2–7 days; calculator supports 21–45 days and 1–10 days).
+- **Worked examples:**
+  1. **Ordinary:** LMP `2026-03-01`, duration `5` days, cycle `28` days → Next period `2026-03-29 – 2026-04-02`, ovulation `2026-04-12`.
+  2. **Boundary:** `1`-day period, `21`-day cycle → `2026-03-22`; `10`-day period, `45`-day cycle → `2026-04-15 – 2026-04-24`.
+  3. **Error:** Invalid date (`2026-04-31`), duration `0` or `11`, cycle `20` or `46` returns inline error.
 - **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
 - **Jurisdiction, effective date, dataset version:** N/A or model-versioned
 - **Required refresh cadence / event trigger:** On formula/source errata or scheduled review

@@ -1,6 +1,6 @@
 # Mutual Fund Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Finance](../README.md)  
 **Subsection:** [Investment](README.md)
 
@@ -54,8 +54,16 @@
 
 - **Formula/model family and named method:** Simple/compound interest; periodic cash-flow future and present values; annualized return; ROI; IRR/NPV; bond and fund assumptions.
 - **Reference headings / topics observed:** Results; Mutual fund fees and expenses; Transaction Fees; Periodic Fees
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
+- **Derivation/specification:**
+  - Inputs: `initialInvestment in [0, 100,000,000]`, `annualContribution in [0, 10,000,000]`, `monthlyContribution in [0, 1,000,000]` (at least one positive), `annualReturnRate in [0, 50]`, `years in [0, 80]`, `months in [0, 11]` (`years * 12 + months >= 1`), `frontEndLoad in [0, 20]`, `deferredSalesCharge in [0, 20]`, `expenseRatio in [0, 10]`.
+  - Front-end load `f` reduces initial and periodic contributions by `(1 - f)`.
+  - Monthly compounding: `grossMonthlyRate = r / 12`, `netMonthlyRate = (r - expenseRatio) / 12`.
+  - Deferred sales charge `d` reduces ending net balance by `(1 - d)`.
+- **Authoritative primary source(s):** SEC Mutual Fund Fee & Expense Disclosure Rules / Standard Compounding.
+- **Worked examples (verified):**
+  1. Ordinary: `$20,000` start + `$1,000/mo`, `5 yr`, `5%` return, `2%` front load, `0.5%` ER → `Total Contributions = $80,000`, `Gross > Net`, `Total Fee Drag = Gross - Net`.
+  2. Boundary (0% fees): `frontEndLoad = 0%`, `deferredSalesCharge = 0%`, `expenseRatio = 0%` → `Net === Gross`, `Total Fee Drag = $0.00`.
+  3. Error: `years = 0, months = 0` → inline error `"Holding length must be at least 1 month."`.
 - **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
 - **Jurisdiction, effective date, dataset version:** N/A or model-versioned
 - **Required refresh cadence / event trigger:** On formula/source errata or scheduled review

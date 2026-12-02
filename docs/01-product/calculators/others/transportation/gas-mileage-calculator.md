@@ -1,6 +1,6 @@
 # Gas Mileage Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Others](../README.md)  
 **Subsection:** [Transportation](README.md)
 
@@ -53,8 +53,9 @@
 
 - **Formula/model family and named method:** Fuel cost/consumption and efficiency conversions, distance/mileage, tire geometry, and empirical horsepower estimates.
 - **Reference headings / topics observed:** How to Improve Gas Mileage?
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
+- **Derivation/specification:** $\text{MPG (US)} = \text{Distance (mi)} / \text{Fuel (gal)}$, $\text{L/100km} = (\text{Fuel (L)} / \text{Distance (km)}) \times 100 = 235.214583 / \text{MPG (US)}$, using exact $1\text{ mi} = 1.609344\text{ km}$ and $1\text{ US gal} = 3.785411784\text{ L}$.
+- **Authoritative primary source(s):** NIST Handbook 44 / U.S. EPA fuel economy definitions.
+- **Worked examples:** (1) $12360 - 12000 = 360\text{ mi}$, $15\text{ gal}$ at $\$3.50/\text{gal} \implies 24.00\text{ MPG}$ ($9.80\text{ L/100km}$, $\$52.50$); (2) $600\text{ km}$, $42\text{ L} \implies 7.00\text{ L/100km}$; (3) Error: current odometer $\le$ previous or fuel $= 0$ rejected.
 - **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
 - **Jurisdiction, effective date, dataset version:** N/A or model-versioned
 - **Required refresh cadence / event trigger:** On formula/source errata or scheduled review

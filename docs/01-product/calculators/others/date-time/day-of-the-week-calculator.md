@@ -1,6 +1,6 @@
 # Day of the Week Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Others](../README.md)  
 **Subsection:** [Date and Time](README.md)
 

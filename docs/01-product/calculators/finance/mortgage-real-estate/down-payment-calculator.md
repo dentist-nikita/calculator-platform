@@ -1,6 +1,6 @@
 # Down Payment Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Finance](../README.md)  
 **Subsection:** [Mortgage and Real Estate](README.md)
 
@@ -120,3 +120,16 @@
 - [ ] Privacy/risk and AI exposure approved
 - [ ] Refresh owner and correction process assigned
 - [ ] Ready for publication review
+
+## Verified Implementation Contract (`en-US`, v1.0.0)
+
+- **Authoritative Source:** CFPB Owning a Home closing-cost & down-payment guidance; standard fixed-rate mortgage P&I formula.
+- **Modes & Inputs:** `mode` (`from-cash | from-price | from-both`), `upfrontCash` (`100000`), `homePrice` (`500000`), `downPaymentPercent` (`20`), `includeClosingCosts` (`true`), `closingCosts` (`3%` or `$`), `interestRate` (`7.125%`), `loanTermYears` (`1..40`, default `30`).
+- **Formulas:**
+  - `from-cash`: `HomePrice = UpfrontCash / (DP% + CC%)` (or `(UpfrontCash - CC$) / DP%`).
+  - `from-price`: `CashNeeded = HomePrice * DP% + ClosingCosts`.
+  - `from-both`: `DP% = (UpfrontCash - ClosingCosts) / HomePrice * 100`.
+- **Worked Examples:**
+  1. **From Cash:** `$100,000` cash, `20%` down, `3%` closing -> `$434,783` home price (`$86,957` down + `$13,043` closing).
+  2. **From Price:** `$500,000` price, `20%` down, `3%` closing -> `$115,000` cash needed.
+  3. **Find % & Error:** `$500,000` price, `$100,000` cash, `3%` closing -> `17.0%` down (PMI likely). `upfrontCash < closingCosts` -> inline error.

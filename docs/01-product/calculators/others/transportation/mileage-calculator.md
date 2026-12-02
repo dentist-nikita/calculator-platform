@@ -1,6 +1,6 @@
 # Mileage Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Others](../README.md)  
 **Subsection:** [Transportation](README.md)
 
@@ -47,8 +47,9 @@
 
 - **Formula/model family and named method:** Fuel cost/consumption and efficiency conversions, distance/mileage, tire geometry, and empirical horsepower estimates.
 - **Reference headings / topics observed:** None captured
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
+- **Derivation/specification:** Driving time $= \text{Distance} / \text{Average Speed}$; IRS-style reimbursement $= \text{Miles} \times \text{Rate}$ (default $\$0.70/\text{mi}$); optional fuel cost $= (\text{Miles} / \text{MPG}) \times \text{Fuel Price}$.
+- **Authoritative primary source(s):** IRS Standard Mileage Rates (2025 business rate $\$0.70/\text{mi}$); standard distance-rate-time definition.
+- **Worked examples:** (1) $215\text{ mi}$ at $60\text{ mph}$, $\$0.70/\text{mi}$, $25\text{ MPG}$, $\$3.50/\text{gal} \implies 3\text{h }35\text{m}$, $\$150.50$ reimbursement, $\$30.10$ fuel; (2) Boundary $0\text{ mi} \implies \$0.00$; (3) Error: end odometer $<$ start odometer rejected.
 - **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
 - **Jurisdiction, effective date, dataset version:** N/A or model-versioned
 - **Required refresh cadence / event trigger:** On formula/source errata or scheduled review

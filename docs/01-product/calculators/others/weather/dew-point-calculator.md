@@ -1,6 +1,6 @@
 # Dew Point Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Others](../README.md)  
 **Subsection:** [Weather](README.md)
 
@@ -50,8 +50,9 @@
 
 - **Formula/model family and named method:** Empirical meteorological equations (NWS Wind Chill, NWS Heat Index, Dew Point) with strict valid temperature/humidity/wind domains.
 - **Reference headings / topics observed:** What is humidity?; What is dew point?
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
+- **Derivation/specification:** Magnus-Tetens formula with Alduchov & Eskridge (1996) constants ($a = 17.625$, $b = 243.04^\circ\text{C}$): $\gamma = \ln(RH/100) + aT/(b+T)$, $T_d = b\gamma/(a-\gamma)$, valid for $-45^\circ\text{C} \le T \le 60^\circ\text{C}$ and $0.1\% \le RH \le 100\%$.
+- **Authoritative primary source(s):** Alduchov & Eskridge (1996), Journal of Applied Meteorology; NOAA/NWS Magnus-Tetens formulation.
+- **Worked examples:** (1) $20^\circ\text{C}$, $65\%\text{ RH} \implies 13.21^\circ\text{C}$; (2) Boundary $72^\circ\text{F}$, $100\%\text{ RH} \implies 72.0^\circ\text{F}$; (3) Error: $RH = 0\%$ or $T_d > T$ rejected.
 - **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
 - **Jurisdiction, effective date, dataset version:** N/A or model-versioned
 - **Required refresh cadence / event trigger:** On formula/source errata or scheduled review

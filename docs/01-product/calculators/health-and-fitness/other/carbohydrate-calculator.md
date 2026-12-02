@@ -1,6 +1,6 @@
 # Carbohydrate Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Health and Fitness](../README.md)  
 **Subsection:** [Other](README.md)
 
@@ -53,10 +53,12 @@
 
 ## Formula, data, and results
 
-- **Formula/model family and named method:** Nutrient distribution from calorie/macronutrient targets; TDEE equations; clinical GFR; body-surface-area; BAC population estimates; body-type frameworks.
-- **Reference headings / topics observed:** What are Carbohydrates?; Types of Carbohydrates; How Many Carbs Should I Eat?
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
+- **Formula/model family and named method:** BMR (Mifflin-St Jeor / Harris-Benedict / Katch-McArdle) × Activity Factor + Goal Delta → `Carbs (g/day) = (Target Calories × Share%) ÷ 4`.
+- **Authoritative primary source(s):** Institute of Medicine (IOM) Dietary Reference Intakes (AMDR `45%–65%`, RDA `130 g/day`, Fiber `14 g / 1,000 kcal`); USDA Dietary Guidelines (`<10%` added sugars).
+- **Worked examples:**
+  1. **Ordinary (2,200 kcal):** AMDR `45%–65%` = `248–358 g/day`, fiber `31 g/day`, added sugar cap `55 g/day`.
+  2. **Boundary (low target < 1,200 kcal):** Sets `belowSafetyFloor: true` warning.
+  3. **Error:** Age `10` or weight `0` lbs returns inline field error without clamping.
 - **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
 - **Jurisdiction, effective date, dataset version:** N/A or model-versioned
 - **Required refresh cadence / event trigger:** On formula/source errata or scheduled review

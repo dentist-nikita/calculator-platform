@@ -1,6 +1,6 @@
 # Target Heart Rate Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Health and Fitness](../README.md)  
 **Subsection:** [Fitness](README.md)
 
@@ -105,3 +105,17 @@
 - [ ] Privacy/risk and AI exposure approved
 - [ ] Refresh owner and correction process assigned
 - [ ] Ready for publication review
+
+
+## Verified Implementation Contract (en-US)
+
+- **Engine:** `src/lib/calculators/target-heart-rate-calculator.ts` (`calculateTargetHeartRate`)
+- **Inputs & Bounds:** `maxHrMethod` (`fox` | `tanaka` | `custom`), `intensityMethod` (`karvonen` | `percent-mhr`), `age` (10–100), `testedMaxHr` (100–230 bpm), `restingHr` (30–120 bpm, `< maxHrBpm`).
+- **Formulas:**
+  - Max HR: Fox `220 - age`, Tanaka `208 - 0.7 × age`, or `testedMaxHr`.
+  - Karvonen HRR: `RHR + (MHR - RHR) × %Intensity`.
+  - % Max HR: `MHR × %Intensity`.
+- **Worked Examples:**
+  1. **Ordinary (Fox, Karvonen, Age 30, RHR 70):** MHR 190, HRR 120, Moderate (50–70%) `130–154 bpm`.
+  2. **Boundary (Tanaka, %MHR, Age 40, RHR 65):** MHR 180, Moderate (50–70%) `90–126 bpm`.
+  3. **Error (`restingHr >= maxHrBpm`):** returns `{ ok: false, field: "restingHr", error: "Resting Heart Rate must be lower than Maximum Heart Rate." }`.

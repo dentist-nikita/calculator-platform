@@ -1,6 +1,6 @@
 # Credit Card Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Finance](../README.md)  
 **Subsection:** [Other](README.md)
 
@@ -10,7 +10,7 @@
 - **Display name:** Credit Card Calculator
 - **Primary category / parent navigation:** Finance → Other
 - **Code catalog ID:** `financial-other`
-- **Lifecycle status:** `draft`
+- **Lifecycle status:** `implemented-local`
 - **Risk tier:** A (deterministic definition — authoritative formula, independent fixtures, units/rounding review)
 - **Supported geography/language:** `en-US` initial target (confirm against decision `D-01` before launch)
 - **Canonical URL:** `/credit-card-calculator.html` (candidate)
@@ -51,8 +51,17 @@
 
 - **Formula/model family and named method:** Individual financial domains: amortization/discounting, exchange rates with source/timestamp, CPI adjustment, sales tax/VAT, debt payoff, depreciation, margin/markup, and budgeting.
 - **Reference headings / topics observed:** Credit Cards; Advantages; Disadvantages; Types of Credit Cards; How to Calculate Interest Charges on Credit Cards
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
+- **Derivation/specification:**
+  - Monthly rate `r = APR / 100 / 12`.
+  - Fixed payment mode: `N = -ln(1 - B * r / P) / ln(1 + r)` (or `B / P` if `r = 0`), simulated month-by-month up to 1,200 months for exact final partial payment and total interest. Requires `P > B * r` when `r > 0`.
+  - Target timeframe mode: `P = B * r / (1 - (1 + r)^(-N))` (or `B / N` if `r = 0`), for `N = years * 12 + months` in `1..1200`.
+  - Input bounds: `balance` `$0.01..$100M`, `apr` `0%..100%`, `monthlyPayment` `$0.01..$100M`, `payoffYears` `0..100`, `payoffMonths` `0..1199`.
+- **Authoritative primary source(s):** Truth in Lending Act (Regulation Z) monthly compounding amortization.
+- **Worked examples:**
+  1. Ordinary (fixed payment): `$8,000` balance, `18%` APR, `$200/mo` → `62` months (5 yr 2 mo).
+  2. Ordinary (target timeframe): `$8,000` balance, `18%` APR, `2` years → `$399.39/mo`.
+  3. Boundary (`0%` APR): `$8,000` balance, `0%` APR, `$400/mo` → `20` months, `$0` interest.
+  4. Error: `$8,000` balance, `18%` APR, `$120/mo` (equals first-month interest) → inline error on `monthlyPayment`.
 - **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
 - **Jurisdiction, effective date, dataset version:** N/A or model-versioned
 - **Required refresh cadence / event trigger:** On formula/source errata or scheduled review

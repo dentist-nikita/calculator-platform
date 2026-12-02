@@ -1,6 +1,6 @@
 # Bond Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Finance](../README.md)  
 **Subsection:** [Investment](README.md)
 
@@ -60,8 +60,16 @@
 
 - **Formula/model family and named method:** Simple/compound interest; periodic cash-flow future and present values; annualized return; ROI; IRR/NPV; bond and fund assumptions.
 - **Reference headings / topics observed:** Results; Bond pricing calculator; Results; What is a bond?; Bond structure; How to calculate the bond price?; Clean price and dirty price
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
+- **Derivation/specification:**
+  - Modes: `"solve"` (`solveFor in {"price", "yield", "years"}`) and `"dirty"` (Clean & Dirty Price between coupon dates with `30/360` or `actual/actual` day count).
+  - Standard pricing: `P = C * ((1 - (1 + y)^(-N)) / y) + F * (1 + y)^(-N)` where `N = years * m`, `y = YTM / m`, `C = annualCoupon / m`.
+  - Clean/dirty pricing: `w = days(settlement, nextCoupon) / days(prevCoupon, nextCoupon)`, `AI = C * (1 - w)`, `P_dirty = sum_{k=1..N_rem} C / (1+y)^(k-1+w) + F / (1+y)^(N_rem-1+w)`, `P_clean = P_dirty - AI`.
+- **Authoritative primary source(s):** MSRB / SIFMA Standard Fixed-Income Securities Pricing & 30/360 / Actual/Actual Conventions.
+- **Worked examples (verified):**
+  1. Price: `F = $100`, `coupon = 5%`, `annually`, `YTM = 6%`, `3 yr` → `Price = $97.33` (`Discount`).
+  2. Par bond: `F = $100`, `coupon = 5%`, `YTM = 5%`, `3 yr` → `Price = $100.00` (`Par`).
+  3. Clean & Dirty: `F = $100`, `5%`, `semiannually`, `YTM = 6%`, `settlement = 2026-12-01`, `maturity = 2029-11-27` → `Dirty = Clean + Accrued Interest`, `6` remaining coupons.
+  4. Error: `maturityDate <= settlementDate` → inline error `"Maturity date must be after settlement date."`.
 - **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
 - **Jurisdiction, effective date, dataset version:** N/A or model-versioned
 - **Required refresh cadence / event trigger:** On formula/source errata or scheduled review

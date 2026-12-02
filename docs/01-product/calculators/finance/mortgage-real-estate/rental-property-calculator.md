@@ -1,6 +1,6 @@
 # Rental Property Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Finance](../README.md)  
 **Subsection:** [Mortgage and Real Estate](README.md)
 
@@ -122,3 +122,13 @@
 - [ ] Privacy/risk and AI exposure approved
 - [ ] Refresh owner and correction process assigned
 - [ ] Ready for publication review
+
+## Verified Implementation Contract (`en-US`, v1.0.0)
+
+- **Authoritative Source:** Standard real estate investment cash-flow, Cap Rate, Cash-on-Cash Return, and Internal Rate of Return (NPV = 0) definitions.
+- **Inputs & Bounds:** `purchasePrice` (`200000`), `useLoan` (`true`), `downPaymentPercent` (`20%`), `interestRate` (`6%`), `loanTermYears` (`1..40`, `30`), `closingCost` (`6000`), `monthlyRent` (`2000`), `vacancyRate` (`5%`), operating expenses (`propertyTaxAnnual: 3000`, `insuranceAnnual: 1200`, `maintenanceAnnual: 2000`, `hoaAnnual: 0`, `otherExpensesAnnual: 500`), growth rates (`3%`), `holdingYears` (`1..40`, `20`), `sellingCostPercent` (`8%`).
+- **Formulas:** `EGI = GrossRent * (1 - Vacancy%)`; `NOI = EGI - OpEx`; `CapRate = NOI / PurchasePrice`; `CashOnCash = (NOI - DebtService) / TotalInitialCash`; `IRR` solves `NPV(IRR) = 0` across `t = 0..holdingYears`.
+- **Worked Examples:**
+  1. **Ordinary (Leveraged):** `$200,000` price, `20%` down (`$46,000` cash), `$2,000/mo` rent, `5%` vacancy -> Year 1 NOI `$16,100`, Cap Rate `8.05%`, Monthly P&I `$959.28`, IRR `> 10%`.
+  2. **All-Cash + Repairs:** `useLoan = false`, `$20,000` repairs, `$260,000` ARV -> `$226,000` initial cash, `$0` debt service, ARV Cap Rate `6.19%`.
+  3. **Error:** `purchasePrice = 0` or `holdingYears = 50` -> inline validation error.

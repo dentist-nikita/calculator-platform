@@ -1,6 +1,6 @@
 # Speed Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Others](../README.md)  
 **Subsection:** [Various Measurements/Units](README.md)
 
@@ -55,8 +55,13 @@
 
 - **Formula/model family and named method:** NIST/BIPM unit conversion and dimensional analysis, density = mass/volume, speed = distance/time, molarity, molecular weight, and Roman numerals.
 - **Reference headings / topics observed:** Speed Converter; Speed, distance, and time
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
+- **Derivation/specification:**
+  - Solves `v = d / t`, `d = v × t`, or `t = d / v` via SI meters and seconds (`1 mph = 1.609344 km/h`, `1 knot = 1.852 km/h`). Requires `d > 0`, `v > 0`, `t > 0`.
+- **Authoritative primary source(s):** NIST SP 811; BIPM SI Brochure (`1 nmi = 1852 m`).
+- **Worked examples (verified):**
+  1. Ordinary: `d = 120 mi`, `t = 2 hr` → `60 mph` (`96.56064 km/h`, `26.8224 m/s`).
+  2. Ordinary (time): `d = 100 nmi`, `v = 50 knots` → `2h 0m 0.0s`.
+  3. Error: `0h 0m 0s` or `speed = 0` → rejected.
 - **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
 - **Jurisdiction, effective date, dataset version:** N/A or model-versioned
 - **Required refresh cadence / event trigger:** On formula/source errata or scheduled review

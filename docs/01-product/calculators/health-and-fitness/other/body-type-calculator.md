@@ -1,6 +1,6 @@
 # Body Type Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Health and Fitness](../README.md)  
 **Subsection:** [Other](README.md)
 
@@ -51,10 +51,12 @@
 
 ## Formula, data, and results
 
-- **Formula/model family and named method:** Nutrient distribution from calorie/macronutrient targets; TDEE equations; clinical GFR; body-surface-area; BAC population estimates; body-type frameworks.
-- **Reference headings / topics observed:** Female body shapes in the fashion industry; What is my body shape?; Waist-hip ratio
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
+- **Formula/model family and named method:** NCSU Female Figure Identification Technique (FFIT) 7-shape classification (`Hourglass`, `Bottom Hourglass`, `Top Hourglass`, `Spoon`, `Triangle`, `Inverted Triangle`, `Rectangle`) + Waist-to-Hip Ratio (`WHR = Waist ÷ Hip`).
+- **Authoritative primary source(s):** Simmons, Istook & Devarajan (2004), *Journal of Textile and Apparel, Technology and Management* (NCSU FFIT).
+- **Worked examples:**
+  1. **Ordinary (inches):** `36 / 26 / 33 / 36` → `Hourglass`, `WHR = 0.72`.
+  2. **Boundary (cm conversion):** `90 / 60 / 80 / 90 cm` → `Hourglass`, `WHR = 0.67`.
+  3. **Error:** Bust `10` in, non-numeric waist `abc`, or hip `0` cm returns inline error.
 - **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
 - **Jurisdiction, effective date, dataset version:** N/A or model-versioned
 - **Required refresh cadence / event trigger:** On formula/source errata or scheduled review

@@ -1,6 +1,6 @@
 # Love Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Others](../README.md)  
 **Subsection:** [Entertainment/Anecdotes](README.md)
 
@@ -47,8 +47,9 @@
 
 - **Formula/model family and named method:** Specified fair random sampling for dice; entertainment-only compatibility toy for love calculator.
 - **Reference headings / topics observed:** How accurate is this love calculator? see the examples:; Definitions of Love; Approaching Love
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
+- **Derivation/specification:** Entertainment-only deterministic symmetric hash: trims/lowercases/sorts the two names (`min::max`) and computes 32-bit FNV-1a modulo 101 for a 0%–100% playful score. Strictly non-scientific, local-only, zero storage.
+- **Authoritative primary source(s):** N/A — entertainment-only novelty algorithm (FNV-1a 32-bit).
+- **Worked examples:** (1) `Alice` & `Bob` === `bob` & `ALICE`; (2) Error: empty name rejected; (3) Error: name $> 32$ chars rejected.
 - **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
 - **Jurisdiction, effective date, dataset version:** N/A or model-versioned
 - **Required refresh cadence / event trigger:** On formula/source errata or scheduled review

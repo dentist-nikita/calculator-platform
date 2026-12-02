@@ -1,6 +1,6 @@
 # Height Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Others](../README.md)  
 **Subsection:** [Various Measurements/Units](README.md)
 
@@ -67,8 +67,15 @@
 
 - **Formula/model family and named method:** NIST/BIPM unit conversion and dimensional analysis, density = mass/volume, speed = distance/time, molarity, molecular weight, and Roman numerals.
 - **Reference headings / topics observed:** Predicting Based on the Parents' Heights Only; Height Converter; How tall will I be?; Predicting a child's adult height; How to get taller?
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
+- **Derivation/specification:**
+  - Converter mode: `cm = (feet × 12 + inches) × 2.54`, `m = cm / 100`, `totalInches = cm / 2.54` (NIST/BIPM exact `1 in = 2.54 cm`, `1 ft = 30.48 cm`; `feet` in `[0, 9]`, `inches` in `[0, 11.99]`, `cm` in `[0.1, 300]`, total height `> 0`).
+  - Child predictor mode (Tanner 1970 mid-parental target height): `Boy = (Mother_cm + Father_cm + 13) / 2`, `Girl = (Mother_cm + Father_cm − 13) / 2`, with typical `±8.5 cm (±3.3 in)` statistical range and estimate disclaimer.
+- **Authoritative primary source(s):** NIST SP 811 (`1 in = 2.54 cm`); Tanner JM, Goldstein H, Whitehouse RH (1970) mid-parental height method.
+- **Worked examples (verified):**
+  1. Ordinary: `5 ft 10 in` → `177.8 cm` (`1.778 m`, `70 in`).
+  2. Ordinary (predictor): Boy, Mother `165 cm`, Father `178 cm` → `178.0 cm` (`169.5 – 186.5 cm`).
+  3. Boundary: `0 ft 1 in` → `2.54 cm`.
+  4. Error: `0 ft 0 in` → rejected (`Height must be greater than 0.`); `12 in` → rejected (`inches must be between 0 and 11.99`).
 - **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
 - **Jurisdiction, effective date, dataset version:** N/A or model-versioned
 - **Required refresh cadence / event trigger:** On formula/source errata or scheduled review

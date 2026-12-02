@@ -1,6 +1,6 @@
 # Mass Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Others](../README.md)  
 **Subsection:** [Various Measurements/Units](README.md)
 
@@ -49,8 +49,14 @@
 
 - **Formula/model family and named method:** NIST/BIPM unit conversion and dimensional analysis, density = mass/volume, speed = distance/time, molarity, molecular weight, and Roman numerals.
 - **Reference headings / topics observed:** What is mass?; Mass vs. Weight
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
+- **Derivation/specification:**
+  - Density × Volume mode: `m = ρ × V` (normalized to `kg`).
+  - Force ÷ Gravity mode: `m = F / g` (`Earth = 9.80665 m/s²`, `Moon = 1.62 m/s²`, `Mars = 3.72076 m/s²`, or custom `g > 0`). All inputs in `(0, 1e15]`.
+- **Authoritative primary source(s):** CGPM standard gravity (`g_n = 9.80665 m/s²`); NIST SP 811 (`1 lb = 0.45359237 kg`).
+- **Worked examples (verified):**
+  1. Ordinary: `ρ = 8900 kg/m³`, `V = 1 m³` → `m = 8900 kg` (`8.9 t`).
+  2. Ordinary (force): `F = 980.665 N`, `g = 9.80665 m/s²` → `m = 100 kg`.
+  3. Error: `density = 0` or `customGravity = 0` → rejected.
 - **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
 - **Jurisdiction, effective date, dataset version:** N/A or model-versioned
 - **Required refresh cadence / event trigger:** On formula/source errata or scheduled review

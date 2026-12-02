@@ -1,6 +1,6 @@
 # Engine Horsepower Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Others](../README.md)  
 **Subsection:** [Transportation](README.md)
 
@@ -53,8 +53,9 @@
 
 - **Formula/model family and named method:** Fuel cost/consumption and efficiency conversions, distance/mileage, tire geometry, and empirical horsepower estimates.
 - **Reference headings / topics observed:** The Elapsed Time (ET) Method; The Trap-Speed Method; Precautions; What Is Horsepower?; Measuring Horsepower; Gross or Net Horsepower; Horsepower Versus Torque; Horsepower and Performance
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
+- **Derivation/specification:** Empirical quarter-mile wheel horsepower: ET method $\text{WHP} = W / (\text{ET} / 5.825)^3$; Trap-speed method $\text{WHP} = W \times (V / 234)^3$ ($W$ in lb, $\text{ET}$ in s, $V$ in mph). Crank estimates assume 15% manual / 18% automatic drivetrain loss.
+- **Authoritative primary source(s):** Roger Huntington / NHRA empirical quarter-mile horsepower equations.
+- **Worked examples:** (1) $3500\text{ lb}$, $13.5\text{ s ET} \implies 281.2\text{ whp}$ ($330.8\text{ crank hp}$); (2) $3500\text{ lb}$, $102\text{ mph} \implies 289.9\text{ whp}$; (3) Error: $\text{ET} = 1\text{ s}$ rejected.
 - **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
 - **Jurisdiction, effective date, dataset version:** N/A or model-versioned
 - **Required refresh cadence / event trigger:** On formula/source errata or scheduled review

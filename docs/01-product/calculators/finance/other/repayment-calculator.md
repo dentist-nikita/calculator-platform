@@ -1,6 +1,6 @@
 # Repayment Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Finance](../README.md)  
 **Subsection:** [Other](README.md)
 
@@ -10,7 +10,7 @@
 - **Display name:** Repayment Calculator
 - **Primary category / parent navigation:** Finance → Other
 - **Code catalog ID:** `financial-other`
-- **Lifecycle status:** `draft`
+- **Lifecycle status:** `implemented-local`
 - **Risk tier:** A (deterministic definition — authoritative formula, independent fixtures, units/rounding review)
 - **Supported geography/language:** `en-US` initial target (confirm against decision `D-01` before launch)
 - **Canonical URL:** `/repayment-calculator.html` (candidate)
@@ -53,8 +53,17 @@
 
 - **Formula/model family and named method:** Individual financial domains: amortization/discounting, exchange rates with source/timestamp, CPI adjustment, sales tax/VAT, debt payoff, depreciation, margin/markup, and budgeting.
 - **Reference headings / topics observed:** Result; Fixed Loan Term; Fixed Installments; Mortgages; Auto Loan; Student Loans; Credit Cards; How to Repay Loans Faster
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
+- **Derivation/specification:**
+  - Effective Annual Rate: `EAR = (1 + r/c)^c - 1` (or `e^r - 1` for continuous compounding), periodic rate `i = (1 + EAR)^(1/m) - 1`.
+  - Fixed Time mode: `P = L * i / (1 - (1 + i)^(-N))` (or `L / N` if `i = 0`), where `N = round((years + months/12) * m)`.
+  - Fixed Installment mode: period-by-period simulation up to `36,500` periods until balance reaches `$0`; requires `P > L * i` when `i > 0`.
+  - Input bounds: `loanAmount` `$0.01..$1B`, `interestRate` `0%..100%`, `termYears` `0..100`, `termMonths` `0..1199`.
+- **Authoritative primary source(s):** Standard compound-interest loan amortization.
+- **Worked examples:**
+  1. Ordinary (fixed time): `$10,000`, `10%` monthly APR, `5` years monthly → `$212.47/mo`, `$2,748.23` total interest.
+  2. Ordinary (fixed installment): `$10,000`, `10%` monthly APR, `$200/mo` → `65` months (`5 yr 5 mo`).
+  3. Boundary (`0%` rate): `$10,000`, `0%`, `5` years monthly → `$166.67/mo`, `$0` interest.
+  4. Error: Fixed installment `$80/mo` on `$10,000` at `10%` (less than `$83.33` first-month interest) → inline error on `periodicPayment`.
 - **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
 - **Jurisdiction, effective date, dataset version:** N/A or model-versioned
 - **Required refresh cadence / event trigger:** On formula/source errata or scheduled review

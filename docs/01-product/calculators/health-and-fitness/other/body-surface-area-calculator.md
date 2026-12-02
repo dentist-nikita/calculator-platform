@@ -1,6 +1,6 @@
 # Body Surface Area Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Health and Fitness](../README.md)  
 **Subsection:** [Other](README.md)
 
@@ -105,3 +105,18 @@
 - [ ] Privacy/risk and AI exposure approved
 - [ ] Refresh owner and correction process assigned
 - [ ] Ready for publication review
+
+
+## Verified Implementation Contract (en-US)
+
+- **Engine:** `src/lib/calculators/body-surface-area-calculator.ts` (`calculateBodySurfaceArea`)
+- **Inputs & Bounds:** `unitSystem` (`us` | `metric`), US `heightFeet` (1–8), `heightInches` (0–11.99, total 12–96 in), `weightLbs` (5–700) OR Metric `heightCm` (30–245), `weightKg` (2–320).
+- **Formulas (`W` in kg, `H` in cm):**
+  - Mosteller (1987): `√((H × W) / 3600)`
+  - Du Bois & Du Bois (1916): `0.007184 × W^0.425 × H^0.725`
+  - Haycock (1978): `0.024265 × W^0.5378 × H^0.3964`
+  - Gehan & George (1970): `0.0235 × W^0.51456 × H^0.42246`
+- **Worked Examples:**
+  1. **Ordinary (Metric, 180 cm, 80 kg):** Mosteller `2.000 m²`, Du Bois `2.000 m²`, Haycock `2.002 m²`, Gehan-George `2.007 m²`.
+  2. **Ordinary (US, 5 ft 9 in, 155 lbs):** Mosteller `~1.86 m²`.
+  3. **Error (`heightCm = "10"`):** returns `{ ok: false, field: "heightCm", error: "Height (cm) must be between 30 and 245." }`.

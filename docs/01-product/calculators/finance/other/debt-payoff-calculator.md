@@ -1,6 +1,6 @@
 # Debt Payoff Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Finance](../README.md)  
 **Subsection:** [Other](README.md)
 
@@ -10,7 +10,7 @@
 - **Display name:** Debt Payoff Calculator
 - **Primary category / parent navigation:** Finance → Other
 - **Code catalog ID:** `financial-other`
-- **Lifecycle status:** `draft`
+- **Lifecycle status:** `implemented-local`
 - **Risk tier:** A (deterministic definition — authoritative formula, independent fixtures, units/rounding review)
 - **Supported geography/language:** `en-US` initial target (confirm against decision `D-01` before launch)
 - **Canonical URL:** `/debt-payoff-calculator.html` (candidate)
@@ -70,8 +70,16 @@
 
 - **Formula/model family and named method:** Individual financial domains: amortization/discounting, exchange rates with source/timestamp, CPI adjustment, sales tax/VAT, debt payoff, depreciation, margin/markup, and budgeting.
 - **Reference headings / topics observed:** Pay off Debts Early; How to Pay Off Debts Early?; Alternative Methods of Managing Mounting Debt
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
+- **Derivation/specification:**
+  - Month-by-month simulation (up to 1,200 months) across 1–8 debts with monthly compounding (`APR / 1200`).
+  - Total monthly budget = `sum(initialMinPayments) + extraMonthlyPayment` with automatic minimum-payment rollover as each debt reaches `$0`.
+  - **Avalanche:** prioritizes highest APR first (tie-break: lowest remaining balance). **Snowball:** prioritizes lowest remaining balance first (tie-break: highest APR).
+  - Input bounds: `balance` `$0.01..$100M`, `minPayment` `$0.01..$100M`, `apr` `0%..100%`, `extraMonthlyPayment` `$0..$100M`.
+- **Authoritative primary source(s):** Standard multi-account monthly amortization with rollover.
+- **Worked examples:**
+  1. Ordinary: Auto `$25k` (`4.9%`, `$519`), Card 1 `$6k` (`18.99%`, `$150`), Card 2 `$3k` (`16.99%`, `$60`), `$200/mo` extra → Avalanche pays Card 1 first and saves interest vs. Snowball.
+  2. Boundary (`0%` APR): Two `0%` debts (`$1,000` and `$2,000`, `$100/mo` min each, `$0` extra) → `15` months, `$0` interest.
+  3. Error: Combined monthly budget `<=` first-month total interest → inline error on `extraMonthlyPayment`.
 - **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
 - **Jurisdiction, effective date, dataset version:** N/A or model-versioned
 - **Required refresh cadence / event trigger:** On formula/source errata or scheduled review

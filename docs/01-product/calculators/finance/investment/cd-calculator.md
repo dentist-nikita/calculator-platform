@@ -1,6 +1,6 @@
 # CD Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Finance](../README.md)  
 **Subsection:** [Investment](README.md)
 
@@ -51,8 +51,17 @@
 
 - **Formula/model family and named method:** Simple/compound interest; periodic cash-flow future and present values; annualized return; ROI; IRR/NPV; bond and fund assumptions.
 - **Reference headings / topics observed:** Results; Accumulation Schedule; What is a Certificate of Deposit?; FDIC-Backed; Where and How to Purchase CDs; History of CDs; How to Use CDs; Withdrawing from a CD
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
+- **Derivation/specification:**
+  - Term in years: `t = years + months / 12` (requires `years * 12 + months >= 1`, `years in [0, 50]`, `months in [0, 11]`).
+  - Pre-tax maturity value: `A = P * exp(r * t)` for continuous compounding; `A = P * (1 + r / n)^(n * t)` for `n in {1, 2, 4, 12, 365}`.
+  - Effective APY: `(1 + r / n)^n - 1` (or `exp(r) - 1`).
+  - Tax impact (`marginalTaxRate in [0, 60]`): `estimatedTax = (A - P) * (taxRate / 100)`, `afterTaxBalance = P + (A - P) * (1 - taxRate / 100)`.
+- **Authoritative primary source(s):** Standard Time Value of Money / Federal Reserve Regulation DD (Truth in Savings APY formula).
+- **Worked examples (verified):**
+  1. Ordinary: `P = $10,000`, `r = 5%`, `annually`, `3 yr 0 mo`, `tax = 0%` → `A = $11,576.25`, `Interest = $1,576.25`, `APY = 5.00%`.
+  2. Monthly + Tax: `P = $25,000`, `r = 4.8%`, `monthly`, `2 yr 6 mo`, `tax = 22%` → `Pre-tax A = $28,180.50`, `APY = 4.91%`, `Tax = $699.71`, `After-tax A = $27,480.79`.
+  3. Boundary (`0%` rate): `P = $10,000`, `r = 0%`, `3 yr` → `A = $10,000.00`, `Interest = $0.00`.
+  4. Error: `years = 0, months = 0` → inline error `"Total deposit term must be at least 1 month."`.
 - **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
 - **Jurisdiction, effective date, dataset version:** N/A or model-versioned
 - **Required refresh cadence / event trigger:** On formula/source errata or scheduled review

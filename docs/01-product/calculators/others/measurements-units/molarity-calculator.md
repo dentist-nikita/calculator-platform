@@ -1,6 +1,6 @@
 # Molarity Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Others](../README.md)  
 **Subsection:** [Various Measurements/Units](README.md)
 
@@ -53,8 +53,13 @@
 
 - **Formula/model family and named method:** NIST/BIPM unit conversion and dimensional analysis, density = mass/volume, speed = distance/time, molarity, molecular weight, and Roman numerals.
 - **Reference headings / topics observed:** Measuring molarity using molecular weight; Disambiguation of terminology
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
+- **Derivation/specification:**
+  - Solves `C = n / V = m / (M_w × V)`, `m = C × V × M_w`, `V = m / (C × M_w)`, or `M_w = m / (C × V)` across `M, mM, μM, nM, mol/m³` and `g, kg, mg, μg`, `L, mL, μL, m³, gal`. All inputs in `(0, 1e15]`.
+- **Authoritative primary source(s):** IUPAC Gold Book (amount concentration / molarity).
+- **Worked examples (verified):**
+  1. Ordinary: `m = 58.44 g`, `M_w = 58.44 g/mol`, `V = 1 L` → `C = 1.0 M` (`1 mol`).
+  2. Ordinary (mass): `C = 10 mM`, `V = 500 mL`, `M_w = 180.156 g/mol` → `900.78 mg`.
+  3. Error: `V = 0` or `M_w = -58.44` → rejected.
 - **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
 - **Jurisdiction, effective date, dataset version:** N/A or model-versioned
 - **Required refresh cadence / event trigger:** On formula/source errata or scheduled review

@@ -1,6 +1,6 @@
 # Wind Chill Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Others](../README.md)  
 **Subsection:** [Weather](README.md)
 
@@ -49,8 +49,9 @@
 
 - **Formula/model family and named method:** Empirical meteorological equations (NWS Wind Chill, NWS Heat Index, Dew Point) with strict valid temperature/humidity/wind domains.
 - **Reference headings / topics observed:** What is wind chill?; How to calculate wind chill; Frostbite; Hypothermia; Dress Warmly for Winter
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
+- **Derivation/specification:** NWS 2001 Wind Chill Temperature Index: $T_{wc} = 35.74 + 0.6215 T_a - 35.75 V^{0.16} + 0.4275 T_a V^{0.16}$ ($T_a$ in °F, $V$ in mph), valid strictly for $T_a \le 50^\circ\text{F}$ ($10^\circ\text{C}$) and $V \ge 3\text{ mph}$ ($4.8\text{ km/h}$).
+- **Authoritative primary source(s):** U.S. National Weather Service (NWS) / NOAA Wind Chill Temperature Index (2001).
+- **Worked examples:** (1) $30^\circ\text{F}$, $15\text{ mph} \implies 19.0^\circ\text{F}$ ($-7.2^\circ\text{C}$); (2) Boundary $50^\circ\text{F}$, $3\text{ mph} \implies 49.7^\circ\text{F}$; (3) Error: $55^\circ\text{F}$ or $2.5\text{ mph}$ rejected with inline validation.
 - **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
 - **Jurisdiction, effective date, dataset version:** N/A or model-versioned
 - **Required refresh cadence / event trigger:** On formula/source errata or scheduled review

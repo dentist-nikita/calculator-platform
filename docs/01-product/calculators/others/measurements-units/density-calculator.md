@@ -1,6 +1,6 @@
 # Density Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Others](../README.md)  
 **Subsection:** [Various Measurements/Units](README.md)
 
@@ -51,8 +51,13 @@
 
 - **Formula/model family and named method:** NIST/BIPM unit conversion and dimensional analysis, density = mass/volume, speed = distance/time, molarity, molecular weight, and Roman numerals.
 - **Reference headings / topics observed:** Common Density Units; Density of Common Materials
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
+- **Derivation/specification:**
+  - Solves `ρ = m / V`, `m = ρ × V`, or `V = m / ρ` via SI normalization (`kg`, `m³`, `kg/m³`). All numeric inputs strictly positive `(0, 1e15]`.
+- **Authoritative primary source(s):** NIST SP 811; BIPM SI Brochure.
+- **Worked examples (verified):**
+  1. Ordinary: `m = 8960 kg`, `V = 1 m³` → `ρ = 8960 kg/m³` (`8.96 g/cm³`).
+  2. Ordinary (solve mass): `ρ = 1 g/cm³`, `V = 2 L` → `m = 2 kg`.
+  3. Boundary/Error: `V = 0` or `m = -5` → rejected (must be positive up to `1e15`).
 - **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
 - **Jurisdiction, effective date, dataset version:** N/A or model-versioned
 - **Required refresh cadence / event trigger:** On formula/source errata or scheduled review

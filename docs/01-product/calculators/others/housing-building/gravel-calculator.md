@@ -1,6 +1,6 @@
 # Gravel Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Others](../README.md)  
 **Subsection:** [Housing/Building](README.md)
 

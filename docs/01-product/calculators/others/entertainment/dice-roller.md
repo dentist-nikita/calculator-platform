@@ -1,6 +1,6 @@
 # Dice Roller Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Others](../README.md)  
 **Subsection:** [Entertainment/Anecdotes](README.md)
 
@@ -49,8 +49,9 @@
 
 - **Formula/model family and named method:** Specified fair random sampling for dice; entertainment-only compatibility toy for love calculator.
 - **Reference headings / topics observed:** Non-Conventional Dice Roller; Dice shapes; How random is a dice?
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
+- **Derivation/specification:** Unbiased uniform integer sampling on $[1, S]$ via `crypto.getRandomValues(Uint32Array(1))` with rejection sampling ($x < \lfloor 2^{32}/S \rfloor \cdot S$) to eliminate modulo bias. Supports 1–100 dice, standard d4/d6/d8/d10/d12/d20/d100 or custom 2–1000 sides, and integer modifier $[-1000, 1000]$.
+- **Authoritative primary source(s):** W3C Web Cryptography API (`crypto.getRandomValues`); Lemire / standard rejection sampling.
+- **Worked examples:** (1) `2d6 + 3` rolling `[4, 6]` $\implies 13$ (mean $10.0$); (2) `1d37 - 2` rolling `[20]` $\implies 18$; (3) Error: `0` dice or `1`-sided die rejected.
 - **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
 - **Jurisdiction, effective date, dataset version:** N/A or model-versioned
 - **Required refresh cadence / event trigger:** On formula/source errata or scheduled review

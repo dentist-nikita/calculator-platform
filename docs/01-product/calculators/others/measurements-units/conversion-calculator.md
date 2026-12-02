@@ -1,6 +1,6 @@
 # Conversion Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Others](../README.md)  
 **Subsection:** [Various Measurements/Units](README.md)
 
@@ -49,8 +49,14 @@
 
 - **Formula/model family and named method:** NIST/BIPM unit conversion and dimensional analysis, density = mass/volume, speed = distance/time, molarity, molecular weight, and Roman numerals.
 - **Reference headings / topics observed:** Different Systems of Units; History of the Pound; Brief History of the Metric System
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
+- **Derivation/specification:**
+  - Converts via SI base units (`m`, `kg`, `K`, `m²`, `m³`) using exact NIST SP 811 / BIPM constants: `1 in = 0.0254 m`, `1 ft = 0.3048 m`, `1 yd = 0.9144 m`, `1 mi = 1609.344 m`, `1 nmi = 1852 m`, `1 lb = 0.45359237 kg`, `1 US gal = 0.003785411784 m³`, `K = °C + 273.15`, `°F = (°C × 9/5) + 32`.
+  - Bounds: `±1e15` finite; non-temperature categories require `value >= 0`; temperature requires `K >= 0` (above absolute zero).
+- **Authoritative primary source(s):** NIST Special Publication 811; BIPM SI Brochure (9th ed.).
+- **Worked examples (verified):**
+  1. Ordinary: `1 mi` → `1.609344 km`; `100 lb` → `45.359237 kg`; `100 °C` → `212 °F`.
+  2. Boundary: `-273.15 °C` → `0 K` (absolute zero); `0 m` → `0 ft`.
+  3. Error: `-274 °C` → rejected (below absolute zero); `-5 m` → rejected (negative length).
 - **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
 - **Jurisdiction, effective date, dataset version:** N/A or model-versioned
 - **Required refresh cadence / event trigger:** On formula/source errata or scheduled review

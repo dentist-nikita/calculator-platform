@@ -1,6 +1,6 @@
 # Payback Period Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Finance](../README.md)  
 **Subsection:** [Investment](README.md)
 
@@ -70,8 +70,17 @@
 
 - **Formula/model family and named method:** Simple/compound interest; periodic cash-flow future and present values; annualized return; ROI; IRR/NPV; bond and fund assumptions.
 - **Reference headings / topics observed:** Fixed Cash Flow; Irregular Cash Flow Each Year; Cash Flow; Discounted Cash Flow; Discount Rate; Payback Period; Discounted Payback Period
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
+- **Derivation/specification:**
+  - Modes: `"fixed"` (`initialInvestment > 0`, `annualCashFlow > 0`, `cashFlowChangeDirection`, `cashFlowChangeRate in [0, 100]`, `years in [1, 50]`, `discountRate in [0, 50]`) and `"irregular"` (1–20 signed annual cash flows).
+  - Simple payback: first year `t` where `cum_prev < 0` and `cum >= 0` → `(t - 1) + (-cum_prev / CF_t)`.
+  - Discounted payback: same on `DCF_t = CF_t / (1 + d)^t`.
+  - `NPV = -I_0 + sum(DCF_t)`, `ROI = ((sum(CF_t) - I_0) / I_0) * 100`.
+- **Authoritative primary source(s):** CFA Institute Corporate Finance / Capital Budgeting Standards.
+- **Worked examples (verified):**
+  1. Steady: `I_0 = $100,000`, `CF = $30,000/yr`, `0%` change, `5 yr`, `d = 10%` → `Simple Payback = 3.33 yr`, `Discounted Payback = 4.30 yr`.
+  2. Irregular: `I_0 = $100,000`, `[5000, 25000, 35000, 40000, 30000, 10000]` → `Simple Payback = 3.875 yr`, `Total Inflow = $145,000`, `Net Profit = $45,000`.
+  3. Boundary (unrecovered): `I_0 = $100,000`, `CF = $10,000/yr`, `5 yr` → `paybackPeriodYears = null` ("Not recovered in 5 yr").
+  4. Error: `I_0 = 0` → inline error `"Initial investment must be greater than 0."`.
 - **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
 - **Jurisdiction, effective date, dataset version:** N/A or model-versioned
 - **Required refresh cadence / event trigger:** On formula/source errata or scheduled review

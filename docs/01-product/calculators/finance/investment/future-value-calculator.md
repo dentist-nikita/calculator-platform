@@ -1,6 +1,6 @@
 # Future Value Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Finance](../README.md)  
 **Subsection:** [Investment](README.md)
 
@@ -50,8 +50,17 @@
 
 - **Formula/model family and named method:** Simple/compound interest; periodic cash-flow future and present values; annualized return; ROI; IRR/NPV; bond and fund assumptions.
 - **Reference headings / topics observed:** Results; Schedule; Future Value; The Time Value of Money
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
+- **Derivation/specification:**
+  - Inputs: `startingAmount` (`PV in [0, 100,000,000]`), `periodicDeposit` (`PMT in [0, 10,000,000]`), `numberOfPeriods` (`N in [1, 120]`), `interestRate` (`I/Y in [0, 50]`), `depositTiming` (`"beginning" | "end"`). Requires `PV > 0` or `PMT > 0`.
+  - `FV_PV = PV * (1 + r)^N`.
+  - If `r === 0`: `FV_PMT = PMT * N`; else `FV_PMT = PMT * (((1 + r)^N - 1) / r) * (timing === "beginning" ? 1 + r : 1)`.
+  - `FV = FV_PV + FV_PMT`, `totalInterest = FV - (PV + PMT * N)`.
+- **Authoritative primary source(s):** CFA Institute / Standard Time Value of Money equations.
+- **Worked examples (verified):**
+  1. Ordinary (`beginning`): `PV = $1,000`, `PMT = $100`, `N = 10`, `I/Y = 6%` → `FV = $3,188.01`, `Total Principal = $2,000.00`, `Interest = $1,188.01`.
+  2. Ordinary (`end`): `PV = $1,000`, `PMT = $100`, `N = 10`, `I/Y = 6%` → `FV = $3,108.93`, `Interest = $1,108.93`.
+  3. Boundary (`0%` rate): `PV = $1,000`, `PMT = $100`, `N = 10`, `I/Y = 0%` → `FV = $2,000.00`, `Interest = $0.00`.
+  4. Error: `PV = 0` and `PMT = 0` → inline error `"Enter a positive starting amount or periodic deposit."`.
 - **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
 - **Jurisdiction, effective date, dataset version:** N/A or model-versioned
 - **Required refresh cadence / event trigger:** On formula/source errata or scheduled review

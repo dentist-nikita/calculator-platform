@@ -1,6 +1,6 @@
 # Present Value Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Finance](../README.md)  
 **Subsection:** [Investment](README.md)
 
@@ -52,8 +52,16 @@
 
 - **Formula/model family and named method:** Simple/compound interest; periodic cash-flow future and present values; annualized return; ROI; IRR/NPV; bond and fund assumptions.
 - **Reference headings / topics observed:** Present Value of Future Money; Results; Present Value of Periodical Deposits; Results; Present Value; Net Present Value; The Time Value of Money
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
+- **Derivation/specification:**
+  - Modes: `"lump-sum"` (`futureValue in (0, 100,000,000]`) and `"annuity"` (`periodicDeposit in (0, 10,000,000]`, `depositTiming in {"beginning", "end"}`). Shared inputs: `numberOfPeriods in [1, 120]`, `interestRate in [0, 50]`.
+  - Lump-sum PV: `PV = FV / (1 + r)^N`.
+  - Annuity PV: if `r === 0`, `PV = PMT * N`; else `PV = PMT * ((1 - (1 + r)^-N) / r) * (timing === "beginning" ? 1 + r : 1)`.
+- **Authoritative primary source(s):** CFA Institute / Standard Time Value of Money equations.
+- **Worked examples (verified):**
+  1. Lump sum: `FV = $1,000`, `N = 10`, `I/Y = 6%` → `PV = $558.39`, `Discount = $441.61`.
+  2. Annuity Due (`beginning`): `PMT = $100`, `N = 10`, `I/Y = 6%` → `PV = $780.17`.
+  3. Boundary (`0%` rate): `PMT = $100`, `N = 10`, `I/Y = 0%` → `PV = $1,000.00`, `Discount = $0.00`.
+  4. Error: `FV = 0` → inline error `"Future value must be greater than 0."`.
 - **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
 - **Jurisdiction, effective date, dataset version:** N/A or model-versioned
 - **Required refresh cadence / event trigger:** On formula/source errata or scheduled review

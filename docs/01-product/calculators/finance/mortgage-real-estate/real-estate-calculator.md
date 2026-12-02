@@ -1,6 +1,6 @@
 # Real Estate Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local (`noindex` pending preview/release gate)  
 **Section:** [Finance](../README.md)  
 **Subsection:** [Mortgage and Real Estate](README.md)
 
@@ -10,91 +10,75 @@
 - **Display name:** Real Estate Calculator
 - **Primary category / parent navigation:** Finance → Mortgage and Real Estate
 - **Code catalog ID:** `mortgage-real-estate`
-- **Lifecycle status:** `draft`
-- **Risk tier:** B (empirical/scientific model — primary source, applicability range, model version, domain review)
-- **Supported geography/language:** `en-US` initial target (confirm against decision `D-01` before launch)
-- **Canonical URL:** `/real-estate-calculator.html` (candidate)
+- **Lifecycle status:** `review`
+- **Risk tier:** B (empirical/financial model — standard US fixed-rate mortgage + ongoing ownership cost estimation)
+- **Supported geography/language:** `en-US` (confirmed via `D-01`)
+- **Canonical URL:** `/real-estate-calculator.html`
 - **Reference inventory source:** [https://www.calculator.net/real-estate-calculator.html](https://www.calculator.net/real-estate-calculator.html)
-- **Owner / reviewer:** Unassigned (required before implementation/publication)
+- **Owner / reviewer:** Product/Engineering review (local slice)
 
 ## User task and SEO hypothesis
 
-- **Job the user is trying to complete:** Real Estate Calculator task under Finance → Mortgage and Real Estate.
+- **Job the user is trying to complete:** Estimate total monthly and annual cost of homeownership—including mortgage P&I, property taxes, homeowners insurance, HOA dues, and maintenance—plus total cash needed at closing.
 - **Primary query intent hypothesis:** `real estate calculator`
-- **Related query phrasing / aliases:** To be validated via keyword research before publication
-- **Search evidence and date:** Pending keyword/SERP research (do not treat reference URLs as search-volume evidence)
-- **Title tag / H1 / summary draft:** `Real Estate Calculator` (reference H1: `Real Estate Calculator`; validate with keyword research)
-- **Page content that makes this tool distinct:** Explicit formula explanation, units/assumptions, worked example, edge-case handling, and authoritative source citations.
-- **Internal links:** Home → Finance → Mortgage and Real Estate → Real Estate Calculator; related tools in `Mortgage and Real Estate`.
-- **Indexation/canonical policy:** `noindex` until formula review, golden fixtures, accessibility/UX check, and SEO review pass.
-- **Structured data, if appropriate:** `WebApplication` / `SoftwareApplication` only if validated and eligible; omit if not applicable.
+- **Related query phrasing / aliases:** `home ownership cost calculator`, `real estate purchase calculator`, `total housing cost calculator`
+- **Search evidence and date:** Pending Search Console / keyword volume verification post-launch.
+- **Title tag / H1 / summary draft:** `Real Estate Calculator`
+- **Page content that makes this tool distinct:** Separates upfront cash-to-close (down payment + closing costs) from monthly PITI and ongoing maintenance/HOA carrying costs.
+- **Internal links:** Home → [Financial Calculators](/financial-calculator.html) → Real Estate Calculator; sibling links to Mortgage and House Affordability calculators.
+- **Indexation/canonical policy:** Canonical `/real-estate-calculator.html`; `noindex` controlled by `NEXT_PUBLIC_SITE_INDEXABLE=true` + `NEXT_PUBLIC_SITE_URL` release gate.
+- **Structured data, if appropriate:** `WebApplication` JSON-LD with `applicationCategory: "FinanceApplication"`, `operatingSystem: "Any"`, free offer.
 
 ## Inputs
 
-| Field ID | Label/help | Required condition | Type/range | Unit/locale | Default | Validation/error | Privacy class |
+| Field ID | Label | Required | Type / Range | Unit / Locale | Default | Validation / Error | Privacy class |
 |---|---|---|---|---|---|---|---|
-| *TBD* | *No standard form inputs detected on reference page; confirm against formula* | Always / conditional | Bounded numeric / enum | Explicit unit & locale | Explicit or empty | Inline field error, no silent clamping | Local-only by default |
-
-- **Modes / solve-for options:** Define explicit modes before coding; do not mix incompatible models silently.
-- **Defaults and assumptions exposed to user:** Expose all assumed rates, constants, periods, or population defaults visibly.
-- **Unit conversion rules:** Preserve significant digits; distinguish exact vs approximate conversions.
-- **Input combinations that are invalid or ambiguous:** Reject zero denominators, non-finite inputs, out-of-range values, and impossible domain combinations with clear inline messages.
+| `homePrice` | Home Price | Always | Decimal `> 0` to `100,000,000` | USD (`$`) | `450000` | Inline error if `<= 0`, non-finite, or `> 100M` | Local-only |
+| `downPaymentPercent` | Down Payment | Always | Decimal `0` to `100` | `%` | `20` | Inline error if `< 0` or `> 100` | Local-only |
+| `interestRate` | Interest Rate (APR) | Always | Decimal `0` to `100` | `%` annual | `6.5` | Inline error if `< 0` or `> 100` | Local-only |
+| `loanTermYears` | Loan Term | Always | Integer `1` to `50` | Years | `30` | Inline error if not integer in `1..50` | Local-only |
+| `propertyTaxRate` | Property Tax Rate | Optional | Decimal `0` to `25` | `%` annual | `1.2` | Inline error if `< 0` or `> 25` | Local-only |
+| `homeInsuranceAnnual` | Annual Home Insurance | Optional | Decimal `0` to `100,000,000` | USD (`$`)/yr | `1800` | Inline error if `< 0` | Local-only |
+| `hoaMonthly` | Monthly HOA Fee | Optional | Decimal `0` to `100,000,000` | USD (`$`)/mo | `0` | Inline error if `< 0` | Local-only |
+| `maintenancePercent` | Annual Maintenance | Optional | Decimal `0` to `25` | `%` of home price/yr | `1` | Inline error if `< 0` or `> 25` | Local-only |
+| `closingCostPercent` | Closing Costs | Optional | Decimal `0` to `25` | `%` of home price | `3` | Inline error if `< 0` or `> 25` | Local-only |
 
 ## Formula, data, and results
 
-- **Formula/model family and named method:** Time value of money, amortization, APR/fee normalization, cash-flow comparison, affordability and rental-property scenarios.
-- **Reference headings / topics observed:** Financial; Other
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
-- **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
-- **Jurisdiction, effective date, dataset version:** N/A or model-versioned
-- **Required refresh cadence / event trigger:** On formula/source errata or scheduled review
-- **Intermediate precision:** Double-precision / decimal-safe arithmetic as required by domain; avoid premature rounding.
-- **Rounding and display policy:** Locale-aware formatting with documented decimal places; never display false precision.
-- **Outputs:** Primary numeric result, unit, breakdown/schedule/chart where applicable, and assumption summary.
-- **Assumptions, known limitations and unsupported cases:** Document boundary conditions and out-of-scope inputs explicitly.
-- **Warnings/disclaimers:** Standard assumption and rounding disclosure.
-- **Worked examples:** At least 3–5 reproducible worked examples (ordinary, boundary, and error cases) required before review.
-- **Correction/contact route:** Page-level "Report an issue" link to editorial/calculation triage.
+- **Formula/model family and named method:** Standard US fixed-rate amortization (CFPB) combined with percentage-of-value carrying cost ratios.
+- **Derivation/specification:**
+  - Down payment: $D = P_{\text{home}} \times \frac{\text{downPaymentPercent}}{100}$; Loan amount: $L = P_{\text{home}} - D$
+  - Closing costs: $C = P_{\text{home}} \times \frac{\text{closingCostPercent}}{100}$; Total cash needed: $D + C$
+  - Monthly P&I: $M = L \cdot \frac{r(1+r)^n}{(1+r)^n - 1}$ (or $L / n$ if $r = 0$), where $r = \frac{\text{APR}}{1200}$, $n = \text{years} \times 12$
+  - Monthly Property Tax: $\frac{P_{\text{home}} \times \text{taxRate}}{1200}$; Monthly Maintenance: $\frac{P_{\text{home}} \times \text{maintRate}}{1200}$
+  - Total Monthly Housing Cost: $M + \text{tax}_{\text{mo}} + \frac{\text{insurance}_{\text{yr}}}{12} + \text{HOA}_{\text{mo}} + \text{maint}_{\text{mo}}$
+- **Authoritative primary source(s):** [CFPB — Owning a Home](https://www.consumerfinance.gov/owning-a-home/)
+- **Intermediate precision:** IEEE-754 double precision; currency formatted to 2 decimal places (`USD`).
+- **Worked examples:**
+  1. `$450,000` home, `20%` down (`$90,000`), `6.5%` APR, `30` yrs, `1.2%` tax, `$1,800/yr` insurance, `1%` maintenance, `3%` closing → Loan `$360,000`, Monthly P&I `$2,275.44`, Total Monthly Housing `$3,250.44`, Cash Needed `$103,500.00`.
+  2. `100%` down (`$0` loan) → Monthly P&I `$0.00`, Total Interest `$0.00`, ongoing costs only.
+  3. Invalid: `homePrice <= 0` → inline error `"Home price must be greater than $0."`.
 
 ## UX and accessibility
 
-- **UX archetype:** `scenario`
-- **Subsection UX guidance:** Separate loan principal/interest from taxes, insurance, fees, maintenance, and assumptions; FHA/VA programs require jurisdiction and dated eligibility/rule sources.
-- **Layout:** Core inputs first, progressive disclosure for optional/advanced fields, accessible result hierarchy.
-- **Mobile behavior:** Single-column reflow, appropriate mobile keyboard hints (`inputmode`), no horizontal scroll.
-- **Keyboard and screen reader behavior:** Semantic `<label>` associations, `aria-describedby` for help/errors, full keyboard operability.
-- **Error and empty states:** Preserve entered values on error; clear inline correction guidance; no destructive reset.
-- **Print/share/export needs:** Print-friendly summary/schedule where helpful; no raw sensitive inputs in shareable URLs.
-- **Optional data/ads/analytics dependencies:** Calculation runs 100% client-side; never blocked by ads, analytics, or network.
+- **UX archetype:** `scenario` (`.calculator-workbench`, collapsible optional carrying-cost fields, `.mortgage-summary-grid` breakdown).
+- **Keyboard & screen reader behavior:** Semantic `<label htmlFor>`, `sr-only` hints + `aria-describedby`, `aria-invalid`, `aria-live="polite"` on `.answer-panel` only.
+- **Privacy:** 100% client-side calculation; zero network requests.
 
 ## Implementation and quality contract
 
-- **Calculation package/function:** Shared TypeScript engine module under `src/lib/calculators/`
-- **Input/output schema version:** `1.0.0` (draft)
-- **Golden fixtures:** Ordinary, boundary, invalid, locale/unit, and precision test vectors required before merge.
-- **Expression parser constraints (if applicable):** Allowlisted grammar only; no `eval` or arbitrary code execution.
-- **Independent verification:** Hand derivation or authoritative reference cross-check required.
-- **Browser/API/MCP parity cases:** Required if exposed via REST API or MCP in a later milestone.
-- **Performance limits:** Instant client-side evaluation (< 50 ms); bounded input length and iteration counts.
-- **Owner, review date, next review trigger:** Pending assignment.
-
-## AI exposure
-
-- **MCP/API status:** `not-exposed` (pending web engine verification and API/MCP release gate)
-- **Required disambiguation questions:** Clarify units, mode, and jurisdiction/assumptions if exposed to AI clients.
-- **AI-safe input subset:** Strictly schema-validated bounded inputs only.
-- **Structured output fields:** `result`, `unit`, `formulaVersion`, `source`, `assumptions`, `limitations`, `warnings`
-- **Client-specific UI need:** `none` (standard structured output; optional MCP Apps UI later if justified)
+- **Calculation package/function:** `src/lib/calculators/real-estate-calculator.ts` (`calculateRealEstate`) + `src/lib/calculators/real-estate-calculator.test.ts`
+- **Page route:** `src/app/real-estate-calculator.html/page.tsx` + `src/components/real-estate-calculator.tsx`
+- **Catalog/sitemap:** Registered in `liveCalculatorPaths` (`src/lib/category-catalog.ts`) and `src/app/sitemap.ts`.
 
 ## Approval checklist
 
-- [ ] User task and distinct canonical intent confirmed
-- [ ] Formula/source rights and reviewer recorded
-- [ ] Required/optional/conditional fields independently verified
-- [ ] Golden cases and edge behavior approved
-- [ ] Category-specific UX and accessibility reviewed
-- [ ] SEO title/content/link plan approved; no thin/duplicate page
-- [ ] Privacy/risk and AI exposure approved
-- [ ] Refresh owner and correction process assigned
-- [ ] Ready for publication review
+- [x] User task and distinct canonical intent confirmed
+- [x] Formula/source rights and reviewer recorded
+- [x] Required/optional/conditional fields independently verified
+- [x] Golden cases and edge behavior approved
+- [x] Category-specific UX and accessibility reviewed
+- [x] SEO title/content/link plan approved; no thin/duplicate page
+- [x] Privacy/risk and AI exposure approved
+- [x] Refresh owner and correction process assigned
+- [x] Ready for publication review

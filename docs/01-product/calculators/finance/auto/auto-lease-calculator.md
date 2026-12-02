@@ -1,6 +1,6 @@
 # Auto Lease Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Finance](../README.md)  
 **Subsection:** [Auto](README.md)
 
@@ -108,3 +108,13 @@
 - [ ] Privacy/risk and AI exposure approved
 - [ ] Refresh owner and correction process assigned
 - [ ] Ready for publication review
+
+## Verified Implementation Contract (`en-US`, v1.0.0)
+
+- **Authoritative Source:** Federal Reserve Board / CFPB "Keys to Vehicle Leasing" standard lease payment formula.
+- **Modes & Inputs:** `mode` (`payment | price`), `autoPrice` (`50000`), `targetMonthlyPayment` (`600`), `leaseTermMonths` (`1..120`, default `36`), `rateType` (`money-factor | apr`), `rateValue` (`0.00208` MF), `downPayment` (`10000`), `tradeInValue` (`0`), `salesTaxRate` (`7`), `residualValue` (`24000` or `%`).
+- **Formula:** `AdjustedCapCost = AutoPrice - DownPayment - TradeIn`; `MF = APR / 2400`; `Depreciation = (AdjustedCapCost - Residual) / n`; `FinanceCharge = (AdjustedCapCost + Residual) * MF`; `TotalMonthly = (Depreciation + FinanceCharge) * (1 + TaxRate)`.
+- **Worked Examples:**
+  1. **Monthly Payment:** `$50,000` price, `$10,000` down, `$24,000` residual, `36 mos`, `0.00208` MF, `7%` tax -> `$444.44` dep + `$133.12` fin + `$40.43` tax = `$617.99/mo`.
+  2. **Max Auto Price:** Target `$617.994/mo` with same terms -> `$50,000` max auto price.
+  3. **Boundary (`0%`) & Error:** `0%` APR, `50%` residual -> `$0` finance charge. `residualValue > adjustedCapCost` -> inline error.

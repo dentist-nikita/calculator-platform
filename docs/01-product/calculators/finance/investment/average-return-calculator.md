@@ -1,6 +1,6 @@
 # Average Return Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Finance](../README.md)  
 **Subsection:** [Investment](README.md)
 
@@ -70,8 +70,16 @@
 
 - **Formula/model family and named method:** Simple/compound interest; periodic cash-flow future and present values; annualized return; ROI; IRR/NPV; bond and fund assumptions.
 - **Reference headings / topics observed:** Average Return Based on Cash Flow; Average and Cumulative Return; Average Return; Average Rate of Return; Cumulative Return
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
+- **Derivation/specification:**
+  - Modes: `"periodic"` (1–20 period returns in `(-100, 1000]`) and `"cashflow"` (`startingBalance > 0`, `startDate`, `endingBalance >= 0`, `endDate > startDate`, 0–10 dated deposits/withdrawals within `[startDate, endDate]`).
+  - Periodic: `arithmeticMean = sum(r_i) / n`, `geometricMean = (prod(1 + r_i))^(1/n) - 1`, `cumulative = prod(1 + r_i) - 1`.
+  - Cash-flow: solves `XIRR` via `sum(CF_j / (1 + r)^((d_j - d_0)/365)) = 0`.
+- **Authoritative primary source(s):** CFA Institute Global Investment Performance Standards (GIPS) / Standard XIRR.
+- **Worked examples (verified):**
+  1. Periodic: `[10, -5, 15, 8, 12]` → `Arithmetic = 8.00%`, `Geometric (CAGR) = 7.77%`, `Cumulative = 45.36%`.
+  2. Cash-flow: `Start = $5,600 (2023-01-01)`, `+5000 (2024-01-15)`, `-1500 (2024-06-01)`, `+3800 (2025-01-18)`, `End = $18,000 (2026-12-01)` → `Net Gain = $5,100.00`, `XIRR ≈ 13.79%`.
+  3. Boundary (`0%` periodic): `[0, 0, 0]` → `Geometric = 0.00%`, `Arithmetic = 0.00%`.
+  4. Error: `-100%` periodic return → inline error `"Period return must be greater than -100."`.
 - **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
 - **Jurisdiction, effective date, dataset version:** N/A or model-versioned
 - **Required refresh cadence / event trigger:** On formula/source errata or scheduled review

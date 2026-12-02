@@ -1,6 +1,6 @@
 # Base64 Encode / Decode Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Others](../README.md)  
 **Subsection:** [Internet](README.md)
 

@@ -1,6 +1,6 @@
 # One Rep Max Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Health and Fitness](../README.md)  
 **Subsection:** [Fitness](README.md)
 
@@ -104,3 +104,17 @@
 - [ ] Privacy/risk and AI exposure approved
 - [ ] Refresh owner and correction process assigned
 - [ ] Ready for publication review
+
+
+## Verified Implementation Contract (en-US)
+
+- **Engine:** `src/lib/calculators/one-rep-max-calculator.ts` (`calculateOneRepMax`)
+- **Inputs & Bounds:** `unit` (`lbs` | `kg`), `formula` (`epley` | `brzycki` | `lombardi`), `weight` (1–2000 lbs or 1–1000 kg), `reps` (integer 1–30).
+- **Formulas (`r = 1` returns `w`; for `r > 1`):**
+  - Epley (1985): `w × (1 + r / 30)`
+  - Brzycki (1993): `w × (36 / (37 - r))`
+  - Lombardi (1989): `w × r^0.10`
+- **Worked Examples:**
+  1. **Ordinary (225 lbs × 5 reps):** Epley `262.5 lbs`, Brzycki `253.125 lbs`, Lombardi `264.3 lbs`.
+  2. **Boundary (140 kg × 1 rep):** All formulas return `140 kg`.
+  3. **Error (`reps = "5.5"`):** returns `{ ok: false, field: "reps", error: "Repetitions must be a whole number from 1 to 30." }`.

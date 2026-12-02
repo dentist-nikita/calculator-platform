@@ -1,6 +1,6 @@
 # Protein Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Health and Fitness](../README.md)  
 **Subsection:** [Other](README.md)
 
@@ -53,10 +53,12 @@
 
 ## Formula, data, and results
 
-- **Formula/model family and named method:** Nutrient distribution from calorie/macronutrient targets; TDEE equations; clinical GFR; body-surface-area; BAC population estimates; body-type frameworks.
-- **Reference headings / topics observed:** What are proteins?; How much protein do I need?; Foods high in protein
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
+- **Formula/model family and named method:** Weight-based protein (`g/kg`) scaled by activity/goal (`0.8 g/kg` RDA; `1.0–2.2 g/kg` active/fat-loss) alongside IOM AMDR (`10%–35%` of target calories ÷ `4 kcal/g`).
+- **Authoritative primary source(s):** IOM DRI (RDA `0.8 g/kg`, AMDR `10%–35%`); ACSM / Academy of Nutrition & Dietetics / ISSN Position Stand (`1.2–2.2 g/kg`).
+- **Worked examples:**
+  1. **Ordinary (75 kg, moderate, maintain):** RDA `60 g/day`, recommended `90–113 g/day`.
+  2. **Boundary (75 kg, sedentary, weight loss):** Raises floor to `1.2–1.8 g/kg` (`90–135 g/day`) for lean mass preservation.
+  3. **Error:** Katch-McArdle body fat `85%` or non-numeric age returns inline error.
 - **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
 - **Jurisdiction, effective date, dataset version:** N/A or model-versioned
 - **Required refresh cadence / event trigger:** On formula/source errata or scheduled review

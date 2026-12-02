@@ -1,6 +1,6 @@
 # Army Body Fat Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Health and Fitness](../README.md)  
 **Subsection:** [Fitness](README.md)
 
@@ -104,3 +104,18 @@
 - [ ] Privacy/risk and AI exposure approved
 - [ ] Refresh owner and correction process assigned
 - [ ] Ready for publication review
+
+
+## Verified Implementation Contract (en-US)
+
+- **Engine:** `src/lib/calculators/army-body-fat-calculator.ts` (`calculateArmyBodyFat`)
+- **Regulation & Effective Date:** US Army Directive 2023-11 / AR 600-9 single-site navel circumference formula (effective June 2023). Informational estimate only.
+- **Inputs & Bounds:** `unitSystem` (`us` | `metric`), `sex` (`male` | `female`), `age` (integer 17–80), `weightLbs` (70–500) & `waistInches` (18–80) OR `weightKg` (32–230) & `waistCm` (45–205).
+- **Formulas:**
+  - Male: `%BF = -26.97 - (0.12 × weightLbs) + (1.99 × waistInches)`
+  - Female: `%BF = -9.15 - (0.015 × weightLbs) + (1.27 × waistInches)`
+  - Age Standards (Male / Female): 17–20 (20% / 30%), 21–27 (22% / 32%), 28–39 (24% / 34%), 40+ (26% / 36%).
+- **Worked Examples:**
+  1. **Ordinary (US, Male, Age 21, 165 lbs, 34 in waist):** `-26.97 - 19.8 + 67.66 = 20.89%` (Within 22% limit).
+  2. **Boundary (US, Male, Age 40, 180 lbs, 34 in waist):** `26%` limit applies for 40+ age group.
+  3. **Error (`age = "21.5"`):** returns `{ ok: false, field: "age", error: "Age must be a whole number between 17 and 80." }`.
