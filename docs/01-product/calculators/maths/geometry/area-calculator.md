@@ -1,6 +1,6 @@
 # Area Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Maths](../README.md)  
 **Subsection:** [Geometry](README.md)
 
@@ -31,57 +31,29 @@
 
 ## Inputs
 
-> **Reference observation (not final contract):** Fields below were observed on the reference page and must be confirmed against the approved formula and locale before implementation.
-
 | Field ID | Label/help | Required condition | Type/range | Unit/locale | Default | Validation/error | Privacy class |
 |---|---|---|---|---|---|---|---|
-| `reclength` | Length (l) | Observed (confirm) | text | Confirm unit/locale | `30` | Inline error, no silent clamp | Local-only by default |
-| `reclengthunit` | Length (l) | Observed (confirm) | select (feet, yards, inches, miles, meters, kilometers (+1 more)) | Confirm unit/locale | `meters` | Inline error, no silent clamp | Local-only by default |
-| `recheight` | Width (w) | Observed (confirm) | text | Confirm unit/locale | `20` | Inline error, no silent clamp | Local-only by default |
-| `recheightunit` | Width (w) | Observed (confirm) | select (feet, yards, inches, miles, meters, kilometers (+1 more)) | Confirm unit/locale | `meters` | Inline error, no silent clamp | Local-only by default |
-| `triedge1` | Edge 1 (a) | Observed (confirm) | text | Confirm unit/locale | `30` | Inline error, no silent clamp | Local-only by default |
-| `triedge1unit` | Edge 1 (a) | Observed (confirm) | select (feet, yards, inches, miles, meters, kilometers (+1 more)) | Confirm unit/locale | `meters` | Inline error, no silent clamp | Local-only by default |
-| `triedge2` | Edge 2 (b) | Observed (confirm) | text | Confirm unit/locale | `45` | Inline error, no silent clamp | Local-only by default |
-| `triedge2unit` | Edge 2 (b) | Observed (confirm) | select (feet, yards, inches, miles, meters, kilometers (+1 more)) | Confirm unit/locale | `meters` | Inline error, no silent clamp | Local-only by default |
-| `triedge3` | Edge 3 (c) | Observed (confirm) | text | Confirm unit/locale | `50` | Inline error, no silent clamp | Local-only by default |
-| `triedge3unit` | Edge 3 (c) | Observed (confirm) | select (feet, yards, inches, miles, meters, kilometers (+1 more)) | Confirm unit/locale | `meters` | Inline error, no silent clamp | Local-only by default |
-| `tratop` | Base 1 (b1) | Observed (confirm) | text | Confirm unit/locale | `30` | Inline error, no silent clamp | Local-only by default |
-| `tratopunit` | Base 1 (b1) | Observed (confirm) | select (feet, yards, inches, miles, meters, kilometers (+1 more)) | Confirm unit/locale | `meters` | Inline error, no silent clamp | Local-only by default |
-| `trabottom` | Base 2 (b2) | Observed (confirm) | text | Confirm unit/locale | `45` | Inline error, no silent clamp | Local-only by default |
-| `trabottomunit` | Base 2 (b2) | Observed (confirm) | select (feet, yards, inches, miles, meters, kilometers (+1 more)) | Confirm unit/locale | `meters` | Inline error, no silent clamp | Local-only by default |
-| `traheight` | Height (h) | Observed (confirm) | text | Confirm unit/locale | `20` | Inline error, no silent clamp | Local-only by default |
-| `traheightunit` | Height (h) | Observed (confirm) | select (feet, yards, inches, miles, meters, kilometers (+1 more)) | Confirm unit/locale | `meters` | Inline error, no silent clamp | Local-only by default |
-| `circleradius` | Radius (r) | Observed (confirm) | text | Confirm unit/locale | `30` | Inline error, no silent clamp | Local-only by default |
-| `circleradiusunit` | Radius (r) | Observed (confirm) | select (feet, yards, inches, miles, meters, kilometers (+1 more)) | Confirm unit/locale | `meters` | Inline error, no silent clamp | Local-only by default |
-| `sectorradius` | Radius (r) | Observed (confirm) | text | Confirm unit/locale | `30` | Inline error, no silent clamp | Local-only by default |
-| `sectorradiusunit` | Radius (r) | Observed (confirm) | select (feet, yards, inches, miles, meters, kilometers (+1 more)) | Confirm unit/locale | `meters` | Inline error, no silent clamp | Local-only by default |
-| `sectorangle` | Angle (A) | Observed (confirm) | text | Confirm unit/locale | `90` | Inline error, no silent clamp | Local-only by default |
-| `sectorangleunit` | Angle (A) | Observed (confirm) | select (degree °, radian) | Confirm unit/locale | `degree °` | Inline error, no silent clamp | Local-only by default |
-| `majoraxes` | Semi-major Axes (a) | Observed (confirm) | text | Confirm unit/locale | `30` | Inline error, no silent clamp | Local-only by default |
-| `majoraxesunit` | Semi-major Axes (a) | Observed (confirm) | select (feet, yards, inches, miles, meters, kilometers (+1 more)) | Confirm unit/locale | `meters` | Inline error, no silent clamp | Local-only by default |
-| `minoraxes` | Semi-minor Axes (b) | Observed (confirm) | text | Confirm unit/locale | `20` | Inline error, no silent clamp | Local-only by default |
-
-- **Modes / solve-for options:** Define explicit modes before coding; do not mix incompatible models silently.
-- **Defaults and assumptions exposed to user:** Expose all assumed rates, constants, periods, or population defaults visibly.
-- **Unit conversion rules:** Preserve significant digits; distinguish exact vs approximate conversions.
-- **Input combinations that are invalid or ambiguous:** Reject zero denominators, non-finite inputs, out-of-range values, and impossible domain combinations with clear inline messages.
+| `shape` | Shape (`rectangle`, `triangle`, `trapezoid`, `circle`, `sector`, `ellipse`, `parallelogram`) | Always | select | `en-US` | `rectangle` | One of 7 shapes | Local-only by default |
+| `unit` | Linear unit (`meters`, `centimeters`, `feet`, `inches`, `yards`) | Always | select | NIST SP 811 | `meters` | Exact conversion to meters | Local-only by default |
+| `angleUnit` | Sector angle unit (`degrees`, `radians`) | `sector` mode | select | `deg` / `rad` | `degrees` | `(0, 360°]` or `(0, 2π]` | Local-only by default |
+| Dimensions | Length, width, base, height, radius, axes, angle | Per shape | text numeric `> 0`, `<= 1e12` | Selected `unit` | `10, 5` | Finite positive numbers | Local-only by default |
 
 ## Formula, data, and results
 
-- **Formula/model family and named method:** Named Euclidean area, volume, surface area, circle, triangle/right-triangle, Pythagorean theorem, slope, and coordinate distance formulas.
-- **Reference headings / topics observed:** Rectangle; Triangle; Trapezoid; Circle; Sector; Ellipse; Parallelogram; Rectangle
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
-- **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
-- **Jurisdiction, effective date, dataset version:** N/A or model-versioned
-- **Required refresh cadence / event trigger:** On formula/source errata or scheduled review
-- **Intermediate precision:** Double-precision / decimal-safe arithmetic as required by domain; avoid premature rounding.
-- **Rounding and display policy:** Locale-aware formatting with documented decimal places; never display false precision.
-- **Outputs:** Primary numeric result, unit, breakdown/schedule/chart where applicable, and assumption summary.
-- **Assumptions, known limitations and unsupported cases:** Document boundary conditions and out-of-scope inputs explicitly.
-- **Warnings/disclaimers:** Standard assumption and rounding disclosure.
-- **Worked examples:** At least 3–5 reproducible worked examples (ordinary, boundary, and error cases) required before review.
-- **Correction/contact route:** Page-level "Report an issue" link to editorial/calculation triage.
+- **Formula/model family and named method:** Euclidean 2D area formulas with exact NIST SP 811 unit conversions (`1 ft = 0.3048 m`, `1 in = 0.0254 m`, `1 yd = 0.9144 m`, `1 acre = 4,046.8564224 m²`).
+- **Derivation/specification:**
+  - Rectangle: $A = l \cdot w$
+  - Triangle: $A = \frac{1}{2} b h$
+  - Trapezoid: $A = \frac{b_1 + b_2}{2} h$
+  - Circle: $A = \pi r^2$
+  - Sector: $A = \frac{1}{2} r^2 \theta_{\text{rad}}$
+  - Ellipse: $A = \pi a b$
+  - Parallelogram: $A = b h$
+- **Authoritative primary source(s):** NIST SP 811; standard Euclidean geometry.
+- **Worked examples:**
+  1. **Rectangle `10 m × 5 m`:** $A = 50\text{ m}^2 = 538.1955\text{ ft}^2$.
+  2. **Sector `r = 6 m, θ = 90°`:** $A = 9\pi \approx 28.2743\text{ m}^2$.
+  3. **Invalid (`width = 0`):** Rejected with inline error `"Width must be greater than 0."`.
 
 ## UX and accessibility
 

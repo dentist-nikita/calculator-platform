@@ -1,6 +1,6 @@
 # Number Sequence Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Maths](../README.md)  
 **Subsection:** [Statistics](README.md)
 
@@ -106,3 +106,20 @@
 - [ ] Privacy/risk and AI exposure approved
 - [ ] Refresh owner and correction process assigned
 - [ ] Ready for publication review
+
+## Implemented Contract (en-US)
+
+- **Modes:** `arithmetic`, `geometric`, `fibonacci`
+- **Inputs & Bounds:**
+  - `firstTerm` ($a_1$): finite number in $[-10^{12}, 10^{12}]$ (default `"2"`)
+  - `commonDifference` ($d$, arithmetic): finite number in $[-10^{12}, 10^{12}]$ (default `"5"`)
+  - `commonRatio` ($r$, geometric): finite number in $[-10^6, 10^6]$ (default `"5"`)
+  - `termIndex` ($n$): integer $1 \le n \le 500$ (arithmetic), $1 \le n \le 200$ (geometric), $0 \le n \le 500$ (Fibonacci)
+- **Formulas:**
+  - Arithmetic: $a_n = a_1 + (n-1)d$, $S_n = \frac{n}{2}(2a_1 + (n-1)d)$
+  - Geometric: $a_n = a_1 r^{n-1}$, $S_n = n a_1$ if $r=1$ else $a_1 \frac{1-r^n}{1-r}$
+  - Fibonacci (0-indexed, `BigInt`): $F_0 = 0, F_1 = 1, F_n = F_{n-1} + F_{n-2}$
+- **Worked Examples:**
+  1. Ordinary (Arithmetic): $a_1=2, d=5, n=20 \implies a_{20}=97, S_{20}=990$.
+  2. Boundary (Geometric $r=1$): $a_1=7, r=1, n=10 \implies a_{10}=7, S_{10}=70$.
+  3. Error: `termIndex = "3.5"` $\implies$ inline error requiring a whole number.

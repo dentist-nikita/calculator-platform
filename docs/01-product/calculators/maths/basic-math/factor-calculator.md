@@ -1,6 +1,6 @@
 # Factor Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Maths](../README.md)  
 **Subsection:** [Basic Math](README.md)
 
@@ -10,7 +10,7 @@
 - **Display name:** Factor Calculator
 - **Primary category / parent navigation:** Maths → Basic Math
 - **Code catalog ID:** `basic-math`
-- **Lifecycle status:** `draft`
+- **Lifecycle status:** `implemented-local`
 - **Risk tier:** A (deterministic definition — authoritative formula, independent fixtures, units/rounding review)
 - **Supported geography/language:** `en-US` initial target (confirm against decision `D-01` before launch)
 - **Canonical URL:** `/factor-calculator.html` (candidate)
@@ -31,32 +31,34 @@
 
 ## Inputs
 
-> **Reference observation (not final contract):** Fields below were observed on the reference page and must be confirmed against the approved formula and locale before implementation.
-
 | Field ID | Label/help | Required condition | Type/range | Unit/locale | Default | Validation/error | Privacy class |
 |---|---|---|---|---|---|---|---|
-| `cvar` | `cvar` | Observed (confirm) | text | Confirm unit/locale | `120` | Inline error, no silent clamp | Local-only by default |
+| `number` | Positive integer (`n`) | Always | Integer `1 <= n <= 10,000,000`, max 32 chars | `en-US` | `120` | Reject `< 1`, `> 10,000,000`, decimals, or non-numeric | Local-only by default |
 
-- **Modes / solve-for options:** Define explicit modes before coding; do not mix incompatible models silently.
-- **Defaults and assumptions exposed to user:** Expose all assumed rates, constants, periods, or population defaults visibly.
-- **Unit conversion rules:** Preserve significant digits; distinguish exact vs approximate conversions.
-- **Input combinations that are invalid or ambiguous:** Reject zero denominators, non-finite inputs, out-of-range values, and impossible domain combinations with clear inline messages.
+- **Modes / solve-for options:** Single mode computing positive factors, factor pairs, and prime factorization.
+- **Defaults and assumptions exposed to user:** Positive integer divisors only; `1` is neither prime nor composite (empty prime factorization).
+- **Unit conversion rules:** Exact integer division; no floating-point rounding.
+- **Input combinations that are invalid or ambiguous:** Reject `0`, negative integers, decimals, and integers above `10,000,000` to guarantee `< 50 ms` client-side execution.
 
 ## Formula, data, and results
 
 - **Formula/model family and named method:** Arithmetic operators, percentages, fractions, ratios, rounding, exponents, roots, logarithms, base conversions, and symbolic algebra.
 - **Reference headings / topics observed:** What is a factor?
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
-- **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
-- **Jurisdiction, effective date, dataset version:** N/A or model-versioned
+- **Derivation/specification:** Enumerate positive divisors by trial division up to $\lfloor \sqrt{n} \rfloor$ to collect factor pairs $(d, n/d)$, and compute prime factorization via trial division by $2$ and odd divisors up to $\sqrt{n}$.
+- **Authoritative primary source(s):** Fundamental Theorem of Arithmetic (Euclid's *Elements*, Book IX, Proposition 14); NIST DLMF §27.2.
+- **Source rights/license/attribution:** Public mathematical definition.
+- **Jurisdiction, effective date, dataset version:** N/A (universal mathematical definition)
 - **Required refresh cadence / event trigger:** On formula/source errata or scheduled review
-- **Intermediate precision:** Double-precision / decimal-safe arithmetic as required by domain; avoid premature rounding.
-- **Rounding and display policy:** Locale-aware formatting with documented decimal places; never display false precision.
-- **Outputs:** Primary numeric result, unit, breakdown/schedule/chart where applicable, and assumption summary.
-- **Assumptions, known limitations and unsupported cases:** Document boundary conditions and out-of-scope inputs explicitly.
-- **Warnings/disclaimers:** Standard assumption and rounding disclosure.
-- **Worked examples:** At least 3–5 reproducible worked examples (ordinary, boundary, and error cases) required before review.
+- **Intermediate precision:** Exact safe integer arithmetic (`1 <= n <= 10,000,000`).
+- **Rounding and display policy:** Exact integers formatted with `en-US` grouping separators.
+- **Outputs:** `factors`, `factorPairs`, `primeFactors`, `isPrime`, `factorCount`.
+- **Assumptions, known limitations and unsupported cases:** Bounded to `1..10,000,000` for guaranteed sub-50 ms responsiveness.
+- **Warnings/disclaimers:** Standard assumption disclosure.
+- **Worked examples:**
+  1. Ordinary: `n = 120` → 16 factors, 8 pairs, prime factorization `2^3 × 3 × 5`.
+  2. Prime: `n = 97` → 2 factors (`1, 97`), `isPrime = true`.
+  3. Boundary (`n = 1`): `factors = [1]`, `factorPairs = [[1, 1]]`, `primeFactors = []`, `isPrime = false`.
+  4. Error (`n = 0` or `n = 10000001`): inline error on `number`.
 - **Correction/contact route:** Page-level "Report an issue" link to editorial/calculation triage.
 
 ## UX and accessibility

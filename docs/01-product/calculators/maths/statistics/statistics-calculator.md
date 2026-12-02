@@ -1,6 +1,6 @@
 # Statistics Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Maths](../README.md)  
 **Subsection:** [Statistics](README.md)
 
@@ -98,3 +98,17 @@
 - [ ] Privacy/risk and AI exposure approved
 - [ ] Refresh owner and correction process assigned
 - [ ] Ready for publication review
+
+## Implemented Contract (en-US)
+
+- **Inputs & Bounds:**
+  - `dataset`: 1 to 5,000 finite numbers separated by commas, spaces, or line breaks (max 10,000 chars; default `"10, 2, 38, 23, 38, 23, 21, 23"`)
+- **Formulas:**
+  - Mean $\bar{x} = \frac{1}{n}\sum x_i$, Welford single-pass $M_2 = \sum (x_i - \bar{x})^2$
+  - Sample variance $s^2 = M_2/(n-1)$ ($n \ge 2$), Population variance $\sigma^2 = M_2/n$
+  - Geometric mean $G = \exp(\frac{1}{n}\sum \ln x_i)$ when all $x_i > 0$
+  - Median, Mode(s), Range ($\max - \min$), Quartiles ($Q_1, Q_3, \text{IQR}$)
+- **Worked Examples:**
+  1. Ordinary: `10, 2, 38, 23, 38, 23, 21, 23` $\implies n=8$, Mean $= 22.25$, Median $= 23$, Mode $= 23$, $s \approx 12.3027$, $\sigma \approx 11.5081$, $G \approx 17.1199$.
+  2. Boundary: `0` $\implies n=1$, Mean $= 0$, $\sigma = 0$, Sample SD $=$ `null`, Geometric Mean $=$ `null`.
+  3. Error: `"1, abc, 3"` $\implies$ inline error identifying invalid token `abc`.

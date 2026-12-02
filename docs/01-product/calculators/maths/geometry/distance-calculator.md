@@ -1,6 +1,6 @@
 # Distance Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Maths](../README.md)  
 **Subsection:** [Geometry](README.md)
 
@@ -31,57 +31,25 @@
 
 ## Inputs
 
-> **Reference observation (not final contract):** Fields below were observed on the reference page and must be confirmed against the approved formula and locale before implementation.
-
 | Field ID | Label/help | Required condition | Type/range | Unit/locale | Default | Validation/error | Privacy class |
 |---|---|---|---|---|---|---|---|
-| `x11` | Point 1: | Observed (confirm) | text | Confirm unit/locale | `1` | Inline error, no silent clamp | Local-only by default |
-| `y11` | ( | Observed (confirm) | text | Confirm unit/locale | `1` | Inline error, no silent clamp | Local-only by default |
-| `x12` | Point 2: | Observed (confirm) | text | Confirm unit/locale | `4` | Inline error, no silent clamp | Local-only by default |
-| `y12` | ( | Observed (confirm) | text | Confirm unit/locale | `5` | Inline error, no silent clamp | Local-only by default |
-| `x21` | Point 1: | Observed (confirm) | text | Confirm unit/locale | `1` | Inline error, no silent clamp | Local-only by default |
-| `y21` | ( | Observed (confirm) | text | Confirm unit/locale | `1` | Inline error, no silent clamp | Local-only by default |
-| `z21` | ( | Observed (confirm) | text | Confirm unit/locale | `1` | Inline error, no silent clamp | Local-only by default |
-| `x22` | Point 2: | Observed (confirm) | text | Confirm unit/locale | `2` | Inline error, no silent clamp | Local-only by default |
-| `y22` | ( | Observed (confirm) | text | Confirm unit/locale | `2` | Inline error, no silent clamp | Local-only by default |
-| `z22` | ( | Observed (confirm) | text | Confirm unit/locale | `2` | Inline error, no silent clamp | Local-only by default |
-| `la1` | Point 1: | Observed (confirm) | text | Confirm unit/locale | `38.8976` | Inline error, no silent clamp | Local-only by default |
-| `lo1` | Point 1: | Observed (confirm) | text | Confirm unit/locale | `-77.0366` | Inline error, no silent clamp | Local-only by default |
-| `la2` | Point 2: | Observed (confirm) | text | Confirm unit/locale | `39.9496` | Inline error, no silent clamp | Local-only by default |
-| `lo2` | Point 2: | Observed (confirm) | text | Confirm unit/locale | `-75.1503` | Inline error, no silent clamp | Local-only by default |
-| `lad1` | Latitude: | Observed (confirm) | text | Confirm unit/locale | `38` | Inline error, no silent clamp | Local-only by default |
-| `lam1` | Latitude: | Observed (confirm) | text | Confirm unit/locale | `53` | Inline error, no silent clamp | Local-only by default |
-| `las1` | Latitude: | Observed (confirm) | text | Confirm unit/locale | `51.36` | Inline error, no silent clamp | Local-only by default |
-| `lau1` | Latitude: | Observed (confirm) | select (N, S) | Confirm unit/locale | `N` | Inline error, no silent clamp | Local-only by default |
-| `lod1` | Longitude: | Observed (confirm) | text | Confirm unit/locale | `77` | Inline error, no silent clamp | Local-only by default |
-| `lom1` | Longitude: | Observed (confirm) | text | Confirm unit/locale | `2` | Inline error, no silent clamp | Local-only by default |
-| `los1` | Longitude: | Observed (confirm) | text | Confirm unit/locale | `11.76` | Inline error, no silent clamp | Local-only by default |
-| `lou1` | Longitude: | Observed (confirm) | select (E, W) | Confirm unit/locale | `W` | Inline error, no silent clamp | Local-only by default |
-| `lad2` | Latitude: | Observed (confirm) | text | Confirm unit/locale | `39` | Inline error, no silent clamp | Local-only by default |
-| `lam2` | Latitude: | Observed (confirm) | text | Confirm unit/locale | `56` | Inline error, no silent clamp | Local-only by default |
-| `las2` | Latitude: | Observed (confirm) | text | Confirm unit/locale | `58.56` | Inline error, no silent clamp | Local-only by default |
-
-- **Modes / solve-for options:** Define explicit modes before coding; do not mix incompatible models silently.
-- **Defaults and assumptions exposed to user:** Expose all assumed rates, constants, periods, or population defaults visibly.
-- **Unit conversion rules:** Preserve significant digits; distinguish exact vs approximate conversions.
-- **Input combinations that are invalid or ambiguous:** Reject zero denominators, non-finite inputs, out-of-range values, and impossible domain combinations with clear inline messages.
+| `mode` | Distance mode (`2d`, `3d`, `latlong`) | Always | select | `en-US` | `2d` | One of 3 modes | Local-only by default |
+| `x1, y1, z1, x2, y2, z2` | Coordinate values | `2d` (`x1,y1,x2,y2`) or `3d` (`+z1,z2`) | text numeric `[-1e12, 1e12]` | Coordinate units | `(1,1)` to `(4,5)` | Finite numbers | Local-only by default |
+| `lat1, lon1, lat2, lon2` | Latitude / Longitude | `latlong` mode | `lat ∈ [-90, 90]`, `lon ∈ [-180, 180]` | Decimal degrees | DC to Philly | Valid geographic range | Local-only by default |
 
 ## Formula, data, and results
 
-- **Formula/model family and named method:** Named Euclidean area, volume, surface area, circle, triangle/right-triangle, Pythagorean theorem, slope, and coordinate distance formulas.
-- **Reference headings / topics observed:** 2D Distance Calculator; 3D Distance Calculator; Distance Based on Latitude and Longitude; Distance on Map; Distance in a coordinate system; Distance between two points on Earth's surface
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
-- **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
-- **Jurisdiction, effective date, dataset version:** N/A or model-versioned
-- **Required refresh cadence / event trigger:** On formula/source errata or scheduled review
-- **Intermediate precision:** Double-precision / decimal-safe arithmetic as required by domain; avoid premature rounding.
-- **Rounding and display policy:** Locale-aware formatting with documented decimal places; never display false precision.
-- **Outputs:** Primary numeric result, unit, breakdown/schedule/chart where applicable, and assumption summary.
-- **Assumptions, known limitations and unsupported cases:** Document boundary conditions and out-of-scope inputs explicitly.
-- **Warnings/disclaimers:** Standard assumption and rounding disclosure.
-- **Worked examples:** At least 3–5 reproducible worked examples (ordinary, boundary, and error cases) required before review.
-- **Correction/contact route:** Page-level "Report an issue" link to editorial/calculation triage.
+- **Formula/model family and named method:** 2D/3D Euclidean distance and Haversine great-circle distance (IUGG mean Earth radius $R = 6,371.0088\text{ km}$).
+- **Derivation/specification:**
+  - **2D:** $d = \sqrt{(x_2-x_1)^2 + (y_2-y_1)^2}$
+  - **3D:** $d = \sqrt{(x_2-x_1)^2 + (y_2-y_1)^2 + (z_2-z_1)^2}$
+  - **Haversine:** $a = \sin^2(\Delta\phi/2) + \cos\phi_1\cos\phi_2\sin^2(\Delta\lambda/2)$, $d = 2R\operatorname{atan2}(\sqrt{a}, \sqrt{1-a})$.
+- **Authoritative primary source(s):** IUGG Earth mean radius ($6,371.0088\text{ km}$); NIST SP 811 ($1\text{ mi} = 1.609344\text{ km}$, $1\text{ nmi} = 1.852\text{ km}$).
+- **Worked examples:**
+  1. **2D `(1, 1)` to `(4, 5)`:** $d = 5$, midpoint $(2.5, 3)$.
+  2. **3D `(1, 2, 3)` to `(4, 6, 3)`:** $d = 5$, midpoint $(2.5, 4, 3)$.
+  3. **Haversine `(38.8976, -77.0366)` to `(39.9496, -75.1503)`:** $d \approx 199.83\text{ km}$ ($124.17\text{ mi}$).
+  4. **Invalid latitude `95`:** Rejected with inline error `"Latitude 1 must be between -90° and 90°."`.
 
 ## UX and accessibility
 

@@ -1,6 +1,6 @@
 # Permutation and Combination Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Maths](../README.md)  
 **Subsection:** [Statistics](README.md)
 
@@ -101,3 +101,17 @@
 - [ ] Privacy/risk and AI exposure approved
 - [ ] Refresh owner and correction process assigned
 - [ ] Ready for publication review
+
+## Implemented Contract (en-US)
+
+- **Modes:** `withoutRepetition` (default), `withRepetition`
+- **Inputs & Bounds:**
+  - `n`: whole number $0 \le n \le 1000$ (default `"6"`)
+  - `r`: whole number $0 \le r \le 1000$ ($r \le n$ without repetition; default `"2"`)
+- **Formulas (exact `BigInt` using `BigInt(...)` constructor):**
+  - Without repetition: $P(n, r) = \prod_{i=n-r+1}^n i$, $C(n, r) = \frac{n!}{r!(n-r)!}$
+  - With repetition: $P_{\text{rep}} = n^r$, $C_{\text{rep}} = C(n+r-1, r)$ ($1$ when $r=0$)
+- **Worked Examples:**
+  1. Ordinary: $n=6, r=2$ (without repetition) $\implies P(6,2)=30, C(6,2)=15$.
+  2. Boundary: $n=0, r=0 \implies P(0,0)=1, C(0,0)=1$; large $n=100, r=50 \implies C(100,50)=100,891,344,545,564,193,334,812,497,256$.
+  3. Error: $n=5, r=6$ (without repetition) $\implies$ inline error ($r$ cannot exceed $n$).

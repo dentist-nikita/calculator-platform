@@ -1,6 +1,6 @@
 # Probability Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Maths](../README.md)  
 **Subsection:** [Statistics](README.md)
 
@@ -117,3 +117,17 @@
 - [ ] Privacy/risk and AI exposure approved
 - [ ] Refresh owner and correction process assigned
 - [ ] Ready for publication review
+
+## Implemented Contract (en-US)
+
+- **Modes:** `twoEvents`, `normal`
+- **Inputs & Bounds:**
+  - `twoEvents`: `pA`, `pB` in $[0, 1]$ (defaults `"0.5"`, `"0.4"`)
+  - `normal`: `mean` $\mu \in [-10^9, 10^9]$, `stdDev` $\sigma \in (0, 10^9]$, `lowerBound` $a \le$ `upperBound` $b$ (defaults `"0"`, `"1"`, `"-1"`, `"1"`)
+- **Formulas:**
+  - Independent events: $P(A \cap B) = P(A)P(B)$, $P(A \cup B) = P(A) + P(B) - P(A)P(B)$, $P((A \cup B)') = 1 - P(A \cup B)$, $P(A \cap B') = P(A)(1 - P(B))$
+  - Normal range: $P(a \le X \le b) = \Phi(\frac{b-\mu}{\sigma}) - \Phi(\frac{a-\mu}{\sigma})$
+- **Worked Examples:**
+  1. Ordinary (Two Events): $P(A)=0.5, P(B)=0.4 \implies P(A \cap B)=0.2, P(A \cup B)=0.7, P(\text{neither})=0.3$.
+  2. Boundary (Normal $\pm 1\sigma$): $\mu=0, \sigma=1, a=-1, b=1 \implies P \approx 0.682689$.
+  3. Error: `pA = "1.2"` $\implies$ inline error (`P(A)` must be at most 1).

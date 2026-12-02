@@ -1,6 +1,6 @@
 # Volume Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Maths](../README.md)  
 **Subsection:** [Geometry](README.md)
 
@@ -31,57 +31,27 @@
 
 ## Inputs
 
-> **Reference observation (not final contract):** Fields below were observed on the reference page and must be confirmed against the approved formula and locale before implementation.
-
 | Field ID | Label/help | Required condition | Type/range | Unit/locale | Default | Validation/error | Privacy class |
 |---|---|---|---|---|---|---|---|
-| `ballradius` | Radius (r) | Observed (confirm) | text | Confirm unit/locale | Empty | Inline error, no silent clamp | Local-only by default |
-| `ballradiusunit` | Radius (r) | Observed (confirm) | select (miles, yards, feet, inches, kilometers, meters (+5 more)) | Confirm unit/locale | `meters` | Inline error, no silent clamp | Local-only by default |
-| `coneradius` | Base Radius (r) | Observed (confirm) | text | Confirm unit/locale | Empty | Inline error, no silent clamp | Local-only by default |
-| `coneradiusunit` | Base Radius (r) | Observed (confirm) | select (miles, yards, feet, inches, kilometers, meters (+5 more)) | Confirm unit/locale | `meters` | Inline error, no silent clamp | Local-only by default |
-| `coneheight` | Height (h) | Observed (confirm) | text | Confirm unit/locale | Empty | Inline error, no silent clamp | Local-only by default |
-| `coneheightunit` | Height (h) | Observed (confirm) | select (miles, yards, feet, inches, kilometers, meters (+5 more)) | Confirm unit/locale | `meters` | Inline error, no silent clamp | Local-only by default |
-| `cubeedge` | Edge Length (a) | Observed (confirm) | text | Confirm unit/locale | Empty | Inline error, no silent clamp | Local-only by default |
-| `cubeedgeunit` | Edge Length (a) | Observed (confirm) | select (miles, yards, feet, inches, kilometers, meters (+5 more)) | Confirm unit/locale | `meters` | Inline error, no silent clamp | Local-only by default |
-| `ctankradius` | Base Radius (r) | Observed (confirm) | text | Confirm unit/locale | Empty | Inline error, no silent clamp | Local-only by default |
-| `ctankradiusunit` | Base Radius (r) | Observed (confirm) | select (miles, yards, feet, inches, kilometers, meters (+5 more)) | Confirm unit/locale | `meters` | Inline error, no silent clamp | Local-only by default |
-| `ctanklength` | Height (h) | Observed (confirm) | text | Confirm unit/locale | Empty | Inline error, no silent clamp | Local-only by default |
-| `ctanklengthunit` | Height (h) | Observed (confirm) | select (miles, yards, feet, inches, kilometers, meters (+5 more)) | Confirm unit/locale | `meters` | Inline error, no silent clamp | Local-only by default |
-| `rtanklength` | Length (l) | Observed (confirm) | text | Confirm unit/locale | Empty | Inline error, no silent clamp | Local-only by default |
-| `rtanklengthunit` | Length (l) | Observed (confirm) | select (miles, yards, feet, inches, kilometers, meters (+5 more)) | Confirm unit/locale | `meters` | Inline error, no silent clamp | Local-only by default |
-| `rtankwidth` | Width (w) | Observed (confirm) | text | Confirm unit/locale | Empty | Inline error, no silent clamp | Local-only by default |
-| `rtankwidthunit` | Width (w) | Observed (confirm) | select (miles, yards, feet, inches, kilometers, meters (+5 more)) | Confirm unit/locale | `meters` | Inline error, no silent clamp | Local-only by default |
-| `rtankheight` | Height (h) | Observed (confirm) | text | Confirm unit/locale | Empty | Inline error, no silent clamp | Local-only by default |
-| `rtankheightunit` | Height (h) | Observed (confirm) | select (miles, yards, feet, inches, kilometers, meters (+5 more)) | Confirm unit/locale | `meters` | Inline error, no silent clamp | Local-only by default |
-| `rcapsuleradius` | Base Radius (r) | Observed (confirm) | text | Confirm unit/locale | Empty | Inline error, no silent clamp | Local-only by default |
-| `rcapsuleradiusunit` | Base Radius (r) | Observed (confirm) | select (miles, yards, feet, inches, kilometers, meters (+5 more)) | Confirm unit/locale | `meters` | Inline error, no silent clamp | Local-only by default |
-| `rcapsuleheight` | Height (h) | Observed (confirm) | text | Confirm unit/locale | Empty | Inline error, no silent clamp | Local-only by default |
-| `rcapsuleheightunit` | Height (h) | Observed (confirm) | select (miles, yards, feet, inches, kilometers, meters (+5 more)) | Confirm unit/locale | `meters` | Inline error, no silent clamp | Local-only by default |
-| `ccapbaseradius` | Base Radius (r) | Observed (confirm) | text | Confirm unit/locale | Empty | Inline error, no silent clamp | Local-only by default |
-| `ccapbaseradiusunit` | Base Radius (r) | Observed (confirm) | select (miles, yards, feet, inches, kilometers, meters (+5 more)) | Confirm unit/locale | `meters` | Inline error, no silent clamp | Local-only by default |
-| `ccapballradius` | Ball Radius (R) | Observed (confirm) | text | Confirm unit/locale | Empty | Inline error, no silent clamp | Local-only by default |
-
-- **Modes / solve-for options:** Define explicit modes before coding; do not mix incompatible models silently.
-- **Defaults and assumptions exposed to user:** Expose all assumed rates, constants, periods, or population defaults visibly.
-- **Unit conversion rules:** Preserve significant digits; distinguish exact vs approximate conversions.
-- **Input combinations that are invalid or ambiguous:** Reject zero denominators, non-finite inputs, out-of-range values, and impossible domain combinations with clear inline messages.
+| `shape` | Shape (`sphere`, `cone`, `cube`, `cylinder`, `rectangular-tank`, `capsule`) | Always | select | `en-US` | `sphere` | One of 6 3D shapes | Local-only by default |
+| `unit` | Linear unit (`meters`, `centimeters`, `feet`, `inches`, `yards`) | Always | select | NIST SP 811 | `meters` | Exact conversion to meters | Local-only by default |
+| Dimensions | Radius, edge, length, width, height | Per shape | text numeric `> 0`, `<= 1e9` | Selected `unit` | `3` | Finite positive numbers | Local-only by default |
 
 ## Formula, data, and results
 
-- **Formula/model family and named method:** Named Euclidean area, volume, surface area, circle, triangle/right-triangle, Pythagorean theorem, slope, and coordinate distance formulas.
-- **Reference headings / topics observed:** Sphere Volume Calculator; Cone Volume Calculator; Cube Volume Calculator; Cylinder Volume Calculator; Rectangular Tank Volume Calculator; Capsule Volume Calculator; Spherical Cap Volume Calculator; Conical Frustum Volume Calculator
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
-- **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
-- **Jurisdiction, effective date, dataset version:** N/A or model-versioned
-- **Required refresh cadence / event trigger:** On formula/source errata or scheduled review
-- **Intermediate precision:** Double-precision / decimal-safe arithmetic as required by domain; avoid premature rounding.
-- **Rounding and display policy:** Locale-aware formatting with documented decimal places; never display false precision.
-- **Outputs:** Primary numeric result, unit, breakdown/schedule/chart where applicable, and assumption summary.
-- **Assumptions, known limitations and unsupported cases:** Document boundary conditions and out-of-scope inputs explicitly.
-- **Warnings/disclaimers:** Standard assumption and rounding disclosure.
-- **Worked examples:** At least 3–5 reproducible worked examples (ordinary, boundary, and error cases) required before review.
-- **Correction/contact route:** Page-level "Report an issue" link to editorial/calculation triage.
+- **Formula/model family and named method:** Euclidean 3D volume formulas with exact NIST SP 811 conversions (`1 L = 0.001 m³`, `1 US gal = 3.785411784 L`).
+- **Derivation/specification:**
+  - Sphere: $V = \frac{4}{3}\pi r^3$
+  - Cone: $V = \frac{1}{3}\pi r^2 h$
+  - Cube: $V = a^3$
+  - Cylinder: $V = \pi r^2 h$
+  - Rectangular Tank: $V = l \cdot w \cdot h$
+  - Capsule: $V = \pi r^2 h + \frac{4}{3}\pi r^3$
+- **Authoritative primary source(s):** NIST SP 811; standard Euclidean solid geometry.
+- **Worked examples:**
+  1. **Sphere `r = 3 m`:** $V = 36\pi \approx 113.0973\text{ m}^3$ ($113,097.34\text{ L}$).
+  2. **Rectangular Tank `4 m × 3 m × 2 m`:** $V = 24\text{ m}^3$ ($24,000\text{ L}$).
+  3. **Invalid (`r = -1`):** Rejected with inline error `"Radius must be greater than 0."`.
 
 ## UX and accessibility
 

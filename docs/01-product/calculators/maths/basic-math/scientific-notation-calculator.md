@@ -1,6 +1,6 @@
 # Scientific Notation Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Maths](../README.md)  
 **Subsection:** [Basic Math](README.md)
 
@@ -10,7 +10,7 @@
 - **Display name:** Scientific Notation Calculator
 - **Primary category / parent navigation:** Maths → Basic Math
 - **Code catalog ID:** `basic-math`
-- **Lifecycle status:** `draft`
+- **Lifecycle status:** `implemented-local`
 - **Risk tier:** A (deterministic definition — authoritative formula, independent fixtures, units/rounding review)
 - **Supported geography/language:** `en-US` initial target (confirm against decision `D-01` before launch)
 - **Canonical URL:** `/scientific-notation-calculator.html` (candidate)
@@ -31,37 +31,38 @@
 
 ## Inputs
 
-> **Reference observation (not final contract):** Fields below were observed on the reference page and must be confirmed against the approved formula and locale before implementation.
-
 | Field ID | Label/help | Required condition | Type/range | Unit/locale | Default | Validation/error | Privacy class |
 |---|---|---|---|---|---|---|---|
-| `cvtnum` | `cvtnum` | Observed (confirm) | text | Confirm unit/locale | `1568938` | Inline error, no silent clamp | Local-only by default |
-| `x` | X= | Observed (confirm) | text | Confirm unit/locale | `1.23` | Inline error, no silent clamp | Local-only by default |
-| `xpow` | ×10 | Observed (confirm) | text | Confirm unit/locale | `7` | Inline error, no silent clamp | Local-only by default |
-| `y` | Y= | Observed (confirm) | text | Confirm unit/locale | `3.45` | Inline error, no silent clamp | Local-only by default |
-| `ypow` | ×10 | Observed (confirm) | text | Confirm unit/locale | `2` | Inline error, no silent clamp | Local-only by default |
-| `cp` | Precision: | Observed (confirm) | text | Confirm unit/locale | `20` | Inline error, no silent clamp | Local-only by default |
+| `mode` | Calculator mode | Always | `convert \| arithmetic` | `en-US` | `convert` | Invalid mode rejected | Local-only by default |
+| `value` | Number or notation | Required in `convert` | Decimal, E-notation, or `a × 10^b`, max 32 chars | `en-US` | `1568938` | Reject malformed input or exponent outside `[-1000, 1000]` | Local-only by default |
+| `xMantissa`, `yMantissa` | Mantissas (`X`, `Y`) | Required in `arithmetic` | Finite real number `\|m\| <= 1e12`, max 32 chars | `en-US` | `1.23`, `3.45` | Inline error on invalid/empty mantissa | Local-only by default |
+| `xExponent`, `yExponent` | Exponents (`10^n`) | Required in `arithmetic` | Integer `-1000 <= n <= 1000`, max 32 chars | `en-US` | `7`, `2` | Inline error if non-integer or out of range | Local-only by default |
+| `operator` | Arithmetic operator | Required in `arithmetic` | `+ \| - \| * \| /` | `en-US` | `*` | Reject division when `Y = 0` | Local-only by default |
 
-- **Modes / solve-for options:** Define explicit modes before coding; do not mix incompatible models silently.
-- **Defaults and assumptions exposed to user:** Expose all assumed rates, constants, periods, or population defaults visibly.
-- **Unit conversion rules:** Preserve significant digits; distinguish exact vs approximate conversions.
-- **Input combinations that are invalid or ambiguous:** Reject zero denominators, non-finite inputs, out-of-range values, and impossible domain combinations with clear inline messages.
+- **Modes / solve-for options:** `convert` (decimal / E-notation / scientific / engineering conversion) and `arithmetic` (`+`, `−`, `×`, `÷` in `m × 10^n` form).
+- **Defaults and assumptions exposed to user:** Normalized scientific notation maintains `1 <= |m| < 10` (or `0 × 10^0` for zero); engineering notation restricts exponents to multiples of `3`.
+- **Unit conversion rules:** Dimensionless numbers; decimal expansion shown when `|exponent| <= 15`.
+- **Input combinations that are invalid or ambiguous:** Reject malformed notation, non-integer exponents, exponents outside `[-1000, 1000]`, and division by zero.
 
 ## Formula, data, and results
 
 - **Formula/model family and named method:** Arithmetic operators, percentages, fractions, ratios, rounding, exponents, roots, logarithms, base conversions, and symbolic algebra.
 - **Reference headings / topics observed:** Scientific Notation Converter; Scientific Notation Calculator; Scientific notation; Calculations with scientific notation; Engineering notation; E-notation
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
-- **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
-- **Jurisdiction, effective date, dataset version:** N/A or model-versioned
+- **Derivation/specification:** Represent numbers as $m \times 10^e$ with $1 \le |m| < 10$ (or $0 \times 10^0$). Multiply $(m_1 \times 10^{e_1})(m_2 \times 10^{e_2}) = (m_1 m_2) \times 10^{e_1 + e_2}$, divide $(m_1 / m_2) \times 10^{e_1 - e_2}$, and add/subtract after aligning to $\max(e_1, e_2)$, then re-normalize. Engineering form shifts $e$ to $3\lfloor e/3 \rfloor$ so $1 \le |m_{\text{eng}}| < 1000$.
+- **Authoritative primary source(s):** NIST Special Publication 811 (§7.10.3); IEEE 754-2019 decimal floating-point conventions.
+- **Source rights/license/attribution:** Public mathematical & NIST conventions.
+- **Jurisdiction, effective date, dataset version:** N/A (universal mathematical definition)
 - **Required refresh cadence / event trigger:** On formula/source errata or scheduled review
-- **Intermediate precision:** Double-precision / decimal-safe arithmetic as required by domain; avoid premature rounding.
-- **Rounding and display policy:** Locale-aware formatting with documented decimal places; never display false precision.
-- **Outputs:** Primary numeric result, unit, breakdown/schedule/chart where applicable, and assumption summary.
-- **Assumptions, known limitations and unsupported cases:** Document boundary conditions and out-of-scope inputs explicitly.
+- **Intermediate precision:** Normalized `(mantissa: number, exponent: number)` arithmetic avoiding premature IEEE 754 overflow up to `10^±1000`.
+- **Rounding and display policy:** Up to 10 significant digits on mantissa; exact decimal expansion shown when `|exponent| <= 15`.
+- **Outputs:** `scientific`, `eNotation`, `engineering`, `decimal`, `mantissa`, `exponent`.
+- **Assumptions, known limitations and unsupported cases:** Exponents bounded to `[-1000, 1000]`; division by zero rejected.
 - **Warnings/disclaimers:** Standard assumption and rounding disclosure.
-- **Worked examples:** At least 3–5 reproducible worked examples (ordinary, boundary, and error cases) required before review.
+- **Worked examples:**
+  1. Ordinary (convert): `"1568938"` → `1.568938 × 10^6`, E-notation `1.568938e+6`, engineering `1.568938 × 10^6`.
+  2. Ordinary (multiply): `(1.23 × 10^7) × (3.45 × 10^2)` → `4.2435 × 10^9`.
+  3. Boundary (zero & negative exponent): `"-5E-9"` → `-5 × 10^-9`, engineering `-5 × 10^-9`.
+  4. Error (division by zero): `yMantissa = "0"`, `operator = "/"` → inline error on `yMantissa`.
 - **Correction/contact route:** Page-level "Report an issue" link to editorial/calculation triage.
 
 ## UX and accessibility

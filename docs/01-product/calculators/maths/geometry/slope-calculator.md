@@ -1,6 +1,6 @@
 # Slope Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Maths](../README.md)  
 **Subsection:** [Geometry](README.md)
 
@@ -31,41 +31,25 @@
 
 ## Inputs
 
-> **Reference observation (not final contract):** Fields below were observed on the reference page and must be confirmed against the approved formula and locale before implementation.
-
 | Field ID | Label/help | Required condition | Type/range | Unit/locale | Default | Validation/error | Privacy class |
 |---|---|---|---|---|---|---|---|
-| `x11` | Y2 | Observed (confirm) | text | Confirm unit/locale | `1` | Inline error, no silent clamp | Local-only by default |
-| `y11` | Y2 | Observed (confirm) | text | Confirm unit/locale | `1` | Inline error, no silent clamp | Local-only by default |
-| `x12` | Y2 | Observed (confirm) | text | Confirm unit/locale | `2` | Inline error, no silent clamp | Local-only by default |
-| `y12` | Y2 | Observed (confirm) | text | Confirm unit/locale | `2` | Inline error, no silent clamp | Local-only by default |
-| `x21` | X1 = | Observed (confirm) | text | Confirm unit/locale | `1` | Inline error, no silent clamp | Local-only by default |
-| `y21` | Y1 = | Observed (confirm) | text | Confirm unit/locale | `1` | Inline error, no silent clamp | Local-only by default |
-| `d2` | distance (d) = | Observed (confirm) | text | Confirm unit/locale | `5` | Inline error, no silent clamp | Local-only by default |
-| `m2` | slope (m) = | Observed (confirm) | text | Confirm unit/locale | `0.75` | Inline error, no silent clamp | Local-only by default |
-| `th2` | slope (m) = | Observed (confirm) | text | Confirm unit/locale | Empty | Inline error, no silent clamp | Local-only by default |
-
-- **Modes / solve-for options:** Define explicit modes before coding; do not mix incompatible models silently.
-- **Defaults and assumptions exposed to user:** Expose all assumed rates, constants, periods, or population defaults visibly.
-- **Unit conversion rules:** Preserve significant digits; distinguish exact vs approximate conversions.
-- **Input combinations that are invalid or ambiguous:** Reject zero denominators, non-finite inputs, out-of-range values, and impossible domain combinations with clear inline messages.
+| `x1` | Point 1 X (`x₁`) | Always | text numeric `[-1e12, 1e12]`, max 32 chars | Coordinate units | `1` | Finite number required | Local-only by default |
+| `y1` | Point 1 Y (`y₁`) | Always | text numeric `[-1e12, 1e12]`, max 32 chars | Coordinate units | `2` | Finite number required | Local-only by default |
+| `x2` | Point 2 X (`x₂`) | Always | text numeric `[-1e12, 1e12]`, max 32 chars | Coordinate units | `4` | Finite number required; `(x2, y2) !== (x1, y1)` | Local-only by default |
+| `y2` | Point 2 Y (`y₂`) | Always | text numeric `[-1e12, 1e12]`, max 32 chars | Coordinate units | `8` | Finite number required | Local-only by default |
 
 ## Formula, data, and results
 
-- **Formula/model family and named method:** Named Euclidean area, volume, surface area, circle, triangle/right-triangle, Pythagorean theorem, slope, and coordinate distance formulas.
-- **Reference headings / topics observed:** If the 2 Points are Known; If 1 Point and the Slope are Known
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
-- **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
-- **Jurisdiction, effective date, dataset version:** N/A or model-versioned
-- **Required refresh cadence / event trigger:** On formula/source errata or scheduled review
-- **Intermediate precision:** Double-precision / decimal-safe arithmetic as required by domain; avoid premature rounding.
-- **Rounding and display policy:** Locale-aware formatting with documented decimal places; never display false precision.
-- **Outputs:** Primary numeric result, unit, breakdown/schedule/chart where applicable, and assumption summary.
-- **Assumptions, known limitations and unsupported cases:** Document boundary conditions and out-of-scope inputs explicitly.
-- **Warnings/disclaimers:** Standard assumption and rounding disclosure.
-- **Worked examples:** At least 3–5 reproducible worked examples (ordinary, boundary, and error cases) required before review.
-- **Correction/contact route:** Page-level "Report an issue" link to editorial/calculation triage.
+- **Formula/model family and named method:** Cartesian 2-point linear geometry.
+- **Derivation/specification:**
+  - $\Delta x = x_2 - x_1$, $\Delta y = y_2 - y_1$
+  - If $\Delta x = 0$ and $\Delta y \neq 0$: vertical line $x = x_1$, slope is undefined, $\theta = 90^\circ$, distance $d = |\Delta y|$, midpoint $(x_1, (y_1+y_2)/2)$.
+  - Otherwise: $m = \Delta y / \Delta x$, $\theta = \arctan(m)$, $b = y_1 - m x_1$, equation $y = mx + b$, distance $d = \sqrt{\Delta x^2 + \Delta y^2}$, midpoint $((x_1+x_2)/2, (y_1+y_2)/2)$.
+- **Authoritative primary source(s):** Standard Cartesian analytic geometry.
+- **Worked examples:**
+  1. **Ordinary `(1, 2)` to `(4, 8)`:** $m = 2$, $\theta \approx 63.4349^\circ$, $d = \sqrt{45} \approx 6.7082$, midpoint $(2.5, 5)$, $y = 2x$.
+  2. **Vertical `(3, 1)` to `(3, 5)`:** $m = \text{Undefined}$, $\theta = 90^\circ$, $d = 4$, midpoint $(3, 3)$, $x = 3$.
+  3. **Identical points `(2, 2)` to `(2, 2)`:** Rejected with inline error `"Point 2 must differ from Point 1."`.
 
 ## UX and accessibility
 

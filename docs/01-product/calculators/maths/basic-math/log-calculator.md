@@ -1,6 +1,6 @@
 # Log Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Maths](../README.md)  
 **Subsection:** [Basic Math](README.md)
 

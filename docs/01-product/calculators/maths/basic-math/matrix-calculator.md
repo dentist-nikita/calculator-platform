@@ -1,6 +1,6 @@
 # Matrix Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Maths](../README.md)  
 **Subsection:** [Basic Math](README.md)
 
@@ -10,7 +10,7 @@
 - **Display name:** Matrix Calculator
 - **Primary category / parent navigation:** Maths → Basic Math
 - **Code catalog ID:** `basic-math`
-- **Lifecycle status:** `draft`
+- **Lifecycle status:** `implemented-local`
 - **Risk tier:** A (deterministic definition — authoritative formula, independent fixtures, units/rounding review)
 - **Supported geography/language:** `en-US` initial target (confirm against decision `D-01` before launch)
 - **Canonical URL:** `/matrix-calculator.html` (candidate)
@@ -31,39 +31,37 @@
 
 ## Inputs
 
-> **Reference observation (not final contract):** Fields below were observed on the reference page and must be confirmed against the approved formula and locale before implementation.
-
 | Field ID | Label/help | Required condition | Type/range | Unit/locale | Default | Validation/error | Privacy class |
 |---|---|---|---|---|---|---|---|
-| `arow` | column | Observed (confirm) | number | Confirm unit/locale | `4` | Inline error, no silent clamp | Local-only by default |
-| `acolumn` | × | Observed (confirm) | number | Confirm unit/locale | `4` | Inline error, no silent clamp | Local-only by default |
-| `pa` | × | Observed (confirm) | number | Confirm unit/locale | `2` | Inline error, no silent clamp | Local-only by default |
-| `ta` | × | Observed (confirm) | number | Confirm unit/locale | `3` | Inline error, no silent clamp | Local-only by default |
-| `brow` | column | Observed (confirm) | number | Confirm unit/locale | `4` | Inline error, no silent clamp | Local-only by default |
-| `bcolumn` | × | Observed (confirm) | number | Confirm unit/locale | `4` | Inline error, no silent clamp | Local-only by default |
-| `pb` | × | Observed (confirm) | number | Confirm unit/locale | `2` | Inline error, no silent clamp | Local-only by default |
-| `tb` | × | Observed (confirm) | number | Confirm unit/locale | `3` | Inline error, no silent clamp | Local-only by default |
+| `size` | Matrix dimension (`2` or `3`) | Always | `2 \| 3` | `en-US` | `2` | Must be `2` or `3` | Local-only by default |
+| `operation` | Matrix operation | Always | `add \| subtract \| multiply \| determinant \| transpose \| inverse` | `en-US` | `multiply` | Invalid operation rejected | Local-only by default |
+| `matrixA[r][c]` | Matrix A entries | Always | Finite real number `\|x\| <= 1e9`, max 32 chars | `en-US` | `[[1, 2], [3, 4]]` | Cell-level inline error | Local-only by default |
+| `matrixB[r][c]` | Matrix B entries | Required for `add`, `subtract`, `multiply` | Finite real number `\|x\| <= 1e9`, max 32 chars | `en-US` | `[[5, 6], [7, 8]]` | Cell-level inline error | Local-only by default |
 
-- **Modes / solve-for options:** Define explicit modes before coding; do not mix incompatible models silently.
-- **Defaults and assumptions exposed to user:** Expose all assumed rates, constants, periods, or population defaults visibly.
-- **Unit conversion rules:** Preserve significant digits; distinguish exact vs approximate conversions.
-- **Input combinations that are invalid or ambiguous:** Reject zero denominators, non-finite inputs, out-of-range values, and impossible domain combinations with clear inline messages.
+- **Modes / solve-for options:** Binary (`add`, `subtract`, `multiply`) and unary (`determinant`, `transpose`, `inverse`) on `2×2` and `3×3` square matrices.
+- **Defaults and assumptions exposed to user:** Singular matrices (`|det(A)| < 1e-12`) have no inverse and return an inline error.
+- **Unit conversion rules:** Dimensionless real-valued matrix entries; `-0` normalized to `0`.
+- **Input combinations that are invalid or ambiguous:** Reject empty/non-finite cells, values outside `±1e9`, and inversion of singular matrices.
 
 ## Formula, data, and results
 
 - **Formula/model family and named method:** Arithmetic operators, percentages, fractions, ratios, rounding, exponents, roots, logarithms, base conversions, and symbolic algebra.
 - **Reference headings / topics observed:** Matrix addition; Matrix subtraction; Matrix multiplication; Power of a matrix; Transpose of a matrix; Determinant of a matrix; Inverse of a matrix
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
-- **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
-- **Jurisdiction, effective date, dataset version:** N/A or model-versioned
+- **Derivation/specification:** Standard linear algebra definitions: element-wise $(A \pm B)_{ij} = A_{ij} \pm B_{ij}$, product $(AB)_{ij} = \sum_k A_{ik} B_{kj}$, transpose $(A^T)_{ij} = A_{ji}$, cofactor determinant $\det(A)$, and adjugate inverse $A^{-1} = \operatorname{adj}(A)/\det(A)$ for $\det(A) \neq 0$.
+- **Authoritative primary source(s):** NIST DLMF (§1.15); Gilbert Strang, *Introduction to Linear Algebra* (standard definitions).
+- **Source rights/license/attribution:** Public mathematical definitions.
+- **Jurisdiction, effective date, dataset version:** N/A (universal mathematical definition)
 - **Required refresh cadence / event trigger:** On formula/source errata or scheduled review
-- **Intermediate precision:** Double-precision / decimal-safe arithmetic as required by domain; avoid premature rounding.
-- **Rounding and display policy:** Locale-aware formatting with documented decimal places; never display false precision.
-- **Outputs:** Primary numeric result, unit, breakdown/schedule/chart where applicable, and assumption summary.
-- **Assumptions, known limitations and unsupported cases:** Document boundary conditions and out-of-scope inputs explicitly.
+- **Intermediate precision:** IEEE 754 double-precision (`number`).
+- **Rounding and display policy:** Formatted up to 6 fractional digits via `en-US` locale; `-0` normalized to `0`.
+- **Outputs:** `matrix` (for matrix operations), `determinant` (scalar `det(A)`), `trace` (`tr(A)`).
+- **Assumptions, known limitations and unsupported cases:** Scoped to `2×2` and `3×3` real square matrices; singular matrices cannot be inverted.
 - **Warnings/disclaimers:** Standard assumption and rounding disclosure.
-- **Worked examples:** At least 3–5 reproducible worked examples (ordinary, boundary, and error cases) required before review.
+- **Worked examples:**
+  1. Ordinary (`2×2` multiply): `[[1, 2], [3, 4]] × [[5, 6], [7, 8]] = [[19, 22], [43, 50]]`.
+  2. Ordinary (`2×2` inverse): `[[4, 7], [2, 6]]⁻¹ = [[0.6, -0.7], [-0.2, 0.4]]` (`det = 10`).
+  3. Boundary (`3×3` identity): `det(I₃) = 1`, `I₃⁻¹ = I₃`.
+  4. Error (singular matrix): `[[1, 2], [2, 4]]⁻¹` → inline error (`det = 0`).
 - **Correction/contact route:** Page-level "Report an issue" link to editorial/calculation triage.
 
 ## UX and accessibility

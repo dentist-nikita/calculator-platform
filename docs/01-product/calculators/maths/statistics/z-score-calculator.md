@@ -1,6 +1,6 @@
 # Z-score Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Maths](../README.md)  
 **Subsection:** [Statistics](README.md)
 
@@ -110,3 +110,17 @@
 - [ ] Privacy/risk and AI exposure approved
 - [ ] Refresh owner and correction process assigned
 - [ ] Ready for publication review
+
+## Implemented Contract (en-US)
+
+- **Modes:** `rawToZ`, `twoZ`
+- **Inputs & Bounds:**
+  - `rawToZ`: `rawScore` $x \in [-10^9, 10^9]$ (default `"5"`), `mean` $\mu \in [-10^9, 10^9]$ (default `"3"`), `stdDev` $\sigma \in (0, 10^9]$ (default `"2"`)
+  - `twoZ`: `z1`, `z2` in $[-100, 100]$ (defaults `"-1"`, `"1.96"`)
+- **Formulas:**
+  - $z = (x - \mu) / \sigma$
+  - Left tail $\Phi(z)$, Right tail $1 - \Phi(z)$, Two-tailed $2(1 - \Phi(|z|))$, Between $Z_1$ and $Z_2$: $\Phi(\max(Z_1, Z_2)) - \Phi(\min(Z_1, Z_2))$
+- **Worked Examples:**
+  1. Ordinary: $x=5, \mu=3, \sigma=2 \implies z=1$, $P(Z \le 1) \approx 0.841345$, two-tailed $p \approx 0.317311$.
+  2. Boundary: $x=10, \mu=10, \sigma=5 \implies z=0$, $P(Z \le 0) = 0.5$, two-tailed $p = 1$.
+  3. Error: `stdDev = "0"` $\implies$ inline error requiring $\sigma > 0$.

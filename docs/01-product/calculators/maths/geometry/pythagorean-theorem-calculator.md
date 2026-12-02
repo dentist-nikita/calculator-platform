@@ -1,6 +1,6 @@
 # Pythagorean Theorem Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Maths](../README.md)  
 **Subsection:** [Geometry](README.md)
 
@@ -31,38 +31,26 @@
 
 ## Inputs
 
-> **Reference observation (not final contract):** Fields below were observed on the reference page and must be confirmed against the approved formula and locale before implementation.
-
 | Field ID | Label/help | Required condition | Type/range | Unit/locale | Default | Validation/error | Privacy class |
 |---|---|---|---|---|---|---|---|
-| `av` | a = | Observed (confirm) | text | Confirm unit/locale | `2` | Inline error, no silent clamp | Local-only by default |
-| `asv` | √ | Observed (confirm) | text | Confirm unit/locale | Empty | Inline error, no silent clamp | Local-only by default |
-| `bv` | b = | Observed (confirm) | text | Confirm unit/locale | Empty | Inline error, no silent clamp | Local-only by default |
-| `bsv` | √ | Observed (confirm) | text | Confirm unit/locale | Empty | Inline error, no silent clamp | Local-only by default |
-| `cv` | c = | Observed (confirm) | text | Confirm unit/locale | `2` | Inline error, no silent clamp | Local-only by default |
-| `csv` | √ | Observed (confirm) | text | Confirm unit/locale | `5` | Inline error, no silent clamp | Local-only by default |
-
-- **Modes / solve-for options:** Define explicit modes before coding; do not mix incompatible models silently.
-- **Defaults and assumptions exposed to user:** Expose all assumed rates, constants, periods, or population defaults visibly.
-- **Unit conversion rules:** Preserve significant digits; distinguish exact vs approximate conversions.
-- **Input combinations that are invalid or ambiguous:** Reject zero denominators, non-finite inputs, out-of-range values, and impossible domain combinations with clear inline messages.
+| `solveFor` | Side to solve (`c`, `a`, `b`) | Always | select | `en-US` | `c` | Must be `c`, `a`, or `b` | Local-only by default |
+| `a` | Leg `a` | When `solveFor !== "a"` | text numeric `> 0`, `<= 1e12`, max 32 chars | Linear units | `3` | Finite positive number; `< c` when solving `b` | Local-only by default |
+| `b` | Leg `b` | When `solveFor !== "b"` | text numeric `> 0`, `<= 1e12`, max 32 chars | Linear units | `4` | Finite positive number; `< c` when solving `a` | Local-only by default |
+| `c` | Hypotenuse `c` | When `solveFor !== "c"` | text numeric `> 0`, `<= 1e12`, max 32 chars | Linear units | `5` | Finite positive number; `> known leg` | Local-only by default |
 
 ## Formula, data, and results
 
-- **Formula/model family and named method:** Named Euclidean area, volume, surface area, circle, triangle/right-triangle, Pythagorean theorem, slope, and coordinate distance formulas.
-- **Reference headings / topics observed:** Pythagorean Theorem
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
-- **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
-- **Jurisdiction, effective date, dataset version:** N/A or model-versioned
-- **Required refresh cadence / event trigger:** On formula/source errata or scheduled review
-- **Intermediate precision:** Double-precision / decimal-safe arithmetic as required by domain; avoid premature rounding.
-- **Rounding and display policy:** Locale-aware formatting with documented decimal places; never display false precision.
-- **Outputs:** Primary numeric result, unit, breakdown/schedule/chart where applicable, and assumption summary.
-- **Assumptions, known limitations and unsupported cases:** Document boundary conditions and out-of-scope inputs explicitly.
-- **Warnings/disclaimers:** Standard assumption and rounding disclosure.
-- **Worked examples:** At least 3–5 reproducible worked examples (ordinary, boundary, and error cases) required before review.
-- **Correction/contact route:** Page-level "Report an issue" link to editorial/calculation triage.
+- **Formula/model family and named method:** Euclidean Pythagorean Theorem ($a^2 + b^2 = c^2$).
+- **Derivation/specification:**
+  - Solve $c = \sqrt{a^2 + b^2}$
+  - Solve $a = \sqrt{c^2 - b^2}$ ($c > b$)
+  - Solve $b = \sqrt{c^2 - a^2}$ ($c > a$)
+  - Derived: Area $K = \frac{1}{2}ab$, Perimeter $P = a + b + c$, Altitude to hypotenuse $h = \frac{ab}{c}$, $\alpha = \arctan(a/b) \cdot \frac{180}{\pi}$, $\beta = 90^\circ - \alpha$.
+- **Authoritative primary source(s):** Euclid's *Elements* (Book I, Proposition 47); NIST DLMF.
+- **Worked examples:**
+  1. **Solve $c$ ($a=3, b=4$):** $c = 5$, $K = 6$, $P = 12$, $h = 2.4$.
+  2. **Solve $a$ ($b=12, c=13$):** $a = 5$, $K = 30$, $P = 30$.
+  3. **Invalid ($a=5, c=5$ when solving $b$):** Rejected with inline error `"Hypotenuse c must be greater than leg a."`.
 
 ## UX and accessibility
 

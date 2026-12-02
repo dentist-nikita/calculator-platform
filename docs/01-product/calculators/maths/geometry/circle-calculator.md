@@ -1,6 +1,6 @@
 # Circle Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Maths](../README.md)  
 **Subsection:** [Geometry](README.md)
 
@@ -31,36 +31,30 @@
 
 ## Inputs
 
-> **Reference observation (not final contract):** Fields below were observed on the reference page and must be confirmed against the approved formula and locale before implementation.
-
 | Field ID | Label/help | Required condition | Type/range | Unit/locale | Default | Validation/error | Privacy class |
 |---|---|---|---|---|---|---|---|
-| `radius` | Radius (R) | Observed (confirm) | text | Confirm unit/locale | Empty | Inline error, no silent clamp | Local-only by default |
-| `diameter` | Diameter (D) | Observed (confirm) | text | Confirm unit/locale | Empty | Inline error, no silent clamp | Local-only by default |
-| `circumference` | Circumference (C) | Observed (confirm) | text | Confirm unit/locale | Empty | Inline error, no silent clamp | Local-only by default |
-| `area` | Area (A) | Observed (confirm) | text | Confirm unit/locale | `100` | Inline error, no silent clamp | Local-only by default |
+| `knownParam` | Known value (`radius`, `diameter`, `circumference`, `area`) | Always | select | `en-US` | `radius` | Must be one of 4 modes | Local-only by default |
+| `value` | Value of the selected parameter | Always | text numeric `> 0`, `<= 1e12`, max 32 chars | Linear units or square units (`area`) | `5` | Finite positive number required; inline error | Local-only by default |
 
-- **Modes / solve-for options:** Define explicit modes before coding; do not mix incompatible models silently.
-- **Defaults and assumptions exposed to user:** Expose all assumed rates, constants, periods, or population defaults visibly.
-- **Unit conversion rules:** Preserve significant digits; distinguish exact vs approximate conversions.
-- **Input combinations that are invalid or ambiguous:** Reject zero denominators, non-finite inputs, out-of-range values, and impossible domain combinations with clear inline messages.
+- **Modes / solve-for options:** Solve all four circle properties (`radius`, `diameter`, `circumference`, `area`) from any single known parameter.
+- **Defaults and assumptions exposed to user:** Uses IEEE 754 double-precision `Math.PI` ($\pi \approx 3.141592653589793$).
+- **Unit conversion rules:** Input and output share consistent linear units $u$ (and $u^2$ for area).
+- **Input combinations that are invalid or ambiguous:** Reject empty, non-numeric, `<= 0`, non-finite, or `> 1e12` values.
 
 ## Formula, data, and results
 
-- **Formula/model family and named method:** Named Euclidean area, volume, surface area, circle, triangle/right-triangle, Pythagorean theorem, slope, and coordinate distance formulas.
-- **Reference headings / topics observed:** Parts of a circle; The constant π; Circle formulas
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
-- **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
-- **Jurisdiction, effective date, dataset version:** N/A or model-versioned
-- **Required refresh cadence / event trigger:** On formula/source errata or scheduled review
-- **Intermediate precision:** Double-precision / decimal-safe arithmetic as required by domain; avoid premature rounding.
-- **Rounding and display policy:** Locale-aware formatting with documented decimal places; never display false precision.
-- **Outputs:** Primary numeric result, unit, breakdown/schedule/chart where applicable, and assumption summary.
-- **Assumptions, known limitations and unsupported cases:** Document boundary conditions and out-of-scope inputs explicitly.
-- **Warnings/disclaimers:** Standard assumption and rounding disclosure.
-- **Worked examples:** At least 3–5 reproducible worked examples (ordinary, boundary, and error cases) required before review.
-- **Correction/contact route:** Page-level "Report an issue" link to editorial/calculation triage.
+- **Formula/model family and named method:** Euclidean circle geometry ($D = 2r$, $C = 2\pi r$, $A = \pi r^2$).
+- **Derivation/specification:**
+  - From $r$: $D = 2r$, $C = 2\pi r$, $A = \pi r^2$
+  - From $D$: $r = D / 2$
+  - From $C$: $r = C / (2\pi)$
+  - From $A$: $r = \sqrt{A / \pi}$
+- **Authoritative primary source(s):** NIST Digital Library of Mathematical Functions (DLMF) / standard Euclidean geometry.
+- **Intermediate precision:** IEEE 754 double-precision; rounded only for display.
+- **Worked examples:**
+  1. **Ordinary (Radius = 5):** $D = 10$, $C = 10\pi \approx 31.4159$, $A = 25\pi \approx 78.5398$.
+  2. **From Area (Area = 100):** $r = \sqrt{100/\pi} \approx 5.6419$, $D \approx 11.2838$, $C \approx 35.4491$.
+  3. **Boundary / Error (Value = 0 or -4):** Rejected with inline error `"Value must be greater than 0."`.
 
 ## UX and accessibility
 

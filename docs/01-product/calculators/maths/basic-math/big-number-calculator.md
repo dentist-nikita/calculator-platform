@@ -1,6 +1,6 @@
 # Big Number Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Maths](../README.md)  
 **Subsection:** [Basic Math](README.md)
 
@@ -10,7 +10,7 @@
 - **Display name:** Big Number Calculator
 - **Primary category / parent navigation:** Maths → Basic Math
 - **Code catalog ID:** `basic-math`
-- **Lifecycle status:** `draft`
+- **Lifecycle status:** `implemented-local`
 - **Risk tier:** A (deterministic definition — authoritative formula, independent fixtures, units/rounding review)
 - **Supported geography/language:** `en-US` initial target (confirm against decision `D-01` before launch)
 - **Canonical URL:** `/big-number-calculator.html` (candidate)
@@ -31,32 +31,36 @@
 
 ## Inputs
 
-> **Reference observation (not final contract):** Fields below were observed on the reference page and must be confirmed against the approved formula and locale before implementation.
-
 | Field ID | Label/help | Required condition | Type/range | Unit/locale | Default | Validation/error | Privacy class |
 |---|---|---|---|---|---|---|---|
-| `cp` | Precision: | Observed (confirm) | text | Confirm unit/locale | `20` | Inline error, no silent clamp | Local-only by default |
+| `operandA` | First integer (`A`) | Always | Whole integer string, max 32 chars | `en-US` | `12345678901234567890` | Reject empty, decimals, or >32 chars | Local-only by default |
+| `operator` | Operation | Always | `+ \| - \| * \| / \| mod \| pow` | `en-US` | `*` | Invalid operator rejected | Local-only by default |
+| `operandB` | Second integer (`B`) | Always | Whole integer string, max 32 chars (`0 <= B <= 1000` for `pow`) | `en-US` | `98765432109876543210` | Reject `0` divisor for `/` and `mod`; reject `B < 0` or `B > 1000` for `pow` | Local-only by default |
 
-- **Modes / solve-for options:** Define explicit modes before coding; do not mix incompatible models silently.
-- **Defaults and assumptions exposed to user:** Expose all assumed rates, constants, periods, or population defaults visibly.
-- **Unit conversion rules:** Preserve significant digits; distinguish exact vs approximate conversions.
-- **Input combinations that are invalid or ambiguous:** Reject zero denominators, non-finite inputs, out-of-range values, and impossible domain combinations with clear inline messages.
+- **Modes / solve-for options:** Six exact `BigInt(...)` integer operations: addition (`+`), subtraction (`−`), multiplication (`×`), integer division (`/`), modulo (`mod`), and bounded power (`pow`).
+- **Defaults and assumptions exposed to user:** Integer division `/` truncates toward zero and displays the exact remainder; `0^0` evaluates to `1` by discrete integer convention.
+- **Unit conversion rules:** Exact `BigInt(...)` integer arithmetic; zero floating-point rounding.
+- **Input combinations that are invalid or ambiguous:** Reject zero divisors for `/` and `mod`, negative or `> 1000` exponents for `pow`, decimals, and inputs over 32 characters.
 
 ## Formula, data, and results
 
 - **Formula/model family and named method:** Arithmetic operators, percentages, fractions, ratios, rounding, exponents, roots, logarithms, base conversions, and symbolic algebra.
 - **Reference headings / topics observed:** None captured
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
-- **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
-- **Jurisdiction, effective date, dataset version:** N/A or model-versioned
+- **Derivation/specification:** Arbitrary-precision integer arithmetic in `BigInt(...)`: $A + B$, $A - B$, $A \times B$, truncating quotient $A \div B$ with remainder $A \bmod B$, and binary exponentiation $A^B$ for $0 \le B \le 1000$.
+- **Authoritative primary source(s):** ECMAScript `BigInt` specification (ECMA-262 §21.2); Donald Knuth, *The Art of Computer Programming*, Vol. 2 (Algorithm A / binary exponentiation).
+- **Source rights/license/attribution:** Open ECMAScript / public mathematical definitions.
+- **Jurisdiction, effective date, dataset version:** N/A (universal mathematical definition)
 - **Required refresh cadence / event trigger:** On formula/source errata or scheduled review
-- **Intermediate precision:** Double-precision / decimal-safe arithmetic as required by domain; avoid premature rounding.
-- **Rounding and display policy:** Locale-aware formatting with documented decimal places; never display false precision.
-- **Outputs:** Primary numeric result, unit, breakdown/schedule/chart where applicable, and assumption summary.
-- **Assumptions, known limitations and unsupported cases:** Document boundary conditions and out-of-scope inputs explicitly.
-- **Warnings/disclaimers:** Standard assumption and rounding disclosure.
-- **Worked examples:** At least 3–5 reproducible worked examples (ordinary, boundary, and error cases) required before review.
+- **Intermediate precision:** Exact arbitrary-precision `BigInt(...)` integers.
+- **Rounding and display policy:** Exact integer digits (grouped with `en-US` commas); zero rounding.
+- **Outputs:** `value`, `rawString`, `formatted`, `digitCount`, `quotient`, `remainder`.
+- **Assumptions, known limitations and unsupported cases:** Operands capped at 32 characters; `pow` exponent bounded to `0..1000`.
+- **Warnings/disclaimers:** Standard assumption disclosure.
+- **Worked examples:**
+  1. Ordinary (`*`): `12345678901234567890 * 98765432109876543210` → `1219326311370217952237463801111263526900`.
+  2. Division & modulo (`/`): `100000000000000000007 / 97` → quotient `1030927835051546391`, remainder `80`.
+  3. Bounded power (`pow`): `2^100` → `1267650600228229401496703205376`; `0^0` → `1`.
+  4. Error (division by zero or `pow > 1000`): `operandB = "0"` with `/` or `operandB = "1001"` with `pow` → inline error on `operandB`.
 - **Correction/contact route:** Page-level "Report an issue" link to editorial/calculation triage.
 
 ## UX and accessibility

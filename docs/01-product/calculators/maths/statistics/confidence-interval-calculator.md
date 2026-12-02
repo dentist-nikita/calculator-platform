@@ -1,6 +1,6 @@
 # Confidence Interval Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Maths](../README.md)  
 **Subsection:** [Statistics](README.md)
 
@@ -103,3 +103,17 @@
 - [ ] Privacy/risk and AI exposure approved
 - [ ] Refresh owner and correction process assigned
 - [ ] Ready for publication review
+
+## Implemented Contract (en-US)
+
+- **Inputs & Bounds:**
+  - `sampleMean` ($\bar{x}$): $[-10^{12}, 10^{12}]$ (default `"20.6"`)
+  - `stdDev` ($s$ or $\sigma$): $[0, 10^{12}]$ (default `"3.2"`)
+  - `sampleSize` ($n$): integer $1 \le n \le 10^{12}$ (default `"50"`)
+  - `confidenceLevel`: $(0, 100)\%$ (default `"95"`)
+- **Formulas:**
+  - $SE = s / \sqrt{n}$, $z^* = \Phi^{-1}(1 - (1 - C)/2)$, $ME = z^* \cdot SE$, $\text{CI} = [\bar{x} - ME,\; \bar{x} + ME]$
+- **Worked Examples:**
+  1. Ordinary: $\bar{x}=20.6, s=3.2, n=50, \text{CL}=95\% \implies SE \approx 0.4525, ME \approx 0.8870, \text{CI}=[19.7130, 21.4870]$.
+  2. Boundary: $s = 0, n = 25, \bar{x} = 100 \implies ME = 0, \text{CI}=[100, 100]$.
+  3. Error: `sampleSize = "0"` $\implies$ inline error requiring $n \ge 1$.

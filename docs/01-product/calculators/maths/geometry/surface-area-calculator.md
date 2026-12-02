@@ -1,6 +1,6 @@
 # Surface Area Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Maths](../README.md)  
 **Subsection:** [Geometry](README.md)
 
@@ -31,57 +31,26 @@
 
 ## Inputs
 
-> **Reference observation (not final contract):** Fields below were observed on the reference page and must be confirmed against the approved formula and locale before implementation.
-
 | Field ID | Label/help | Required condition | Type/range | Unit/locale | Default | Validation/error | Privacy class |
 |---|---|---|---|---|---|---|---|
-| `ballradius` | Radius (r) | Observed (confirm) | text | Confirm unit/locale | Empty | Inline error, no silent clamp | Local-only by default |
-| `ballradiusunit` | Radius (r) | Observed (confirm) | select (miles, yards, feet, inches, kilometers, meters (+5 more)) | Confirm unit/locale | `meters` | Inline error, no silent clamp | Local-only by default |
-| `coneradius` | Base Radius (r) | Observed (confirm) | text | Confirm unit/locale | Empty | Inline error, no silent clamp | Local-only by default |
-| `coneradiusunit` | Base Radius (r) | Observed (confirm) | select (miles, yards, feet, inches, kilometers, meters (+5 more)) | Confirm unit/locale | `meters` | Inline error, no silent clamp | Local-only by default |
-| `coneheight` | Height (h) | Observed (confirm) | text | Confirm unit/locale | Empty | Inline error, no silent clamp | Local-only by default |
-| `coneheightunit` | Height (h) | Observed (confirm) | select (miles, yards, feet, inches, kilometers, meters (+5 more)) | Confirm unit/locale | `meters` | Inline error, no silent clamp | Local-only by default |
-| `cubeedge` | Edge Length (a) | Observed (confirm) | text | Confirm unit/locale | Empty | Inline error, no silent clamp | Local-only by default |
-| `cubeedgeunit` | Edge Length (a) | Observed (confirm) | select (miles, yards, feet, inches, kilometers, meters (+5 more)) | Confirm unit/locale | `meters` | Inline error, no silent clamp | Local-only by default |
-| `ctankradius` | Base Radius (r) | Observed (confirm) | text | Confirm unit/locale | Empty | Inline error, no silent clamp | Local-only by default |
-| `ctankradiusunit` | Base Radius (r) | Observed (confirm) | select (miles, yards, feet, inches, kilometers, meters (+5 more)) | Confirm unit/locale | `meters` | Inline error, no silent clamp | Local-only by default |
-| `ctanklength` | Height (h) | Observed (confirm) | text | Confirm unit/locale | Empty | Inline error, no silent clamp | Local-only by default |
-| `ctanklengthunit` | Height (h) | Observed (confirm) | select (miles, yards, feet, inches, kilometers, meters (+5 more)) | Confirm unit/locale | `meters` | Inline error, no silent clamp | Local-only by default |
-| `rtanklength` | Length (l) | Observed (confirm) | text | Confirm unit/locale | Empty | Inline error, no silent clamp | Local-only by default |
-| `rtanklengthunit` | Length (l) | Observed (confirm) | select (miles, yards, feet, inches, kilometers, meters (+5 more)) | Confirm unit/locale | `meters` | Inline error, no silent clamp | Local-only by default |
-| `rtankwidth` | Width (w) | Observed (confirm) | text | Confirm unit/locale | Empty | Inline error, no silent clamp | Local-only by default |
-| `rtankwidthunit` | Width (w) | Observed (confirm) | select (miles, yards, feet, inches, kilometers, meters (+5 more)) | Confirm unit/locale | `meters` | Inline error, no silent clamp | Local-only by default |
-| `rtankheight` | Height (h) | Observed (confirm) | text | Confirm unit/locale | Empty | Inline error, no silent clamp | Local-only by default |
-| `rtankheightunit` | Height (h) | Observed (confirm) | select (miles, yards, feet, inches, kilometers, meters (+5 more)) | Confirm unit/locale | `meters` | Inline error, no silent clamp | Local-only by default |
-| `rcapsuleradius` | Base Radius (r) | Observed (confirm) | text | Confirm unit/locale | Empty | Inline error, no silent clamp | Local-only by default |
-| `rcapsuleradiusunit` | Base Radius (r) | Observed (confirm) | select (miles, yards, feet, inches, kilometers, meters (+5 more)) | Confirm unit/locale | `meters` | Inline error, no silent clamp | Local-only by default |
-| `rcapsuleheight` | Height (h) | Observed (confirm) | text | Confirm unit/locale | Empty | Inline error, no silent clamp | Local-only by default |
-| `rcapsuleheightunit` | Height (h) | Observed (confirm) | select (miles, yards, feet, inches, kilometers, meters (+5 more)) | Confirm unit/locale | `meters` | Inline error, no silent clamp | Local-only by default |
-| `ccapbaseradius` | Base Radius (r) | Observed (confirm) | text | Confirm unit/locale | Empty | Inline error, no silent clamp | Local-only by default |
-| `ccapbaseradiusunit` | Base Radius (r) | Observed (confirm) | select (miles, yards, feet, inches, kilometers, meters (+5 more)) | Confirm unit/locale | `meters` | Inline error, no silent clamp | Local-only by default |
-| `ccapballradius` | Ball Radius (R) | Observed (confirm) | text | Confirm unit/locale | Empty | Inline error, no silent clamp | Local-only by default |
-
-- **Modes / solve-for options:** Define explicit modes before coding; do not mix incompatible models silently.
-- **Defaults and assumptions exposed to user:** Expose all assumed rates, constants, periods, or population defaults visibly.
-- **Unit conversion rules:** Preserve significant digits; distinguish exact vs approximate conversions.
-- **Input combinations that are invalid or ambiguous:** Reject zero denominators, non-finite inputs, out-of-range values, and impossible domain combinations with clear inline messages.
+| `shape` | Shape (`sphere`, `cone`, `cube`, `cylinder`, `rectangular-prism`) | Always | select | `en-US` | `sphere` | One of 5 3D shapes | Local-only by default |
+| `unit` | Linear unit (`meters`, `centimeters`, `feet`, `inches`, `yards`) | Always | select | NIST SP 811 | `meters` | Exact conversion to meters | Local-only by default |
+| Dimensions | Radius, edge, length, width, height | Per shape | text numeric `> 0`, `<= 1e12` | Selected `unit` | `3` | Finite positive numbers | Local-only by default |
 
 ## Formula, data, and results
 
-- **Formula/model family and named method:** Named Euclidean area, volume, surface area, circle, triangle/right-triangle, Pythagorean theorem, slope, and coordinate distance formulas.
-- **Reference headings / topics observed:** Ball Surface Area; Cone Surface Area; Cube Surface Area; Cylindrical Tank Surface Area; Rectangular Tank Surface Area; Capsule Surface Area; Cap Surface Area; Conical Frustum Surface Area
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
-- **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
-- **Jurisdiction, effective date, dataset version:** N/A or model-versioned
-- **Required refresh cadence / event trigger:** On formula/source errata or scheduled review
-- **Intermediate precision:** Double-precision / decimal-safe arithmetic as required by domain; avoid premature rounding.
-- **Rounding and display policy:** Locale-aware formatting with documented decimal places; never display false precision.
-- **Outputs:** Primary numeric result, unit, breakdown/schedule/chart where applicable, and assumption summary.
-- **Assumptions, known limitations and unsupported cases:** Document boundary conditions and out-of-scope inputs explicitly.
-- **Warnings/disclaimers:** Standard assumption and rounding disclosure.
-- **Worked examples:** At least 3–5 reproducible worked examples (ordinary, boundary, and error cases) required before review.
-- **Correction/contact route:** Page-level "Report an issue" link to editorial/calculation triage.
+- **Formula/model family and named method:** Euclidean 3D surface area formulas with exact NIST SP 811 unit conversions.
+- **Derivation/specification:**
+  - Sphere: $SA = 4\pi r^2$
+  - Cone: $l = \sqrt{r^2 + h^2}$, $A_{\text{base}} = \pi r^2$, $A_{\text{lat}} = \pi r l$, $SA = \pi r(r + l)$
+  - Cube: $SA = 6a^2$
+  - Cylinder: $A_{\text{bases}} = 2\pi r^2$, $A_{\text{lat}} = 2\pi r h$, $SA = 2\pi r(r + h)$
+  - Rectangular Prism: $SA = 2(lw + lh + wh)$
+- **Authoritative primary source(s):** NIST SP 811; standard Euclidean solid geometry.
+- **Worked examples:**
+  1. **Sphere `r = 3 m`:** $SA = 36\pi \approx 113.0973\text{ m}^2$.
+  2. **Cone `r = 3 m, h = 4 m`:** $l = 5\text{ m}$, $A_{\text{base}} = 9\pi$, $A_{\text{lat}} = 15\pi$, $SA = 24\pi \approx 75.3982\text{ m}^2$.
+  3. **Invalid (`a = 0`):** Rejected with inline error `"Edge length must be greater than 0."`.
 
 ## UX and accessibility
 

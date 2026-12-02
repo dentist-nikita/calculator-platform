@@ -1,6 +1,6 @@
 # Sample Size Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Maths](../README.md)  
 **Subsection:** [Statistics](README.md)
 
@@ -107,3 +107,21 @@
 - [ ] Privacy/risk and AI exposure approved
 - [ ] Refresh owner and correction process assigned
 - [ ] Ready for publication review
+
+## Implemented Contract (en-US)
+
+- **Modes:** `sampleSize`, `marginOfError`
+- **Inputs & Bounds:**
+  - `confidenceLevel`: $(0, 100)\%$ (default `"95"`)
+  - `marginOfError` ($e$, `sampleSize` mode): $(0, 50]\%$ (default `"5"`)
+  - `sampleSize` ($n$, `marginOfError` mode): integer $1 \le n \le 10^{12}$ (default `"100"`)
+  - `proportion` ($p$): $(0, 100)\%$ (default `"50"`)
+  - `populationSize` ($N$, optional): integer $1 \le N \le 10^{12}$ (default `""`)
+- **Formulas:**
+  - $z = \Phi^{-1}(1 - (1 - C)/2)$
+  - $n_0 = \frac{z^2 p(1-p)}{e^2}$, with FPC $n = \lceil \frac{n_0}{1 + (n_0-1)/N} \rceil$
+  - $e = z \sqrt{\frac{p(1-p)}{n} \cdot \frac{N-n}{N-1}}$ (or without FPC when $N$ omitted)
+- **Worked Examples:**
+  1. Ordinary: 95% CL, 5% ME, 50% $p$, unlimited $N \implies n_0 \approx 384.15 \implies n = 385$.
+  2. Boundary (FPC): Same with $N = 1000 \implies n = 278$.
+  3. Error: $n = 100, N = 50$ $\implies$ inline error ($n$ cannot exceed $N$).

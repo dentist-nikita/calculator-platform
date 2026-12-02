@@ -1,6 +1,6 @@
 # Rounding Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Maths](../README.md)  
 **Subsection:** [Basic Math](README.md)
 
@@ -10,7 +10,7 @@
 - **Display name:** Rounding Calculator
 - **Primary category / parent navigation:** Maths → Basic Math
 - **Code catalog ID:** `basic-math`
-- **Lifecycle status:** `draft`
+- **Lifecycle status:** `implemented-local`
 - **Risk tier:** A (deterministic definition — authoritative formula, independent fixtures, units/rounding review)
 - **Supported geography/language:** `en-US` initial target (confirm against decision `D-01` before launch)
 - **Canonical URL:** `/rounding-calculator.html` (candidate)
@@ -31,36 +31,36 @@
 
 ## Inputs
 
-> **Reference observation (not final contract):** Fields below were observed on the reference page and must be confirmed against the approved formula and locale before implementation.
-
 | Field ID | Label/help | Required condition | Type/range | Unit/locale | Default | Validation/error | Privacy class |
 |---|---|---|---|---|---|---|---|
-| `cnum` | Number | Observed (confirm) | text | Confirm unit/locale | Empty | Inline error, no silent clamp | Local-only by default |
-| `cpre` | Precision | Observed (confirm) | select (Tenths (1), Hundredths (2), Thousandths (3), Ten Thousandths (4), Hundred Thousandths (5), Millionths (6) (+11 more)) | Confirm unit/locale | `Ones (0)` | Inline error, no silent clamp | Local-only by default |
-| `cpren` | Precision | Observed (confirm) | number | Confirm unit/locale | `2` | Inline error, no silent clamp | Local-only by default |
-| `cmode` | Settings | Observed (confirm) | select (Round to the nearest (default), Round half up, Round half down, Round up (ceiling), Round down (floor), Round half to even (+3 more)) | Confirm unit/locale | `Round to the nearest (default)` | Inline error, no silent clamp | Local-only by default |
-| `sp` | Select a precision level | Observed (confirm) | radio (mode/option selector) | Confirm unit/locale | `0` | Inline error, no silent clamp | Local-only by default |
+| `number` | Number to round | Always | Decimal string, max 32 chars | `en-US` | `3.145` | Reject empty or non-numeric strings | Local-only by default |
+| `place` | Place value | Always | Enum (`millionths` .. `millions`) | `en-US` | `hundredths` | Invalid place value rejected | Local-only by default |
+| `mode` | Rounding mode | Always | Enum (`half-up`, `half-even`, `half-away`, `half-down`, `ceil`, `floor`) | `en-US` | `half-up` | Invalid mode rejected | Local-only by default |
 
-- **Modes / solve-for options:** Define explicit modes before coding; do not mix incompatible models silently.
-- **Defaults and assumptions exposed to user:** Expose all assumed rates, constants, periods, or population defaults visibly.
-- **Unit conversion rules:** Preserve significant digits; distinguish exact vs approximate conversions.
-- **Input combinations that are invalid or ambiguous:** Reject zero denominators, non-finite inputs, out-of-range values, and impossible domain combinations with clear inline messages.
+- **Modes / solve-for options:** `half-up` (ties toward `+∞`), `half-even` (Banker's rounding / IEEE 754 `roundTiesToEven`), `half-away` (ties away from zero), `half-down` (ties toward `-∞`), `ceil` (toward `+∞`), and `floor` (toward `-∞`).
+- **Defaults and assumptions exposed to user:** Exact decimal-string arithmetic using `BigInt(...)` so binary floating-point representation errors (e.g. `1.005`) never affect tie-breaking.
+- **Unit conversion rules:** Dimensionless decimal numbers; negative zero is normalized to `0`.
+- **Input combinations that are invalid or ambiguous:** Reject empty inputs, non-numeric characters, and strings exceeding 32 characters.
 
 ## Formula, data, and results
 
 - **Formula/model family and named method:** Arithmetic operators, percentages, fractions, ratios, rounding, exponents, roots, logarithms, base conversions, and symbolic algebra.
 - **Reference headings / topics observed:** Rounding Methods; Rounding to fractions
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
-- **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
-- **Jurisdiction, effective date, dataset version:** N/A or model-versioned
+- **Derivation/specification:** Parse the decimal string into exact base-10 digits, align to $10^p$ (`placeExponent`), and compare twice the remainder $2r$ against $10^k$ to resolve ties deterministically without binary floating-point conversion.
+- **Authoritative primary source(s):** IEEE 754-2019 (Rounding-direction attributes §4.3); NIST / standard base-10 arithmetic.
+- **Source rights/license/attribution:** Public mathematical & IEEE 754 standard definitions.
+- **Jurisdiction, effective date, dataset version:** N/A (universal mathematical definition)
 - **Required refresh cadence / event trigger:** On formula/source errata or scheduled review
-- **Intermediate precision:** Double-precision / decimal-safe arithmetic as required by domain; avoid premature rounding.
-- **Rounding and display policy:** Locale-aware formatting with documented decimal places; never display false precision.
-- **Outputs:** Primary numeric result, unit, breakdown/schedule/chart where applicable, and assumption summary.
-- **Assumptions, known limitations and unsupported cases:** Document boundary conditions and out-of-scope inputs explicitly.
-- **Warnings/disclaimers:** Standard assumption and rounding disclosure.
-- **Worked examples:** At least 3–5 reproducible worked examples (ordinary, boundary, and error cases) required before review.
+- **Intermediate precision:** Exact base-10 `BigInt(...)` digit arithmetic.
+- **Rounding and display policy:** Exact rounded decimal string plus `en-US` formatted display.
+- **Outputs:** `rounded`, `formatted`, `placeExponent`, `mode`, `changed`.
+- **Assumptions, known limitations and unsupported cases:** Input capped at 32 characters; standard decimal notation (scientific `e` notation not accepted in rounding input).
+- **Warnings/disclaimers:** Standard assumption disclosure.
+- **Worked examples:**
+  1. Ordinary (`half-up`): `number = "1.005"`, `place = "hundredths"`, `mode = "half-up"` → `"1.01"`.
+  2. Banker's (`half-even`): `number = "2.5"`, `place = "ones"`, `mode = "half-even"` → `"2"`; `number = "3.5"` → `"4"`.
+  3. Negative tie (`half-up` vs `half-away`): `number = "-2.5"`, `place = "ones"` → `"-2"` (`half-up`), `"-3"` (`half-away`).
+  4. Error: `number = "abc"` → inline error on `number`.
 - **Correction/contact route:** Page-level "Report an issue" link to editorial/calculation triage.
 
 ## UX and accessibility

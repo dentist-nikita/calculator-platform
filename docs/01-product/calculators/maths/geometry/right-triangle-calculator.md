@@ -1,6 +1,6 @@
 # Right Triangle Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Maths](../README.md)  
 **Subsection:** [Geometry](README.md)
 
@@ -31,42 +31,24 @@
 
 ## Inputs
 
-> **Reference observation (not final contract):** Fields below were observed on the reference page and must be confirmed against the approved formula and locale before implementation.
-
 | Field ID | Label/help | Required condition | Type/range | Unit/locale | Default | Validation/error | Privacy class |
 |---|---|---|---|---|---|---|---|
-| `av` | a = | Observed (confirm) | text | Confirm unit/locale | `3` | Inline error, no silent clamp | Local-only by default |
-| `alphav` | ∠α = | Observed (confirm) | text | Confirm unit/locale | Empty | Inline error, no silent clamp | Local-only by default |
-| `alphaunit` | ∠α = | Observed (confirm) | select (degree, radian) | Confirm unit/locale | `degree` | Inline error, no silent clamp | Local-only by default |
-| `bv` | b = | Observed (confirm) | text | Confirm unit/locale | Empty | Inline error, no silent clamp | Local-only by default |
-| `betav` | ∠β = | Observed (confirm) | text | Confirm unit/locale | Empty | Inline error, no silent clamp | Local-only by default |
-| `betaunit` | ∠β = | Observed (confirm) | select (degree, radian) | Confirm unit/locale | `degree` | Inline error, no silent clamp | Local-only by default |
-| `cv` | c = | Observed (confirm) | text | Confirm unit/locale | `5` | Inline error, no silent clamp | Local-only by default |
-| `hv` | h = | Observed (confirm) | text | Confirm unit/locale | Empty | Inline error, no silent clamp | Local-only by default |
-| `areav` | A = | Observed (confirm) | text | Confirm unit/locale | Empty | Inline error, no silent clamp | Local-only by default |
-| `perimeterv` | P = | Observed (confirm) | text | Confirm unit/locale | Empty | Inline error, no silent clamp | Local-only by default |
-
-- **Modes / solve-for options:** Define explicit modes before coding; do not mix incompatible models silently.
-- **Defaults and assumptions exposed to user:** Expose all assumed rates, constants, periods, or population defaults visibly.
-- **Unit conversion rules:** Preserve significant digits; distinguish exact vs approximate conversions.
-- **Input combinations that are invalid or ambiguous:** Reject zero denominators, non-finite inputs, out-of-range values, and impossible domain combinations with clear inline messages.
+| `mode` | Known pair (`legs`, `leg-a-hyp`, `leg-b-hyp`, `leg-a-alpha`, `leg-a-beta`, `hyp-alpha`) | Always | select | `en-US` | `legs` | One of 6 valid 2-known modes | Local-only by default |
+| `angleUnit` | Angle unit (`degrees`, `radians`) | Always | select | `deg` / `rad` | `degrees` | Degrees or radians | Local-only by default |
+| `a`, `b`, `c` | Side lengths | Per mode | text numeric `> 0`, `<= 1e12` | Linear units | `3, 4` | `c > leg` when both given | Local-only by default |
+| `alpha`, `beta` | Acute angles | Per mode | text numeric `(0, 90°)` or `(0, π/2)` | `deg` / `rad` | `36.87` | Strictly between `0` and `90°` | Local-only by default |
 
 ## Formula, data, and results
 
-- **Formula/model family and named method:** Named Euclidean area, volume, surface area, circle, triangle/right-triangle, Pythagorean theorem, slope, and coordinate distance formulas.
-- **Reference headings / topics observed:** Right triangle; Special Right Triangles
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
-- **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
-- **Jurisdiction, effective date, dataset version:** N/A or model-versioned
-- **Required refresh cadence / event trigger:** On formula/source errata or scheduled review
-- **Intermediate precision:** Double-precision / decimal-safe arithmetic as required by domain; avoid premature rounding.
-- **Rounding and display policy:** Locale-aware formatting with documented decimal places; never display false precision.
-- **Outputs:** Primary numeric result, unit, breakdown/schedule/chart where applicable, and assumption summary.
-- **Assumptions, known limitations and unsupported cases:** Document boundary conditions and out-of-scope inputs explicitly.
-- **Warnings/disclaimers:** Standard assumption and rounding disclosure.
-- **Worked examples:** At least 3–5 reproducible worked examples (ordinary, boundary, and error cases) required before review.
-- **Correction/contact route:** Page-level "Report an issue" link to editorial/calculation triage.
+- **Formula/model family and named method:** Right-triangle trigonometry and Pythagorean theorem.
+- **Derivation/specification:**
+  - $c = \sqrt{a^2+b^2}$, $\alpha = \arctan(a/b)$, $\beta = 90^\circ - \alpha$
+  - Area $K = \frac{1}{2}ab$, Perimeter $P = a+b+c$, Altitude $h = \frac{ab}{c}$, Inradius $r = \frac{a+b-c}{2}$, Circumradius $R = \frac{c}{2}$.
+- **Authoritative primary source(s):** Standard Euclidean right-triangle trigonometry.
+- **Worked examples:**
+  1. **Legs $a=3, b=4$:** $c=5$, $\alpha \approx 36.87^\circ$, $\beta \approx 53.13^\circ$, Area $=6$, Perimeter $=12$, $h=2.4$.
+  2. **Hypotenuse $c=10, \alpha=30^\circ$:** $a=5$, $b=5\sqrt{3}\approx 8.6603$, $\beta=60^\circ$.
+  3. **Invalid ($a=6, c=5$):** Rejected with inline error `"Hypotenuse c must be greater than leg a."`.
 
 ## UX and accessibility
 

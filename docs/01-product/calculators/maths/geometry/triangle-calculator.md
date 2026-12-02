@@ -1,6 +1,6 @@
 # Triangle Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Maths](../README.md)  
 **Subsection:** [Geometry](README.md)
 
@@ -31,39 +31,27 @@
 
 ## Inputs
 
-> **Reference observation (not final contract):** Fields below were observed on the reference page and must be confirmed against the approved formula and locale before implementation.
-
 | Field ID | Label/help | Required condition | Type/range | Unit/locale | Default | Validation/error | Privacy class |
 |---|---|---|---|---|---|---|---|
-| `vc` | `vc` | Observed (confirm) | text | Confirm unit/locale | `60` | Inline error, no silent clamp | Local-only by default |
-| `vx` | `vx` | Observed (confirm) | text | Confirm unit/locale | `1` | Inline error, no silent clamp | Local-only by default |
-| `vy` | `vy` | Observed (confirm) | text | Confirm unit/locale | `1` | Inline error, no silent clamp | Local-only by default |
-| `va` | `va` | Observed (confirm) | text | Confirm unit/locale | Empty | Inline error, no silent clamp | Local-only by default |
-| `vz` | `vz` | Observed (confirm) | text | Confirm unit/locale | Empty | Inline error, no silent clamp | Local-only by default |
-| `vb` | `vb` | Observed (confirm) | text | Confirm unit/locale | Empty | Inline error, no silent clamp | Local-only by default |
-| `angleunits` | `angleunits` | Observed (confirm) | select (degree °, radian) | Confirm unit/locale | `degree °` | Inline error, no silent clamp | Local-only by default |
-
-- **Modes / solve-for options:** Define explicit modes before coding; do not mix incompatible models silently.
-- **Defaults and assumptions exposed to user:** Expose all assumed rates, constants, periods, or population defaults visibly.
-- **Unit conversion rules:** Preserve significant digits; distinguish exact vs approximate conversions.
-- **Input combinations that are invalid or ambiguous:** Reject zero denominators, non-finite inputs, out-of-range values, and impossible domain combinations with clear inline messages.
+| `mode` | Solve mode (`sss`, `sas`, `asa`, `aas`) | Always | select | `en-US` | `sss` | One of 4 valid triangle solve modes | Local-only by default |
+| `angleUnit` | Angle unit (`degrees`, `radians`) | Always | select | `deg` / `rad` | `degrees` | Degrees or radians | Local-only by default |
+| `a`, `b`, `c` | Side lengths | Per mode (`sss`: `a,b,c`; `sas`: `a,b`; `asa`: `c`; `aas`: `a`) | text numeric `> 0`, `<= 1e12` | Linear units | `3, 4, 5` | Triangle inequality enforced (`a+b>c`, etc.) | Local-only by default |
+| `A`, `B`, `C` | Interior angles | Per mode (`sas`: `C`; `asa`: `A,B`; `aas`: `A,B`) | text numeric `> 0` | `degrees` or `radians` | `60` | Angle sum `< 180°` (`< π` rad) | Local-only by default |
 
 ## Formula, data, and results
 
-- **Formula/model family and named method:** Named Euclidean area, volume, surface area, circle, triangle/right-triangle, Pythagorean theorem, slope, and coordinate distance formulas.
-- **Reference headings / topics observed:** Triangle facts, theorems, and laws; Area of a Triangle; Median, inradius, and circumradius
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
-- **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
-- **Jurisdiction, effective date, dataset version:** N/A or model-versioned
-- **Required refresh cadence / event trigger:** On formula/source errata or scheduled review
-- **Intermediate precision:** Double-precision / decimal-safe arithmetic as required by domain; avoid premature rounding.
-- **Rounding and display policy:** Locale-aware formatting with documented decimal places; never display false precision.
-- **Outputs:** Primary numeric result, unit, breakdown/schedule/chart where applicable, and assumption summary.
-- **Assumptions, known limitations and unsupported cases:** Document boundary conditions and out-of-scope inputs explicitly.
-- **Warnings/disclaimers:** Standard assumption and rounding disclosure.
-- **Worked examples:** At least 3–5 reproducible worked examples (ordinary, boundary, and error cases) required before review.
-- **Correction/contact route:** Page-level "Report an issue" link to editorial/calculation triage.
+- **Formula/model family and named method:** Euclidean trigonometry — Law of Cosines, Law of Sines, Heron's Formula.
+- **Derivation/specification:**
+  - **SSS:** $\cos A = \frac{b^2+c^2-a^2}{2bc}$, $\cos B = \frac{a^2+c^2-b^2}{2ac}$, $C = \pi - A - B$.
+  - **SAS ($a, C, b$):** $c = \sqrt{a^2+b^2-2ab\cos C}$, then Law of Cosines for $A$ and $B = \pi - A - C$.
+  - **ASA ($A, c, B$):** $C = \pi - A - B$, $a = c\frac{\sin A}{\sin C}$, $b = c\frac{\sin B}{\sin C}$.
+  - **AAS ($A, B, a$):** $C = \pi - A - B$, $b = a\frac{\sin B}{\sin A}$, $c = a\frac{\sin C}{\sin A}$.
+  - Area $K = \sqrt{s(s-a)(s-b)(s-c)}$, Perimeter $P = a+b+c$, Inradius $r = K/s$, Circumradius $R = \frac{abc}{4K}$, Altitudes $h_a = 2K/a, h_b = 2K/b, h_c = 2K/c$.
+- **Authoritative primary source(s):** NIST DLMF / standard Euclidean trigonometry.
+- **Worked examples:**
+  1. **SSS (3, 4, 5):** $A \approx 36.87^\circ, B \approx 53.13^\circ, C = 90^\circ$, Area $= 6$, Perimeter $= 12$, $r = 1$, $R = 2.5$.
+  2. **SAS ($a=5, C=60^\circ, b=5$):** Equilateral triangle with $c=5$, $A=B=60^\circ$, Area $\approx 10.8253$.
+  3. **Invalid SSS (1, 2, 10):** Rejected with triangle inequality error.
 
 ## UX and accessibility
 

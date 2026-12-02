@@ -1,6 +1,6 @@
 # Mean, Median, Mode, Range Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Maths](../README.md)  
 **Subsection:** [Statistics](README.md)
 
@@ -98,3 +98,17 @@
 - [ ] Privacy/risk and AI exposure approved
 - [ ] Refresh owner and correction process assigned
 - [ ] Ready for publication review
+
+## Implemented Contract (en-US)
+
+- **Inputs & Bounds:**
+  - `dataset`: 1 to 5,000 finite numbers separated by commas, spaces, or line breaks (max 10,000 chars; default `"10, 2, 38, 23, 38, 23, 21, 23"`)
+- **Formulas:**
+  - Mean $\bar{x} = (\sum x_i) / n$
+  - Median: middle sorted value (odd $n$) or average of two middle values (even $n$)
+  - Mode: most frequent value(s) if not all values have equal frequency
+  - Range: $\max - \min$
+- **Worked Examples:**
+  1. Ordinary: `10, 2, 38, 23, 38, 23, 21, 23` $\implies$ Mean $= 22.25$, Median $= 23$, Mode $= 23$, Range $= 36$.
+  2. Boundary: `4, 8, 15, 16` $\implies$ Mean $= 10.75$, Median $= 11.5$, No mode, Range $= 12$.
+  3. Error: `""` $\implies$ inline error requiring at least one number.

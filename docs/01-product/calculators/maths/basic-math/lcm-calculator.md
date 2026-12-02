@@ -1,6 +1,6 @@
 # Least Common Multiple Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Maths](../README.md)  
 **Subsection:** [Basic Math](README.md)
 
@@ -10,7 +10,7 @@
 - **Display name:** Least Common Multiple Calculator
 - **Primary category / parent navigation:** Maths → Basic Math
 - **Code catalog ID:** `basic-math`
-- **Lifecycle status:** `draft`
+- **Lifecycle status:** `implemented-local`
 - **Risk tier:** A (deterministic definition — authoritative formula, independent fixtures, units/rounding review)
 - **Supported geography/language:** `en-US` initial target (confirm against decision `D-01` before launch)
 - **Canonical URL:** `/lcm-calculator.html` (candidate)
@@ -44,17 +44,21 @@
 
 - **Formula/model family and named method:** Arithmetic operators, percentages, fractions, ratios, rounding, exponents, roots, logarithms, base conversions, and symbolic algebra.
 - **Reference headings / topics observed:** What is the Least Common Multiple (LCM)?; Brute Force Method; Prime Factorization Method; Greatest Common Divisor Method
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
-- **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
-- **Jurisdiction, effective date, dataset version:** N/A or model-versioned
+- **Derivation/specification:** Fold iteratively over $|a_1|, |a_2|, \dots, |a_k|$ using $\operatorname{lcm}(a, b) = (|a| / \gcd(|a|, |b|)) \times |b|$ where $\gcd$ is computed via the Euclidean algorithm in `BigInt(...)` arithmetic. If any $a_i = 0$, $\operatorname{lcm} = 0$.
+- **Authoritative primary source(s):** Euclid's *Elements* (Book VII, Propositions 2 & 34); NIST DLMF / standard elementary number theory.
+- **Source rights/license/attribution:** Public mathematical definition.
+- **Jurisdiction, effective date, dataset version:** N/A (universal mathematical definition)
 - **Required refresh cadence / event trigger:** On formula/source errata or scheduled review
-- **Intermediate precision:** Double-precision / decimal-safe arithmetic as required by domain; avoid premature rounding.
-- **Rounding and display policy:** Locale-aware formatting with documented decimal places; never display false precision.
-- **Outputs:** Primary numeric result, unit, breakdown/schedule/chart where applicable, and assumption summary.
-- **Assumptions, known limitations and unsupported cases:** Document boundary conditions and out-of-scope inputs explicitly.
-- **Warnings/disclaimers:** Standard assumption and rounding disclosure.
-- **Worked examples:** At least 3–5 reproducible worked examples (ordinary, boundary, and error cases) required before review.
+- **Intermediate precision:** Exact arbitrary-precision `BigInt(...)` integer arithmetic (zero overflow).
+- **Rounding and display policy:** Exact integer output formatted with `en-US` grouping separators.
+- **Outputs:** `lcm`, `gcf`, `count`, and normalized `values`.
+- **Assumptions, known limitations and unsupported cases:** Input string capped at 32 characters; each integer bounded to `±10^12`.
+- **Warnings/disclaimers:** Standard assumption disclosure.
+- **Worked examples:**
+  1. Ordinary: `"12, 18, 24"` → `LCM = 72`, `GCF = 6`.
+  2. Coprime integers: `"7, 13"` → `LCM = 91`, `GCF = 1`.
+  3. Boundary (with zero): `"12, 0"` → `LCM = 0`, `GCF = 12`.
+  4. Error (single number): `"12"` → inline error requiring at least 2 integers.
 - **Correction/contact route:** Page-level "Report an issue" link to editorial/calculation triage.
 
 ## UX and accessibility
