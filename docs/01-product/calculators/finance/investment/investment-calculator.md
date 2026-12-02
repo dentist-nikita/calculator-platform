@@ -1,6 +1,6 @@
 # Investment Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Finance](../README.md)  
 **Subsection:** [Investment](README.md)
 
@@ -51,9 +51,18 @@
 
 ## Formula, data, and results
 
-- **Formula/model family and named method:** Simple/compound interest; periodic cash-flow future and present values; annualized return; ROI; IRR/NPV; bond and fund assumptions.
-- **Reference headings / topics observed:** Results; Accumulation Schedule; Variables involved; Different Types of Investments; CDs; Bonds; Stocks; Real Estate
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
+- **Formula/model family and named method:** Compound interest with periodic contributions (ordinary annuity / annuity due) and Effective Annual Rate (Regulation DD, 12 CFR Part 1030).
+- **Derivation/specification:**
+  - Effective Annual Rate: `EAR = (1 + r / n)^n - 1` (or `e^r - 1` for continuous compounding), where `r = returnRate / 100` and `n` is compounding periods per year.
+  - Equivalent monthly rate: `r_m = (1 + EAR)^(1/12) - 1` (0 when `r = 0`).
+  - Year-by-year simulation over `1..years`:
+    - Monthly contributions: 12 monthly steps per year; if `contributionTiming === "beginning"`, `balance = (balance + C) * (1 + r_m)`, else `balance = balance * (1 + r_m) + C`.
+    - Annual contributions: 1 annual step per year; if `contributionTiming === "beginning"`, `balance = (balance + C) * (1 + EAR)`, else `balance = balance * (1 + EAR) + C`.
+- **Bounds (`en-US`):** `startingAmount` `0..100,000,000` (default `20000`), `years` integer `0..100` (default `10`), `returnRate` `0..100%` (default `6`), `compoundingFrequency` (`annually` default), `additionalContribution` `0..100,000,000` (default `1000`), `contributionFrequency` (`monthly` | `annually`, default `monthly`), `contributionTiming` (`beginning` | `end`, default `end`).
+- **Worked examples:**
+  1. **Ordinary:** `$20,000` starting, `6%` compounded annually, `10` years, `$1,000/mo` at `end` -> Ending Balance `$198,290.39` (`$140,000.00` total principal & deposits, `$58,290.39` total interest, `6.000%` APY).
+  2. **Boundary (0% return, 0 years):** `$20,000` starting, `0%` rate, `0` years -> Ending Balance `$20,000.00`, `$0.00` interest.
+  3. **Invalid:** Negative or non-numeric `returnRate` (e.g. `"-5"` or `"abc"`) -> `{ ok: false, field: "returnRate", error: "Return rate must be a non-negative number." }`.
 - **Authoritative primary source(s):** Pending source citation and license check.
 - **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
 - **Jurisdiction, effective date, dataset version:** N/A or model-versioned

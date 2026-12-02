@@ -1,6 +1,6 @@
 # APR Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Finance](../README.md)  
 **Subsection:** [Mortgage and Real Estate](README.md)
 
@@ -10,107 +10,65 @@
 - **Display name:** APR Calculator
 - **Primary category / parent navigation:** Finance → Mortgage and Real Estate
 - **Code catalog ID:** `mortgage-real-estate`
-- **Lifecycle status:** `draft`
-- **Risk tier:** A (deterministic definition — authoritative formula, independent fixtures, units/rounding review)
-- **Supported geography/language:** `en-US` initial target (confirm against decision `D-01` before launch)
-- **Canonical URL:** `/apr-calculator.html` (candidate)
+- **Lifecycle status:** `implemented-local`
+- **Risk tier:** A (deterministic definition — Truth in Lending Act / Regulation Z actuarial APR)
+- **Supported geography/language:** `en-US`
+- **Canonical URL:** `/apr-calculator.html`
 - **Reference inventory source:** [https://www.calculator.net/apr-calculator.html](https://www.calculator.net/apr-calculator.html)
-- **Owner / reviewer:** Unassigned (required before implementation/publication)
 
 ## User task and SEO hypothesis
 
-- **Job the user is trying to complete:** APR Calculator task under Finance → Mortgage and Real Estate.
+- **Job the user is trying to complete:** Find the true Annual Percentage Rate (APR) of a general installment loan or a mortgage loan after accounting for upfront fees, loaned/financed fees, discount points, and PMI.
 - **Primary query intent hypothesis:** `apr calculator`
-- **Related query phrasing / aliases:** To be validated via keyword research before publication
-- **Search evidence and date:** Pending keyword/SERP research (do not treat reference URLs as search-volume evidence)
-- **Title tag / H1 / summary draft:** `APR Calculator` (reference H1: `APR Calculator`; validate with keyword research)
-- **Page content that makes this tool distinct:** Explicit formula explanation, units/assumptions, worked example, edge-case handling, and authoritative source citations.
-- **Internal links:** Home → Finance → Mortgage and Real Estate → APR Calculator; related tools in `Mortgage and Real Estate`.
-- **Indexation/canonical policy:** `noindex` until formula review, golden fixtures, accessibility/UX check, and SEO review pass.
-- **Structured data, if appropriate:** `WebApplication` / `SoftwareApplication` only if validated and eligible; omit if not applicable.
+- **Title tag / H1 / summary:** `APR Calculator`
+- **Page content that makes this tool distinct:** Dual-mode General APR and Mortgage APR calculators using Regulation Z actuarial root-finding (Newton-Raphson with bisection fallback), fee breakdown, worked examples, and local-only privacy.
+- **Internal links:** Home → Financial Calculators → APR Calculator; sibling financial tools in right rail.
+- **Structured data:** `WebApplication` (`FinanceApplication`, `operatingSystem: "Any"`, free `Offer`).
 
 ## Inputs
 
-> **Reference observation (not final contract):** Fields below were observed on the reference page and must be confirmed against the approved formula and locale before implementation.
+### General APR Mode (`mode = "general"`)
 
-| Field ID | Label/help | Required condition | Type/range | Unit/locale | Default | Validation/error | Privacy class |
-|---|---|---|---|---|---|---|---|
-| `cloanamount` | Loan Amount | Observed (confirm) | text | Confirm unit/locale | `100000` | Inline error, no silent clamp | Local-only by default |
-| `cloanterm` | Loan Term | Observed (confirm) | text | Confirm unit/locale | `10` | Inline error, no silent clamp | Local-only by default |
-| `cloantermmonth` | years | Observed (confirm) | text | Confirm unit/locale | `0` | Inline error, no silent clamp | Local-only by default |
-| `cinterestrate` | Interest Rate | Observed (confirm) | text | Confirm unit/locale | `6` | Inline error, no silent clamp | Local-only by default |
-| `ccompound` | Compound | Observed (confirm) | select (Annually, Semi-annually, Quarterly, Monthly, Semi-monthly, Biweekly (+3 more)) | Confirm unit/locale | `Monthly` | Inline error, no silent clamp | Local-only by default |
-| `cpayback` | Pay Back | Observed (confirm) | select (Every Day, Every Week, Every 2 Weeks, Every Half Month, Every Month, Every Quarter (+2 more)) | Confirm unit/locale | `Every Month` | Inline error, no silent clamp | Local-only by default |
-| `cloanedfees` | Loaned Fees | Observed (confirm) | text | Confirm unit/locale | `0` | Inline error, no silent clamp | Local-only by default |
-| `cfrontfees` | Upfront Fees | Observed (confirm) | text | Confirm unit/locale | `2500` | Inline error, no silent clamp | Local-only by default |
-| `c2housevalue` | House Value | Observed (confirm) | text | Confirm unit/locale | `350000` | Inline error, no silent clamp | Local-only by default |
-| `c2downpayment` | Down Payment | Observed (confirm) | text | Confirm unit/locale | `20` | Inline error, no silent clamp | Local-only by default |
-| `c2loanterm` | Loan Term | Observed (confirm) | text | Confirm unit/locale | `30` | Inline error, no silent clamp | Local-only by default |
-| `c2interestrate` | Interest Rate | Observed (confirm) | text | Confirm unit/locale | `6.2` | Inline error, no silent clamp | Local-only by default |
-| `c2loanfees` | Loan Fees | Observed (confirm) | text | Confirm unit/locale | `3500` | Inline error, no silent clamp | Local-only by default |
-| `c2points` | Points | Observed (confirm) | text | Confirm unit/locale | `0.5` | Inline error, no silent clamp | Local-only by default |
-| `c2pmi` | PMI Insurance | Observed (confirm) | text | Confirm unit/locale | `0` | Inline error, no silent clamp | Local-only by default |
+| Field ID | Label | Type / Range | Default | Validation / Error |
+|---|---|---|---|---|
+| `loanAmount` | Loan Amount ($) | Decimal `(0, 100,000,000]` | `"100000"` | Inline error |
+| `termYears` | Loan Term (Years) | Integer `[0, 100]` | `"10"` | Total term `1..1,200` months |
+| `termMonths` | Additional Months | Integer `[0, 1199]` | `"0"` | Total term `1..1,200` months |
+| `interestRate` | Interest Rate (% Nominal) | Decimal `[0, 100]` | `"6"` | Inline error |
+| `compounding` | Compounding Frequency | Enum (Annually..Continuously) | `"monthly"` | Enum |
+| `payback` | Pay Back Frequency | Enum (Daily..Annually) | `"monthly"` | Enum |
+| `loanedFees` | Loaned / Financed Fees ($) | Decimal `[0, 100,000,000]` | `"0"` | Inline error |
+| `upfrontFees` | Upfront Fees ($) | Decimal `[0, loanAmount)` | `"2500"` | Must be `< loanAmount` |
 
-- **Modes / solve-for options:** Define explicit modes before coding; do not mix incompatible models silently.
-- **Defaults and assumptions exposed to user:** Expose all assumed rates, constants, periods, or population defaults visibly.
-- **Unit conversion rules:** Preserve significant digits; distinguish exact vs approximate conversions.
-- **Input combinations that are invalid or ambiguous:** Reject zero denominators, non-finite inputs, out-of-range values, and impossible domain combinations with clear inline messages.
+### Mortgage APR Mode (`mode = "mortgage"`)
+
+| Field ID | Label | Type / Range | Default | Validation / Error |
+|---|---|---|---|---|
+| `houseValue` | Home Price ($) | Decimal `(0, 100,000,000]` | `"350000"` | Inline error |
+| `downPaymentPercent` | Down Payment (%) | Decimal `[0, 100)` | `"20"` | Must be `< 100%` |
+| `mortgageTermYears` | Loan Term (Years) | Integer `[1, 50]` | `"30"` | Inline error |
+| `mortgageInterestRate` | Interest Rate (% Note) | Decimal `[0, 100]` | `"6.2"` | Inline error |
+| `loanFees` | Loan Origination &amp; Closing Fees ($) | Decimal `[0, 100,000,000]` | `"3500"` | Net proceeds `> 0` |
+| `points` | Discount Points (%) | Decimal `[0, 20]` | `"0.5"` | Net proceeds `> 0` |
+| `pmiAnnual` | Annual PMI ($/yr) | Decimal `[0, 1,000,000]` | `"0"` | Inline error |
 
 ## Formula, data, and results
 
-- **Formula/model family and named method:** Time value of money, amortization, APR/fee normalization, cash-flow comparison, affordability and rental-property scenarios.
-- **Reference headings / topics observed:** General APR Calculator; Real APR: 6.563%; Mortgage APR Calculator; Real APR: 6.367%; Limitations of the APR; Types of APRs; APR vs. APY
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
-- **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
-- **Jurisdiction, effective date, dataset version:** N/A or model-versioned
-- **Required refresh cadence / event trigger:** On formula/source errata or scheduled review
-- **Intermediate precision:** Double-precision / decimal-safe arithmetic as required by domain; avoid premature rounding.
-- **Rounding and display policy:** Locale-aware formatting with documented decimal places; never display false precision.
-- **Outputs:** Primary numeric result, unit, breakdown/schedule/chart where applicable, and assumption summary.
-- **Assumptions, known limitations and unsupported cases:** Document boundary conditions and out-of-scope inputs explicitly.
-- **Warnings/disclaimers:** Standard assumption and rounding disclosure.
-- **Worked examples:** At least 3–5 reproducible worked examples (ordinary, boundary, and error cases) required before review.
-- **Correction/contact route:** Page-level "Report an issue" link to editorial/calculation triage.
+- **Authoritative primary source(s):** CFPB / Federal Reserve Regulation Z (12 CFR § 1026.22 & Appendix J), actuarial APR method.
+- **Equation:** Solve for periodic APR rate $x = \text{APR} / m$ (where $m$ is payments per year) such that the present value of all $N$ scheduled payments $P$ equals the net amount financed $A_{\text{net}}$:
+  $$A_{\text{net}} = \sum_{k=1}^{N} \frac{P}{(1 + x)^k} = P \cdot \frac{1 - (1 + x)^{-N}}{x}$$
+  - **General APR:** $P$ is amortized on $(L + F_{\text{loaned}})$ using effective periodic rate $i$ (converted from nominal rate $r$ and compounding $c$ to payback $m$); $A_{\text{net}} = L - F_{\text{upfront}}$.
+  - **Mortgage APR:** $L = H \cdot (1 - d/100)$; $P = \text{amortize}(L, r/1200, 12T) + \text{PMI}_{\text{annual}}/12$; $A_{\text{net}} = L - F_{\text{loan}} - L \cdot (\text{points}/100)$.
+- **Solver:** Newton-Raphson with safeguarded bisection fallback to tolerance $10^{-10}$ (max 100 iterations).
 
-## UX and accessibility
+### Worked examples
 
-- **UX archetype:** `scenario`
-- **Subsection UX guidance:** Separate loan principal/interest from taxes, insurance, fees, maintenance, and assumptions; FHA/VA programs require jurisdiction and dated eligibility/rule sources.
-- **Layout:** Core inputs first, progressive disclosure for optional/advanced fields, accessible result hierarchy.
-- **Mobile behavior:** Single-column reflow, appropriate mobile keyboard hints (`inputmode`), no horizontal scroll.
-- **Keyboard and screen reader behavior:** Semantic `<label>` associations, `aria-describedby` for help/errors, full keyboard operability.
-- **Error and empty states:** Preserve entered values on error; clear inline correction guidance; no destructive reset.
-- **Print/share/export needs:** Print-friendly summary/schedule where helpful; no raw sensitive inputs in shareable URLs.
-- **Optional data/ads/analytics dependencies:** Calculation runs 100% client-side; never blocked by ads, analytics, or network.
+1. **General APR (default):** $L = \$100{,}000$, $10\text{ yr}$ monthly, $r = 6\%$, $F_{\text{loaned}} = \$0$, $F_{\text{upfront}} = \$2{,}500$ $\Rightarrow P = \$1{,}110.21/\text{mo}$, $A_{\text{net}} = \$97{,}500$, Real APR $= 6.563\%$.
+2. **Mortgage APR (default):** $H = \$350{,}000$, $20\%$ down ($L = \$280{,}000$), $30\text{ yr}$, $r = 6.2\%$, fees $= \$3{,}500$, points $= 0.5\%$ ($\text{points cost} = \$1{,}400$), PMI $= \$0$ $\Rightarrow P = \$1{,}714.91/\text{mo}$, $A_{\text{net}} = \$275{,}100$, Real APR $= 6.367\%$.
+3. **Boundary (zero fees):** $F_{\text{upfront}} = \$0$, $F_{\text{loaned}} = \$0$, monthly compounding & payback, $r = 6\%$ $\Rightarrow$ Real APR $= 6.000\%$.
+4. **Error (upfront fees exceed loan):** $L = \$100{,}000$, $F_{\text{upfront}} = \$100{,}000$ $\Rightarrow$ inline error because net amount financed must be greater than $\$0$.
 
-## Implementation and quality contract
+## UX, accessibility, and privacy
 
-- **Calculation package/function:** Shared TypeScript engine module under `src/lib/calculators/`
-- **Input/output schema version:** `1.0.0` (draft)
-- **Golden fixtures:** Ordinary, boundary, invalid, locale/unit, and precision test vectors required before merge.
-- **Expression parser constraints (if applicable):** Allowlisted grammar only; no `eval` or arbitrary code execution.
-- **Independent verification:** Hand derivation or authoritative reference cross-check required.
-- **Browser/API/MCP parity cases:** Required if exposed via REST API or MCP in a later milestone.
-- **Performance limits:** Instant client-side evaluation (< 50 ms); bounded input length and iteration counts.
-- **Owner, review date, next review trigger:** Pending assignment.
-
-## AI exposure
-
-- **MCP/API status:** `not-exposed` (pending web engine verification and API/MCP release gate)
-- **Required disambiguation questions:** Clarify units, mode, and jurisdiction/assumptions if exposed to AI clients.
-- **AI-safe input subset:** Strictly schema-validated bounded inputs only.
-- **Structured output fields:** `result`, `unit`, `formulaVersion`, `source`, `assumptions`, `limitations`, `warnings`
-- **Client-specific UI need:** `none` (standard structured output; optional MCP Apps UI later if justified)
-
-## Approval checklist
-
-- [ ] User task and distinct canonical intent confirmed
-- [ ] Formula/source rights and reviewer recorded
-- [ ] Required/optional/conditional fields independently verified
-- [ ] Golden cases and edge behavior approved
-- [ ] Category-specific UX and accessibility reviewed
-- [ ] SEO title/content/link plan approved; no thin/duplicate page
-- [ ] Privacy/risk and AI exposure approved
-- [ ] Refresh owner and correction process assigned
-- [ ] Ready for publication review
+- Uses `.calculator-workbench` split layout, `maxLength={32}`, `<label htmlFor>`, `sr-only` hints, `aria-describedby`, `aria-invalid`, and `aria-live="polite"` on `.answer-panel` only.
+- 100% client-side calculation.

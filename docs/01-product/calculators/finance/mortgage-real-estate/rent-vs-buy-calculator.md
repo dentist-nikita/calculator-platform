@@ -1,6 +1,6 @@
 # Rent vs. Buy Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Finance](../README.md)  
 **Subsection:** [Mortgage and Real Estate](README.md)
 
@@ -67,8 +67,16 @@
 
 - **Formula/model family and named method:** Time value of money, amortization, APR/fee normalization, cash-flow comparison, affordability and rental-property scenarios.
 - **Reference headings / topics observed:** Result; What to Expect When Buying a Home; What to Know When Renting; Should I Consider Buying or Renting?
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
+- **Derivation/specification:**
+  - Annual cash-flow and net-wealth comparison over years $y = 1 \dots N_{\max}$ ($\max(\text{holdingYears}, \text{loanTermYears})$, capped at 30 years for schedule):
+  - **Buying:** Initial outlay $= \text{downPayment} + \text{homePrice} \cdot \text{buyingClosing}\%$. Each year tracks amortized mortgage P&I, escalating property tax, insurance, HOA, maintenance, and US itemized tax savings ($\max(0, \text{interest}_y + \min(\text{propTax}_y, 10{,}000) - \text{standardDeduction}) \cdot \text{marginalTaxRate}$). Ending net wealth at year $y$ is $\text{homeValue}_y (1 - \text{sellingClosing}\%) - \text{loanBalance}_y$.
+  - **Renting:** Renter invests initial outlay minus upfront rent cost and refundable security deposit at `investmentReturnPercent`%/yr, and invests/withdraws the annual cash-flow difference $(\text{buyOutflow}_y - \text{rentOutflow}_y)$ each year. Ending net wealth at year $y$ is $\text{portfolio}_y + \text{securityDeposit}$.
+  - **Net Advantage of Buying (Year $y$):** $\text{buyerNetWealth}_y - \text{renterNetWealth}_y$. Positive values favor buying; negative values favor renting. Break-even year is the first year where $\text{netAdvantage} \ge 0$.
+- **Authoritative primary source(s):** CFPB Homeownership & Renting comparison principles; IRS Publication 936 (Home Mortgage Interest Deduction) and standard deduction rules.
+- **Worked examples:**
+  1. **Ordinary:** $\$500{,}000$ home, $20\%$ down, $7.125\%$ APR, 30 yr, $\$3{,}000$/mo rent, $3\%$ appreciation/inflation, $5\%$ investment return $\implies$ renting is ahead in Year 1–7, buying breaks even later as rent escalates and mortgage principal amortizes.
+  2. **Boundary (short hold, Year 1):** Buying closing ($2\%$) + selling closing ($7\%$) = $9\%$ transaction friction makes renting cheaper in Year 1.
+  3. **Invalid input:** `homePrice <= 0`, `monthlyRent <= 0`, or `downPaymentPercent >= 100` $\implies$ inline field-specific error.
 - **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
 - **Jurisdiction, effective date, dataset version:** N/A or model-versioned
 - **Required refresh cadence / event trigger:** On formula/source errata or scheduled review

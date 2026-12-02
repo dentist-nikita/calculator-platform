@@ -1,6 +1,6 @@
 # Grade Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Others](../README.md)  
 **Subsection:** [Everyday Utility](README.md)
 
@@ -10,7 +10,7 @@
 - **Display name:** Grade Calculator
 - **Primary category / parent navigation:** Others → Everyday Utility
 - **Code catalog ID:** `everyday-utility`
-- **Lifecycle status:** `draft`
+- **Lifecycle status:** `implemented-local`
 - **Risk tier:** A (deterministic definition — authoritative formula, independent fixtures, units/rounding review)
 - **Supported geography/language:** `en-US` initial target (confirm against decision `D-01` before launch)
 - **Canonical URL:** `/grade-calculator.html` (candidate)
@@ -31,35 +31,15 @@
 
 ## Inputs
 
-> **Reference observation (not final contract):** Fields below were observed on the reference page and must be confirmed against the approved formula and locale before implementation.
-
 | Field ID | Label/help | Required condition | Type/range | Unit/locale | Default | Validation/error | Privacy class |
 |---|---|---|---|---|---|---|---|
-| `d1` | Weight | Observed (confirm) | text | Confirm unit/locale | `Homework 1` | Inline error, no silent clamp | Local-only by default |
-| `s1` | Weight | Observed (confirm) | text | Confirm unit/locale | `90` | Inline error, no silent clamp | Local-only by default |
-| `l1` | Weight | Observed (confirm) | select (-, A+, A, A-, B+, B (+8 more)) | Confirm unit/locale | `A` | Inline error, no silent clamp | Local-only by default |
-| `w1` | -A+AA-B+BB-C+CC-D+DD-F | Observed (confirm) | text | Confirm unit/locale | `5` | Inline error, no silent clamp | Local-only by default |
-| `d2` | -A+AA-B+BB-C+CC-D+DD-F | Observed (confirm) | text | Confirm unit/locale | `Project` | Inline error, no silent clamp | Local-only by default |
-| `s2` | -A+AA-B+BB-C+CC-D+DD-F | Observed (confirm) | text | Confirm unit/locale | `B` | Inline error, no silent clamp | Local-only by default |
-| `l2` | -A+AA-B+BB-C+CC-D+DD-F | Observed (confirm) | select (-, A+, A, A-, B+, B (+8 more)) | Confirm unit/locale | `B` | Inline error, no silent clamp | Local-only by default |
-| `w2` | -A+AA-B+BB-C+CC-D+DD-F | Observed (confirm) | text | Confirm unit/locale | `20` | Inline error, no silent clamp | Local-only by default |
-| `d3` | -A+AA-B+BB-C+CC-D+DD-F | Observed (confirm) | text | Confirm unit/locale | `Midterm exam` | Inline error, no silent clamp | Local-only by default |
-| `s3` | -A+AA-B+BB-C+CC-D+DD-F | Observed (confirm) | text | Confirm unit/locale | `88` | Inline error, no silent clamp | Local-only by default |
-| `l3` | -A+AA-B+BB-C+CC-D+DD-F | Observed (confirm) | select (-, A+, A, A-, B+, B (+8 more)) | Confirm unit/locale | `B+` | Inline error, no silent clamp | Local-only by default |
-| `w3` | -A+AA-B+BB-C+CC-D+DD-F | Observed (confirm) | text | Confirm unit/locale | `20` | Inline error, no silent clamp | Local-only by default |
-| `d4` | -A+AA-B+BB-C+CC-D+DD-F | Observed (confirm) | text | Confirm unit/locale | Empty | Inline error, no silent clamp | Local-only by default |
-| `s4` | -A+AA-B+BB-C+CC-D+DD-F | Observed (confirm) | text | Confirm unit/locale | Empty | Inline error, no silent clamp | Local-only by default |
-| `l4` | -A+AA-B+BB-C+CC-D+DD-F | Observed (confirm) | select (-, A+, A, A-, B+, B (+8 more)) | Confirm unit/locale | `-` | Inline error, no silent clamp | Local-only by default |
-| `w4` | -A+AA-B+BB-C+CC-D+DD-F | Observed (confirm) | text | Confirm unit/locale | Empty | Inline error, no silent clamp | Local-only by default |
-| `d5` | -A+AA-B+BB-C+CC-D+DD-F | Observed (confirm) | text | Confirm unit/locale | Empty | Inline error, no silent clamp | Local-only by default |
-| `s5` | -A+AA-B+BB-C+CC-D+DD-F | Observed (confirm) | text | Confirm unit/locale | Empty | Inline error, no silent clamp | Local-only by default |
-| `l5` | -A+AA-B+BB-C+CC-D+DD-F | Observed (confirm) | select (-, A+, A, A-, B+, B (+8 more)) | Confirm unit/locale | `-` | Inline error, no silent clamp | Local-only by default |
-| `w5` | -A+AA-B+BB-C+CC-D+DD-F | Observed (confirm) | text | Confirm unit/locale | Empty | Inline error, no silent clamp | Local-only by default |
-| `d6` | -A+AA-B+BB-C+CC-D+DD-F | Observed (confirm) | text | Confirm unit/locale | Empty | Inline error, no silent clamp | Local-only by default |
-| `s6` | -A+AA-B+BB-C+CC-D+DD-F | Observed (confirm) | text | Confirm unit/locale | Empty | Inline error, no silent clamp | Local-only by default |
-| `l6` | -A+AA-B+BB-C+CC-D+DD-F | Observed (confirm) | select (-, A+, A, A-, B+, B (+8 more)) | Confirm unit/locale | `-` | Inline error, no silent clamp | Local-only by default |
-| `w6` | -A+AA-B+BB-C+CC-D+DD-F | Observed (confirm) | text | Confirm unit/locale | Empty | Inline error, no silent clamp | Local-only by default |
-| `d7` | -A+AA-B+BB-C+CC-D+DD-F | Observed (confirm) | text | Confirm unit/locale | Empty | Inline error, no silent clamp | Local-only by default |
+| `mode` | Calculation Mode | Required | `weighted` \| `final-needed` | `en-US` | `weighted` | Discriminated mode | Local-only |
+| `items[].name` | Assignment / Exam (optional) | Optional | string (max 32 chars) | `en-US` | `Homework`, `Project`, `Midterm` | Truncated/bounded at 32 chars | Local-only |
+| `items[].score` | Score (%) | Required in `weighted` | number (`0`–`200`) | percent | `92`, `85`, `88` | Inline error if non-numeric or outside `[0, 200]` | Local-only |
+| `items[].weight` | Weight (%) | Required in `weighted` | number (`0.01`–`100`) | percent | `20`, `30`, `25` | Inline error if outside `(0, 100]` | Local-only |
+| `currentGrade` | Current Grade (%) | Required in `final-needed` | number (`0`–`200`) | percent | `86` | Inline error if outside `[0, 200]` | Local-only |
+| `targetGrade` | Target Course Grade (%) | Required in `final-needed` | number (`0`–`200`) | percent | `90` | Inline error if outside `[0, 200]` | Local-only |
+| `finalWeight` | Final Exam Weight (%) | Required in `final-needed` | number (`0.01`–`100`) | percent | `30` | Inline error if outside `(0, 100]` | Local-only |
 
 - **Modes / solve-for options:** Define explicit modes before coding; do not mix incompatible models silently.
 - **Defaults and assumptions exposed to user:** Expose all assumed rates, constants, periods, or population defaults visibly.
@@ -70,8 +50,16 @@
 
 - **Formula/model family and named method:** Weighted grades/GPA, sizing lookup tables with region/brand metadata, tipping, WHS golf handicap, and sleep-cycle estimates.
 - **Reference headings / topics observed:** Final Grade Calculator; Brief history of different grading systems; An alternative to the letter grading system
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
+- **Derivation/specification:**
+  - **Weighted Course Grade:** $\text{Weighted Grade} = \frac{\sum (\text{Score}_i \times \text{Weight}_i)}{\sum \text{Weight}_i}$.
+  - **Final Grade Needed:** Given current grade $C$, target grade $T$, and final exam weight $w = \text{FinalWeight} / 100$:
+    $$\text{Final Needed} = \frac{T - C \times (1 - w)}{w}$$
+- **Authoritative primary source(s):** Standard weighted arithmetic mean and US percentage-to-letter grading scale.
+- **Worked examples:**
+  1. **Ordinary (Weighted):** Homework `92%` (weight `20%`), Project `85%` (weight `30%`), Midterm `88%` (weight `25%`) → Weighted sum = `1840 + 2550 + 2200 = 6590`; Total weight = `75%`; Weighted Average = `6590 / 75 = 87.87%` (`B+`).
+  2. **Final Grade Needed (Ordinary):** Current `86%`, Target `90%`, Final Weight `30%` ($w = 0.30$) → `(90 - 86 × 0.70) / 0.30 = (90 - 60.2) / 0.30 = 29.8 / 0.30 = 99.33%`.
+  3. **Boundary (Already Secured):** Current `95%`, Target `80%`, Final Weight `20%` → `(80 - 95 × 0.80) / 0.20 = 4 / 0.20 = 20.00%`.
+  4. **Error:** Weight `0` or `-5` or Final Weight `0` → rejected with inline error (no zero-division).
 - **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
 - **Jurisdiction, effective date, dataset version:** N/A or model-versioned
 - **Required refresh cadence / event trigger:** On formula/source errata or scheduled review

@@ -1,6 +1,6 @@
 # IP Subnet Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Others](../README.md)  
 **Subsection:** [Internet](README.md)
 
@@ -10,7 +10,7 @@
 - **Display name:** IP Subnet Calculator
 - **Primary category / parent navigation:** Others → Internet
 - **Code catalog ID:** `internet`
-- **Lifecycle status:** `draft`
+- **Lifecycle status:** `implemented-local`
 - **Risk tier:** A (deterministic definition — authoritative formula, independent fixtures, units/rounding review)
 - **Supported geography/language:** `en-US` initial target (confirm against decision `D-01` before launch)
 - **Canonical URL:** `/ip-subnet-calculator.html` (candidate)
@@ -31,15 +31,12 @@
 
 ## Inputs
 
-> **Reference observation (not final contract):** Fields below were observed on the reference page and must be confirmed against the approved formula and locale before implementation.
-
 | Field ID | Label/help | Required condition | Type/range | Unit/locale | Default | Validation/error | Privacy class |
 |---|---|---|---|---|---|---|---|
-| `cclass` | Any | Observed (confirm) | radio (mode/option selector) | Confirm unit/locale | `any` | Inline error, no silent clamp | Local-only by default |
-| `csubnet` | Subnet | Observed (confirm) | select | Confirm unit/locale | Empty | Inline error, no silent clamp | Local-only by default |
-| `cip` | IP Address | Observed (confirm) | text | Confirm unit/locale | `223.185.133.238` | Inline error, no silent clamp | Local-only by default |
-| `c6subnet` | Prefix Length: | Observed (confirm) | select (/1, /2, /3, /4, /5, /6 (+122 more)) | Confirm unit/locale | `/64` | Inline error, no silent clamp | Local-only by default |
-| `c6ip` | IP Address: | Observed (confirm) | text | Confirm unit/locale | `2001:db8:85a3::8a2e:370:7334` | Inline error, no silent clamp | Local-only by default |
+| `maskMode` | Mask Input Mode | Required | `cidr` \| `mask` | `en-US` | `cidr` | Discriminated mode | Local-only |
+| `ipAddress` | IPv4 Address | Required | dotted-quad IPv4 (`0.0.0.0`–`255.255.255.255`) | IPv4 | `192.168.1.42` | Inline error if invalid octets or format | Local-only |
+| `cidrPrefix` | CIDR Prefix | Required when `maskMode = cidr` | integer (`0`–`32`, with optional leading `/`) | bits | `24` | Inline error if non-integer or outside `[0, 32]` | Local-only |
+| `subnetMask` | Subnet Mask | Required when `maskMode = mask` | contiguous dotted-quad IPv4 mask | IPv4 | `255.255.255.0` | Inline error if non-contiguous or invalid IPv4 | Local-only |
 
 - **Modes / solve-for options:** Define explicit modes before coding; do not mix incompatible models silently.
 - **Defaults and assumptions exposed to user:** Expose all assumed rates, constants, periods, or population defaults visibly.
@@ -50,8 +47,20 @@
 
 - **Formula/model family and named method:** CIDR/network masks, data-size and transfer-rate arithmetic (bits vs bytes, SI vs IEC), bounded Base64/URL encoding, and browser CSPRNG password generation.
 - **Reference headings / topics observed:** IPv4 Subnet Calculator; IPv6 Subnet Calculator
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
+- **Derivation/specification:**
+  - Unsigned 32-bit bitwise arithmetic (`>>> 0`):
+    - $\text{Mask} = \text{prefix} === 0 ? 0 : (\text{0xFFFFFFFF} \ll (32 - \text{prefix})) \ggg 0$
+    - $\text{Wildcard} = (\sim \text{Mask}) \ggg 0$
+    - $\text{Network} = (\text{IP} \,\&\, \text{Mask}) \ggg 0$
+    - $\text{Broadcast} = (\text{Network} \,|\, \text{Wildcard}) \ggg 0$
+    - Total addresses $= 2^{32 - \text{prefix}}$.
+    - Usable hosts: `total - 2` for `/0`–`/30`; `2` for `/31` (RFC 3021 point-to-point); `1` for `/32` (host route).
+- **Authoritative primary source(s):** IETF RFC 4632 (CIDR), RFC 3021 (`/31` point-to-point links), RFC 1918 (private IPv4 ranges), RFC 791 (IPv4 classes).
+- **Worked examples:**
+  1. **Ordinary (`/24`):** `192.168.1.42/24` → Mask `255.255.255.0`, Wildcard `0.0.0.255`, Network `192.168.1.0`, Broadcast `192.168.1.255`, Usable `192.168.1.1 – 192.168.1.254` (`254` usable / `256` total), Class C, Private (RFC 1918).
+  2. **Boundary (`/31` RFC 3021):** `10.0.0.4/31` → Mask `255.255.255.254`, Network `10.0.0.4`, Broadcast `10.0.0.5`, Usable `10.0.0.4 – 10.0.0.5` (`2` usable / `2` total), Class A, Private (RFC 1918).
+  3. **Boundary (`/32` & `/0`):** `8.8.8.8/32` → `1` total / `1` usable (`8.8.8.8`), Public; `0.0.0.0/0` → `4,294,967,296` total / `4,294,967,294` usable.
+  4. **Error:** `192.168.1.256/24`, `192.168.1/24`, CIDR `/33`, or non-contiguous mask `255.0.255.0` → rejected with inline error.
 - **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
 - **Jurisdiction, effective date, dataset version:** N/A or model-versioned
 - **Required refresh cadence / event trigger:** On formula/source errata or scheduled review

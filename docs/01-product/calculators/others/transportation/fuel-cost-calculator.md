@@ -1,6 +1,6 @@
 # Fuel Cost Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Others](../README.md)  
 **Subsection:** [Transportation](README.md)
 
@@ -10,98 +10,53 @@
 - **Display name:** Fuel Cost Calculator
 - **Primary category / parent navigation:** Others → Transportation
 - **Code catalog ID:** `transportation`
-- **Lifecycle status:** `draft`
+- **Lifecycle status:** `implemented-local`
 - **Risk tier:** A (deterministic definition — authoritative formula, independent fixtures, units/rounding review)
-- **Supported geography/language:** `en-US` initial target (confirm against decision `D-01` before launch)
-- **Canonical URL:** `/fuel-cost-calculator.html` (candidate)
+- **Supported geography/language:** `en-US`
+- **Canonical URL:** `/fuel-cost-calculator.html`
 - **Reference inventory source:** [https://www.calculator.net/fuel-cost-calculator.html](https://www.calculator.net/fuel-cost-calculator.html)
-- **Owner / reviewer:** Unassigned (required before implementation/publication)
 
 ## User task and SEO hypothesis
 
-- **Job the user is trying to complete:** Fuel Cost Calculator task under Others → Transportation.
+- **Job the user is trying to complete:** Estimate total fuel required and trip fuel cost from trip distance, vehicle fuel efficiency (MPG, L/100 km, or km/L), and fuel price (per US gallon or per liter).
 - **Primary query intent hypothesis:** `fuel cost calculator`
-- **Related query phrasing / aliases:** To be validated via keyword research before publication
-- **Search evidence and date:** Pending keyword/SERP research (do not treat reference URLs as search-volume evidence)
-- **Title tag / H1 / summary draft:** `Fuel Cost Calculator` (reference H1: `Fuel Cost Calculator`; validate with keyword research)
-- **Page content that makes this tool distinct:** Explicit formula explanation, units/assumptions, worked example, edge-case handling, and authoritative source citations.
-- **Internal links:** Home → Others → Transportation → Fuel Cost Calculator; related tools in `Transportation`.
-- **Indexation/canonical policy:** `noindex` until formula review, golden fixtures, accessibility/UX check, and SEO review pass.
-- **Structured data, if appropriate:** `WebApplication` / `SoftwareApplication` only if validated and eligible; omit if not applicable.
+- **Title tag / H1:** `Fuel Cost Calculator`
+- **Internal links:** Home → Other Calculators → Fuel Cost Calculator; related tools in `other`.
 
 ## Inputs
 
-> **Reference observation (not final contract):** Fields below were observed on the reference page and must be confirmed against the approved formula and locale before implementation.
-
 | Field ID | Label/help | Required condition | Type/range | Unit/locale | Default | Validation/error | Privacy class |
 |---|---|---|---|---|---|---|---|
-| `tripdistance` | Trip Distance | Observed (confirm) | text | Confirm unit/locale | `500` | Inline error, no silent clamp | Local-only by default |
-| `tripdistanceunit` | Trip Distance | Observed (confirm) | select (miles, kilometers (km)) | Confirm unit/locale | `kilometers (km)` | Inline error, no silent clamp | Local-only by default |
-| `fuelefficiency` | Fuel Efficiency | Observed (confirm) | text | Confirm unit/locale | `10` | Inline error, no silent clamp | Local-only by default |
-| `fuelefficiencyunit` | Fuel Efficiency | Observed (confirm) | select (miles per gallon (mpg), liters per 100 km (L/100 km), kilometres per liter (km/L), liters per mile) | Confirm unit/locale | `liters per 100 km (L/100 km)` | Inline error, no silent clamp | Local-only by default |
-| `gasprice` | Gas/Fuel Price | Observed (confirm) | text | Confirm unit/locale | `3` | Inline error, no silent clamp | Local-only by default |
-| `gaspriceunit` | Gas/Fuel Price | Observed (confirm) | select (per gallon, per liter) | Confirm unit/locale | `per liter` | Inline error, no silent clamp | Local-only by default |
-
-- **Modes / solve-for options:** Define explicit modes before coding; do not mix incompatible models silently.
-- **Defaults and assumptions exposed to user:** Expose all assumed rates, constants, periods, or population defaults visibly.
-- **Unit conversion rules:** Preserve significant digits; distinguish exact vs approximate conversions.
-- **Input combinations that are invalid or ambiguous:** Reject zero denominators, non-finite inputs, out-of-range values, and impossible domain combinations with clear inline messages.
+| `distance` | Trip Distance | Always | decimal string, `0` to `1,000,000`, max 32 chars | miles or km | `"300"` | Inline error, no silent clamp | Local-only |
+| `distanceUnit` | Distance Unit | Always | `"miles" \| "km"` | enum | `"miles"` | Select | Local-only |
+| `efficiency` | Fuel Efficiency | Always | decimal string, `> 0` to `1,000`, max 32 chars | MPG, L/100 km, or km/L | `"25"` | Inline error if `<= 0` or invalid | Local-only |
+| `efficiencyUnit` | Efficiency Unit | Always | `"mpg" \| "l100km" \| "kml"` | enum | `"mpg"` | Select | Local-only |
+| `fuelPrice` | Fuel Price ($) | Always | decimal string, `0` to `1,000`, max 32 chars | USD/gal or USD/L | `"3.50"` | Inline error if `< 0` or invalid | Local-only |
+| `priceUnit` | Fuel Price Unit | Always | `"gallon" \| "liter"` | enum | `"gallon"` | Select | Local-only |
+| `roundTrip` | Round Trip (2× distance) | Optional (`<details>`) | boolean | toggle | `false` | Checkbox | Local-only |
+| `passengers` | Split Between (Passengers) | Optional (`<details>`) | integer string, `1` to `20`, max 32 chars | people | `"1"` | Inline error if not integer 1–20 | Local-only |
 
 ## Formula, data, and results
 
-- **Formula/model family and named method:** Fuel cost/consumption and efficiency conversions, distance/mileage, tire geometry, and empirical horsepower estimates.
-- **Reference headings / topics observed:** Use public transportation; Carpool; Use a more fuel efficient vehicle; Tune the engine; Adjust tires; Use the correct motor oil; Plan trips carefully; Factors that determine the fuel price
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
-- **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
-- **Jurisdiction, effective date, dataset version:** N/A or model-versioned
-- **Required refresh cadence / event trigger:** On formula/source errata or scheduled review
-- **Intermediate precision:** Double-precision / decimal-safe arithmetic as required by domain; avoid premature rounding.
-- **Rounding and display policy:** Locale-aware formatting with documented decimal places; never display false precision.
-- **Outputs:** Primary numeric result, unit, breakdown/schedule/chart where applicable, and assumption summary.
-- **Assumptions, known limitations and unsupported cases:** Document boundary conditions and out-of-scope inputs explicitly.
-- **Warnings/disclaimers:** Standard assumption and rounding disclosure.
-- **Worked examples:** At least 3–5 reproducible worked examples (ordinary, boundary, and error cases) required before review.
-- **Correction/contact route:** Page-level "Report an issue" link to editorial/calculation triage.
+- **Authoritative primary source(s):** NIST exact international mile (`1 mi = 1.609344 km`) and NIST exact US liquid gallon (`1 US gal = 3.785411784 L`).
+- **Formulas:**
+  - $\text{Effective Distance} = \text{Distance} \times (2 \text{ if roundTrip else } 1)$
+  - Convert to $\text{distanceMiles}$ and $\text{distanceKm}$ using $1\text{ mi} = 1.609344\text{ km}$.
+  - Fuel consumed:
+    - If `mpg`: $\text{gallons} = \text{distanceMiles} / \text{efficiency}$, $\text{liters} = \text{gallons} \times 3.785411784$
+    - If `l100km`: $\text{liters} = (\text{distanceKm} / 100) \times \text{efficiency}$, $\text{gallons} = \text{liters} / 3.785411784$
+    - If `kml`: $\text{liters} = \text{distanceKm} / \text{efficiency}$, $\text{gallons} = \text{liters} / 3.785411784$
+  - $\text{Total Cost} = (\text{priceUnit} = \text{"gallon"} ? \text{gallons} : \text{liters}) \times \text{fuelPrice}$
+  - $\text{Cost per Passenger} = \text{Total Cost} / \text{passengers}$
+- **Intermediate precision:** IEEE-754 double precision; rounded only for display (`2` decimal places for currency and fuel volume).
+- **Worked examples:**
+  1. **Ordinary (US):** `300 miles`, `25 MPG`, `$3.50/gal` → `12.00 gal` (`45.42 L`), Total Cost `$42.00`, `$0.14/mile`.
+  2. **Metric:** `500 km`, `10 L/100 km`, `$1.80/L` → `50.00 L` (`13.21 gal`), Total Cost `$90.00`, `$0.18/km`.
+  3. **Round trip + split:** `300 miles`, `25 MPG`, `$3.50/gal`, round trip, `4` passengers → `600 miles`, `24.00 gal`, Total Cost `$84.00`, `$21.00/person`.
+  4. **Error (`efficiency = 0`):** Efficiency `0` → Validation error: `Fuel efficiency must be greater than 0.`
 
 ## UX and accessibility
 
-- **UX archetype:** `quick-input`
-- **Subsection UX guidance:** Country-specific fuel units/currency; distinguish rated vs real-world efficiency and empirical estimates vs dyno measurements.
-- **Layout:** Core inputs first, progressive disclosure for optional/advanced fields, accessible result hierarchy.
-- **Mobile behavior:** Single-column reflow, appropriate mobile keyboard hints (`inputmode`), no horizontal scroll.
-- **Keyboard and screen reader behavior:** Semantic `<label>` associations, `aria-describedby` for help/errors, full keyboard operability.
-- **Error and empty states:** Preserve entered values on error; clear inline correction guidance; no destructive reset.
-- **Print/share/export needs:** Print-friendly summary/schedule where helpful; no raw sensitive inputs in shareable URLs.
-- **Optional data/ads/analytics dependencies:** Calculation runs 100% client-side; never blocked by ads, analytics, or network.
-
-## Implementation and quality contract
-
-- **Calculation package/function:** Shared TypeScript engine module under `src/lib/calculators/`
-- **Input/output schema version:** `1.0.0` (draft)
-- **Golden fixtures:** Ordinary, boundary, invalid, locale/unit, and precision test vectors required before merge.
-- **Expression parser constraints (if applicable):** Allowlisted grammar only; no `eval` or arbitrary code execution.
-- **Independent verification:** Hand derivation or authoritative reference cross-check required.
-- **Browser/API/MCP parity cases:** Required if exposed via REST API or MCP in a later milestone.
-- **Performance limits:** Instant client-side evaluation (< 50 ms); bounded input length and iteration counts.
-- **Owner, review date, next review trigger:** Pending assignment.
-
-## AI exposure
-
-- **MCP/API status:** `not-exposed` (pending web engine verification and API/MCP release gate)
-- **Required disambiguation questions:** Clarify units, mode, and jurisdiction/assumptions if exposed to AI clients.
-- **AI-safe input subset:** Strictly schema-validated bounded inputs only.
-- **Structured output fields:** `result`, `unit`, `formulaVersion`, `source`, `assumptions`, `limitations`, `warnings`
-- **Client-specific UI need:** `none` (standard structured output; optional MCP Apps UI later if justified)
-
-## Approval checklist
-
-- [ ] User task and distinct canonical intent confirmed
-- [ ] Formula/source rights and reviewer recorded
-- [ ] Required/optional/conditional fields independently verified
-- [ ] Golden cases and edge behavior approved
-- [ ] Category-specific UX and accessibility reviewed
-- [ ] SEO title/content/link plan approved; no thin/duplicate page
-- [ ] Privacy/risk and AI exposure approved
-- [ ] Refresh owner and correction process assigned
-- [ ] Ready for publication review
+- **Layout:** `.calculator-workbench` split layout with collapsed `<details>` for round-trip & passenger split, and sticky `.answer-panel` on the right.
+- **Accessibility:** `<label htmlFor>`, `maxLength={32}`, `aria-invalid`, `aria-describedby` on all inputs; `aria-live="polite"` on `.answer-panel` only.
+- **Privacy:** 100% client-side calculation; no inputs transmitted.

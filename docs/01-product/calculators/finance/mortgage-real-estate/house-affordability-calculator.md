@@ -1,6 +1,6 @@
 # House Affordability Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Finance](../README.md)  
 **Subsection:** [Mortgage and Real Estate](README.md)
 
@@ -70,8 +70,20 @@
 
 - **Formula/model family and named method:** Time value of money, amortization, APR/fee normalization, cash-flow comparison, affordability and rental-property scenarios.
 - **Reference headings / topics observed:** House Affordability Calculator; House affordability based on fixed, monthly budgets; Front-End Ratio; Back-End Ratio; Conventional Loans and the 28/36 Rule; FHA Loans; VA Loans; Custom Debt-to-Income Ratios
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
+- **Derivation/specification:**
+  - **Modes:** `income` (Income & DTI-based) and `budget` (Fixed Monthly Budget-based).
+  - **DTI Presets (`income` mode):** `conventional` (28% front-end / 36% back-end), `fha` (31% / 43%), `va` (41% / 41%), `custom` (user-specified DTI %).
+  - **Max monthly housing budget ($B_{\max}$):**
+    - `income` mode: $B_{\max} = \max(0, \min(\text{grossMonthlyIncome} \cdot r_{\text{front}}, \text{grossMonthlyIncome} \cdot r_{\text{back}} - \text{monthlyDebt}))$.
+    - `budget` mode: $B_{\max} = \text{monthlyBudget}$.
+  - **Home Price ($P$) closed-form solution:** Let $c$ be the monthly P&I factor per dollar of loan ($c = r(1+r)^n / ((1+r)^n - 1)$ for $r > 0$, or $1/n$ for $r = 0$), $f_{\text{fixed}}$ be dollar-denominated monthly taxes/insurance/HOA, and $p_{\text{prop}}$ be the monthly rate per dollar of home price for percentage-based taxes/insurance/HOA.
+    - Percent down payment ($d = \text{downPayment}/100$): $P = \max(0, (B_{\max} - f_{\text{fixed}}) / ((1 - d)c + p_{\text{prop}}))$.
+    - Fixed dollar down payment ($D$): $P = \max(0, (B_{\max} - f_{\text{fixed}} + D \cdot c) / (c + p_{\text{prop}}))$ when $P > D$, else $P = (B_{\max} - f_{\text{fixed}}) / p_{\text{prop}}$.
+- **Authoritative primary source(s):** Fannie Mae Selling Guide (28/36 & DTI), HUD/FHA Handbook 4000.1 (31/43), VA Pamphlet 26-7 (41% DTI), CFPB mortgage payment formula.
+- **Worked examples:**
+  1. **Ordinary (`income`):** $\$120{,}000$/yr, 30 yr, $7.125\%$ APR, $\$0$ debt, $20\%$ down, $1.5\%$ property tax, $0.5\%$ insurance, Conventional (28/36) $\implies B_{\max} = \$2{,}800$, affordable home price $\$396{,}801.79$ (loan $\$317{,}441.43$).
+  2. **Boundary (`0%` APR, `budget` mode):** $\$2{,}500$/mo budget, 20 yr, $0\%$ APR, $\$50{,}000$ down, taxes/fees excluded $\implies$ loan $\$600{,}000$, home price $\$650{,}000$.
+  3. **Invalid input:** Down payment $\ge 100\%$ in `%` mode or `annualIncome <= 0` $\implies$ inline field-specific error.
 - **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
 - **Jurisdiction, effective date, dataset version:** N/A or model-versioned
 - **Required refresh cadence / event trigger:** On formula/source errata or scheduled review

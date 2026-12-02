@@ -1,6 +1,6 @@
 # Sales Tax Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Finance](../README.md)  
 **Subsection:** [Other](README.md)
 
@@ -46,9 +46,16 @@
 
 ## Formula, data, and results
 
-- **Formula/model family and named method:** Individual financial domains: amortization/discounting, exchange rates with source/timestamp, CPI adjustment, sales tax/VAT, debt payoff, depreciation, margin/markup, and budgeting.
-- **Reference headings / topics observed:** What is Sales Tax?; U.S. Sales Tax; U.S. History of Sales Tax; How to Deduct Sales Tax in the U.S.?; Value-Added Tax (VAT)
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
+- **Formula/model family and named method:** Standard ad valorem sales tax forward, reverse (gross-to-net), and implied tax rate calculations.
+- **Derivation/specification:**
+  - Mode `after-tax`: `taxAmount = beforeTaxPrice * (taxRate / 100)`, `afterTaxPrice = beforeTaxPrice + taxAmount`.
+  - Mode `before-tax`: `beforeTaxPrice = afterTaxPrice / (1 + taxRate / 100)`, `taxAmount = afterTaxPrice - beforeTaxPrice`.
+  - Mode `tax-rate` (requires `beforeTaxPrice > 0` and `afterTaxPrice >= beforeTaxPrice`): `taxAmount = afterTaxPrice - beforeTaxPrice`, `taxRatePercent = (taxAmount / beforeTaxPrice) * 100`.
+- **Bounds (`en-US`):** Prices `0..100,000,000` (`beforeTaxPrice > 0` in `tax-rate` mode), `taxRate` `0..100%`. Defaults: `beforeTaxPrice = "100"`, `taxRate = "6.5"`, `afterTaxPrice = "106.50"`.
+- **Worked examples:**
+  1. **After-Tax Price:** `$100.00` before tax at `6.5%` -> Tax `$6.50`, After-Tax Price `$106.50`.
+  2. **Before-Tax Price (Reverse):** `$106.50` after tax at `6.5%` -> Before-Tax Price `$100.00`, Tax `$6.50`.
+  3. **Tax Rate (Boundary / Invalid):** `$100.00` before tax and `$100.00` after tax -> `0.00%` tax rate. Invalid: `beforeTaxPrice = "0"` in `tax-rate` mode -> `{ ok: false, field: "beforeTaxPrice", error: "Before-tax price must be greater than 0 to solve for tax rate." }`.
 - **Authoritative primary source(s):** Pending source citation and license check.
 - **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
 - **Jurisdiction, effective date, dataset version:** N/A or model-versioned

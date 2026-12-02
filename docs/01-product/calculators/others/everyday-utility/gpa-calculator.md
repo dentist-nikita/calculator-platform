@@ -1,6 +1,6 @@
 # GPA Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Others](../README.md)  
 **Subsection:** [Everyday Utility](README.md)
 
@@ -10,7 +10,7 @@
 - **Display name:** GPA Calculator
 - **Primary category / parent navigation:** Others → Everyday Utility
 - **Code catalog ID:** `everyday-utility`
-- **Lifecycle status:** `draft`
+- **Lifecycle status:** `implemented-local`
 - **Risk tier:** A (deterministic definition — authoritative formula, independent fixtures, units/rounding review)
 - **Supported geography/language:** `en-US` initial target (confirm against decision `D-01` before launch)
 - **Canonical URL:** `/gpa-calculator.html` (candidate)
@@ -31,33 +31,13 @@
 
 ## Inputs
 
-> **Reference observation (not final contract):** Fields below were observed on the reference page and must be confirmed against the approved formula and locale before implementation.
-
 | Field ID | Label/help | Required condition | Type/range | Unit/locale | Default | Validation/error | Privacy class |
 |---|---|---|---|---|---|---|---|
-| `da1` | Grade | Observed (confirm) | text | Confirm unit/locale | `Math` | Inline error, no silent clamp | Local-only by default |
-| `ca1` | Grade | Observed (confirm) | text | Confirm unit/locale | `3` | Inline error, no silent clamp | Local-only by default |
-| `la1` | Grade | Observed (confirm) | select (-, A+, A, A-, B+, B (+10 more)) | Confirm unit/locale | `A` | Inline error, no silent clamp | Local-only by default |
-| `sa1` | Grade | Observed (confirm) | text | Confirm unit/locale | Empty | Inline error, no silent clamp | Local-only by default |
-| `da2` | -A+AA-B+BB-C+CC-D+DD-FPNP | Observed (confirm) | text | Confirm unit/locale | `English` | Inline error, no silent clamp | Local-only by default |
-| `ca2` | -A+AA-B+BB-C+CC-D+DD-FPNP | Observed (confirm) | text | Confirm unit/locale | `3` | Inline error, no silent clamp | Local-only by default |
-| `la2` | -A+AA-B+BB-C+CC-D+DD-FPNP | Observed (confirm) | select (-, A+, A, A-, B+, B (+10 more)) | Confirm unit/locale | `B+` | Inline error, no silent clamp | Local-only by default |
-| `sa2` | -A+AA-B+BB-C+CC-D+DD-FPNP | Observed (confirm) | text | Confirm unit/locale | Empty | Inline error, no silent clamp | Local-only by default |
-| `da3` | -A+AA-B+BB-C+CC-D+DD-FPNP | Observed (confirm) | text | Confirm unit/locale | `History` | Inline error, no silent clamp | Local-only by default |
-| `ca3` | -A+AA-B+BB-C+CC-D+DD-FPNP | Observed (confirm) | text | Confirm unit/locale | `2` | Inline error, no silent clamp | Local-only by default |
-| `la3` | -A+AA-B+BB-C+CC-D+DD-FPNP | Observed (confirm) | select (-, A+, A, A-, B+, B (+10 more)) | Confirm unit/locale | `A-` | Inline error, no silent clamp | Local-only by default |
-| `sa3` | -A+AA-B+BB-C+CC-D+DD-FPNP | Observed (confirm) | text | Confirm unit/locale | Empty | Inline error, no silent clamp | Local-only by default |
-| `da4` | -A+AA-B+BB-C+CC-D+DD-FPNP | Observed (confirm) | text | Confirm unit/locale | Empty | Inline error, no silent clamp | Local-only by default |
-| `ca4` | -A+AA-B+BB-C+CC-D+DD-FPNP | Observed (confirm) | text | Confirm unit/locale | Empty | Inline error, no silent clamp | Local-only by default |
-| `la4` | -A+AA-B+BB-C+CC-D+DD-FPNP | Observed (confirm) | select (-, A+, A, A-, B+, B (+10 more)) | Confirm unit/locale | `-` | Inline error, no silent clamp | Local-only by default |
-| `sa4` | -A+AA-B+BB-C+CC-D+DD-FPNP | Observed (confirm) | text | Confirm unit/locale | Empty | Inline error, no silent clamp | Local-only by default |
-| `da5` | -A+AA-B+BB-C+CC-D+DD-FPNP | Observed (confirm) | text | Confirm unit/locale | Empty | Inline error, no silent clamp | Local-only by default |
-| `ca5` | -A+AA-B+BB-C+CC-D+DD-FPNP | Observed (confirm) | text | Confirm unit/locale | Empty | Inline error, no silent clamp | Local-only by default |
-| `la5` | -A+AA-B+BB-C+CC-D+DD-FPNP | Observed (confirm) | select (-, A+, A, A-, B+, B (+10 more)) | Confirm unit/locale | `-` | Inline error, no silent clamp | Local-only by default |
-| `sa5` | -A+AA-B+BB-C+CC-D+DD-FPNP | Observed (confirm) | text | Confirm unit/locale | Empty | Inline error, no silent clamp | Local-only by default |
-| `pgpa` | Prior Semester's GPA | Observed (confirm) | text | Confirm unit/locale | Empty | Inline error, no silent clamp | Local-only by default |
-| `pcredit` | Credits Completed | Observed (confirm) | text | Confirm unit/locale | Empty | Inline error, no silent clamp | Local-only by default |
-| `format` | Letter | Observed (confirm) | radio (mode/option selector) | Confirm unit/locale | `l` | Inline error, no silent clamp | Local-only by default |
+| `courses[].name` | Course Name (optional) | Optional | string (max 32 chars) | `en-US` | `Math`, `English`, `History`, `Science` | Truncated/bounded at 32 chars | Local-only |
+| `courses[].credits` | Credits | Required per active row | number (`0.5`–`30`) | credit hours | `3`, `3`, `2`, `4` | Inline error if non-numeric or outside `(0, 30]` | Local-only |
+| `courses[].grade` | Letter Grade | Required per active row | select (`A+`, `A`, `A-`, `B+`, `B`, `B-`, `C+`, `C`, `C-`, `D+`, `D`, `D-`, `F`, `P`, `NP`) | US 4.0 scale | `A`, `B+`, `A-`, `B` | Inline error if unrecognized grade | Local-only |
+| `priorGpa` | Prior Cumulative GPA | Optional (required if `priorCredits > 0`) | number (`0.00`–`4.00`) | 4.0 scale | Empty | Inline error if outside `[0, 4]` or missing when prior credits entered | Local-only |
+| `priorCredits` | Prior Completed Credits | Optional (required if `priorGpa` entered) | number (`0`–`400`) | credit hours | Empty | Inline error if outside `[0, 400]` or missing when prior GPA entered | Local-only |
 
 - **Modes / solve-for options:** Define explicit modes before coding; do not mix incompatible models silently.
 - **Defaults and assumptions exposed to user:** Expose all assumed rates, constants, periods, or population defaults visibly.
@@ -68,8 +48,17 @@
 
 - **Formula/model family and named method:** Weighted grades/GPA, sizing lookup tables with region/brand metadata, tipping, WHS golf handicap, and sleep-cycle estimates.
 - **Reference headings / topics observed:** GPA Planning Calculator; Letter grade and the numerical equivalents used for this calculator; Guidelines for raising GPA; Actively attending classes:; Planning:
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
+- **Derivation/specification:**
+  - Standard US 4.0 letter-grade point mapping: `A+ = 4.0`, `A = 4.0`, `A- = 3.7`, `B+ = 3.3`, `B = 3.0`, `B- = 2.7`, `C+ = 2.3`, `C = 2.0`, `C- = 1.7`, `D+ = 1.3`, `D = 1.0`, `D- = 0.7`, `F = 0.0`. `P` (Pass) and `NP` (No Pass) are excluded from GPA graded credits.
+  - $\text{Term Quality Points} = \sum (\text{Credits}_i \times \text{GradePoints}_i)$ for graded courses.
+  - $\text{Term GPA} = \frac{\text{Term Quality Points}}{\text{Term Graded Credits}}$.
+  - $\text{Cumulative GPA} = \frac{(\text{Prior GPA} \times \text{Prior Credits}) + \text{Term Quality Points}}{\text{Prior Credits} + \text{Term Graded Credits}}$.
+- **Authoritative primary source(s):** Standard US Higher Education 4.0 Grading Scale (College Board / AACRAO transcript standards).
+- **Worked examples:**
+  1. **Ordinary:** Math (3 cr, `A` = 4.0), English (3 cr, `B+` = 3.3), History (2 cr, `A-` = 3.7) → Quality points = `12.0 + 9.9 + 7.4 = 29.3`; Term Credits = `8`; Term GPA = `29.3 / 8 = 3.6625` → `3.66`.
+  2. **Cumulative with Prior GPA (Boundary):** Prior GPA `3.50` over `30` credits (`105.0` points) + above term (`29.3` points, `8` credits) → Cumulative GPA = `134.3 / 38 = 3.5342...` → `3.53`.
+  3. **Pass/No-Pass + F Boundary:** Course 1 (3 cr, `P`), Course 2 (3 cr, `F` = 0.0) → Graded credits = `3`, Quality points = `0.0`, Term GPA = `0.00`.
+  4. **Error:** Credits `0` or `-2` or all courses `P`/`NP` with no prior credits → rejected with inline error (no zero-division).
 - **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
 - **Jurisdiction, effective date, dataset version:** N/A or model-versioned
 - **Required refresh cadence / event trigger:** On formula/source errata or scheduled review

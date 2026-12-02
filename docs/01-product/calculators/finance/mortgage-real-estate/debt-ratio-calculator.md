@@ -1,6 +1,6 @@
 # Debt-to-Income Ratio Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Finance](../README.md)  
 **Subsection:** [Mortgage and Real Estate](README.md)
 
@@ -70,8 +70,18 @@
 
 - **Formula/model family and named method:** Time value of money, amortization, APR/fee normalization, cash-flow comparison, affordability and rental-property scenarios.
 - **Reference headings / topics observed:** What is a Debt-to-Income Ratio?; House Affordability; Financial Health; How to Lower Debt-to-Income Ratio
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
+- **Derivation/specification:**
+  - Normalize every income and debt line item to monthly equivalents (`year` inputs divided by 12; `month` inputs used directly).
+  - $\text{Total Monthly Income} = \text{Salary} + \text{Pension} + \text{Investment} + \text{Other Income}$ (must be $> 0$).
+  - $\text{Monthly Housing Debt} = \text{Rent} + \text{Mortgage} + \text{Property Tax} + \text{HOA} + \text{Homeowners Insurance}$.
+  - $\text{Monthly Other Debt} = \text{Credit Cards} + \text{Student Loans} + \text{Auto Loans} + \text{Other Loans}$.
+  - $\text{Back-End DTI (\%)} = \frac{\text{Monthly Housing Debt} + \text{Monthly Other Debt}}{\text{Total Monthly Income}} \times 100$.
+  - $\text{Front-End DTI (\%)} = \frac{\text{Monthly Housing Debt}}{\text{Total Monthly Income}} \times 100$.
+- **Authoritative primary source(s):** Consumer Financial Protection Bureau (CFPB) Debt-to-Income ratio definition; Fannie Mae / Freddie Mac underwriting guidelines (36% / 43% / 50% thresholds).
+- **Worked examples:**
+  1. **Ordinary:** $\$60{,}000$/yr salary ($\$5{,}000$/mo), $\$1{,}200$/mo rent, $\$200$/mo credit cards, $\$250$/mo auto loan $\implies$ Front-End DTI $24.0\%$, Back-End DTI $33.0\%$ (`Good`).
+  2. **Boundary (`$0` debt):** $\$60{,}000$/yr salary, $\$0$ housing and $\$0$ other debt $\implies$ Front-End DTI $0.0\%$, Back-End DTI $0.0\%$.
+  3. **Invalid input:** Total monthly income $= \$0$ $\implies$ inline error on `salary` ("Total monthly income must be greater than $0.").
 - **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
 - **Jurisdiction, effective date, dataset version:** N/A or model-versioned
 - **Required refresh cadence / event trigger:** On formula/source errata or scheduled review

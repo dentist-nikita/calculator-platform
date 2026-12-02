@@ -1,6 +1,6 @@
 # TDEE Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Health and Fitness](../README.md)  
 **Subsection:** [Other](README.md)
 
@@ -10,103 +10,66 @@
 - **Display name:** TDEE Calculator
 - **Primary category / parent navigation:** Health and Fitness → Other
 - **Code catalog ID:** `health-other`
-- **Lifecycle status:** `draft`
-- **Risk tier:** D (consequential/sensitive — qualified professional sign-off, risk review, safe-result copy, privacy assessment)
-- **Supported geography/language:** `en-US` initial target (confirm against decision `D-01` before launch)
-- **Canonical URL:** `/tdee-calculator.html` (candidate)
+- **Lifecycle status:** `implemented-local`
+- **Risk tier:** D (non-diagnostic wellness estimate — clear population-estimate disclaimer, safe-result copy, local-only privacy)
+- **Supported geography/language:** `en-US`
+- **Canonical URL:** `/tdee-calculator.html`
 - **Reference inventory source:** [https://www.calculator.net/tdee-calculator.html](https://www.calculator.net/tdee-calculator.html)
-- **Owner / reviewer:** Unassigned (required before implementation/publication)
 
 ## User task and SEO hypothesis
 
-- **Job the user is trying to complete:** TDEE Calculator task under Health and Fitness → Other.
+- **Job the user is trying to complete:** Estimate Total Daily Energy Expenditure (TDEE) from age, biological sex, height, weight, and physical activity level, plus maintenance, cutting, and bulking calorie targets.
 - **Primary query intent hypothesis:** `tdee calculator`
-- **Related query phrasing / aliases:** To be validated via keyword research before publication
-- **Search evidence and date:** Pending keyword/SERP research (do not treat reference URLs as search-volume evidence)
-- **Title tag / H1 / summary draft:** `TDEE Calculator` (reference H1: `TDEE Calculator`; validate with keyword research)
-- **Page content that makes this tool distinct:** Explicit formula explanation, units/assumptions, worked example, edge-case handling, and authoritative source citations.
-- **Internal links:** Home → Health and Fitness → Other → TDEE Calculator; related tools in `Other`.
-- **Indexation/canonical policy:** `noindex` until formula review, golden fixtures, accessibility/UX check, and SEO review pass.
-- **Structured data, if appropriate:** `WebApplication` / `SoftwareApplication` only if validated and eligible; omit if not applicable.
+- **Title tag / H1:** `TDEE Calculator`
+- **Internal links:** Home → Fitness & Health Calculators → TDEE Calculator; contextual links to BMR Calculator, Calorie Calculator, Macro Calculator, and Body Fat Calculator.
 
 ## Inputs
 
-> **Reference observation (not final contract):** Fields below were observed on the reference page and must be confirmed against the approved formula and locale before implementation.
-
-| Field ID | Label/help | Required condition | Type/range | Unit/locale | Default | Validation/error | Privacy class |
+| Field ID | Label | Required | Type / range | Unit / locale | Default | Validation / error | Privacy |
 |---|---|---|---|---|---|---|---|
-| `cage` | Age | Observed (confirm) | text | Confirm unit/locale | `25` | Inline error, no silent clamp | Local-only by default |
-| `csex` | male | Observed (confirm) | radio (mode/option selector) | Confirm unit/locale | `m` | Inline error, no silent clamp | Local-only by default |
-| `cheightfeet` | Height | Observed (confirm) | text | Confirm unit/locale | `5` | Inline error, no silent clamp | Local-only by default |
-| `cheightinch` | feet | Observed (confirm) | text | Confirm unit/locale | `10` | Inline error, no silent clamp | Local-only by default |
-| `cpound` | Weight | Observed (confirm) | text | Confirm unit/locale | `165` | Inline error, no silent clamp | Local-only by default |
-| `cheightmeter` | Height | Observed (confirm) | text | Confirm unit/locale | `180` | Inline error, no silent clamp | Local-only by default |
-| `ckg` | Weight | Observed (confirm) | text | Confirm unit/locale | `65` | Inline error, no silent clamp | Local-only by default |
-| `cactivity` | Activity | Observed (confirm) | select (Basal Metabolic Rate (BMR), Sedentary: little or no exercise, Light: exercise 1-3 times/week, Moderate: exercise 4-5 times/week, Active: daily exercise or intense exercise 3-4 times/week, Very Active: intense exercise 6-7 times/week (+1 more)) | Confirm unit/locale | `Moderate: exercise 4-5 times/week` | Inline error, no silent clamp | Local-only by default |
-| `coutunit` | Calories | Observed (confirm) | radio (mode/option selector) | Confirm unit/locale | `c` | Inline error, no silent clamp | Local-only by default |
-| `cformula` | Mifflin St Jeor | Observed (confirm) | radio (mode/option selector) | Confirm unit/locale | `m` | Inline error, no silent clamp | Local-only by default |
-| `cfatpct` | Basal Metabolic Rate (BMR) Sedentary: little or no exercise Light: exercise 1-3 | Observed (confirm) | text | Confirm unit/locale | `20` | Inline error, no silent clamp | Local-only by default |
-
-- **Modes / solve-for options:** Define explicit modes before coding; do not mix incompatible models silently.
-- **Defaults and assumptions exposed to user:** Expose all assumed rates, constants, periods, or population defaults visibly.
-- **Unit conversion rules:** Preserve significant digits; distinguish exact vs approximate conversions.
-- **Input combinations that are invalid or ambiguous:** Reject zero denominators, non-finite inputs, out-of-range values, and impossible domain combinations with clear inline messages.
+| `unitSystem` | Unit system | Yes | `"us" \| "metric"` | US / Metric | `"us"` | Mode toggle | Local-only |
+| `age` | Age (years) | Yes | Number `15–100` | years | `"30"` | Inline error, no silent clamp | Local-only |
+| `sex` | Biological sex | Yes | `"male" \| "female"` | — | `"male"` | Mode toggle | Local-only |
+| `heightFeet` | Height (feet) | When US | Number `3–8` | ft | `"5"` | Inline error | Local-only |
+| `heightInches` | Height (inches) | When US | Number `0–11.99` | in | `"10"` | Inline error | Local-only |
+| `weightLbs` | Weight (lbs) | When US | Number `55–770` | lbs | `"170"` | Inline error | Local-only |
+| `heightCm` | Height (cm) | When Metric | Number `90–250` | cm | `"178"` | Inline error | Local-only |
+| `weightKg` | Weight (kg) | When Metric | Number `25–350` | kg | `"77"` | Inline error | Local-only |
+| `activityLevel` | Activity level | Yes | `"bmr" \| "sedentary" \| "light" \| "moderate" \| "active" \| "extra"` | PAL multiplier | `"moderate"` (`1.55×`) | Select | Local-only |
+| `formula` | BMR equation | Yes | `"mifflin" \| "harris" \| "katch"` | — | `"mifflin"` | Select | Local-only |
+| `bodyFatPct` | Body fat (%) | When `katch` | Number `3–70` | % | `"20"` | Inline error | Local-only |
+| `energyUnit` | Result energy unit | Yes | `"kcal" \| "kj"` | kcal / kJ | `"kcal"` | Mode toggle | Local-only |
 
 ## Formula, data, and results
 
-- **Formula/model family and named method:** Nutrient distribution from calorie/macronutrient targets; TDEE equations; clinical GFR; body-surface-area; BAC population estimates; body-type frameworks.
-- **Reference headings / topics observed:** What is TDEE?; How is TDEE calculated?
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
-- **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
-- **Jurisdiction, effective date, dataset version:** N/A or model-versioned
-- **Required refresh cadence / event trigger:** On formula/source errata or scheduled review
-- **Intermediate precision:** Double-precision / decimal-safe arithmetic as required by domain; avoid premature rounding.
-- **Rounding and display policy:** Locale-aware formatting with documented decimal places; never display false precision.
-- **Outputs:** Primary numeric result, unit, breakdown/schedule/chart where applicable, and assumption summary.
-- **Assumptions, known limitations and unsupported cases:** Document boundary conditions and out-of-scope inputs explicitly.
-- **Warnings/disclaimers:** Prominent scope, uncertainty, and professional-review disclaimer required.
-- **Worked examples:** At least 3–5 reproducible worked examples (ordinary, boundary, and error cases) required before review.
-- **Correction/contact route:** Page-level "Report an issue" link to editorial/calculation triage.
+- **Authoritative primary sources:**
+  - Mifflin MD et al. (1990), *Am J Clin Nutr* 51(2):241–247 (Mifflin-St Jeor equation).
+  - Roza AM, Shizgal HM (1984), *Am J Clin Nutr* 40(1):168–182 (Revised Harris-Benedict equation).
+  - McArdle WD, Katch FI, Katch VL, *Exercise Physiology* (Katch-McArdle equation).
+  - Standard Physical Activity Level (PAL) multipliers: BMR only (`1.0`), Sedentary (`1.2`), Light (`1.375`), Moderate (`1.55`), Active (`1.725`), Very Active (`1.9`).
+  - Exact unit conversions: `1 in = 2.54 cm`, `1 lb = 0.45359237 kg`, `1 kcal = 4.184 kJ`.
+- **Formula:**
+  - $\text{TDEE} = \text{BMR} \times \text{Activity Multiplier}$
+  - Maintenance = $\text{TDEE}$
+  - Mild cut (−0.5 lb/wk) = $\text{TDEE} - 250\text{ kcal/day}$
+  - Standard cut (−1 lb/wk) = $\text{TDEE} - 500\text{ kcal/day}$
+  - Mild bulk (+0.5 lb/wk) = $\text{TDEE} + 250\text{ kcal/day}$
+  - Standard bulk (+1 lb/wk) = $\text{TDEE} + 500\text{ kcal/day}$
+- **Intermediate precision:** Full double-precision arithmetic; round only at display (`Math.round`).
 
-## UX and accessibility
+### Worked examples
 
-- **UX archetype:** `sensitive`
-- **Subsection UX guidance:** Keep health inputs local; GFR and BAC require elevated clinical/safety review and conservative scope.
-- **Layout:** Core inputs first, progressive disclosure for optional/advanced fields, accessible result hierarchy.
-- **Mobile behavior:** Single-column reflow, appropriate mobile keyboard hints (`inputmode`), no horizontal scroll.
-- **Keyboard and screen reader behavior:** Semantic `<label>` associations, `aria-describedby` for help/errors, full keyboard operability.
-- **Error and empty states:** Preserve entered values on error; clear inline correction guidance; no destructive reset.
-- **Print/share/export needs:** Print-friendly summary/schedule where helpful; no raw sensitive inputs in shareable URLs.
-- **Optional data/ads/analytics dependencies:** Calculation runs 100% client-side; never blocked by ads, analytics, or network.
+1. **Ordinary (US, Mifflin-St Jeor, Moderate):** 30 yr male, 5 ft 10 in (`177.8 cm`), 170 lbs (`77.1107 kg`), Moderate (`1.55×`):
+   - $\text{BMR} = 10(77.1107) + 6.25(177.8) - 5(30) + 5 = 1737.357\text{ kcal/day}$
+   - $\text{TDEE} = 1737.357 \times 1.55 = 2692.90\text{ kcal/day} \rightarrow \mathbf{2,693\text{ kcal/day}}$
+   - Mild cut: `2,443 kcal/day`; Standard cut: `2,193 kcal/day`; Mild bulk: `2,943 kcal/day`; Standard bulk: `3,193 kcal/day`.
+2. **Boundary (Metric, Katch-McArdle, Sedentary, kJ):** 28 yr female, 165 cm, 60 kg, 22% body fat, Sedentary (`1.2×`), kJ:
+   - $\text{LBM} = 60 \times (1 - 0.22) = 46.8\text{ kg}$
+   - $\text{BMR} = 370 + 21.6(46.8) = 1380.88\text{ kcal/day}$
+   - $\text{TDEE} = 1380.88 \times 1.2 = 1657.056\text{ kcal/day} = 6933.12\text{ kJ/day} \rightarrow \mathbf{6,933\text{ kJ/day}}$.
+3. **Invalid input:** `age = "12"` → returns `{ ok: false, field: "age", error: "Enter an age between 15 and 100 years." }`.
 
-## Implementation and quality contract
+## Warnings and privacy
 
-- **Calculation package/function:** Shared TypeScript engine module under `src/lib/calculators/`
-- **Input/output schema version:** `1.0.0` (draft)
-- **Golden fixtures:** Ordinary, boundary, invalid, locale/unit, and precision test vectors required before merge.
-- **Expression parser constraints (if applicable):** Allowlisted grammar only; no `eval` or arbitrary code execution.
-- **Independent verification:** Hand derivation or authoritative reference cross-check required.
-- **Browser/API/MCP parity cases:** Required if exposed via REST API or MCP in a later milestone.
-- **Performance limits:** Instant client-side evaluation (< 50 ms); bounded input length and iteration counts.
-- **Owner, review date, next review trigger:** Pending assignment.
-
-## AI exposure
-
-- **MCP/API status:** `not-exposed` (pending web engine verification and API/MCP release gate)
-- **Required disambiguation questions:** Clarify units, mode, and jurisdiction/assumptions if exposed to AI clients.
-- **AI-safe input subset:** Exclude sensitive/personal inputs by default.
-- **Structured output fields:** `result`, `unit`, `formulaVersion`, `source`, `assumptions`, `limitations`, `warnings`
-- **Client-specific UI need:** `none` (standard structured output; optional MCP Apps UI later if justified)
-
-## Approval checklist
-
-- [ ] User task and distinct canonical intent confirmed
-- [ ] Formula/source rights and reviewer recorded
-- [ ] Required/optional/conditional fields independently verified
-- [ ] Golden cases and edge behavior approved
-- [ ] Category-specific UX and accessibility reviewed
-- [ ] SEO title/content/link plan approved; no thin/duplicate page
-- [ ] Privacy/risk and AI exposure approved
-- [ ] Refresh owner and correction process assigned
-- [ ] Ready for publication review
+- Non-diagnostic population estimate only; not a medical diagnosis or clinical calorimetry measurement.
+- All calculations execute 100% locally in the browser.

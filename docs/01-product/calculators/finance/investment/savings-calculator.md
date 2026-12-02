@@ -1,6 +1,6 @@
 # Savings Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Finance](../README.md)  
 **Subsection:** [Investment](README.md)
 
@@ -52,9 +52,20 @@
 
 ## Formula, data, and results
 
-- **Formula/model family and named method:** Simple/compound interest; periodic cash-flow future and present values; annualized return; ROI; IRR/NPV; bond and fund assumptions.
-- **Reference headings / topics observed:** Results; Accumulation Schedule; Savings Accounts; Money Market Accounts; Contributions; Saving Too Much?
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
+- **Formula/model family and named method:** Compound interest with growing annual/monthly deposits, Effective Annual Yield (APY, 12 CFR Part 1030), annual interest tax drag, and inflation-adjusted purchasing power.
+- **Derivation/specification:**
+  - `EAR = nominalToEffectiveAnnualRate(interestRate / 100, compoundingFrequency)`, `r_m = (1 + EAR)^(1/12) - 1`.
+  - For each year `y = 1..years`:
+    - `annualDeposit_y = annualContribution * (1 + annualIncreaseRate / 100)^(y - 1)`
+    - `monthlyDeposit_y = monthlyContribution * (1 + monthlyIncreaseRate / 100)^(y - 1)`
+    - Simulate 12 months (end-of-month `monthlyDeposit_y`, end-of-year `annualDeposit_y`).
+    - Apply annual tax drag on gross interest earned: `tax_y = grossInterest_y * (taxRate / 100)`; `balance -= tax_y`.
+    - Real purchasing power: `realBalance_y = balance / (1 + inflationRate / 100)^y`.
+- **Bounds (`en-US`):** `initialDeposit` `0..100,000,000` (default `20000`), `annualContribution` `0..100,000,000` (default `5000`), `monthlyContribution` `0..100,000,000` (default `0`), `interestRate` `0..100%` (default `3`), `compoundingFrequency` (`annually` default), `years` integer `0..100` (default `10`), `taxRate` `0..99.99%` (default `0`), `inflationRate` `0..50%` (default `0`), `annualIncreaseRate` `0..50%` (default `0`), `monthlyIncreaseRate` `0..50%` (default `0`).
+- **Worked examples:**
+  1. **Ordinary:** `$20,000` initial, `$5,000/yr`, `$0/mo`, `3%` annually, `10` years, `0%` tax, `0%` inflation -> Ending Balance `$84,202.27` (`$70,000.00` total deposits, `$14,202.27` net interest).
+  2. **Boundary (tax + inflation):** Same inputs with `22%` tax and `2.5%` inflation -> Net Ending Balance `$79,957.93`, Real Purchasing Power `$62,462.99`.
+  3. **Invalid:** `taxRate = "100"` -> `{ ok: false, field: "taxRate", error: "Tax rate must be between 0 and 99.99." }`.
 - **Authoritative primary source(s):** Pending source citation and license check.
 - **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
 - **Jurisdiction, effective date, dataset version:** N/A or model-versioned

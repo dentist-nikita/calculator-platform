@@ -1,6 +1,6 @@
 # Password Generator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Others](../README.md)  
 **Subsection:** [Internet](README.md)
 
@@ -10,7 +10,7 @@
 - **Display name:** Password Generator
 - **Primary category / parent navigation:** Others → Internet
 - **Code catalog ID:** `internet`
-- **Lifecycle status:** `draft`
+- **Lifecycle status:** `implemented-local`
 - **Risk tier:** A (deterministic definition — authoritative formula, independent fixtures, units/rounding review)
 - **Supported geography/language:** `en-US` initial target (confirm against decision `D-01` before launch)
 - **Canonical URL:** `/password-generator.html` (candidate)
@@ -31,19 +31,14 @@
 
 ## Inputs
 
-> **Reference observation (not final contract):** Fields below were observed on the reference page and must be confirmed against the approved formula and locale before implementation.
-
 | Field ID | Label/help | Required condition | Type/range | Unit/locale | Default | Validation/error | Privacy class |
 |---|---|---|---|---|---|---|---|
-| `lennumber` | Password Length: | Observed (confirm) | number | Confirm unit/locale | `10` | Inline error, no silent clamp | Local-only by default |
-| `lenrange` | Password Length: | Observed (confirm) | range | Confirm unit/locale | `10` | Inline error, no silent clamp | Local-only by default |
-| `ilower` | Include Lower Case (a-z) | Observed (confirm) | checkbox | Confirm unit/locale | `1` | Inline error, no silent clamp | Local-only by default |
-| `iupper` | Include Upper Case (A-Z) | Observed (confirm) | checkbox | Confirm unit/locale | `1` | Inline error, no silent clamp | Local-only by default |
-| `inumber` | Include Numbers (0-9) | Observed (confirm) | checkbox | Confirm unit/locale | `1` | Inline error, no silent clamp | Local-only by default |
-| `isymbol` | Include Symbols (!"#$%&'()*+,-./:;<=>?@[\]^_`{/}~) | Observed (confirm) | checkbox | Confirm unit/locale | `1` | Inline error, no silent clamp | Local-only by default |
-| `iexclude` | Exclude Ambiguous Characters (iIl1L/ o0O `'-_":;.,) | Observed (confirm) | checkbox | Confirm unit/locale | `1` | Inline error, no silent clamp | Local-only by default |
-| `iexcludeb` | Exclude Brackets (<>()[]{}) | Observed (confirm) | checkbox | Confirm unit/locale | `1` | Inline error, no silent clamp | Local-only by default |
-| `iunique` | No Repeated Characters | Observed (confirm) | checkbox | Confirm unit/locale | `1` | Inline error, no silent clamp | Local-only by default |
+| `length` | Password Length | Required | integer (`6`–`64`) | characters | `16` | Inline error if non-integer or outside `[6, 64]` | Local-only |
+| `includeUppercase` | Uppercase (A–Z) | At least 1 set required | boolean | ASCII | `true` | Inline error if all character sets unchecked | Local-only |
+| `includeLowercase` | Lowercase (a–z) | At least 1 set required | boolean | ASCII | `true` | Inline error if all character sets unchecked | Local-only |
+| `includeNumbers` | Digits (0–9) | At least 1 set required | boolean | ASCII | `true` | Inline error if all character sets unchecked | Local-only |
+| `includeSymbols` | Symbols (`!@#$%^&*()-_=+[]{};:,.<>?/|~`) | At least 1 set required | boolean | ASCII | `true` | Inline error if all character sets unchecked | Local-only |
+| `excludeAmbiguous` | Exclude Ambiguous (`iIl1Lo0O`) | Optional | boolean | ASCII | `false` | Inline error if resulting pool is empty | Local-only |
 
 - **Modes / solve-for options:** Define explicit modes before coding; do not mix incompatible models silently.
 - **Defaults and assumptions exposed to user:** Expose all assumed rates, constants, periods, or population defaults visibly.
@@ -54,8 +49,14 @@
 
 - **Formula/model family and named method:** CIDR/network masks, data-size and transfer-rate arithmetic (bits vs bytes, SI vs IEC), bounded Base64/URL encoding, and browser CSPRNG password generation.
 - **Reference headings / topics observed:** Password strength; How to create a secure password; How to protect your password
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
+- **Derivation/specification:**
+  - Uses browser `crypto.getRandomValues(new Uint32Array(1))` with **unbiased rejection sampling**: for active character pool size $N$, $\text{limit} = \lfloor 2^{32} / N \rfloor \times N$. Any drawn 32-bit unsigned integer $\ge \text{limit}$ is discarded and redrawn, eliminating modulo bias.
+  - Entropy (bits): $H = L \times \log_2(N)$ where $L$ is password length and $N$ is active pool size.
+- **Authoritative primary source(s):** W3C Web Cryptography API (`Crypto.getRandomValues`) and NIST SP 800-63B Digital Identity Guidelines.
+- **Worked examples:**
+  1. **Ordinary:** Length `16`, all 4 sets (`26 + 26 + 10 + 28 = 90` chars), exclude ambiguous `false` → Pool size `90`, Entropy = `16 × log2(90) ≈ 103.87` bits (`Very Strong`).
+  2. **Boundary (Minimum Length + Exclude Ambiguous):** Length `6`, Uppercase + Lowercase + Digits (`62 - 8 = 54` chars) → Pool size `54`, Entropy = `6 × log2(54) ≈ 34.53` bits (`Weak`).
+  3. **Error:** Length `5` or `65`, or all character sets unchecked → rejected with inline error.
 - **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
 - **Jurisdiction, effective date, dataset version:** N/A or model-versioned
 - **Required refresh cadence / event trigger:** On formula/source errata or scheduled review
