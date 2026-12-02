@@ -1,6 +1,6 @@
 # VA Mortgage Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Finance](../README.md)  
 **Subsection:** [Mortgage and Real Estate](README.md)
 
@@ -35,26 +35,19 @@
 
 | Field ID | Label/help | Required condition | Type/range | Unit/locale | Default | Validation/error | Privacy class |
 |---|---|---|---|---|---|---|---|
-| `chouseprice` | Home Price | Observed (confirm) | text | Confirm unit/locale | `500000` | Inline error, no silent clamp | Local-only by default |
-| `cdownpayment` | Down Payment | Observed (confirm) | text | Confirm unit/locale | `0` | Inline error, no silent clamp | Local-only by default |
-| `cdownpaymentunit` | Down Payment | Observed (confirm) | select (%, $) | Confirm unit/locale | `%` | Inline error, no silent clamp | Local-only by default |
-| `cloanterm` | Loan Term | Observed (confirm) | text | Confirm unit/locale | `30` | Inline error, no silent clamp | Local-only by default |
-| `cinterestrate` | Interest Rate | Observed (confirm) | text | Confirm unit/locale | `7.125` | Inline error, no silent clamp | Local-only by default |
-| `vaeligibility` | Active/Veteran | Observed (confirm) | radio (mode/option selector) | Confirm unit/locale | `v` | Inline error, no silent clamp | Local-only by default |
-| `valoanbefore` | Yes | Observed (confirm) | radio (mode/option selector) | Confirm unit/locale | `y` | Inline error, no silent clamp | Local-only by default |
-| `disabled` | Yes | Observed (confirm) | radio (mode/option selector) | Confirm unit/locale | `y` | Inline error, no silent clamp | Local-only by default |
-| `fundingfeeoption` | Financed Into Loan | Observed (confirm) | radio (mode/option selector) | Confirm unit/locale | `f` | Inline error, no silent clamp | Local-only by default |
-| `cpropertytaxes` | Property Taxes | Observed (confirm) | text | Confirm unit/locale | `1.2` | Inline error, no silent clamp | Local-only by default |
-| `cpropertytaxesunit` | Property Taxes | Observed (confirm) | select (%, $) | Confirm unit/locale | `%` | Inline error, no silent clamp | Local-only by default |
-| `chomeins` | Home Insurance | Observed (confirm) | text | Confirm unit/locale | `2500` | Inline error, no silent clamp | Local-only by default |
-| `choa` | HOA Fee | Observed (confirm) | text | Confirm unit/locale | `0` | Inline error, no silent clamp | Local-only by default |
-| `cothercost` | Other Costs | Observed (confirm) | text | Confirm unit/locale | `5000` | Inline error, no silent clamp | Local-only by default |
-| `cstartmonth` | Start Date | Observed (confirm) | select (Jan, Feb, Mar, Apr, May, Jun (+6 more)) | Confirm unit/locale | `Dec` | Inline error, no silent clamp | Local-only by default |
-| `cstartyear` | Start Date | Observed (confirm) | text | Confirm unit/locale | `2026` | Inline error, no silent clamp | Local-only by default |
-| `cpropertytaxesincrease` | Property Taxes Increase | Observed (confirm) | text | Confirm unit/locale | `0` | Inline error, no silent clamp | Local-only by default |
-| `chomeinsincrease` | Home Insurance Increase | Observed (confirm) | text | Confirm unit/locale | `0` | Inline error, no silent clamp | Local-only by default |
-| `choainsincrease` | HOA Fee Increase | Observed (confirm) | text | Confirm unit/locale | `0` | Inline error, no silent clamp | Local-only by default |
-| `cothercostincrease` | Other Costs Increase | Observed (confirm) | text | Confirm unit/locale | `0` | Inline error, no silent clamp | Local-only by default |
+| `homePrice` | Home Price | Required | decimal `(0, 100000000]` | USD (`en-US`) | `500000` | Inline error, no silent clamp | Local-only by default |
+| `downPayment` | Down Payment | Required | decimal `[0, 100)` (`%`) or `[0, homePrice)` (`$`) | `%` or USD | `0` | Inline error, no silent clamp | Local-only by default |
+| `downPaymentUnit` | Down Payment Unit | Required | enum (`percent`, `amount`) | — | `percent` | Inline error, no silent clamp | Local-only by default |
+| `loanTermYears` | Loan Term | Required | integer `[1, 50]` | years | `30` | Inline error, no silent clamp | Local-only by default |
+| `interestRate` | Interest Rate (APR) | Required | decimal `[0, 100]` | `%` | `6.5` | Inline error, no silent clamp | Local-only by default |
+| `firstTimeUse` | VA Loan Use | Required | enum (`first`, `subsequent`) | — | `first` | Inline error, no silent clamp | Local-only by default |
+| `fundingFeeExempt` | VA Funding Fee Exempt | Required | enum (`no`, `yes`) | — | `no` | Inline error, no silent clamp | Local-only by default |
+| `fundingFeeOption` | Funding Fee Payment | Required | enum (`financed`, `upfront`) | — | `financed` | Inline error, no silent clamp | Local-only by default |
+| `propertyTax` | Property Taxes (Annual) | Optional | decimal `[0, 25]` (`%`) or `[0, 10000000]` (`$`) | `%` or USD/yr | `1.2` | Inline error, no silent clamp | Local-only by default |
+| `propertyTaxUnit` | Property Tax Unit | Optional | enum (`percent`, `amount`) | — | `percent` | Inline error, no silent clamp | Local-only by default |
+| `homeInsurance` | Home Insurance (Annual) | Optional | decimal `[0, 1000000]` | USD/yr | `2400` | Inline error, no silent clamp | Local-only by default |
+| `hoaMonthly` | HOA Fee (Monthly) | Optional | decimal `[0, 100000]` | USD/mo | `0` | Inline error, no silent clamp | Local-only by default |
+| `otherCostsAnnual` | Other Annual Costs | Optional | decimal `[0, 1000000]` | USD/yr | `0` | Inline error, no silent clamp | Local-only by default |
 
 - **Modes / solve-for options:** Define explicit modes before coding; do not mix incompatible models silently.
 - **Defaults and assumptions exposed to user:** Expose all assumed rates, constants, periods, or population defaults visibly.
@@ -65,8 +58,19 @@
 
 - **Formula/model family and named method:** Time value of money, amortization, APR/fee normalization, cash-flow comparison, affordability and rental-property scenarios.
 - **Reference headings / topics observed:** Monthly Pay: $3,441.02; Amortization schedule; VA Funding Fee; Other Common Fees Paid at Closing; Pros and Cons of VA Loans; Prepayment; House Affordability
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
+- **Derivation/specification:**
+  1. `baseLoanAmount = homePrice - downPaymentAmount`.
+  2. VA Funding Fee Rate (purchase/construction, effective April 7, 2023): `0%` if exempt; otherwise for first-time use: `2.15%` (<5% down), `1.50%` (5% to <10% down), `1.25%` (>=10% down); for subsequent use: `3.30%` (<5% down), `1.50%` (5% to <10% down), `1.25%` (>=10% down).
+  3. `fundingFeeAmount = baseLoanAmount * (fundingFeeRate / 100)`.
+  4. `totalLoanAmount = fundingFeeOption === "financed" ? baseLoanAmount + fundingFeeAmount : baseLoanAmount`.
+  5. Monthly P&I: `M = L * (r * (1 + r)^n) / ((1 + r)^n - 1)` where `r = interestRate / 100 / 12`, `n = loanTermYears * 12` (or `L / n` when `r = 0`).
+  6. Total Monthly Payment = `M + monthlyPropertyTax + monthlyHomeInsurance + hoaMonthly + monthlyOtherCosts`.
+- **Authoritative primary source(s):** U.S. Department of Veterans Affairs (VA.gov) — VA Funding Fee and Loan Closing Costs; CFPB fixed-rate mortgage amortization.
+- **Worked examples (verified):**
+  1. **Ordinary:** `$500,000` home, `0%` down, `30` yr, `6.5%` APR, first-time use, non-exempt, financed, `1.2%` tax, `$2,400/yr` insurance → Funding fee `$10,750` (`2.15%`), total loan `$510,750`, Monthly P&I `$3,228.29`, Total monthly `$3,928.29`.
+  2. **Subsequent use with 10% down:** `$400,000` home, `10%` down (`$40,000`), `30` yr, `6%` APR, subsequent use, financed → Base loan `$360,000`, Funding fee `$4,500` (`1.25%`), total loan `$364,500`, Monthly P&I `$2,185.36`.
+  3. **Boundary (0% APR, exempt):** `$500,000` home, `0%` down, `30` yr, `0%` APR, exempt → Funding fee `$0`, Monthly P&I `$1,388.89`.
+  4. **Error:** `downPayment >= homePrice` → rejected with inline error.
 - **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
 - **Jurisdiction, effective date, dataset version:** Required (jurisdiction/date-dependent rules)
 - **Required refresh cadence / event trigger:** Annual / rule-change trigger with named owner

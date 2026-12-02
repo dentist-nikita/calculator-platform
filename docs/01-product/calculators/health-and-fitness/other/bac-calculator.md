@@ -1,6 +1,6 @@
 # BAC Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Health and Fitness](../README.md)  
 **Subsection:** [Other](README.md)
 
@@ -63,8 +63,16 @@
 
 - **Formula/model family and named method:** Nutrient distribution from calorie/macronutrient targets; TDEE equations; clinical GFR; body-surface-area; BAC population estimates; body-type frameworks.
 - **Reference headings / topics observed:** Alcohol and health; Effects by blood alcohol concentration
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
+- **Derivation/specification:**
+  - Widmark formula: `Peak BAC% = (Alcohol (g) / (Weight (g) × r)) × 100`, where `r = 0.68` (male) or `0.55` (female).
+  - US standard drink = `14 g` pure ethanol; `1 lb = 0.45359237 kg`.
+  - Estimated BAC% = `max(0, Peak BAC% − 0.015 × Hours Elapsed)` (`0–48` hours).
+  - Time to `0.00%` = `Estimated BAC% / 0.015` hours.
+- **Authoritative primary source(s):** Widmark EMP (1932); NIAAA US Standard Drink definition (`14 g`); NHTSA BAC reference.
+- **Worked examples:**
+  1. **Ordinary (Male US lbs):** `170 lbs`, `3` standard drinks (`42 g`), `2` hours → Peak `0.080%`, Current `0.050%`, `3.3 hrs` to `0.00%`.
+  2. **Boundary (Female kg, cleared):** `60 kg`, `14 g`, `5` hours → `0.000%`, `0.0 hrs` to `0.00%`.
+  3. **Error:** Body weight `20 lbs` → `{ ok: false, field: "bodyWeight", error: "Body weight (lbs) must be between 60 and 600." }`.
 - **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
 - **Jurisdiction, effective date, dataset version:** N/A or model-versioned
 - **Required refresh cadence / event trigger:** On formula/source errata or scheduled review

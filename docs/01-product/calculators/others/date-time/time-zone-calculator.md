@@ -1,6 +1,6 @@
 # Time Zone Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Others](../README.md)  
 **Subsection:** [Date and Time](README.md)
 
@@ -90,6 +90,24 @@
 - **AI-safe input subset:** Strictly schema-validated bounded inputs only.
 - **Structured output fields:** `result`, `unit`, `formulaVersion`, `source`, `assumptions`, `limitations`, `warnings`
 - **Client-specific UI need:** `none` (standard structured output; optional MCP Apps UI later if justified)
+
+## Locked Implementation Contract (en-US, v1.0.0)
+
+- **Authoritative Source:** IANA Time Zone Database (`tzdata`) via ECMAScript `Intl.DateTimeFormat` (ECMA-402) and ISO 8601 date/time standards.
+- **Inputs:**
+  - `date`: `YYYY-MM-DD` (year `1900`–`2100`, valid Gregorian calendar date, default `2026-06-15`)
+  - `time`: `HH:MM` or `HH:MM:SS` (24-hour clock `00:00`–`23:59`, default `09:00`)
+  - `fromZone`: IANA time zone ID from curated major-zone list (default `America/New_York`)
+  - `toZone`: IANA time zone ID from curated major-zone list (default `Europe/London`)
+- **Formula / Algorithm:**
+  1. Parse `(Y, M, D)` and `(h, m, s)` strictly; reject out-of-range or invalid calendar dates (e.g., `2026-02-30`).
+  2. Resolve wall-clock time in `fromZone` to exact UTC epoch milliseconds via two-pass fixed-point iteration using `Intl.DateTimeFormat` (`hourCycle: "h23"`).
+  3. Detect DST spring-forward gaps (non-existent local time) and fall-back ambiguous hours; surface clear DST status (`DST Active` vs `Standard Time` vs `No DST`) by comparing the instant's UTC offset against `min(Jan 1 offset, Jul 1 offset)`.
+  4. Format target time in `toZone`, compute UTC offsets (`UTC±HH:MM`), offset difference, day shift, and a 12-city world clock comparison table.
+- **Worked Examples:**
+  1. **Ordinary (Summer DST):** `2026-06-15 09:00` in `America/New_York` (`UTC-04:00`, EDT, DST Active) → `2026-06-15 14:00` in `Europe/London` (`UTC+01:00`, BST, DST Active), `+5 hours`, same day.
+  2. **Boundary (International Date Line / Half-Hour Zone):** `2026-01-15 22:00` in `America/Los_Angeles` (`UTC-08:00`, PST, Standard Time) → `2026-01-16 11:30` in `Asia/Kolkata` (`UTC+05:30`, IST, No DST), `+13 hours 30 minutes`, `+1 day (Next day)`.
+  3. **Invalid input:** `date = "2026-02-30"` → `{ ok: false, field: "date", error: "Enter a valid calendar date (YYYY-MM-DD)." }`.
 
 ## Approval checklist
 

@@ -1,6 +1,6 @@
 # Roth IRA Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Finance](../README.md)  
 **Subsection:** [Retirement](README.md)
 
@@ -35,13 +35,13 @@
 
 | Field ID | Label/help | Required condition | Type/range | Unit/locale | Default | Validation/error | Privacy class |
 |---|---|---|---|---|---|---|---|
-| `cstartingprinciple` | Current balance | Observed (confirm) | text | Confirm unit/locale | `30000` | Inline error, no silent clamp | Local-only by default |
-| `cannualaddition` | Annual contribution | Observed (confirm) | text | Confirm unit/locale | `7500` | Inline error, no silent clamp | Local-only by default |
-| `cmax` | Yes | Observed (confirm) | radio (mode/option selector) | Confirm unit/locale | `y` | Inline error, no silent clamp | Local-only by default |
-| `cinterestrate` | Expected rate of return | Observed (confirm) | text | Confirm unit/locale | `6` | Inline error, no silent clamp | Local-only by default |
-| `ccurrentage` | Current age | Observed (confirm) | text | Confirm unit/locale | `30` | Inline error, no silent clamp | Local-only by default |
-| `cretirementage` | Retirement age | Observed (confirm) | text | Confirm unit/locale | `65` | Inline error, no silent clamp | Local-only by default |
-| `ctaxtrate` | Marginal tax rate | Observed (confirm) | text | Confirm unit/locale | `25` | Inline error, no silent clamp | Local-only by default |
+| `currentBalance` | Current Roth IRA Balance | Required | decimal `[0, 100000000]` | USD (`en-US`) | `30000` | Inline error, no silent clamp | Local-only by default |
+| `annualContribution` | Annual Contribution | Required | decimal `[0, 100000]` | USD/yr | `7000` | Inline error, no silent clamp | Local-only by default |
+| `maximizeContribution` | Maximize IRS Annual Limit | Required | enum (`no`, `yes`) | — | `no` | Inline error, no silent clamp | Local-only by default |
+| `expectedReturn` | Expected Annual Return | Required | decimal `[0, 50]` | `%/yr` | `6.5` | Inline error, no silent clamp | Local-only by default |
+| `currentAge` | Current Age | Required | integer `[18, 99]` | years | `30` | Inline error, no silent clamp | Local-only by default |
+| `retirementAge` | Retirement Age | Required | integer `(currentAge, 100]` | years | `65` | Inline error, no silent clamp | Local-only by default |
+| `marginalTaxRate` | Marginal Tax Rate | Required | decimal `[0, 60]` | `%` | `22` | Inline error, no silent clamp | Local-only by default |
 
 - **Modes / solve-for options:** Define explicit modes before coding; do not mix incompatible models silently.
 - **Defaults and assumptions exposed to user:** Expose all assumed rates, constants, periods, or population defaults visibly.
@@ -52,8 +52,17 @@
 
 - **Formula/model family and named method:** Savings accumulation, withdrawals/depletion, annuity present/future value and dated benefit/tax rules.
 - **Reference headings / topics observed:** Result; Annual Schedule; Roth IRA Contributions; Roth IRA Distribution Details; Pros of Roth IRA; Cons of Roth IRA; Converting Traditional IRAs into Roth IRAs
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
+- **Derivation/specification:**
+  1. Each year `y` from `0` to `retirementAge - currentAge - 1` (`age = currentAge + y`):
+     - `contrib = maximizeContribution === "yes" ? (age >= 50 ? 8600 : 7500) : annualContribution` (2026 IRS limit $7,500 + $1,100 catch-up; 2025 limit $7,000 + $1,000).
+     - Roth IRA (tax-free): `rothBalance = rothBalance * (1 + r) + contrib`.
+     - Taxable comparison account: `taxableReturn = r * (1 - marginalTaxRate / 100)`, `taxableBalance = taxableBalance * (1 + taxableReturn) + contrib`.
+  2. `taxSavingsAdvantage = rothEndingBalance - taxableEndingBalance`.
+- **Authoritative primary source(s):** IRS Publication 590-A & 590-B; IRS Notice 2024-80 (2025) & Notice 2025-67 (2026).
+- **Worked examples (verified):**
+  1. **Ordinary:** `$30,000` balance, `$7,000/yr`, `6.5%` return, age `30` to `65`, `22%` tax rate → Roth balance `$1,140,110.48` vs Taxable `$810,871.81`, tax savings `$329,238.67`.
+  2. **Boundary (0% return):** `$10,000` balance, `$5,000/yr`, `0%` return, `10` years → Roth `$60,000.00`, Taxable `$60,000.00`, tax advantage `$0.00`.
+  3. **Error:** `retirementAge <= currentAge` → rejected with inline error.
 - **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
 - **Jurisdiction, effective date, dataset version:** Required (jurisdiction/date-dependent rules)
 - **Required refresh cadence / event trigger:** Annual / rule-change trigger with named owner

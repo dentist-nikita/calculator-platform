@@ -1,6 +1,6 @@
 # Income Tax Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Finance](../README.md)  
 **Subsection:** [Tax and Salary](README.md)
 
@@ -67,8 +67,18 @@
 
 - **Formula/model family and named method:** Progressive tax brackets, payroll calculations and take-home pay using dated jurisdictional rules.
 - **Reference headings / topics observed:** Taxable Income; Other Taxable Income; Exemptions; Tax Deductions; Standard vs. Itemized Deductions; Tax Credits; Income; Children
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
+- **Derivation/specification:**
+  - `AGI = max(0, grossIncome - preTaxDeductions)`
+  - `appliedDeduction = deductionMode === "itemized" ? itemizedDeductions : standardDeduction(taxYear, filingStatus)`
+  - `taxableIncome = max(0, AGI - appliedDeduction)`
+  - Progressive bracket sum across 10%, 12%, 22%, 24%, 32%, 35%, 37% brackets, minus `taxCredits` (floored at $0).
+  - `refundOrOwed = taxWithheld - estimatedTax`
+- **Authoritative primary source(s):** IRS Rev. Proc. 2024-40 (Tax Year 2025) and IRS Rev. Proc. 2025-32 (Tax Year 2026).
+- **Worked examples:**
+  1. **Ordinary (2026 Single):** $85,000 gross, $5,000 pre-tax, standard deduction ($16,100) → $63,900 taxable → $8,770.00 tax (22% marginal, 10.32% effective).
+  2. **Married Filing Jointly with Credits (2025):** $150,000 gross, $10,000 pre-tax, standard deduction ($30,000), $2,000 credits → $110,000 taxable → $12,028.00 tax.
+  3. **Boundary ($0 taxable):** $15,000 gross, $20,000 itemized deduction → $0 taxable, $0 tax, 0% marginal.
+  4. **Error:** Pre-tax deductions > gross income or negative numbers → inline validation error.
 - **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
 - **Jurisdiction, effective date, dataset version:** Required (jurisdiction/date-dependent rules)
 - **Required refresh cadence / event trigger:** Annual / rule-change trigger with named owner

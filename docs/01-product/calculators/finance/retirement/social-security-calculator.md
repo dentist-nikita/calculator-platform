@@ -1,6 +1,6 @@
 # Social Security Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Finance](../README.md)  
 **Subsection:** [Retirement](README.md)
 
@@ -35,16 +35,11 @@
 
 | Field ID | Label/help | Required condition | Type/range | Unit/locale | Default | Validation/error | Privacy class |
 |---|---|---|---|---|---|---|---|
-| `cbirthyear` | Your birth year | Observed (confirm) | text | Confirm unit/locale | `1970` | Inline error, no silent clamp | Local-only by default |
-| `clifeexpectancy` | Your life expectancy | Observed (confirm) | text | Confirm unit/locale | `83` | Inline error, no silent clamp | Local-only by default |
-| `creturn` | Your investment return | Observed (confirm) | text | Confirm unit/locale | `5` | Inline error, no silent clamp | Local-only by default |
-| `ccola` | Cost of living adjustment* | Observed (confirm) | text | Confirm unit/locale | `3` | Inline error, no silent clamp | Local-only by default |
-| `cretirementage1` | Retirement age | Observed (confirm) | text | Confirm unit/locale | `62` | Inline error, no silent clamp | Local-only by default |
-| `cmonthlyincome1` | Monthly payment | Observed (confirm) | text | Confirm unit/locale | `1600` | Inline error, no silent clamp | Local-only by default |
-| `cretirementage2` | Retirement age | Observed (confirm) | text | Confirm unit/locale | `70` | Inline error, no silent clamp | Local-only by default |
-| `cmonthlyincome2` | Monthly payment | Observed (confirm) | text | Confirm unit/locale | `2810` | Inline error, no silent clamp | Local-only by default |
-| `creturn` | Your investment return | Observed (confirm) | text | Confirm unit/locale | `5` | Inline error, no silent clamp | Local-only by default |
-| `ccola` | Cost of living adjustment* | Observed (confirm) | text | Confirm unit/locale | `3` | Inline error, no silent clamp | Local-only by default |
+| `fraMonthlyBenefit` | Monthly Benefit at FRA (Age 67) | Required | decimal `(0, 100000]` | USD/mo (`en-US`) | `2500` | Inline error, no silent clamp | Local-only by default |
+| `claimAge1` | Claiming Age A | Required | integer `[62, 70]` | years | `62` | Inline error, no silent clamp | Local-only by default |
+| `claimAge2` | Claiming Age B | Required | integer `[62, 70]` | years | `70` | Inline error, no silent clamp | Local-only by default |
+| `lifeExpectancy` | Life Expectancy | Required | integer `[max(claimAge1, claimAge2), 115]` | years | `85` | Inline error, no silent clamp | Local-only by default |
+| `colaRate` | Annual COLA | Optional | decimal `[0, 15]` | `%/yr` | `2.5` | Inline error, no silent clamp | Local-only by default |
 
 - **Modes / solve-for options:** Define explicit modes before coding; do not mix incompatible models silently.
 - **Defaults and assumptions exposed to user:** Expose all assumed rates, constants, periods, or population defaults visibly.
@@ -55,8 +50,16 @@
 
 - **Formula/model family and named method:** Savings accumulation, withdrawals/depletion, annuity present/future value and dated benefit/tax rules.
 - **Reference headings / topics observed:** Determine the ideal application age; Compare two application ages; Social Security in the U.S.; Cost-of-Living Adjustment; Social Security Tax; Social Security for Retirement; Social Security for the Disabled; Social Security for Spouses and Survivors
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
+- **Derivation/specification:**
+  1. Full Retirement Age (FRA) = `67` (for birth years 1960+).
+  2. Early claiming reduction (`claimAge < 67`, `m = (67 - claimAge) * 12` months early): `5/9%` per month for the first `36` months (`min(m, 36)`) plus `5/12%` per month beyond `36` (`max(0, m - 36)`). At age `62` (`60` months early): `20% + 10% = 30%` reduction → `70%` of FRA benefit.
+  3. Delayed retirement credit (`claimAge > 67`, `y = claimAge - 67` years delayed): `+8%` per year (`+2/3%` per month). At age `70`: `+24%` → `124%` of FRA benefit.
+  4. Cumulative lifetime benefits from `claimAge` through `lifeExpectancy` apply annual COLA compounding from age 62 (`(1 + colaRate / 100)^(age - 62)`).
+- **Authoritative primary source(s):** U.S. Social Security Administration (SSA.gov) — Early or Late Retirement Benefits & Delayed Retirement Credits.
+- **Worked examples (verified):**
+  1. **Ordinary (0% COLA):** `$2,500` FRA benefit, Age `62` (`$1,750/mo`) vs. Age `70` (`$3,100/mo`), life expectancy `85` → Age `62` cumulative (23 yrs) = `$483,000`; Age `70` cumulative (15 yrs) = `$558,000`; break-even at age `81`.
+  2. **FRA (Age 67):** Factor = `100%` → `$2,500/mo`.
+  3. **Error:** `claimAge1 = 61` (outside `62–70`) → rejected with inline error.
 - **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
 - **Jurisdiction, effective date, dataset version:** N/A or model-versioned
 - **Required refresh cadence / event trigger:** On formula/source errata or scheduled review

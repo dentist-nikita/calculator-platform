@@ -1,6 +1,6 @@
 # Stair Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Others](../README.md)  
 **Subsection:** [Housing/Building](README.md)
 
@@ -109,6 +109,30 @@
 - **AI-safe input subset:** Exclude sensitive/personal inputs by default.
 - **Structured output fields:** `result`, `unit`, `formulaVersion`, `source`, `assumptions`, `limitations`, `warnings`
 - **Client-specific UI need:** `none` (standard structured output; optional MCP Apps UI later if justified)
+
+## Locked Implementation Contract (en-US, v1.0.0)
+
+- **Authoritative Source:** International Residential Code (IRC R311.7.5: max riser height `7.75` in, min tread depth `10` in) and NIST SP 811 (`1 in = 0.0254 m`, `1 ft = 12 in`).
+- **Inputs:**
+  - `stepMode`: `"auto"` (from target riser height) or `"manual"` (exact number of steps/risers)
+  - `totalRise` + `totalRiseUnit` (`in` | `ft` | `cm` | `m`), `> 0` and `<= 1200 in` (`100 ft`), default `108 in` (`9 ft`)
+  - `treadDepth` + `treadDepthUnit` (`in` | `ft` | `cm` | `m`), `> 0` and `<= 120 in`, default `10.5 in`
+  - `targetRiser` + `targetRiserUnit` (`in` | `ft` | `cm` | `m`, used in `auto` mode), `> 0` and `<= 36 in`, default `7.25 in`
+  - `numberOfSteps` (integer `1`–`100`, used in `manual` mode), default `15`
+  - `includeTopTread` (boolean, `false` = standard `N - 1` treads where top riser meets upper floor, `true` = `N` treads), default `false`
+- **Formulas:**
+  - `numberOfRisers = stepMode === "auto" ? Math.max(1, Math.round(totalRiseIn / targetRiserIn)) : parsedSteps`
+  - `actualRiserIn = totalRiseIn / numberOfRisers`
+  - `numberOfTreads = includeTopTread ? numberOfRisers : Math.max(0, numberOfRisers - 1)`
+  - `totalRunIn = numberOfTreads * treadDepthIn`
+  - `stringerLengthIn = Math.hypot(totalRiseIn, totalRunIn)`
+  - `stairAngleDeg = Math.atan2(actualRiserIn, treadDepthIn) * (180 / Math.PI)`
+  - `blondelSumIn = 2 * actualRiserIn + treadDepthIn` (comfort target `24`–`25` in)
+  - `ircRiserOk = actualRiserIn <= 7.75`, `ircTreadOk = treadDepthIn >= 10`
+- **Worked Examples:**
+  1. **Ordinary (9 ft floor-to-floor):** `totalRise = 108 in`, `targetRiser = 7.25 in`, `treadDepth = 10.5 in`, `includeTopTread = false` → `15` risers at `7.20 in`, `14` treads, `totalRun = 147.00 in` (`12.25 ft`), `stringerLength = 182.41 in` (`15.20 ft`), `angle = 34.44°`, IRC Pass (`7.20 <= 7.75`, `10.50 >= 10`).
+  2. **Boundary (Single-step / IRC fail):** `totalRise = 16 in`, `manual 2 steps`, `treadDepth = 9.5 in` → `2` risers at `8.00 in` (exceeds 7.75 in), `1` tread at `9.50 in` (below 10 in), `totalRun = 9.50 in`, `stringerLength = 18.61 in`, IRC Check.
+  3. **Invalid input:** `totalRise = "0"` → `{ ok: false, field: "totalRise", error: "Total rise must be greater than 0." }`.
 
 ## Approval checklist
 

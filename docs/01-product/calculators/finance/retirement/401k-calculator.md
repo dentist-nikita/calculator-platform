@@ -1,6 +1,6 @@
 # 401K Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Finance](../README.md)  
 **Subsection:** [Retirement](README.md)
 
@@ -35,27 +35,17 @@
 
 | Field ID | Label/help | Required condition | Type/range | Unit/locale | Default | Validation/error | Privacy class |
 |---|---|---|---|---|---|---|---|
-| `age` | Current age | Observed (confirm) | text | Confirm unit/locale | `30` | Inline error, no silent clamp | Local-only by default |
-| `income` | Current annual salary | Observed (confirm) | text | Confirm unit/locale | `75000` | Inline error, no silent clamp | Local-only by default |
-| `balance` | Current 401(k) balance | Observed (confirm) | text | Confirm unit/locale | `35000` | Inline error, no silent clamp | Local-only by default |
-| `contribution` | Contribution (% of salary) | Observed (confirm) | text | Confirm unit/locale | `10` | Inline error, no silent clamp | Local-only by default |
-| `ematch` | Employer match | Observed (confirm) | text | Confirm unit/locale | `50` | Inline error, no silent clamp | Local-only by default |
-| `ematchend` | Employer match limit | Observed (confirm) | text | Confirm unit/locale | `3` | Inline error, no silent clamp | Local-only by default |
-| `retirementage` | Expected retirement age | Observed (confirm) | text | Confirm unit/locale | `65` | Inline error, no silent clamp | Local-only by default |
-| `lifeexpectancy` | Life expectancy | Observed (confirm) | text | Confirm unit/locale | `85` | Inline error, no silent clamp | Local-only by default |
-| `incomeincrease` | Expected salary increase | Observed (confirm) | text | Confirm unit/locale | `3` | Inline error, no silent clamp | Local-only by default |
-| `rate` | Expected annual return | Observed (confirm) | text | Confirm unit/locale | `6` | Inline error, no silent clamp | Local-only by default |
-| `inflation` | Expected inflation rate | Observed (confirm) | text | Confirm unit/locale | `3` | Inline error, no silent clamp | Local-only by default |
-| `withdrawamt` | Early withdrawal amount | Observed (confirm) | text | Confirm unit/locale | `10000` | Inline error, no silent clamp | Local-only by default |
-| `fedtax` | Federal income tax rate | Observed (confirm) | text | Confirm unit/locale | `25` | Inline error, no silent clamp | Local-only by default |
-| `statetax` | State income tax rate | Observed (confirm) | text | Confirm unit/locale | `5` | Inline error, no silent clamp | Local-only by default |
-| `localtax` | Local/city income tax rate | Observed (confirm) | text | Confirm unit/locale | `0` | Inline error, no silent clamp | Local-only by default |
-| `isemployed` | Yes | Observed (confirm) | radio (mode/option selector) | Confirm unit/locale | `y` | Inline error, no silent clamp | Local-only by default |
-| `is55plus` | Yes | Observed (confirm) | radio (mode/option selector) | Confirm unit/locale | `y` | Inline error, no silent clamp | Local-only by default |
-| `isdisabled` | Yes | Observed (confirm) | radio (mode/option selector) | Confirm unit/locale | `y` | Inline error, no silent clamp | Local-only by default |
-| `isexempt` | Yes | Observed (confirm) | radio (mode/option selector) | Confirm unit/locale | `y` | Inline error, no silent clamp | Local-only by default |
-| `age` | Current age | Observed (confirm) | text | Confirm unit/locale | `30` | Inline error, no silent clamp | Local-only by default |
-| `income` | Current annual salary | Observed (confirm) | text | Confirm unit/locale | `75000` | Inline error, no silent clamp | Local-only by default |
+| `currentAge` | Current Age | Required | integer `[18, 99]` | years | `30` | Inline error, no silent clamp | Local-only by default |
+| `retirementAge` | Expected Retirement Age | Required | integer `(currentAge, 100]` | years | `65` | Inline error, no silent clamp | Local-only by default |
+| `annualSalary` | Current Annual Salary | Required | decimal `(0, 100000000]` | USD (`en-US`) | `75000` | Inline error, no silent clamp | Local-only by default |
+| `currentBalance` | Current 401(k) Balance | Required | decimal `[0, 100000000]` | USD | `35000` | Inline error, no silent clamp | Local-only by default |
+| `contributionPercent` | Employee Contribution | Required | decimal `[0, 100]` | `%` of salary | `10` | Inline error, no silent clamp | Local-only by default |
+| `employerMatchPercent` | Employer Match | Required | decimal `[0, 200]` | `%` of matched contribution | `50` | Inline error, no silent clamp | Local-only by default |
+| `employerMatchLimitPercent` | Employer Match Cap | Required | decimal `[0, 100]` | `%` of salary | `6` | Inline error, no silent clamp | Local-only by default |
+| `salaryGrowthRate` | Expected Salary Increase | Optional | decimal `[0, 30]` | `%/yr` | `3` | Inline error, no silent clamp | Local-only by default |
+| `annualReturnRate` | Expected Annual Return | Optional | decimal `[0, 50]` | `%/yr` | `6.5` | Inline error, no silent clamp | Local-only by default |
+| `inflationRate` | Expected Inflation Rate | Optional | decimal `[0, 30]` | `%/yr` | `2.5` | Inline error, no silent clamp | Local-only by default |
+| `enforceIrsLimit` | Apply IRS Deferral Limit | Optional | enum (`yes`, `no`) | — | `yes` | Inline error, no silent clamp | Local-only by default |
 
 - **Modes / solve-for options:** Define explicit modes before coding; do not mix incompatible models silently.
 - **Defaults and assumptions exposed to user:** Expose all assumed rates, constants, periods, or population defaults visibly.
@@ -66,8 +56,19 @@
 
 - **Formula/model family and named method:** Savings accumulation, withdrawals/depletion, annuity present/future value and dated benefit/tax rules.
 - **Reference headings / topics observed:** 401(k) Early Withdrawal Costs Calculator; Maximize Employer 401(k) Match Calculator; 401(k) Information; General Pros and Cons of a 401(k); A 401(k) is a Defined Contribution Plan; 401(k) Investments; Employer Match; Early Withdrawal
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
+- **Derivation/specification:**
+  1. For each year `y` from `0` to `retirementAge - currentAge - 1` (`age = currentAge + y`):
+     - `salary = annualSalary * (1 + salaryGrowthRate / 100)^y`
+     - `rawEmployee = salary * (contributionPercent / 100)`
+     - If `enforceIrsLimit === "yes"`, `employee = Math.min(rawEmployee, age >= 50 ? 24500 + 8000 : 24500)` (2026 IRS elective deferral limit $24,500 + $8,000 catch-up; 2025 reference: $23,500 + $7,500).
+     - `employer = Math.min(employee, salary * (employerMatchLimitPercent / 100)) * (employerMatchPercent / 100)`.
+     - Monthly compounding: `B = B * (1 + r / 12) + (employee + employer) / 12` for 12 months.
+  2. Purchasing power: `realBalance = endingBalance / (1 + inflationRate / 100)^years`.
+- **Authoritative primary source(s):** IRS Notice 2024-80 (2025 limits) & IRS Notice 2025-67 (2026 limits); IRS Publication 560.
+- **Worked examples (verified):**
+  1. **Ordinary:** Age `30` to `65`, `$75,000` salary, `$35,000` balance, `10%` employee, `50%` match up to `6%`, `3%` salary growth, `6.5%` return, `2.5%` inflation → Ending balance `~$1,945,000+` nominal (`~$820,000+` real).
+  2. **Boundary (0% return, 0% growth, 0% inflation):** `$0` balance, `$100,000` salary, `10%` employee, `0%` match, `10` years → Exact `$100,000.00`.
+  3. **Error:** `retirementAge <= currentAge` → rejected with inline error.
 - **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
 - **Jurisdiction, effective date, dataset version:** Required (jurisdiction/date-dependent rules)
 - **Required refresh cadence / event trigger:** Annual / rule-change trigger with named owner

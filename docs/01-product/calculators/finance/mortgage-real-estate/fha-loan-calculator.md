@@ -1,6 +1,6 @@
 # FHA Loan Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Finance](../README.md)  
 **Subsection:** [Mortgage and Real Estate](README.md)
 
@@ -70,8 +70,17 @@
 
 - **Formula/model family and named method:** Time value of money, amortization, APR/fee normalization, cash-flow comparison, affordability and rental-property scenarios.
 - **Reference headings / topics observed:** Monthly Pay: $3,309.64; Amortization schedule; Mortgage Insurance Premiums; 2026 FHA Annual MIP Rates; Pros and Cons of FHA Loans; Home Affordability; Prepayment; FHA 203K Loans
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
+- **Derivation/specification:**
+  - `baseLoanAmount = homePrice - downPaymentAmount` (requires `downPaymentPercent >= 3.5%`)
+  - `upfrontMipAmount = baseLoanAmount * (upfrontMipPercent / 100)`
+  - `totalLoanAmount = financeUpfrontMip ? baseLoanAmount + upfrontMipAmount : baseLoanAmount`
+  - Fixed-rate monthly P&I amortization on `totalLoanAmount`; `monthlyMip = (baseLoanAmount * (annualMipPercent / 100)) / 12` for 132 months if `LTV <= 90%` (Auto HUD rule) or full term otherwise.
+- **Authoritative primary source(s):** HUD Mortgagee Letter 2023-05 (1.75% UFMIP; 0.50%–0.55% annual MIP; 11-year vs. full-term duration).
+- **Worked examples:**
+  1. **Ordinary ($400,000, 3.5% down, 30 yr, 6.5% APR, 1.75% financed UFMIP, 0.55% MIP):** Base $386,000, UFMIP $6,755, Total Loan $392,755, P&I $2,482.48, MIP $176.92, Escrow $550.00 → $3,209.40/mo.
+  2. **10% down (LTV 90%):** Annual MIP drops off after 132 months (11 years).
+  3. **Boundary (0% APR, unfinanced UFMIP):** Total Loan $386,000, P&I $1,072.22/mo, $0 interest.
+  4. **Error:** Down payment < 3.5% or home price ≤ 0 → inline error.
 - **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
 - **Jurisdiction, effective date, dataset version:** Required (jurisdiction/date-dependent rules)
 - **Required refresh cadence / event trigger:** Annual / rule-change trigger with named owner

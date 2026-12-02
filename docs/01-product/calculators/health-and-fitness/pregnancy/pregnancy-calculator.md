@@ -1,6 +1,6 @@
 # Pregnancy Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Health and Fitness](../README.md)  
 **Subsection:** [Pregnancy](README.md)
 
@@ -50,8 +50,19 @@
 
 - **Formula/model family and named method:** Gestational date arithmetic from an explicitly selected reference date; cycle-length estimates; pregnancy weight-gain reference ranges.
 - **Reference headings / topics observed:** Pregnancy Term & Due Date; Pregnancy Detection; Pregnancy Management
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
+- **Derivation/specification:**
+  - Standard pregnancy duration = `280` days (`40w 0d`) from gestational Day 0 (`266` days from conception).
+  - **Due Date mode:** `Day 0 = Due Date − 280d`.
+  - **LMP mode:** `Day 0 = LMP + (Cycle Length − 28)` (`Cycle Length` integer `21–44`), `EDD = Day 0 + 280d`.
+  - **Conception mode:** `EDD = Conception Date + 266d`, `Day 0 = EDD − 280d`.
+  - **Ultrasound mode:** `Day 0 = Ultrasound Date − (weeks × 7 + days)` (`1–294` days), `EDD = Day 0 + 280d`.
+  - **IVF Transfer mode:** `EDD = Transfer Date + (266 − embryoAge)` (`embryoAge` ∈ `{3, 5}`), `Day 0 = EDD − 280d`.
+  - **Trimesters:** First (`< 14w`), Second (`14w 0d–27w 6d`), Third (`≥ 28w 0d`).
+- **Authoritative primary source(s):** ACOG Committee Opinion No. 700 (*Methods for Estimating the Due Date*).
+- **Worked examples:**
+  1. **Ordinary (LMP):** LMP `2026-01-01`, cycle `28` days, reference `2026-05-21` → EDD `2026-10-08`, `20w 0d`, Second Trimester.
+  2. **Boundary (32-day cycle):** LMP `2026-01-01`, cycle `32` days, reference `2026-05-21` → EDD `2026-10-12`, `19w 3d`.
+  3. **Error:** LMP `2026-02-30` → `{ ok: false, field: "lmpDate", error: "Enter a valid last menstrual period date (YYYY-MM-DD)." }`.
 - **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
 - **Jurisdiction, effective date, dataset version:** N/A or model-versioned
 - **Required refresh cadence / event trigger:** On formula/source errata or scheduled review

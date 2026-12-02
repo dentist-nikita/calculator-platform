@@ -1,6 +1,6 @@
 # GFR Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Health and Fitness](../README.md)  
 **Subsection:** [Other](README.md)
 
@@ -54,8 +54,15 @@
 
 - **Formula/model family and named method:** Nutrient distribution from calorie/macronutrient targets; TDEE equations; clinical GFR; body-surface-area; BAC population estimates; body-type frameworks.
 - **Reference headings / topics observed:** GFR Calculator for Adults; GFR Calculator for Children; What is Glomerular filtration rate (GFR)?; Population Mean Estimated GFR; Chronic Kidney Disease Stages; Measuring GFR
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
+- **Derivation/specification:**
+  - **CKD-EPI 2021 Creatinine (race-free):** `eGFR = 142 × min(SCr/κ, 1)^α × max(SCr/κ, 1)^(-1.200) × 0.9938^Age × [1.012 if female]`, where `κ = 0.7 (F) / 0.9 (M)`, `α = -0.241 (F) / -0.302 (M)`. `SCr` in `mg/dL` (`µmol/L ÷ 88.4`).
+  - **CKD-EPI 2021 Creatinine–Cystatin C (race-free):** `eGFR = 135 × min(SCr/κ, 1)^α × max(SCr/κ, 1)^(-0.544) × min(SCys/0.8, 1)^(-0.323) × max(SCys/0.8, 1)^(-0.778) × 0.9961^Age × [0.963 if female]`, where `α = -0.219 (F) / -0.144 (M)`.
+  - Adult age bounds: `18–120` years. KDIGO stages: `G1 (≥90)`, `G2 (60–89)`, `G3a (45–59)`, `G3b (30–44)`, `G4 (15–29)`, `G5 (<15)`.
+- **Authoritative primary source(s):** Inker LA et al., *NEJM* 2021 (CKD-EPI 2021 Race-Free Equations); NKF-ASN Task Force; KDIGO 2024.
+- **Worked examples:**
+  1. **Ordinary (Male mg/dL):** SCr `0.9 mg/dL`, Age `50`, Male → `eGFR = 104.05 mL/min/1.73 m²` (`G1`).
+  2. **Boundary (Female µmol/L):** SCr `120 µmol/L` (`1.3575 mg/dL`), Age `65`, Female → `eGFR = 43.33 mL/min/1.73 m²` (`G3b`).
+  3. **Error:** Age `12` → `{ ok: false, field: "age", error: "Age (years) must be between 18 and 120." }`.
 - **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
 - **Jurisdiction, effective date, dataset version:** N/A or model-versioned
 - **Required refresh cadence / event trigger:** On formula/source errata or scheduled review

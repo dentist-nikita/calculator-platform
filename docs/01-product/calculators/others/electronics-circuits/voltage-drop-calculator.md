@@ -1,6 +1,6 @@
 # Voltage Drop Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Others](../README.md)  
 **Subsection:** [Electronics/Circuits](README.md)
 
@@ -101,6 +101,29 @@
 - **AI-safe input subset:** Exclude sensitive/personal inputs by default.
 - **Structured output fields:** `result`, `unit`, `formulaVersion`, `source`, `assumptions`, `limitations`, `warnings`
 - **Client-specific UI need:** `none` (standard structured output; optional MCP Apps UI later if justified)
+
+## Locked Implementation Contract (en-US, v1.0.0)
+
+- **Authoritative Source:** NFPA 70 / National Electrical Code (NEC) Chapter 9 Table 8 (uncoated conductor DC resistance at 75°C in Ω/1,000 ft) and NEC 210.19(A) / 215.2(A) Informational Notes (3% max branch circuit, 5% max combined feeder + branch).
+- **Inputs:**
+  - `phase`: `"dc"` | `"single-phase"` | `"three-phase"`, default `"single-phase"`
+  - `material`: `"copper"` | `"aluminum"`, default `"copper"`
+  - `wireSize`: AWG `"14"` through `"4/0"`, default `"12"`
+  - `voltage`: Source voltage (`0 < V <= 100000`), default `"120"` V
+  - `current`: Load current (`0 < I <= 10000`), default `"20"` A
+  - `distance`: One-way wire length (`0 < L <= 100000`), default `"100"`
+  - `distanceUnit`: `"feet"` | `"meters"` (`1 ft = 0.3048 m`), default `"feet"`
+- **Formulas:**
+  - Convert one-way length to feet: `L_ft = distanceUnit === "feet" ? distance : distance / 0.3048`
+  - Look up `R_1000` (Ω per 1,000 ft at 75°C) from NEC Chapter 9 Table 8 for `(material, wireSize)`
+  - Multiplier `M = phase === "three-phase" ? Math.sqrt(3) : 2`
+  - `voltageDropV = (M * L_ft * current * R_1000) / 1000`
+  - `voltageDropPct = (voltageDropV / voltage) * 100`
+  - `voltageAtLoadV = voltage - voltageDropV` (clamped to `>= 0` only for display? No—report exact `voltage - voltageDropV` and flag if `voltageDropV >= voltage`)
+- **Worked Examples:**
+  1. **Ordinary (120V 20A 12 AWG Copper, 100 ft, 1-phase AC):** `R_1000 = 1.93 Ω/1000ft` → `V_drop = 2 * 100 * 20 * 1.93 / 1000 = 7.72 V`, `6.43%`, `V_load = 112.28 V` (Exceeds 5% NEC guidance).
+  2. **Boundary (480V 50A 6 AWG Copper, 200 ft, 3-phase AC):** `R_1000 = 0.491 Ω/1000ft` → `V_drop = √3 * 200 * 50 * 0.491 / 1000 = 8.50 V`, `1.77%`, `V_load = 471.50 V` (Within 3% NEC branch guidance).
+  3. **Invalid input:** `voltage = "0"` → `{ ok: false, field: "voltage", error: "Voltage must be greater than 0." }`.
 
 ## Approval checklist
 

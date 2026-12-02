@@ -1,6 +1,6 @@
 # Due Date Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Health and Fitness](../README.md)  
 **Subsection:** [Pregnancy](README.md)
 
@@ -50,8 +50,17 @@
 
 - **Formula/model family and named method:** Gestational date arithmetic from an explicitly selected reference date; cycle-length estimates; pregnancy weight-gain reference ranges.
 - **Reference headings / topics observed:** Estimation of due date; Due date as a reference point
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
+- **Derivation/specification:**
+  - **LMP mode:** `EDD = LMP + 280d + (Cycle Length − 28)` (`Cycle Length` integer `21–44`).
+  - **Conception mode:** `EDD = Conception Date + 266d`.
+  - **Ultrasound mode:** `EDD = Ultrasound Date + (280 − (weeks × 7 + days))` (`1–294` days).
+  - **IVF Transfer mode:** `EDD = Transfer Date + (266 − embryoAge)` (`embryoAge` ∈ `{3, 5}`).
+  - Early Term = `Day 0 + 259d` (`37w 0d`), Full Term = `Day 0 + 273d` (`39w 0d`).
+- **Authoritative primary source(s):** ACOG Committee Opinion No. 700 (*Methods for Estimating the Due Date*).
+- **Worked examples:**
+  1. **Ordinary (LMP):** LMP `2026-01-01`, cycle `28` days, reference `2026-04-09` → EDD `2026-10-08`, `14w 0d`, Second Trimester.
+  2. **Boundary (21-day cycle):** LMP `2026-01-01`, cycle `21` days → EDD `2026-10-01`.
+  3. **Error:** Ultrasound days `7` → `{ ok: false, field: "ultrasoundDays", error: "Ultrasound days must be between 0 and 6." }`.
 - **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
 - **Jurisdiction, effective date, dataset version:** N/A or model-versioned
 - **Required refresh cadence / event trigger:** On formula/source errata or scheduled review

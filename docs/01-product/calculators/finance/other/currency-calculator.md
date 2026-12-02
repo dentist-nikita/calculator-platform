@@ -1,6 +1,6 @@
 # Currency Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Finance](../README.md)  
 **Subsection:** [Other](README.md)
 
@@ -51,8 +51,15 @@
 
 - **Formula/model family and named method:** Individual financial domains: amortization/discounting, exchange rates with source/timestamp, CPI adjustment, sales tax/VAT, debt payoff, depreciation, margin/markup, and budgeting.
 - **Reference headings / topics observed:** With Live Exchange Rate; Customized Currency Exchange Rate; Market Exchange Rates Table; Important Key Terms; What is Currency?; Forex and Exchange Rates; Factors that Influence Exchange Rates Between Currencies; Some Tips for Traveling Overseas
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
+- **Derivation/specification:**
+  - Reference mode: `effectiveRate = perUsd(toCurrency) / perUsd(fromCurrency)`; `convertedAmount = amount * effectiveRate`; `inverseRate = 1 / effectiveRate`.
+  - Custom mode: `effectiveRate = customRate` (> 0); `convertedAmount = amount * customRate`.
+- **Authoritative primary source(s):** Documented reference snapshot (Federal Reserve H.10 / ECB indicative mid-market rates, dated `2026-01-15`) + user-entered custom rate override.
+- **Worked examples:**
+  1. **Ordinary (100 USD → EUR, Reference):** `100 * 0.9210 = 92.10 EUR` (inverse `1.0858 USD/EUR`).
+  2. **Cross-rate (250 EUR → JPY, Reference):** `250 * (154.20 / 0.9210) = 41,856.68 JPY` (formatted `41,857 JPY`).
+  3. **Custom rate (500 USD → EUR at 1.25):** `500 * 1.25 = 625.00 EUR`.
+  4. **Boundary / Error:** `amount = 0` → `0`; `customRate = 0` or negative/non-numeric → inline error.
 - **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
 - **Jurisdiction, effective date, dataset version:** Required (jurisdiction/date-dependent rules)
 - **Required refresh cadence / event trigger:** Annual / rule-change trigger with named owner

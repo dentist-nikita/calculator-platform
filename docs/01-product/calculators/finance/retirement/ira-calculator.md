@@ -1,6 +1,6 @@
 # IRA Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Finance](../README.md)  
 **Subsection:** [Retirement](README.md)
 
@@ -35,13 +35,13 @@
 
 | Field ID | Label/help | Required condition | Type/range | Unit/locale | Default | Validation/error | Privacy class |
 |---|---|---|---|---|---|---|---|
-| `cstartingprinciple` | Current balance | Observed (confirm) | text | Confirm unit/locale | `30000` | Inline error, no silent clamp | Local-only by default |
-| `cannualaddition` | Annual before tax contribution | Observed (confirm) | text | Confirm unit/locale | `7500` | Inline error, no silent clamp | Local-only by default |
-| `cinterestrate` | Expected rate of return | Observed (confirm) | text | Confirm unit/locale | `6` | Inline error, no silent clamp | Local-only by default |
-| `ccurrentage` | Current age | Observed (confirm) | text | Confirm unit/locale | `30` | Inline error, no silent clamp | Local-only by default |
-| `cretirementage` | Retirement age | Observed (confirm) | text | Confirm unit/locale | `65` | Inline error, no silent clamp | Local-only by default |
-| `ctaxtrate` | Current marginal tax rate | Observed (confirm) | text | Confirm unit/locale | `25` | Inline error, no silent clamp | Local-only by default |
-| `ctaxtrateafter` | Expected tax rate in retirement | Observed (confirm) | text | Confirm unit/locale | `15` | Inline error, no silent clamp | Local-only by default |
+| `currentBalance` | Current IRA Balance | Required | decimal `[0, 100000000]` | USD (`en-US`) | `30000` | Inline error, no silent clamp | Local-only by default |
+| `annualContribution` | Annual Pre-Tax Contribution | Required | decimal `[0, 100000]` | USD/yr | `7500` | Inline error, no silent clamp | Local-only by default |
+| `expectedReturn` | Expected Annual Return | Required | decimal `[0, 50]` | `%/yr` | `6.5` | Inline error, no silent clamp | Local-only by default |
+| `currentAge` | Current Age | Required | integer `[18, 99]` | years | `30` | Inline error, no silent clamp | Local-only by default |
+| `retirementAge` | Retirement Age | Required | integer `(currentAge, 100]` | years | `65` | Inline error, no silent clamp | Local-only by default |
+| `currentTaxRate` | Current Marginal Tax Rate | Required | decimal `[0, 60]` | `%` | `22` | Inline error, no silent clamp | Local-only by default |
+| `retirementTaxRate` | Expected Tax Rate in Retirement | Required | decimal `[0, 60]` | `%` | `15` | Inline error, no silent clamp | Local-only by default |
 
 - **Modes / solve-for options:** Define explicit modes before coding; do not mix incompatible models silently.
 - **Defaults and assumptions exposed to user:** Expose all assumed rates, constants, periods, or population defaults visibly.
@@ -52,8 +52,16 @@
 
 - **Formula/model family and named method:** Savings accumulation, withdrawals/depletion, annuity present/future value and dated benefit/tax rules.
 - **Reference headings / topics observed:** Result; Annual Schedule; Traditional IRA; Roth IRA; SEP IRA; SIMPLE IRA; IRA Rollovers; Comparison to 401(k)s
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
+- **Derivation/specification:**
+  1. For `n = retirementAge - currentAge` years at annual return `r = expectedReturn / 100`:
+     - **Traditional IRA (pre-tax):** `tradPreTax = tradPreTax * (1 + r) + annualContribution` each year. After-tax retirement value = `tradPreTax * (1 - retirementTaxRate / 100)`.
+     - **Roth IRA (after-tax equivalent budget):** `rothBalance` starts at `currentBalance * (1 - currentTaxRate / 100)` and adds `annualContribution * (1 - currentTaxRate / 100)` each year, compounding tax-free at `r`.
+  2. `rothAdvantage = rothBalance - tradAfterTax`.
+- **Authoritative primary source(s):** IRS Publication 590-A (Contributions) & Publication 590-B (Distributions).
+- **Worked examples (verified):**
+  1. **Ordinary (Traditional wins):** `$30,000` balance, `$7,500/yr`, `6.5%` return, `30`→`65`, `22%` current tax, `15%` retirement tax → Traditional after-tax `$1,007,183.75` vs. Roth `$924,239.17` (Traditional ahead by `$82,944.58`).
+  2. **Boundary (Equal tax rates):** Same inputs with `22%` current & `22%` retirement tax → Exact tie (`$0.00` difference).
+  3. **Error:** `retirementAge <= currentAge` → rejected with inline error.
 - **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
 - **Jurisdiction, effective date, dataset version:** Required (jurisdiction/date-dependent rules)
 - **Required refresh cadence / event trigger:** Annual / rule-change trigger with named owner

@@ -1,6 +1,6 @@
 # Take-Home-Paycheck Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Finance](../README.md)  
 **Subsection:** [Tax and Salary](README.md)
 
@@ -66,8 +66,19 @@
 
 - **Formula/model family and named method:** Progressive tax brackets, payroll calculations and take-home pay using dated jurisdictional rules.
 - **Reference headings / topics observed:** Income Tax; FICA Tax; Take Home Pay; How to Increase a Take Home Paycheck; 2026 Tax Brackets; 2025 Tax Brackets; 2024 Tax Brackets; 2023 Tax Brackets
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
+- **Derivation/specification:**
+  - `federalAgi = max(0, annualGross - preTax401kAnnual - preTaxHsaHealth)`
+  - `federalTaxableIncome = max(0, federalAgi - standardDeduction(taxYear, filingStatus))`
+  - `ficaWages = max(0, annualGross - preTaxHsaHealth)`
+  - `socialSecurityTax = min(ficaWages, wageBase(taxYear)) * 0.062`
+  - `medicareTax = ficaWages * 0.0145 + max(0, ficaWages - addMedicareThreshold(filingStatus)) * 0.009`
+  - `annualNet = annualGross - preTax401kAnnual - preTaxHsaHealth - federalIncomeTax - socialSecurityTax - medicareTax - stateTax - localTax`
+- **Authoritative primary source(s):** IRS Rev. Proc. 2024-40 (2025) & 2025-32 (2026); SSA OASDI Wage Base ($176,100 for 2025; $184,500 for 2026).
+- **Worked examples:**
+  1. **Ordinary ($80,000, 2026 Single, Bi-weekly, 5% 401k, $1,200 HSA, 4.5% state):** Federal $7,626.00, SS $4,885.60, Medicare $1,142.60, State $3,366.00 → Annual Net $57,779.80 ($2,222.30/paycheck).
+  2. **High earner ($250,000, 2026 Single):** SS capped at $11,439.00; Additional Medicare $450.00.
+  3. **Boundary ($0 gross):** $0 net, 0% effective rate.
+  4. **Error:** Combined pre-tax deductions > gross or state tax > 25% → inline error.
 - **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
 - **Jurisdiction, effective date, dataset version:** Required (jurisdiction/date-dependent rules)
 - **Required refresh cadence / event trigger:** Annual / rule-change trigger with named owner

@@ -1,6 +1,6 @@
 # Retirement Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Finance](../README.md)  
 **Subsection:** [Retirement](README.md)
 
@@ -35,31 +35,16 @@
 
 | Field ID | Label/help | Required condition | Type/range | Unit/locale | Default | Validation/error | Privacy class |
 |---|---|---|---|---|---|---|---|
-| `cagenow` | Your current age | Observed (confirm) | text | Confirm unit/locale | `35` | Inline error, no silent clamp | Local-only by default |
-| `cretireage` | Your planned retirement age | Observed (confirm) | text | Confirm unit/locale | `67` | Inline error, no silent clamp | Local-only by default |
-| `clifeexp` | Your life expectancy | Observed (confirm) | text | Confirm unit/locale | `85` | Inline error, no silent clamp | Local-only by default |
-| `cincomenow` | Your current pre-tax income | Observed (confirm) | text | Confirm unit/locale | `70000` | Inline error, no silent clamp | Local-only by default |
-| `cincomeinc` | Your current income increase | Observed (confirm) | text | Confirm unit/locale | `3` | Inline error, no silent clamp | Local-only by default |
-| `cretinclevel` | Income needed after retirement | Observed (confirm) | text | Confirm unit/locale | `75` | Inline error, no silent clamp | Local-only by default |
-| `crilunit` | Income needed after retirement | Observed (confirm) | select (%, $) | Confirm unit/locale | `%` | Inline error, no silent clamp | Local-only by default |
-| `cinvreturn` | Average investment return | Observed (confirm) | text | Confirm unit/locale | `6` | Inline error, no silent clamp | Local-only by default |
-| `cinflation` | Inflation rate | Observed (confirm) | text | Confirm unit/locale | `3` | Inline error, no silent clamp | Local-only by default |
-| `cotherincome` | Other income after retirement | Observed (confirm) | text | Confirm unit/locale | `0` | Inline error, no silent clamp | Local-only by default |
-| `csavingnow` | Your current retirement savings | Observed (confirm) | text | Confirm unit/locale | `30000` | Inline error, no silent clamp | Local-only by default |
-| `cannualsave` | Future retirement savings | Observed (confirm) | text | Confirm unit/locale | `10` | Inline error, no silent clamp | Local-only by default |
-| `csaveunit` | Future retirement savings | Observed (confirm) | select (%, $) | Confirm unit/locale | `%` | Inline error, no silent clamp | Local-only by default |
-| `cagenow` | Your age now | Observed (confirm) | text | Confirm unit/locale | `35` | Inline error, no silent clamp | Local-only by default |
-| `cretireage` | Your planned retirement age | Observed (confirm) | text | Confirm unit/locale | `67` | Inline error, no silent clamp | Local-only by default |
-| `cneededamount` | Amount needed at the retirement age | Observed (confirm) | text | Confirm unit/locale | `600000` | Inline error, no silent clamp | Local-only by default |
-| `csavingnow` | Your retirement savings now | Observed (confirm) | text | Confirm unit/locale | `30000` | Inline error, no silent clamp | Local-only by default |
-| `cinvreturn` | Average investment return | Observed (confirm) | text | Confirm unit/locale | `6` | Inline error, no silent clamp | Local-only by default |
-| `cagenow` | Your age now | Observed (confirm) | text | Confirm unit/locale | `35` | Inline error, no silent clamp | Local-only by default |
-| `cretireage` | Your planned retirement age | Observed (confirm) | text | Confirm unit/locale | `67` | Inline error, no silent clamp | Local-only by default |
-| `clifeexp` | Your life expectancy | Observed (confirm) | text | Confirm unit/locale | `85` | Inline error, no silent clamp | Local-only by default |
-| `csavingnow` | Your retirement savings today | Observed (confirm) | text | Confirm unit/locale | `30000` | Inline error, no silent clamp | Local-only by default |
-| `cannualaddition` | Annual contribution | Observed (confirm) | text | Confirm unit/locale | `0` | Inline error, no silent clamp | Local-only by default |
-| `cmonthlyaddition` | Monthly contribution | Observed (confirm) | text | Confirm unit/locale | `500` | Inline error, no silent clamp | Local-only by default |
-| `cinvreturn` | Average investment return | Observed (confirm) | text | Confirm unit/locale | `6` | Inline error, no silent clamp | Local-only by default |
+| `currentAge` | Current Age | Required | integer `[18, 95]` | years | `35` | Inline error, no silent clamp | Local-only by default |
+| `retirementAge` | Planned Retirement Age | Required | integer `(currentAge, 100]` | years | `67` | Inline error, no silent clamp | Local-only by default |
+| `lifeExpectancy` | Life Expectancy | Required | integer `(retirementAge, 120]` | years | `88` | Inline error, no silent clamp | Local-only by default |
+| `currentSavings` | Current Retirement Savings | Required | decimal `[0, 100000000]` | USD (`en-US`) | `50000` | Inline error, no silent clamp | Local-only by default |
+| `monthlyContribution` | Monthly Savings Contribution | Required | decimal `[0, 1000000]` | USD/mo | `800` | Inline error, no silent clamp | Local-only by default |
+| `desiredMonthlyIncome` | Desired Monthly Income (Today's $) | Required | decimal `(0, 1000000]` | USD/mo | `4500` | Inline error, no silent clamp | Local-only by default |
+| `otherMonthlyIncome` | Other Monthly Retirement Income (Today's $) | Optional | decimal `[0, 1000000]` | USD/mo | `1800` | Inline error, no silent clamp | Local-only by default |
+| `preRetirementReturn` | Pre-Retirement Annual Return | Optional | decimal `[0, 50]` | `%/yr` | `7` | Inline error, no silent clamp | Local-only by default |
+| `postRetirementReturn` | Post-Retirement Annual Return | Optional | decimal `[0, 50]` | `%/yr` | `5` | Inline error, no silent clamp | Local-only by default |
+| `inflationRate` | Expected Annual Inflation Rate | Optional | decimal `[0, 30]` | `%/yr` | `2.5` | Inline error, no silent clamp | Local-only by default |
 
 - **Modes / solve-for options:** Define explicit modes before coding; do not mix incompatible models silently.
 - **Defaults and assumptions exposed to user:** Expose all assumed rates, constants, periods, or population defaults visibly.
@@ -70,8 +55,14 @@
 
 - **Formula/model family and named method:** Savings accumulation, withdrawals/depletion, annuity present/future value and dated benefit/tax rules.
 - **Reference headings / topics observed:** How much do you need to retire?; How can you save for retirement?; How much can you withdraw after retirement?; How long can your money last?; What is Retirement?; Why Retire?; How Much to Save for Retirement; 10% Rule
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
+- **Derivation/specification:**
+  1. **Accumulation (`n = (retirementAge - currentAge) * 12` months):** Monthly compounding at `rPre = preRetirementReturn / 100 / 12` from `currentSavings` with `monthlyContribution`. Inflation-adjusted balance at retirement = `nominalBalance / (1 + inflationRate / 100)^(retirementAge - currentAge)`.
+  2. **Withdrawal (`retirementAge` to `lifeExpectancy`):** Net portfolio need in today's dollars = `max(0, desiredMonthlyIncome - otherMonthlyIncome)`. Each retirement month `m` adjusts the withdrawal for cumulative inflation and compounds remaining balance at `rPost = postRetirementReturn / 100 / 12`. Tracks `depletionAge` if balance reaches `$0` before `lifeExpectancy`.
+- **Authoritative primary source(s):** Standard time-value-of-money accumulation & inflation-adjusted annuity depletion principles (CFPB / FINRA).
+- **Worked examples (verified):**
+  1. **Ordinary:** Age `35`→`67`, life exp `88`, `$50,000` savings, `$800/mo`, `$4,500/mo` desired, `$1,800/mo` other income, `7%` pre / `5%` post / `2.5%` inflation → Projected nest egg `~$1.60M` nominal (`~$728k` in today's dollars), lasts through age `88+`.
+  2. **Boundary (0% return, 0% inflation):** `$100,000` savings, `$0/mo` contribution, `$1,000/mo` net need → Depletes in exactly `100` months (`8` years `4` months).
+  3. **Error:** `lifeExpectancy <= retirementAge` → rejected with inline error.
 - **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
 - **Jurisdiction, effective date, dataset version:** N/A or model-versioned
 - **Required refresh cadence / event trigger:** On formula/source errata or scheduled review

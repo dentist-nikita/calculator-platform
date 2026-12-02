@@ -1,6 +1,6 @@
 # Inflation Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Finance](../README.md)  
 **Subsection:** [Other](README.md)
 
@@ -56,8 +56,15 @@
 
 - **Formula/model family and named method:** Individual financial domains: amortization/discounting, exchange rates with source/timestamp, CPI adjustment, sales tax/VAT, debt payoff, depreciation, margin/markup, and budgeting.
 - **Reference headings / topics observed:** Inflation Calculator with U.S. CPI Data; Forward Flat Rate Inflation Calculator; Backward Flat Rate Inflation Calculator; Historical Inflation Rate for the U.S.; What is Inflation?; Why Inflation Occurs?; How is Inflation Calculated?; Problems with Measuring Inflation
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
+- **Derivation/specification:**
+  - Historical CPI-U mode: `adjustedAmount = amount * (CPI[endYear] / CPI[startYear])`; `cumulativeChangePercent = ((CPI[endYear] / CPI[startYear]) - 1) * 100`.
+  - Forward flat-rate mode: `adjustedAmount = amount * (1 + r)^years`; `purchasingPower = amount / (1 + r)^years`.
+- **Authoritative primary source(s):** U.S. Bureau of Labor Statistics (BLS) CPI-U Annual Average (`CUUR0000SA0`, 1982–84 = 100), 1913–2025.
+- **Worked examples:**
+  1. **Ordinary ($100, 2015 → 2025 CPI-U):** `100 * (321.943 / 237.017) = $135.83` (+35.83%, 3.11%/yr).
+  2. **Backward ($100, 2025 → 1913 CPI-U):** `100 * (9.9 / 321.943) = $3.08`.
+  3. **Forward ($1,000, 3% for 10 years):** Future equivalent `$1,343.92`, purchasing power `$744.09`.
+  4. **Boundary / Error:** `0%` rate → `$1,000.00`; non-integer `years` or negative `amount` → inline error.
 - **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
 - **Jurisdiction, effective date, dataset version:** Required (jurisdiction/date-dependent rules)
 - **Required refresh cadence / event trigger:** Annual / rule-change trigger with named owner

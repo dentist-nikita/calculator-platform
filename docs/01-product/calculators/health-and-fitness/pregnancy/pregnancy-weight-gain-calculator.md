@@ -1,6 +1,6 @@
 # Pregnancy Weight Gain Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Health and Fitness](../README.md)  
 **Subsection:** [Pregnancy](README.md)
 
@@ -54,8 +54,17 @@
 
 - **Formula/model family and named method:** Gestational date arithmetic from an explicitly selected reference date; cycle-length estimates; pregnancy weight-gain reference ranges.
 - **Reference headings / topics observed:** Recommended weight gain during pregnancy; Potential complications of suboptimal weight gain; What to eat during pregnancy?
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
+- **Derivation/specification:**
+  - Pre-pregnancy BMI = `preWeightKg / (heightMeters ^ 2)` (`1 lb = 0.45359237 kg`, `1 in = 2.54 cm`).
+  - IOM/NAM 2009 total 40-week ranges:
+    - Singleton: Underweight (`<18.5`) `28–40 lbs`, Normal (`18.5–24.9`) `25–35 lbs`, Overweight (`25.0–29.9`) `15–25 lbs`, Obese (`≥30.0`) `11–20 lbs`.
+    - Twins: Normal `37–54 lbs`, Overweight `31–50 lbs`, Obese `25–42 lbs`; Underweight (`<18.5`) has insufficient IOM data (flagged as individualized clinical guidance).
+  - Current-week range (weeks `1–40`): linear interpolation from `0` at Week 0 to `1.1–4.4 lbs` at Week 13, then linear to total 40-week range at Week 40.
+- **Authoritative primary source(s):** Institute of Medicine (IOM) / National Academy of Medicine (NAM) 2009 (*Weight Gain During Pregnancy: Reexamining the Guidelines*).
+- **Worked examples:**
+  1. **Ordinary (US Singleton):** 5'5", 135 lbs pre-pregnancy, 145 lbs at Week 20 → BMI `22.5` (Normal), 40w target `25–35 lbs`, Week 20 range `7.3–12.3 lbs` (`+10.0 lbs` Within range).
+  2. **Boundary (Metric Twins Overweight):** 165 cm, 75 kg pre-pregnancy, 92 kg at Week 40 → BMI `27.5` (Overweight), 40w target `14.1–22.7 kg` (`+17.0 kg`).
+  3. **Error:** Week `41` → `{ ok: false, field: "currentWeek", error: "Pregnancy week must be between 1 and 40." }`.
 - **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
 - **Jurisdiction, effective date, dataset version:** N/A or model-versioned
 - **Required refresh cadence / event trigger:** On formula/source errata or scheduled review

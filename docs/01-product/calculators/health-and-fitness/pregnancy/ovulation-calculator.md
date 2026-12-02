@@ -1,6 +1,6 @@
 # Ovulation Calculator Specification
 
-**Status:** draft / planned  
+**Status:** implemented-local  
 **Section:** [Health and Fitness](../README.md)  
 **Subsection:** [Pregnancy](README.md)
 
@@ -46,8 +46,14 @@
 
 - **Formula/model family and named method:** Gestational date arithmetic from an explicitly selected reference date; cycle-length estimates; pregnancy weight-gain reference ranges.
 - **Reference headings / topics observed:** Ovulation and Conception; Ovulation Prediction
-- **Derivation/specification:** Exact equation/algorithm to be documented and verified prior to implementation.
-- **Authoritative primary source(s):** Pending source citation and license check.
+- **Derivation/specification:**
+  - Inputs: `lmpDate` (`YYYY-MM-DD`), `cycleLength` (integer `21–35` days). Standard luteal phase = `14` days.
+  - For cycle `k ∈ {0, 1, 2, 3}`: `Cycle Start = LMP + k × cycleLength`, `Ovulation = Cycle Start + (cycleLength − 14)`, `6-Day Fertile Window = [Ovulation − 5d, Ovulation]`, `Next Period = Cycle Start + cycleLength`, `EDD if conceived = Ovulation + 266d`.
+- **Authoritative primary source(s):** ACOG / ASRM Fertile Window Clinical Guidance.
+- **Worked examples:**
+  1. **Ordinary (28-day):** LMP `2026-03-01`, cycle `28` → Ovulation `2026-03-15` (Day 15), fertile window `2026-03-10 – 2026-03-15`, next 3 cycles starting `2026-03-29`, `2026-04-26`, `2026-05-24`.
+  2. **Boundary (21-day):** LMP `2026-03-01`, cycle `21` → Ovulation `2026-03-08`, fertile window `2026-03-03 – 2026-03-08`.
+  3. **Error:** Cycle length `36` → `{ ok: false, field: "cycleLength", error: "Cycle length must be between 21 and 35 days." }`.
 - **Source rights/license/attribution:** Verify public-domain / open-standard / licensed dataset terms before use.
 - **Jurisdiction, effective date, dataset version:** N/A or model-versioned
 - **Required refresh cadence / event trigger:** On formula/source errata or scheduled review
