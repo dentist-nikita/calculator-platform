@@ -7,10 +7,10 @@ const indexable = process.env.NEXT_PUBLIC_SITE_INDEXABLE === "true" && Boolean(s
 
 export const metadata: Metadata = {
   metadataBase: siteUrl ? new URL(siteUrl) : undefined,
-  applicationName: "Everyday Calculators",
+  applicationName: "CalculatorVerse.net",
   title: {
-    default: "Everyday Calculators",
-    template: "%s | Everyday Calculators",
+    default: "World of Calculators",
+    template: "%s | World of Calculators",
   },
   description: "Clear, free calculators with explained methods and assumptions.",
   robots: indexable ? { index: true, follow: true } : { index: false, follow: false },
