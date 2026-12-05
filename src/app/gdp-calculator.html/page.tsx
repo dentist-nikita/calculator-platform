@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { GdpCalculator } from "@/components/gdp-calculator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "GDP Calculator" },
@@ -41,7 +41,8 @@ export default function GdpCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">GDP Calculator</h1>
-      <PageAdRailLayout categoryId="other" currentPath="gdp-calculator.html">
+      <PageAdRailLayout categoryId="other" currentPath="gdp-calculator.html"
+        mobileRailAtContentBreak>
         <GdpCalculator />
 
         <div className="content-grid">
@@ -103,6 +104,7 @@ export default function GdpCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="other" currentPath="gdp-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="gdp-guide-heading">
           <div className="seo-guide__header">

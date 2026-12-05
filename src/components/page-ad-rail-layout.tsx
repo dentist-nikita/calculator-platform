@@ -13,6 +13,35 @@ export function AdPlaceholder() {
   );
 }
 
+function PageAdRailContents({
+  categoryId,
+  currentPath,
+}: {
+  categoryId?: CategoryId;
+  currentPath?: string;
+}) {
+  return (
+    <>
+      <AdPlaceholder />
+      {categoryId && <RailCategoryLinks categoryId={categoryId} currentPath={currentPath} />}
+    </>
+  );
+}
+
+export function PageAdRailMobileInline({
+  categoryId,
+  currentPath,
+}: {
+  categoryId?: CategoryId;
+  currentPath?: string;
+}) {
+  return (
+    <aside className="page-rail-layout__mobile-rail" aria-label="Advertising and related calculators">
+      <PageAdRailContents categoryId={categoryId} currentPath={currentPath} />
+    </aside>
+  );
+}
+
 function RailCategoryLinks({
   categoryId,
   currentPath,
@@ -64,23 +93,30 @@ export function PageAdRailLayout({
   railLabel,
   categoryId,
   currentPath,
+  mobileRailAtContentBreak,
 }: {
   children: ReactNode;
   railTop?: ReactNode;
   railLabel?: string;
   categoryId?: CategoryId;
   currentPath?: string;
+  mobileRailAtContentBreak?: boolean;
 }) {
   return (
-    <div className="page-rail-layout">
+    <div
+      className={
+        mobileRailAtContentBreak
+          ? "page-rail-layout page-rail-layout--mobile-inline"
+          : "page-rail-layout"
+      }
+    >
       <div className="page-rail-layout__main">{children}</div>
       <aside
-        className="page-rail-layout__rail"
+        className={`page-rail-layout__rail${mobileRailAtContentBreak ? " page-rail-layout__rail--desktop-only" : ""}`}
         aria-label={railLabel ?? (railTop ? "Page tools and advertising" : "Advertising space")}
       >
         {railTop}
-        <AdPlaceholder />
-        {categoryId && <RailCategoryLinks categoryId={categoryId} currentPath={currentPath} />}
+        <PageAdRailContents categoryId={categoryId} currentPath={currentPath} />
       </aside>
     </div>
   );

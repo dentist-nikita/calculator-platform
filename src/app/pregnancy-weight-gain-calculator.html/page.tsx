@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 import { PregnancyWeightGainCalculator } from "@/components/pregnancy-weight-gain-calculator";
 
 export const metadata: Metadata = {
@@ -41,7 +41,8 @@ export default function PregnancyWeightGainCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Pregnancy Weight Gain Calculator</h1>
-      <PageAdRailLayout categoryId="health" currentPath="pregnancy-weight-gain-calculator.html">
+      <PageAdRailLayout categoryId="health" currentPath="pregnancy-weight-gain-calculator.html"
+        mobileRailAtContentBreak>
         <PregnancyWeightGainCalculator />
 
         <div className="content-grid">
@@ -124,6 +125,7 @@ export default function PregnancyWeightGainCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="health" currentPath="pregnancy-weight-gain-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="pwg-guide-heading">
           <div className="seo-guide__header">

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { AnnuityPayoutCalculator } from "@/components/annuity-payout-calculator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Annuity Payout Calculator" },
@@ -41,7 +41,8 @@ export default function AnnuityPayoutCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Annuity Payout Calculator</h1>
-      <PageAdRailLayout categoryId="financial" currentPath="annuity-payout-calculator.html">
+      <PageAdRailLayout categoryId="financial" currentPath="annuity-payout-calculator.html"
+        mobileRailAtContentBreak>
         <AnnuityPayoutCalculator />
 
         <div className="content-grid">
@@ -117,6 +118,7 @@ export default function AnnuityPayoutCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="financial" currentPath="annuity-payout-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="annuity-payout-guide-heading">
           <div className="seo-guide__header">

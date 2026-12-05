@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ProteinCalculator } from "@/components/protein-calculator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Protein Calculator" },
@@ -41,7 +41,8 @@ export default function ProteinCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Protein Calculator</h1>
-      <PageAdRailLayout categoryId="health" currentPath="protein-calculator.html">
+      <PageAdRailLayout categoryId="health" currentPath="protein-calculator.html"
+        mobileRailAtContentBreak>
         <ProteinCalculator />
 
         <div className="content-grid">
@@ -116,6 +117,7 @@ export default function ProteinCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="health" currentPath="protein-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="pro-guide-heading">
           <div className="seo-guide__header">

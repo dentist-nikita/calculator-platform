@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { LcmCalculator } from "@/components/lcm-calculator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Least Common Multiple Calculator" },
@@ -41,7 +41,8 @@ export default function LcmCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Least Common Multiple Calculator</h1>
-      <PageAdRailLayout categoryId="math" currentPath="lcm-calculator.html">
+      <PageAdRailLayout categoryId="math" currentPath="lcm-calculator.html"
+        mobileRailAtContentBreak>
         <LcmCalculator />
 
         <div className="content-grid">
@@ -115,6 +116,7 @@ export default function LcmCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="math" currentPath="lcm-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="lcm-guide-heading">
           <div className="seo-guide__header">

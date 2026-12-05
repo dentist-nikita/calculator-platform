@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ResistorCalculator } from "@/components/resistor-calculator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Resistor Calculator" },
@@ -41,7 +41,8 @@ export default function ResistorCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Resistor Calculator</h1>
-      <PageAdRailLayout categoryId="other" currentPath="resistor-calculator.html">
+      <PageAdRailLayout categoryId="other" currentPath="resistor-calculator.html"
+        mobileRailAtContentBreak>
         <ResistorCalculator />
 
         <div className="content-grid">
@@ -115,6 +116,7 @@ export default function ResistorCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="other" currentPath="resistor-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="resistor-guide-heading">
           <div className="seo-guide__header">

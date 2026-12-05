@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { FactorCalculator } from "@/components/factor-calculator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Factor Calculator" },
@@ -41,7 +41,8 @@ export default function FactorCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Factor Calculator</h1>
-      <PageAdRailLayout categoryId="math" currentPath="factor-calculator.html">
+      <PageAdRailLayout categoryId="math" currentPath="factor-calculator.html"
+        mobileRailAtContentBreak>
         <FactorCalculator />
 
         <div className="content-grid">
@@ -118,6 +119,7 @@ export default function FactorCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="math" currentPath="factor-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="factor-guide-heading">
           <div className="seo-guide__header">

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { HomeEquityLoanCalculator } from "@/components/home-equity-loan-calculator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Home Equity Loan Calculator" },
@@ -41,7 +41,8 @@ export default function HomeEquityLoanCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Home Equity Loan Calculator</h1>
-      <PageAdRailLayout categoryId="financial" currentPath="home-equity-loan-calculator.html">
+      <PageAdRailLayout categoryId="financial" currentPath="home-equity-loan-calculator.html"
+        mobileRailAtContentBreak>
         <HomeEquityLoanCalculator />
 
         <div className="content-grid">
@@ -115,6 +116,7 @@ export default function HomeEquityLoanCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="financial" currentPath="home-equity-loan-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="heloan-guide-heading">
           <div className="seo-guide__header">

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { GfrCalculator } from "@/components/gfr-calculator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "GFR Calculator" },
@@ -41,7 +41,8 @@ export default function GfrCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">GFR Calculator</h1>
-      <PageAdRailLayout categoryId="health" currentPath="gfr-calculator.html">
+      <PageAdRailLayout categoryId="health" currentPath="gfr-calculator.html"
+        mobileRailAtContentBreak>
         <GfrCalculator />
 
         <div className="content-grid">
@@ -132,6 +133,7 @@ export default function GfrCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="health" currentPath="gfr-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="gfr-guide-heading">
           <div className="seo-guide__header">

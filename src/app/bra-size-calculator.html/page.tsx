@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { BraSizeCalculator } from "@/components/bra-size-calculator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Bra Size Calculator" },
@@ -41,7 +41,8 @@ export default function BraSizeCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Bra Size Calculator</h1>
-      <PageAdRailLayout categoryId="other" currentPath="bra-size-calculator.html">
+      <PageAdRailLayout categoryId="other" currentPath="bra-size-calculator.html"
+        mobileRailAtContentBreak>
         <BraSizeCalculator />
 
         <div className="content-grid">
@@ -121,6 +122,7 @@ export default function BraSizeCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="other" currentPath="bra-size-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="bra-guide-heading">
           <div className="seo-guide__header">

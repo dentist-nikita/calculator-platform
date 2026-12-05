@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 import { TireSizeCalculator } from "@/components/tire-size-calculator";
 
 export const metadata: Metadata = {
@@ -41,7 +41,8 @@ export default function TireSizeCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Tire Size Calculator</h1>
-      <PageAdRailLayout categoryId="other" currentPath="tire-size-calculator.html">
+      <PageAdRailLayout categoryId="other" currentPath="tire-size-calculator.html"
+        mobileRailAtContentBreak>
         <TireSizeCalculator />
 
         <div className="content-grid">
@@ -110,6 +111,7 @@ export default function TireSizeCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="other" currentPath="tire-size-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="tire-size-guide-heading">
           <div className="seo-guide__header">

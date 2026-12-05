@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { PythagoreanTheoremCalculator } from "@/components/pythagorean-theorem-calculator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Pythagorean Theorem Calculator" },
@@ -41,7 +41,8 @@ export default function PythagoreanTheoremCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Pythagorean Theorem Calculator</h1>
-      <PageAdRailLayout categoryId="math" currentPath="pythagorean-theorem-calculator.html">
+      <PageAdRailLayout categoryId="math" currentPath="pythagorean-theorem-calculator.html"
+        mobileRailAtContentBreak>
         <PythagoreanTheoremCalculator />
 
         <div className="content-grid">
@@ -106,6 +107,7 @@ export default function PythagoreanTheoremCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="math" currentPath="pythagorean-theorem-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="pyth-guide-heading">
           <div className="seo-guide__header">

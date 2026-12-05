@@ -6,7 +6,7 @@ Build an original, search-friendly directory spanning the major kinds of calcula
 
 ## Project state
 
-Planning baseline created 1 December 2026. The owner confirmed an all-category calculator website vision and supplied a 40-tool Calculator.net example list. A local Git repository, CI workflow, Next.js/TypeScript scaffold and browser-only Percentage Calculator slice are implemented; a clean dependency install, 8 unit tests, typecheck and production build pass. No Git remote, domain, preview deployment, production account, advertiser account, launch geography/language, or full wave-1 tool set is established yet. Research on Calculator.net is in `C:\AI-Projects\research\calculator-net-business-seo-and-build-analysis.md`.
+Planning baseline created 1 December 2026. The owner reports the CalculatorVerse website launched at [www.calculatorverse.net](https://www.calculatorverse.net) on an AWS EC2 server (6 December 2026); this workspace has not independently verified production DNS, TLS, routes, indexing, or deployment wiring. The local Next.js/TypeScript app includes the homepage calculator, all 191 calculator routes and four category directories, plus Docker packaging. The current repository does not establish whether an AdSense account/site is approved or whether production has live ad code; local ad blocks are visual placeholders only. Research on Calculator.net is in `C:\AI-Projects\research\calculator-net-business-seo-and-build-analysis.md`.
 
 ## Provisional architecture
 
@@ -14,7 +14,7 @@ Planning baseline created 1 December 2026. The owner confirmed an all-category c
 - Calculation engine: shared pure TypeScript functions, browser-first and deterministic. D-09 is resolved for the web slice and future API/MCP baseline: TypeScript/Node, with remote endpoints deferred.
 - Integration boundary: versioned REST/OpenAPI API plus a remote MCP server that wraps the same engine and exposes a small, safe set of calculator tools.
 - Optional persistence: no user account or calculation-history database in MVP. Add FastAPI/PostgreSQL only after a confirmed need.
-- Hosting: static/CDN for web pages; serverless or managed container for remote MCP/API; add origin load balancing only for dynamic workloads that require it.
+- Hosting: the owner reports the website currently runs on AWS EC2; verify TLS, reverse proxy, origin exposure, release/rollback and monitoring before relying on production assumptions. A static/CDN front remains an option for web delivery; serverless or managed container is deferred for remote MCP/API.
 - Orchestration: register as a separate project in the AI Software Factory; use its Next.js conventions and task/worktree workflows.
 
 ## Product-wide invariants
@@ -33,12 +33,12 @@ Planning baseline created 1 December 2026. The owner confirmed an all-category c
 ## Owner decisions and open gates
 
 1. Choose the launch geographies/languages, coverage milestone and wave-1 calculator list from the broad catalog.
-2. Choose brand and domain; domain availability and purchase are separate owner-approved actions.
+2. The owner reports brand/domain selection and launch at `www.calculatorverse.net`; confirm canonical host, domain-account control and production configuration as part of post-launch verification.
 3. Approve MVP calculator list, authoritative formula sources, and qualified reviewers for regulated/high-impact calculations.
 4. Choose static/CDN and remote MCP hosting providers after cost, privacy, and recovery validation.
-5. Decide whether ads are in MVP or deferred until traffic/UX evidence exists.
+5. Ads are not enabled by this decision: review the proposed [CalculatorVerse Ads and Monetization Strategy](docs/09-planning/ads-and-monetization-strategy.md), confirm AdSense and consent readiness, and approve a measured pilot before adding live ad tags.
 6. Define which AI marketplaces/registries to submit to first and approve their terms and required disclosures.
-7. Review the preliminary domain shortlist; RDAP non-registration is not a guarantee of purchasability or trademark clearance.
+7. The domain shortlist is historical and superseded by the owner-reported CalculatorVerse launch; retain it only as screening history, not as an active selection task.
 8. D-09 resolved 1 December 2026: shared TypeScript engine and Node.js API/MCP adapters; any change requires a new recorded architecture decision.
 
 ## Cross-project web and AI requirements

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { GradeCalculator } from "@/components/grade-calculator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Grade Calculator" },
@@ -41,7 +41,8 @@ export default function GradeCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Grade Calculator</h1>
-      <PageAdRailLayout categoryId="other" currentPath="grade-calculator.html">
+      <PageAdRailLayout categoryId="other" currentPath="grade-calculator.html"
+        mobileRailAtContentBreak>
         <GradeCalculator />
 
         <div className="content-grid">
@@ -115,6 +116,7 @@ export default function GradeCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="other" currentPath="grade-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="grade-guide-heading">
           <div className="seo-guide__header">

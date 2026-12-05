@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ConceptionCalculator } from "@/components/conception-calculator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Conception Calculator" },
@@ -41,7 +41,8 @@ export default function ConceptionCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Conception Calculator</h1>
-      <PageAdRailLayout categoryId="health" currentPath="conception-calculator.html">
+      <PageAdRailLayout categoryId="health" currentPath="conception-calculator.html"
+        mobileRailAtContentBreak>
         <ConceptionCalculator />
 
         <div className="content-grid">
@@ -120,6 +121,7 @@ export default function ConceptionCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="health" currentPath="conception-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="con-guide-heading">
           <div className="seo-guide__header">

@@ -28,7 +28,9 @@ This phase validates deploy mechanics only. It does not prove production securit
 **Outputs:** production CDN/hosting, owner-controlled domain, DNS/TLS, redirects/canonicals, support and incident runbook, alarms, rollback, backups if data exists, load/capacity evidence.  
 **Gate:** owner authorizes external release; domain and billing are approved; target region legal/privacy and topic reviews complete; no open critical security/correctness issues.
 
-After the domain is selected and the owner explicitly approves registration and any paid services, use a separate production project/environment. Register or transfer the domain through an approved registrar, configure DNS and TLS, redirect alternate hosts to the single canonical host, verify Search Console ownership, submit the production sitemap, configure monitoring/alerts and support, and complete privacy, security, formula, accessibility and release gates. Record the deployment and rollback steps. No purchase, production deploy, indexing request or public AI listing is implied by this plan.
+**Owner-reported status update (6 December 2026):** the website has launched at `www.calculatorverse.net` on AWS EC2. This repository has not independently verified production DNS/TLS, canonical redirects, deployment source, privacy/legal pages, indexing, monitoring, or rollback. Treat the launch as owner-reported until those checks are evidenced; complete the applicable operational follow-up without reverting the project record to “not launched.”
+
+For the owner-reported EC2 deployment, record and verify the production project/environment, DNS and canonical redirect, TLS termination, origin protections, Search Console property and sitemap, monitoring/alerts, support, recovery and rollback. Complete applicable privacy, security, formula and accessibility gates and keep evidence with the release record. This follow-up documents and stabilizes the reported launch; it does not authorize new purchases, hosting changes, indexing requests or public AI listings.
 
 ## Phase 5: Optional API and AI integration
 
@@ -42,8 +44,8 @@ After the domain is selected and the owner explicitly approves registration and 
 
 ## Phase 7: Monetization and expansion (optional)
 
-**Outputs:** ad or sponsorship experiment, only if separately approved; consent and UX impact reviewed; potential additional calculators/locales/embeds.  
-**Gate:** maintain task success and performance guardrails; pause monetization if it degrades user experience.
+**Outputs:** if separately approved, complete the [CalculatorVerse Ads and Monetization Strategy](../09-planning/ads-and-monetization-strategy.md): AdSense site/account review, privacy and consent readiness, ads.txt, responsive placement implementation, gradual experiment, reporting and rollback. Future options may include sponsorships, additional calculators/locales/embeds.
+**Gate:** no live ad code until site approval, privacy/vendor and consent review, placement and performance review, owner authorization, and rollback are complete. Maintain task-success and performance guardrails; pause monetization if it degrades user experience.
 
 ## Definition of “up and running”
 

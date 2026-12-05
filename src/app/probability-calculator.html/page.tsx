@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 import { ProbabilityCalculator } from "@/components/probability-calculator";
 
 export const metadata: Metadata = {
@@ -37,7 +37,8 @@ export default function ProbabilityCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Probability Calculator</h1>
-      <PageAdRailLayout categoryId="math" currentPath="probability-calculator.html">
+      <PageAdRailLayout categoryId="math" currentPath="probability-calculator.html"
+        mobileRailAtContentBreak>
         <ProbabilityCalculator />
 
         <div className="content-grid">
@@ -110,6 +111,7 @@ export default function ProbabilityCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="math" currentPath="probability-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="prob-guide-heading">
           <div className="seo-guide__header">

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { MarginCalculator } from "@/components/margin-calculator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Margin Calculator" },
@@ -41,7 +41,8 @@ export default function MarginCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Margin Calculator</h1>
-      <PageAdRailLayout categoryId="financial" currentPath="margin-calculator.html">
+      <PageAdRailLayout categoryId="financial" currentPath="margin-calculator.html"
+        mobileRailAtContentBreak>
         <MarginCalculator />
 
         <div className="content-grid">
@@ -116,6 +117,7 @@ export default function MarginCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="financial" currentPath="margin-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="margin-guide-heading">
           <div className="seo-guide__header">

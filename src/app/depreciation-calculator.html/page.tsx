@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { DepreciationCalculator } from "@/components/depreciation-calculator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Depreciation Calculator" },
@@ -41,7 +41,8 @@ export default function DepreciationCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Depreciation Calculator</h1>
-      <PageAdRailLayout categoryId="financial" currentPath="depreciation-calculator.html">
+      <PageAdRailLayout categoryId="financial" currentPath="depreciation-calculator.html"
+        mobileRailAtContentBreak>
         <DepreciationCalculator />
 
         <div className="content-grid">
@@ -111,6 +112,7 @@ export default function DepreciationCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="financial" currentPath="depreciation-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="dep-guide-heading">
           <div className="seo-guide__header">

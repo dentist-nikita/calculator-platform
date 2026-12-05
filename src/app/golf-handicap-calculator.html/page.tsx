@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { GolfHandicapCalculator } from "@/components/golf-handicap-calculator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Golf Handicap Calculator" },
@@ -41,7 +41,8 @@ export default function GolfHandicapCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Golf Handicap Calculator</h1>
-      <PageAdRailLayout categoryId="other" currentPath="golf-handicap-calculator.html">
+      <PageAdRailLayout categoryId="other" currentPath="golf-handicap-calculator.html"
+        mobileRailAtContentBreak>
         <GolfHandicapCalculator />
 
         <div className="content-grid">
@@ -109,6 +110,7 @@ export default function GolfHandicapCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="other" currentPath="golf-handicap-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="golf-guide-heading">
           <div className="seo-guide__header">

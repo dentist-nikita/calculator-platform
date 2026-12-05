@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { CurrencyCalculator } from "@/components/currency-calculator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Currency Calculator" },
@@ -41,7 +41,8 @@ export default function CurrencyCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Currency Calculator</h1>
-      <PageAdRailLayout categoryId="financial" currentPath="currency-calculator.html">
+      <PageAdRailLayout categoryId="financial" currentPath="currency-calculator.html"
+        mobileRailAtContentBreak>
         <CurrencyCalculator />
 
         <div className="content-grid">
@@ -114,6 +115,7 @@ export default function CurrencyCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="financial" currentPath="currency-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="currency-guide-heading">
           <div className="seo-guide__header">

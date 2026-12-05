@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { RoundingCalculator } from "@/components/rounding-calculator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Rounding Calculator" },
@@ -41,7 +41,8 @@ export default function RoundingCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Rounding Calculator</h1>
-      <PageAdRailLayout categoryId="math" currentPath="rounding-calculator.html">
+      <PageAdRailLayout categoryId="math" currentPath="rounding-calculator.html"
+        mobileRailAtContentBreak>
         <RoundingCalculator />
 
         <div className="content-grid">
@@ -117,6 +118,7 @@ export default function RoundingCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="math" currentPath="rounding-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="rounding-guide-heading">
           <div className="seo-guide__header">

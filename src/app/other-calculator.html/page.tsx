@@ -9,5 +9,5 @@ export const metadata = {
 };
 
 export default function OtherCalculatorsPage() {
-  return <CategoryDirectory category={categoryCatalog.other} />;
+  return <CategoryDirectory category={categoryCatalog.other} mobileAdAfterFirstSection />;
 }

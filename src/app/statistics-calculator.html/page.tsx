@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 import { StatisticsCalculator } from "@/components/statistics-calculator";
 
 export const metadata: Metadata = {
@@ -37,7 +37,8 @@ export default function StatisticsCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Statistics Calculator</h1>
-      <PageAdRailLayout categoryId="math" currentPath="statistics-calculator.html">
+      <PageAdRailLayout categoryId="math" currentPath="statistics-calculator.html"
+        mobileRailAtContentBreak>
         <StatisticsCalculator />
 
         <div className="content-grid">
@@ -109,6 +110,7 @@ export default function StatisticsCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="math" currentPath="statistics-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="stats-guide-heading">
           <div className="seo-guide__header">

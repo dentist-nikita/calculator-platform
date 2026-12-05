@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ConfidenceIntervalCalculator } from "@/components/confidence-interval-calculator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Confidence Interval Calculator" },
@@ -37,7 +37,8 @@ export default function ConfidenceIntervalCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Confidence Interval Calculator</h1>
-      <PageAdRailLayout categoryId="math" currentPath="confidence-interval-calculator.html">
+      <PageAdRailLayout categoryId="math" currentPath="confidence-interval-calculator.html"
+        mobileRailAtContentBreak>
         <ConfidenceIntervalCalculator />
 
         <div className="content-grid">
@@ -104,6 +105,7 @@ export default function ConfidenceIntervalCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="math" currentPath="confidence-interval-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="ci-guide-heading">
           <div className="seo-guide__header">

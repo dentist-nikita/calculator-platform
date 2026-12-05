@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { UrlEncodeDecode } from "@/components/url-encode-decode";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "URL Encode / Decode" },
@@ -41,7 +41,8 @@ export default function UrlEncodeDecodePage() {
       </nav>
 
       <h1 className="calculator-page__title">URL Encode / Decode</h1>
-      <PageAdRailLayout categoryId="other" currentPath="url-encode-decode.html">
+      <PageAdRailLayout categoryId="other" currentPath="url-encode-decode.html"
+        mobileRailAtContentBreak>
         <UrlEncodeDecode />
 
         <div className="content-grid">
@@ -114,6 +115,7 @@ export default function UrlEncodeDecodePage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="other" currentPath="url-encode-decode.html" />
 
         <section className="seo-guide" aria-labelledby="url-guide-heading">
           <div className="seo-guide__header">

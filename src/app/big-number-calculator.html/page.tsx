@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { BigNumberCalculator } from "@/components/big-number-calculator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Big Number Calculator" },
@@ -41,7 +41,8 @@ export default function BigNumberCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Big Number Calculator</h1>
-      <PageAdRailLayout categoryId="math" currentPath="big-number-calculator.html">
+      <PageAdRailLayout categoryId="math" currentPath="big-number-calculator.html"
+        mobileRailAtContentBreak>
         <BigNumberCalculator />
 
         <div className="content-grid">
@@ -115,6 +116,7 @@ export default function BigNumberCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="math" currentPath="big-number-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="big-number-guide-heading">
           <div className="seo-guide__header">

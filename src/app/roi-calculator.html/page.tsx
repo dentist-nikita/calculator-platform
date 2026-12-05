@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { RoiCalculator } from "@/components/roi-calculator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "ROI Calculator" },
@@ -41,7 +41,8 @@ export default function RoiCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">ROI Calculator</h1>
-      <PageAdRailLayout categoryId="financial" currentPath="roi-calculator.html">
+      <PageAdRailLayout categoryId="financial" currentPath="roi-calculator.html"
+        mobileRailAtContentBreak>
         <RoiCalculator />
 
         <div className="content-grid">
@@ -116,6 +117,7 @@ export default function RoiCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="financial" currentPath="roi-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="roi-guide-heading">
           <div className="seo-guide__header">

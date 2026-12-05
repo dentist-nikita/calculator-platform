@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { MulchCalculator } from "@/components/mulch-calculator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Mulch Calculator" },
@@ -37,7 +37,8 @@ export default function MulchCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Mulch Calculator</h1>
-      <PageAdRailLayout categoryId="other" currentPath="mulch-calculator.html">
+      <PageAdRailLayout categoryId="other" currentPath="mulch-calculator.html"
+        mobileRailAtContentBreak>
         <MulchCalculator />
 
         <div className="content-grid">
@@ -99,6 +100,7 @@ export default function MulchCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="other" currentPath="mulch-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="mulch-guide-heading">
           <div className="seo-guide__header">

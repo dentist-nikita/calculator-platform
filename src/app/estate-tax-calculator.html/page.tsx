@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { EstateTaxCalculator } from "@/components/estate-tax-calculator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Estate Tax Calculator" },
@@ -41,7 +41,8 @@ export default function EstateTaxCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Estate Tax Calculator</h1>
-      <PageAdRailLayout categoryId="financial" currentPath="estate-tax-calculator.html">
+      <PageAdRailLayout categoryId="financial" currentPath="estate-tax-calculator.html"
+        mobileRailAtContentBreak>
         <EstateTaxCalculator />
 
         <div className="content-grid">
@@ -126,6 +127,7 @@ export default function EstateTaxCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="financial" currentPath="estate-tax-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="estate-guide-heading">
           <div className="seo-guide__header">

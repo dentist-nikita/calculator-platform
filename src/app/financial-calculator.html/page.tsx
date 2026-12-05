@@ -9,5 +9,5 @@ export const metadata = {
 };
 
 export default function FinancialCalculatorsPage() {
-  return <CategoryDirectory category={categoryCatalog.financial} />;
+  return <CategoryDirectory category={categoryCatalog.financial} mobileAdAfterFirstSection />;
 }

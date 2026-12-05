@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { FuelCostCalculator } from "@/components/fuel-cost-calculator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Fuel Cost Calculator" },
@@ -41,7 +41,8 @@ export default function FuelCostCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Fuel Cost Calculator</h1>
-      <PageAdRailLayout categoryId="other" currentPath="fuel-cost-calculator.html">
+      <PageAdRailLayout categoryId="other" currentPath="fuel-cost-calculator.html"
+        mobileRailAtContentBreak>
         <FuelCostCalculator />
 
         <div className="content-grid">
@@ -117,6 +118,7 @@ export default function FuelCostCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="other" currentPath="fuel-cost-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="fuel-cost-guide-heading">
           <div className="seo-guide__header">

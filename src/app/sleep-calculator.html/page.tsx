@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { SleepCalculator } from "@/components/sleep-calculator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Sleep Calculator" },
@@ -41,7 +41,8 @@ export default function SleepCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Sleep Calculator</h1>
-      <PageAdRailLayout categoryId="other" currentPath="sleep-calculator.html">
+      <PageAdRailLayout categoryId="other" currentPath="sleep-calculator.html"
+        mobileRailAtContentBreak>
         <SleepCalculator />
 
         <div className="content-grid">
@@ -111,6 +112,7 @@ export default function SleepCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="other" currentPath="sleep-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="sleep-guide-heading">
           <div className="seo-guide__header">

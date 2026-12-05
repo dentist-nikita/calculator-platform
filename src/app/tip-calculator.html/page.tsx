@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { TipCalculator } from "@/components/tip-calculator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Tip Calculator" },
@@ -41,7 +41,8 @@ export default function TipCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Tip Calculator</h1>
-      <PageAdRailLayout categoryId="other" currentPath="tip-calculator.html">
+      <PageAdRailLayout categoryId="other" currentPath="tip-calculator.html"
+        mobileRailAtContentBreak>
 
       <TipCalculator />
 
@@ -117,6 +118,7 @@ export default function TipCalculatorPage() {
           </section>
         </aside>
       </div>
+      <PageAdRailMobileInline categoryId="other" currentPath="tip-calculator.html" />
 
       <section className="seo-guide" aria-labelledby="tip-guide-heading">
         <div className="seo-guide__header">

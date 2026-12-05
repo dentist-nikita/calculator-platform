@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { RentCalculator } from "@/components/rent-calculator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Rent Calculator - How Much Rent Can I Afford?" },
@@ -41,7 +41,8 @@ export default function RentCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Rent Calculator</h1>
-      <PageAdRailLayout categoryId="financial" currentPath="rent-calculator.html">
+      <PageAdRailLayout categoryId="financial" currentPath="rent-calculator.html"
+        mobileRailAtContentBreak>
         <RentCalculator />
 
         <div className="content-grid">
@@ -115,6 +116,7 @@ export default function RentCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="financial" currentPath="rent-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="rent-guide-heading">
           <div className="seo-guide__header">

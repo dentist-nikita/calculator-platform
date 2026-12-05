@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { MolecularWeightCalculator } from "@/components/molecular-weight-calculator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Molecular Weight Calculator" },
@@ -41,7 +41,8 @@ export default function MolecularWeightCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Molecular Weight Calculator</h1>
-      <PageAdRailLayout categoryId="other" currentPath="molecular-weight-calculator.html">
+      <PageAdRailLayout categoryId="other" currentPath="molecular-weight-calculator.html"
+        mobileRailAtContentBreak>
         <MolecularWeightCalculator />
 
         <div className="content-grid">
@@ -102,6 +103,7 @@ export default function MolecularWeightCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="other" currentPath="molecular-weight-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="mw-guide-heading">
           <div className="seo-guide__header">

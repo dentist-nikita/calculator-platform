@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { MassCalculator } from "@/components/mass-calculator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Mass Calculator" },
@@ -41,7 +41,8 @@ export default function MassCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Mass Calculator</h1>
-      <PageAdRailLayout categoryId="other" currentPath="mass-calculator.html">
+      <PageAdRailLayout categoryId="other" currentPath="mass-calculator.html"
+        mobileRailAtContentBreak>
         <MassCalculator />
 
         <div className="content-grid">
@@ -98,6 +99,7 @@ export default function MassCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="other" currentPath="mass-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="mass-guide-heading">
           <div className="seo-guide__header">

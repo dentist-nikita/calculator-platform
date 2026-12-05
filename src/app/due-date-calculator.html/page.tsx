@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { DueDateCalculator } from "@/components/due-date-calculator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Due Date Calculator" },
@@ -41,7 +41,8 @@ export default function DueDateCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Due Date Calculator</h1>
-      <PageAdRailLayout categoryId="health" currentPath="due-date-calculator.html">
+      <PageAdRailLayout categoryId="health" currentPath="due-date-calculator.html"
+        mobileRailAtContentBreak>
         <DueDateCalculator />
 
         <div className="content-grid">
@@ -124,6 +125,7 @@ export default function DueDateCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="health" currentPath="due-date-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="dd-guide-heading">
           <div className="seo-guide__header">

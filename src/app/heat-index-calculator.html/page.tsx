@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { HeatIndexCalculator } from "@/components/heat-index-calculator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Heat Index Calculator" },
@@ -41,7 +41,8 @@ export default function HeatIndexCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Heat Index Calculator</h1>
-      <PageAdRailLayout categoryId="other" currentPath="heat-index-calculator.html">
+      <PageAdRailLayout categoryId="other" currentPath="heat-index-calculator.html"
+        mobileRailAtContentBreak>
         <HeatIndexCalculator />
 
         <div className="content-grid">
@@ -115,6 +116,7 @@ export default function HeatIndexCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="other" currentPath="heat-index-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="heat-index-guide-heading">
           <div className="seo-guide__header">

@@ -151,6 +151,7 @@ a.tool-card:hover { transform: translateY(-2px); border-color: #c5dcd1; box-shad
 .math-tool-list__planned small { flex: 0 0 auto; padding: 3px 6px; border-radius: 5px; background: #f1f4f1; color: #58665e; font-size: 9px; }
 .math-library-status { margin: 0; color: #54645b; font-size: 11px; line-height: 1.6; }
 .math-library-rail { display: grid; gap: 16px; }
+.math-library-mobile-ad { display: none; }
 .basic-calculator { padding: 18px; border: 1px solid #e5eae6; border-radius: 13px; background: #fff; box-shadow: 0 8px 24px rgba(34, 54, 48, .04); }
 .basic-calculator__heading .eyebrow { margin-bottom: 5px; }
 .basic-calculator__heading h2 { margin: 0 0 13px; font-size: 17px; letter-spacing: -.4px; }
@@ -303,6 +304,9 @@ a.tool-card:hover { transform: translateY(-2px); border-color: #c5dcd1; box-shad
   .inner-page { padding: 22px 0 48px; }
   .math-library-layout { grid-template-columns: 1fr; }
   .math-library-rail { grid-row: 1; }
+  .math-library-layout--mobile-ad-after-first .math-library-rail__ad { display: none; }
+  .math-library-layout--mobile-ad-after-first .math-library-rail:not(.math-library-rail--with-quick-calculator) { display: none; }
+  .math-library-layout--mobile-ad-after-first .math-library-mobile-ad { display: grid; margin: 2px 0; }
   .math-tool-group { padding: 16px; }
   .math-tool-list { grid-template-columns: 1fr; }
   .breadcrumbs { margin-bottom: 22px; font-size: 11px; }
@@ -373,6 +377,7 @@ a.tool-card:hover { transform: translateY(-2px); border-color: #c5dcd1; box-shad
 .page-rail-layout { display: grid; grid-template-columns: minmax(0, 1fr) 290px; align-items: start; gap: 24px; }
 .page-rail-layout__main { min-width: 0; }
 .page-rail-layout__rail { display: grid; gap: 16px; }
+.page-rail-layout__mobile-rail { display: none; }
 .rail-category-card { padding: 16px 18px; border: 1px solid #e5eae6; border-radius: 13px; background: #fff; display: grid; gap: 12px; }
 .rail-category-card__title { font-size: 15px; font-weight: 700; color: var(--green-dark); letter-spacing: -.2px; }
 .rail-category-card__title:hover { color: var(--green); text-decoration: underline; text-underline-offset: 3px; }
@@ -416,4 +421,6 @@ a.tool-card:hover { transform: translateY(-2px); border-color: #c5dcd1; box-shad
 }
 @media (max-width: 900px) {
   .page-rail-layout { grid-template-columns: 1fr; }
+  .page-rail-layout--mobile-inline .page-rail-layout__rail--desktop-only { display: none; }
+  .page-rail-layout--mobile-inline .page-rail-layout__mobile-rail { display: grid; gap: 16px; margin: 22px 0; }
 }

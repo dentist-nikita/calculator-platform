@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 import { TimeZoneCalculator } from "@/components/time-zone-calculator";
 
 export const metadata: Metadata = {
@@ -41,7 +41,8 @@ export default function TimeZoneCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Time Zone Calculator</h1>
-      <PageAdRailLayout categoryId="other" currentPath="time-zone-calculator.html">
+      <PageAdRailLayout categoryId="other" currentPath="time-zone-calculator.html"
+        mobileRailAtContentBreak>
         <TimeZoneCalculator />
 
         <div className="content-grid">
@@ -128,6 +129,7 @@ export default function TimeZoneCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="other" currentPath="time-zone-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="tz-guide-heading">
           <div className="seo-guide__header">

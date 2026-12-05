@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { RootCalculator } from "@/components/root-calculator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Root Calculator" },
@@ -41,7 +41,8 @@ export default function RootCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Root Calculator</h1>
-      <PageAdRailLayout categoryId="math" currentPath="root-calculator.html">
+      <PageAdRailLayout categoryId="math" currentPath="root-calculator.html"
+        mobileRailAtContentBreak>
         <RootCalculator />
 
         <div className="content-grid">
@@ -119,6 +120,7 @@ export default function RootCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="math" currentPath="root-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="root-guide-heading">
           <div className="seo-guide__header">

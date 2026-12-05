@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { CashBackOrLowInterestCalculator } from "@/components/cash-back-or-low-interest-calculator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Cash Back or Low Interest Calculator" },
@@ -44,7 +44,7 @@ export default function CashBackOrLowInterestCalculatorPage() {
       <PageAdRailLayout
         categoryId="financial"
         currentPath="cash-back-or-low-interest-calculator.html"
-      >
+        mobileRailAtContentBreak>
         <CashBackOrLowInterestCalculator />
 
         <div className="content-grid">
@@ -118,6 +118,7 @@ export default function CashBackOrLowInterestCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="financial" currentPath="cash-back-or-low-interest-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="cbli-guide-heading">
           <div className="seo-guide__header">

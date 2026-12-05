@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { SalesTaxCalculator } from "@/components/sales-tax-calculator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Sales Tax Calculator" },
@@ -41,7 +41,8 @@ export default function SalesTaxCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Sales Tax Calculator</h1>
-      <PageAdRailLayout categoryId="financial" currentPath="sales-tax-calculator.html">
+      <PageAdRailLayout categoryId="financial" currentPath="sales-tax-calculator.html"
+        mobileRailAtContentBreak>
         <SalesTaxCalculator />
 
         <div className="content-grid">
@@ -115,6 +116,7 @@ export default function SalesTaxCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="financial" currentPath="sales-tax-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="sales-tax-guide-heading">
           <div className="seo-guide__header">

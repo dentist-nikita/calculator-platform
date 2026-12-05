@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { RandomNumberGenerator } from "@/components/random-number-generator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Random Number Generator" },
@@ -41,7 +41,8 @@ export default function RandomNumberGeneratorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Random Number Generator</h1>
-      <PageAdRailLayout categoryId="math" currentPath="random-number-generator.html">
+      <PageAdRailLayout categoryId="math" currentPath="random-number-generator.html"
+        mobileRailAtContentBreak>
         <RandomNumberGenerator />
 
         <div className="content-grid">
@@ -115,6 +116,7 @@ export default function RandomNumberGeneratorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="math" currentPath="random-number-generator.html" />
 
         <section className="seo-guide" aria-labelledby="rng-guide-heading">
           <div className="seo-guide__header">

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Base64EncodeDecode } from "@/components/base64-encode-decode";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Base64 Encode / Decode" },
@@ -41,7 +41,8 @@ export default function Base64EncodeDecodePage() {
       </nav>
 
       <h1 className="calculator-page__title">Base64 Encode / Decode</h1>
-      <PageAdRailLayout categoryId="other" currentPath="base64-encode-decode.html">
+      <PageAdRailLayout categoryId="other" currentPath="base64-encode-decode.html"
+        mobileRailAtContentBreak>
         <Base64EncodeDecode />
 
         <div className="content-grid">
@@ -114,6 +115,7 @@ export default function Base64EncodeDecodePage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="other" currentPath="base64-encode-decode.html" />
 
         <section className="seo-guide" aria-labelledby="base64-guide-heading">
           <div className="seo-guide__header">

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { CircleCalculator } from "@/components/circle-calculator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Circle Calculator" },
@@ -41,7 +41,8 @@ export default function CircleCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Circle Calculator</h1>
-      <PageAdRailLayout categoryId="math" currentPath="circle-calculator.html">
+      <PageAdRailLayout categoryId="math" currentPath="circle-calculator.html"
+        mobileRailAtContentBreak>
         <CircleCalculator />
 
         <div className="content-grid">
@@ -106,6 +107,7 @@ export default function CircleCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="math" currentPath="circle-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="circle-guide-heading">
           <div className="seo-guide__header">

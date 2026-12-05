@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { QuadraticFormulaCalculator } from "@/components/quadratic-formula-calculator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Quadratic Formula Calculator" },
@@ -41,7 +41,8 @@ export default function QuadraticFormulaCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Quadratic Formula Calculator</h1>
-      <PageAdRailLayout categoryId="math" currentPath="quadratic-formula-calculator.html">
+      <PageAdRailLayout categoryId="math" currentPath="quadratic-formula-calculator.html"
+        mobileRailAtContentBreak>
         <QuadraticFormulaCalculator />
 
         <div className="content-grid">
@@ -105,6 +106,7 @@ export default function QuadraticFormulaCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="math" currentPath="quadratic-formula-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="quad-guide-heading">
           <div className="seo-guide__header">

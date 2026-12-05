@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { GravelCalculator } from "@/components/gravel-calculator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Gravel Calculator" },
@@ -37,7 +37,8 @@ export default function GravelCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Gravel Calculator</h1>
-      <PageAdRailLayout categoryId="other" currentPath="gravel-calculator.html">
+      <PageAdRailLayout categoryId="other" currentPath="gravel-calculator.html"
+        mobileRailAtContentBreak>
         <GravelCalculator />
 
         <div className="content-grid">
@@ -99,6 +100,7 @@ export default function GravelCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="other" currentPath="gravel-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="gravel-guide-heading">
           <div className="seo-guide__header">

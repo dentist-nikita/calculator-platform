@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { SquareFootageCalculator } from "@/components/square-footage-calculator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Square Footage Calculator" },
@@ -41,7 +41,8 @@ export default function SquareFootageCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Square Footage Calculator</h1>
-      <PageAdRailLayout categoryId="other" currentPath="square-footage-calculator.html">
+      <PageAdRailLayout categoryId="other" currentPath="square-footage-calculator.html"
+        mobileRailAtContentBreak>
         <SquareFootageCalculator />
 
         <div className="content-grid">
@@ -123,6 +124,7 @@ export default function SquareFootageCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="other" currentPath="square-footage-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="sqft-guide-heading">
           <div className="seo-guide__header">

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { HoursCalculator } from "@/components/hours-calculator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Hours Calculator" },
@@ -37,7 +37,8 @@ export default function HoursCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Hours Calculator</h1>
-      <PageAdRailLayout categoryId="other" currentPath="hours-calculator.html">
+      <PageAdRailLayout categoryId="other" currentPath="hours-calculator.html"
+        mobileRailAtContentBreak>
         <HoursCalculator />
 
         <div className="content-grid">
@@ -109,6 +110,7 @@ export default function HoursCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="other" currentPath="hours-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="hours-guide-heading">
           <div className="seo-guide__header">

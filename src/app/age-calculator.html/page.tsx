@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { AgeCalculator } from "@/components/age-calculator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Age Calculator" },
@@ -41,7 +41,8 @@ export default function AgeCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Age Calculator</h1>
-      <PageAdRailLayout categoryId="other" currentPath="age-calculator.html">
+      <PageAdRailLayout categoryId="other" currentPath="age-calculator.html"
+        mobileRailAtContentBreak>
 
       <AgeCalculator />
 
@@ -117,6 +118,7 @@ export default function AgeCalculatorPage() {
           </section>
         </aside>
       </div>
+      <PageAdRailMobileInline categoryId="other" currentPath="age-calculator.html" />
 
       <section className="seo-guide" aria-labelledby="age-guide-heading">
         <div className="seo-guide__header">

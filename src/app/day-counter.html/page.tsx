@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { DayCounter } from "@/components/day-counter";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Day Counter" },
@@ -37,7 +37,8 @@ export default function DayCounterPage() {
       </nav>
 
       <h1 className="calculator-page__title">Day Counter</h1>
-      <PageAdRailLayout categoryId="other" currentPath="day-counter.html">
+      <PageAdRailLayout categoryId="other" currentPath="day-counter.html"
+        mobileRailAtContentBreak>
         <DayCounter />
 
         <div className="content-grid">
@@ -100,6 +101,7 @@ export default function DayCounterPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="other" currentPath="day-counter.html" />
 
         <section className="seo-guide" aria-labelledby="daycounter-guide-heading">
           <div className="seo-guide__header">

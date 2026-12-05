@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { RomanNumeralConverter } from "@/components/roman-numeral-converter";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Roman Numeral Converter" },
@@ -41,7 +41,8 @@ export default function RomanNumeralConverterPage() {
       </nav>
 
       <h1 className="calculator-page__title">Roman Numeral Converter</h1>
-      <PageAdRailLayout categoryId="other" currentPath="roman-numeral-converter.html">
+      <PageAdRailLayout categoryId="other" currentPath="roman-numeral-converter.html"
+        mobileRailAtContentBreak>
         <RomanNumeralConverter />
 
         <div className="content-grid">
@@ -101,6 +102,7 @@ export default function RomanNumeralConverterPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="other" currentPath="roman-numeral-converter.html" />
 
         <section className="seo-guide" aria-labelledby="roman-guide-heading">
           <div className="seo-guide__header">

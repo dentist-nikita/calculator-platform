@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { MatrixCalculator } from "@/components/matrix-calculator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Matrix Calculator" },
@@ -41,7 +41,8 @@ export default function MatrixCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Matrix Calculator</h1>
-      <PageAdRailLayout categoryId="math" currentPath="matrix-calculator.html">
+      <PageAdRailLayout categoryId="math" currentPath="matrix-calculator.html"
+        mobileRailAtContentBreak>
         <MatrixCalculator />
 
         <div className="content-grid">
@@ -118,6 +119,7 @@ export default function MatrixCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="math" currentPath="matrix-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="matrix-guide-heading">
           <div className="seo-guide__header">

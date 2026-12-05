@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 import { SampleSizeCalculator } from "@/components/sample-size-calculator";
 
 export const metadata: Metadata = {
@@ -37,7 +37,8 @@ export default function SampleSizeCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Sample Size Calculator</h1>
-      <PageAdRailLayout categoryId="math" currentPath="sample-size-calculator.html">
+      <PageAdRailLayout categoryId="math" currentPath="sample-size-calculator.html"
+        mobileRailAtContentBreak>
         <SampleSizeCalculator />
 
         <div className="content-grid">
@@ -110,6 +111,7 @@ export default function SampleSizeCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="math" currentPath="sample-size-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="ss-guide-heading">
           <div className="seo-guide__header">

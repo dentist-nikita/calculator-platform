@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 import { RothIraCalculator } from "@/components/roth-ira-calculator";
 
 export const metadata: Metadata = {
@@ -41,7 +41,8 @@ export default function RothIraCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Roth IRA Calculator</h1>
-      <PageAdRailLayout categoryId="financial" currentPath="roth-ira-calculator.html">
+      <PageAdRailLayout categoryId="financial" currentPath="roth-ira-calculator.html"
+        mobileRailAtContentBreak>
         <RothIraCalculator />
 
         <div className="content-grid">
@@ -116,6 +117,7 @@ export default function RothIraCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="financial" currentPath="roth-ira-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="roth-guide-heading">
           <div className="seo-guide__header">

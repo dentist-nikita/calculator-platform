@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { TargetHeartRateCalculator } from "@/components/target-heart-rate-calculator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Target Heart Rate Calculator" },
@@ -41,7 +41,8 @@ export default function TargetHeartRateCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Target Heart Rate Calculator</h1>
-      <PageAdRailLayout categoryId="health" currentPath="target-heart-rate-calculator.html">
+      <PageAdRailLayout categoryId="health" currentPath="target-heart-rate-calculator.html"
+        mobileRailAtContentBreak>
         <TargetHeartRateCalculator />
 
         <div className="content-grid">
@@ -112,6 +113,7 @@ export default function TargetHeartRateCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="health" currentPath="target-heart-rate-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="thr-guide-heading">
           <div className="seo-guide__header">

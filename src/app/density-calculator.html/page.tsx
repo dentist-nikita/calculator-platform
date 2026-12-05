@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { DensityCalculator } from "@/components/density-calculator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Density Calculator" },
@@ -41,7 +41,8 @@ export default function DensityCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Density Calculator</h1>
-      <PageAdRailLayout categoryId="other" currentPath="density-calculator.html">
+      <PageAdRailLayout categoryId="other" currentPath="density-calculator.html"
+        mobileRailAtContentBreak>
         <DensityCalculator />
 
         <div className="content-grid">
@@ -97,6 +98,7 @@ export default function DensityCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="other" currentPath="density-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="density-guide-heading">
           <div className="seo-guide__header">

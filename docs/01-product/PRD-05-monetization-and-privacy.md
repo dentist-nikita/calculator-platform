@@ -2,8 +2,10 @@
 
 ## Monetization sequence
 
+The implementation and operating checklist is maintained in [CalculatorVerse Ads and Monetization Strategy](../09-planning/ads-and-monetization-strategy.md). The owner reports that CalculatorVerse launched on `www.calculatorverse.net` on AWS EC2 on 6 December 2026; confirm deployment/account facts before applying this PRD to production.
+
 1. Launch and validate task success, page quality, repeat usage and organic discovery.
-2. If ads are approved, run a limited, reversible display-ad experiment with clear labeling and no obstruction of inputs/results.
+2. If ads are approved, run a limited, reversible display-ad experiment with clear labeling and no obstruction of inputs/results. A visual ad placeholder alone does not serve ads and is not an AdSense prerequisite.
 3. Measure page RPM and revenue/session together with page speed, layout shift, consent coverage, bounce/task completion and complaints. Pause placements that harm usability or violate consent requirements.
 4. Later options include direct sponsorship, embeddable widgets, API tiers or institutional licensing; do not assume they are proven until validated.
 

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 import { PermutationAndCombinationCalculator } from "@/components/permutation-and-combination-calculator";
 
 export const metadata: Metadata = {
@@ -40,7 +40,7 @@ export default function PermutationAndCombinationCalculatorPage() {
       <PageAdRailLayout
         categoryId="math"
         currentPath="permutation-and-combination-calculator.html"
-      >
+        mobileRailAtContentBreak>
         <PermutationAndCombinationCalculator />
 
         <div className="content-grid">
@@ -106,6 +106,7 @@ export default function PermutationAndCombinationCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="math" currentPath="permutation-and-combination-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="pc-guide-heading">
           <div className="seo-guide__header">

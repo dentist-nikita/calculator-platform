@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { PercentageCalculator } from "@/components/percentage-calculator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata = {
   title: { absolute: "Percentage Calculator" },
@@ -13,7 +13,8 @@ export default function PercentagePage() {
     <div className="page-shell inner-page calculator-page">
       <nav className="breadcrumbs" aria-label="Breadcrumb"><Link href="/">Home</Link><span aria-hidden="true">/</span><Link href="/math">Math</Link><span aria-hidden="true">/</span><span aria-current="page">Percentage Calculator</span></nav>
       <h1 className="calculator-page__title">Percentage Calculator</h1>
-      <PageAdRailLayout categoryId="math" currentPath="percent-calculator.html">
+      <PageAdRailLayout categoryId="math" currentPath="percent-calculator.html"
+        mobileRailAtContentBreak>
       <PercentageCalculator />
       <div className="content-grid">
         <article className="content-card">
@@ -30,6 +31,7 @@ export default function PercentagePage() {
           <section className="notes-card"><h2>Assumptions &amp; limits</h2><ul><li>Enter finite decimal numbers. Values are limited to ±1,000,000,000,000.</li><li>The whole must not be zero, and the old value must be greater than zero for percent change.</li><li>Percent change uses the positive old value as its denominator.</li><li>Percent difference uses the mean of absolute values and is symmetric.</li><li>Results are rounded to at most four decimal places for display; the calculation keeps its full floating-point result.</li></ul></section>
         </aside>
       </div>
+      <PageAdRailMobileInline categoryId="math" currentPath="percent-calculator.html" />
       <section className="seo-guide" aria-labelledby="percent-guide-heading">
         <div className="seo-guide__header">
           <p className="eyebrow">PERCENTAGE GUIDE</p>

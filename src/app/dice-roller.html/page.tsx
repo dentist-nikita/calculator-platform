@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { DiceRoller } from "@/components/dice-roller";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Dice Roller" },
@@ -41,7 +41,8 @@ export default function DiceRollerPage() {
       </nav>
 
       <h1 className="calculator-page__title">Dice Roller</h1>
-      <PageAdRailLayout categoryId="other" currentPath="dice-roller.html">
+      <PageAdRailLayout categoryId="other" currentPath="dice-roller.html"
+        mobileRailAtContentBreak>
         <DiceRoller />
 
         <div className="content-grid">
@@ -112,6 +113,7 @@ export default function DiceRollerPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="other" currentPath="dice-roller.html" />
 
         <section className="seo-guide" aria-labelledby="dice-guide-heading">
           <div className="seo-guide__header">

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { GcfCalculator } from "@/components/gcf-calculator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Greatest Common Factor Calculator" },
@@ -41,7 +41,8 @@ export default function GcfCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Greatest Common Factor Calculator</h1>
-      <PageAdRailLayout categoryId="math" currentPath="gcf-calculator.html">
+      <PageAdRailLayout categoryId="math" currentPath="gcf-calculator.html"
+        mobileRailAtContentBreak>
         <GcfCalculator />
 
         <div className="content-grid">
@@ -115,6 +116,7 @@ export default function GcfCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="math" currentPath="gcf-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="gcf-guide-heading">
           <div className="seo-guide__header">

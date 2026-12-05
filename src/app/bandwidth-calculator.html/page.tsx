@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { BandwidthCalculator } from "@/components/bandwidth-calculator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Bandwidth Calculator" },
@@ -41,7 +41,8 @@ export default function BandwidthCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Bandwidth Calculator</h1>
-      <PageAdRailLayout categoryId="other" currentPath="bandwidth-calculator.html">
+      <PageAdRailLayout categoryId="other" currentPath="bandwidth-calculator.html"
+        mobileRailAtContentBreak>
         <BandwidthCalculator />
 
         <div className="content-grid">
@@ -110,6 +111,7 @@ export default function BandwidthCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="other" currentPath="bandwidth-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="bandwidth-guide-heading">
           <div className="seo-guide__header">

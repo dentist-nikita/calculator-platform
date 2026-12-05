@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { SlopeCalculator } from "@/components/slope-calculator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Slope Calculator" },
@@ -41,7 +41,8 @@ export default function SlopeCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Slope Calculator</h1>
-      <PageAdRailLayout categoryId="math" currentPath="slope-calculator.html">
+      <PageAdRailLayout categoryId="math" currentPath="slope-calculator.html"
+        mobileRailAtContentBreak>
         <SlopeCalculator />
 
         <div className="content-grid">
@@ -106,6 +107,7 @@ export default function SlopeCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="math" currentPath="slope-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="slope-guide-heading">
           <div className="seo-guide__header">

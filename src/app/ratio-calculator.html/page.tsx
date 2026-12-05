@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { RatioCalculator } from "@/components/ratio-calculator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Ratio Calculator" },
@@ -41,7 +41,8 @@ export default function RatioCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Ratio Calculator</h1>
-      <PageAdRailLayout categoryId="math" currentPath="ratio-calculator.html">
+      <PageAdRailLayout categoryId="math" currentPath="ratio-calculator.html"
+        mobileRailAtContentBreak>
         <RatioCalculator />
 
         <div className="content-grid">
@@ -103,6 +104,7 @@ export default function RatioCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="math" currentPath="ratio-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="ratio-guide-heading">
           <div className="seo-guide__header">

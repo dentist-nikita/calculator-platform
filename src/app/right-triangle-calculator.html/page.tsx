@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { RightTriangleCalculator } from "@/components/right-triangle-calculator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Right Triangle Calculator" },
@@ -41,7 +41,8 @@ export default function RightTriangleCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Right Triangle Calculator</h1>
-      <PageAdRailLayout categoryId="math" currentPath="right-triangle-calculator.html">
+      <PageAdRailLayout categoryId="math" currentPath="right-triangle-calculator.html"
+        mobileRailAtContentBreak>
         <RightTriangleCalculator />
 
         <div className="content-grid">
@@ -106,6 +107,7 @@ export default function RightTriangleCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="math" currentPath="right-triangle-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="rt-guide-heading">
           <div className="seo-guide__header">

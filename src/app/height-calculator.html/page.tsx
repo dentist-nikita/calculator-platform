@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { HeightCalculator } from "@/components/height-calculator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Height Calculator" },
@@ -41,7 +41,8 @@ export default function HeightCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Height Calculator</h1>
-      <PageAdRailLayout categoryId="other" currentPath="height-calculator.html">
+      <PageAdRailLayout categoryId="other" currentPath="height-calculator.html"
+        mobileRailAtContentBreak>
         <HeightCalculator />
 
         <div className="content-grid">
@@ -104,6 +105,7 @@ export default function HeightCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="other" currentPath="height-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="height-guide-heading">
           <div className="seo-guide__header">

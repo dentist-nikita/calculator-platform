@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { DistanceCalculator } from "@/components/distance-calculator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Distance Calculator" },
@@ -41,7 +41,8 @@ export default function DistanceCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Distance Calculator</h1>
-      <PageAdRailLayout categoryId="math" currentPath="distance-calculator.html">
+      <PageAdRailLayout categoryId="math" currentPath="distance-calculator.html"
+        mobileRailAtContentBreak>
         <DistanceCalculator />
 
         <div className="content-grid">
@@ -106,6 +107,7 @@ export default function DistanceCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="math" currentPath="distance-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="distance-guide-heading">
           <div className="seo-guide__header">

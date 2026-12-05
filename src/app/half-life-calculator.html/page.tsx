@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { HalfLifeCalculator } from "@/components/half-life-calculator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Half-Life Calculator" },
@@ -41,7 +41,8 @@ export default function HalfLifeCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Half-Life Calculator</h1>
-      <PageAdRailLayout categoryId="math" currentPath="half-life-calculator.html">
+      <PageAdRailLayout categoryId="math" currentPath="half-life-calculator.html"
+        mobileRailAtContentBreak>
         <HalfLifeCalculator />
 
         <div className="content-grid">
@@ -103,6 +104,7 @@ export default function HalfLifeCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="math" currentPath="half-life-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="hl-guide-heading">
           <div className="seo-guide__header">

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { CollegeCostCalculator } from "@/components/college-cost-calculator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "College Cost Calculator" },
@@ -41,7 +41,8 @@ export default function CollegeCostCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">College Cost Calculator</h1>
-      <PageAdRailLayout categoryId="financial" currentPath="college-cost-calculator.html">
+      <PageAdRailLayout categoryId="financial" currentPath="college-cost-calculator.html"
+        mobileRailAtContentBreak>
         <CollegeCostCalculator />
 
         <div className="content-grid">
@@ -114,6 +115,7 @@ export default function CollegeCostCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="financial" currentPath="college-cost-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="cc-guide-heading">
           <div className="seo-guide__header">

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { PasswordGenerator } from "@/components/password-generator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Password Generator" },
@@ -41,7 +41,8 @@ export default function PasswordGeneratorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Password Generator</h1>
-      <PageAdRailLayout categoryId="other" currentPath="password-generator.html">
+      <PageAdRailLayout categoryId="other" currentPath="password-generator.html"
+        mobileRailAtContentBreak>
         <PasswordGenerator />
 
         <div className="content-grid">
@@ -118,6 +119,7 @@ export default function PasswordGeneratorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="other" currentPath="password-generator.html" />
 
         <section className="seo-guide" aria-labelledby="pw-guide-heading">
           <div className="seo-guide__header">

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { HexCalculator } from "@/components/hex-calculator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Hex Calculator" },
@@ -41,7 +41,8 @@ export default function HexCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Hex Calculator</h1>
-      <PageAdRailLayout categoryId="math" currentPath="hex-calculator.html">
+      <PageAdRailLayout categoryId="math" currentPath="hex-calculator.html"
+        mobileRailAtContentBreak>
         <HexCalculator />
 
         <div className="content-grid">
@@ -104,6 +105,7 @@ export default function HexCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="math" currentPath="hex-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="hex-guide-heading">
           <div className="seo-guide__header">

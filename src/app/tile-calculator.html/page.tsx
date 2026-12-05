@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 import { TileCalculator } from "@/components/tile-calculator";
 
 export const metadata: Metadata = {
@@ -37,7 +37,8 @@ export default function TileCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Tile Calculator</h1>
-      <PageAdRailLayout categoryId="other" currentPath="tile-calculator.html">
+      <PageAdRailLayout categoryId="other" currentPath="tile-calculator.html"
+        mobileRailAtContentBreak>
         <TileCalculator />
 
         <div className="content-grid">
@@ -99,6 +100,7 @@ export default function TileCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="other" currentPath="tile-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="tile-guide-heading">
           <div className="seo-guide__header">

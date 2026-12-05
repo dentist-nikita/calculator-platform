@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { DateCalculator } from "@/components/date-calculator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Date Calculator" },
@@ -41,7 +41,8 @@ export default function DateCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Date Calculator</h1>
-      <PageAdRailLayout categoryId="other" currentPath="date-calculator.html">
+      <PageAdRailLayout categoryId="other" currentPath="date-calculator.html"
+        mobileRailAtContentBreak>
 
       <DateCalculator />
 
@@ -116,6 +117,7 @@ export default function DateCalculatorPage() {
           </section>
         </aside>
       </div>
+      <PageAdRailMobileInline categoryId="other" currentPath="date-calculator.html" />
 
       <section className="seo-guide" aria-labelledby="date-guide-heading">
         <div className="seo-guide__header">

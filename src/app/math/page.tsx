@@ -8,5 +8,5 @@ export const metadata = {
 };
 
 export default function MathPage() {
-  return <CategoryDirectory category={categoryCatalog.math} />;
+  return <CategoryDirectory category={categoryCatalog.math} mobileAdAfterFirstSection />;
 }

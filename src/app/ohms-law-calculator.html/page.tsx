@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { OhmsLawCalculator } from "@/components/ohms-law-calculator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Ohms Law Calculator" },
@@ -41,7 +41,8 @@ export default function OhmsLawCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Ohms Law Calculator</h1>
-      <PageAdRailLayout categoryId="other" currentPath="ohms-law-calculator.html">
+      <PageAdRailLayout categoryId="other" currentPath="ohms-law-calculator.html"
+        mobileRailAtContentBreak>
         <OhmsLawCalculator />
 
         <div className="content-grid">
@@ -110,6 +111,7 @@ export default function OhmsLawCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="other" currentPath="ohms-law-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="ohms-guide-heading">
           <div className="seo-guide__header">

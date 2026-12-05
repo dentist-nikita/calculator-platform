@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 import { RoofingCalculator } from "@/components/roofing-calculator";
 
 export const metadata: Metadata = {
@@ -37,7 +37,8 @@ export default function RoofingCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Roofing Calculator</h1>
-      <PageAdRailLayout categoryId="other" currentPath="roofing-calculator.html">
+      <PageAdRailLayout categoryId="other" currentPath="roofing-calculator.html"
+        mobileRailAtContentBreak>
         <RoofingCalculator />
 
         <div className="content-grid">
@@ -101,6 +102,7 @@ export default function RoofingCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="other" currentPath="roofing-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="roofing-guide-heading">
           <div className="seo-guide__header">

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { MutualFundCalculator } from "@/components/mutual-fund-calculator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Mutual Fund Calculator" },
@@ -41,7 +41,8 @@ export default function MutualFundCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Mutual Fund Calculator</h1>
-      <PageAdRailLayout categoryId="financial" currentPath="mutual-fund-calculator.html">
+      <PageAdRailLayout categoryId="financial" currentPath="mutual-fund-calculator.html"
+        mobileRailAtContentBreak>
         <MutualFundCalculator />
 
         <div className="content-grid">
@@ -115,6 +116,7 @@ export default function MutualFundCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="financial" currentPath="mutual-fund-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="mf-guide-heading">
           <div className="seo-guide__header">

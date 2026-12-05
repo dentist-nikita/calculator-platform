@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { DayOfTheWeekCalculator } from "@/components/day-of-the-week-calculator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Day of the Week Calculator" },
@@ -37,7 +37,8 @@ export default function DayOfTheWeekCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Day of the Week Calculator</h1>
-      <PageAdRailLayout categoryId="other" currentPath="day-of-the-week-calculator.html">
+      <PageAdRailLayout categoryId="other" currentPath="day-of-the-week-calculator.html"
+        mobileRailAtContentBreak>
         <DayOfTheWeekCalculator />
 
         <div className="content-grid">
@@ -98,6 +99,7 @@ export default function DayOfTheWeekCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="other" currentPath="day-of-the-week-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="dow-guide-heading">
           <div className="seo-guide__header">

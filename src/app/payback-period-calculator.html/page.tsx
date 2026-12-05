@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { PaybackPeriodCalculator } from "@/components/payback-period-calculator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Payback Period Calculator" },
@@ -41,7 +41,8 @@ export default function PaybackPeriodCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Payback Period Calculator</h1>
-      <PageAdRailLayout categoryId="financial" currentPath="payback-period-calculator.html">
+      <PageAdRailLayout categoryId="financial" currentPath="payback-period-calculator.html"
+        mobileRailAtContentBreak>
         <PaybackPeriodCalculator />
 
         <div className="content-grid">
@@ -116,6 +117,7 @@ export default function PaybackPeriodCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="financial" currentPath="payback-period-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="pb-guide-heading">
           <div className="seo-guide__header">

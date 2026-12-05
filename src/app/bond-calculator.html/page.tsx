@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { BondCalculator } from "@/components/bond-calculator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Bond Calculator" },
@@ -41,7 +41,8 @@ export default function BondCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Bond Calculator</h1>
-      <PageAdRailLayout categoryId="financial" currentPath="bond-calculator.html">
+      <PageAdRailLayout categoryId="financial" currentPath="bond-calculator.html"
+        mobileRailAtContentBreak>
         <BondCalculator />
 
         <div className="content-grid">
@@ -116,6 +117,7 @@ export default function BondCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="financial" currentPath="bond-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="bond-guide-heading">
           <div className="seo-guide__header">

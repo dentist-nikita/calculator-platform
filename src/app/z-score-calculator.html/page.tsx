@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 import { ZScoreCalculator } from "@/components/z-score-calculator";
 
 export const metadata: Metadata = {
@@ -37,7 +37,8 @@ export default function ZScoreCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Z-score Calculator</h1>
-      <PageAdRailLayout categoryId="math" currentPath="z-score-calculator.html">
+      <PageAdRailLayout categoryId="math" currentPath="z-score-calculator.html"
+        mobileRailAtContentBreak>
         <ZScoreCalculator />
 
         <div className="content-grid">
@@ -106,6 +107,7 @@ export default function ZScoreCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="math" currentPath="z-score-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="zs-guide-heading">
           <div className="seo-guide__header">

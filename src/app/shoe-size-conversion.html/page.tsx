@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ShoeSizeConversion } from "@/components/shoe-size-conversion";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Shoe Size Conversion" },
@@ -41,7 +41,8 @@ export default function ShoeSizeConversionPage() {
       </nav>
 
       <h1 className="calculator-page__title">Shoe Size Conversion</h1>
-      <PageAdRailLayout categoryId="other" currentPath="shoe-size-conversion.html">
+      <PageAdRailLayout categoryId="other" currentPath="shoe-size-conversion.html"
+        mobileRailAtContentBreak>
         <ShoeSizeConversion />
 
         <div className="content-grid">
@@ -112,6 +113,7 @@ export default function ShoeSizeConversionPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="other" currentPath="shoe-size-conversion.html" />
 
         <section className="seo-guide" aria-labelledby="shoe-guide-heading">
           <div className="seo-guide__header">

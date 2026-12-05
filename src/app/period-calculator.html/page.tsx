@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { PeriodCalculator } from "@/components/period-calculator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Period Calculator" },
@@ -41,7 +41,8 @@ export default function PeriodCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Period Calculator</h1>
-      <PageAdRailLayout categoryId="health" currentPath="period-calculator.html">
+      <PageAdRailLayout categoryId="health" currentPath="period-calculator.html"
+        mobileRailAtContentBreak>
         <PeriodCalculator />
 
         <div className="content-grid">
@@ -109,6 +110,7 @@ export default function PeriodCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="health" currentPath="period-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="per-guide-heading">
           <div className="seo-guide__header">

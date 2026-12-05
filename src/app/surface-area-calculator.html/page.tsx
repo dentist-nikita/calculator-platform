@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { SurfaceAreaCalculator } from "@/components/surface-area-calculator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Surface Area Calculator" },
@@ -41,7 +41,8 @@ export default function SurfaceAreaCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Surface Area Calculator</h1>
-      <PageAdRailLayout categoryId="math" currentPath="surface-area-calculator.html">
+      <PageAdRailLayout categoryId="math" currentPath="surface-area-calculator.html"
+        mobileRailAtContentBreak>
         <SurfaceAreaCalculator />
 
         <div className="content-grid">
@@ -107,6 +108,7 @@ export default function SurfaceAreaCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="math" currentPath="surface-area-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="sa-guide-heading">
           <div className="seo-guide__header">

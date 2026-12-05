@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { SpeedCalculator } from "@/components/speed-calculator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Speed Calculator" },
@@ -41,7 +41,8 @@ export default function SpeedCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Speed Calculator</h1>
-      <PageAdRailLayout categoryId="other" currentPath="speed-calculator.html">
+      <PageAdRailLayout categoryId="other" currentPath="speed-calculator.html"
+        mobileRailAtContentBreak>
         <SpeedCalculator />
 
         <div className="content-grid">
@@ -97,6 +98,7 @@ export default function SpeedCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="other" currentPath="speed-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="speed-guide-heading">
           <div className="seo-guide__header">

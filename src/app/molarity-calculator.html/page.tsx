@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { MolarityCalculator } from "@/components/molarity-calculator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Molarity Calculator" },
@@ -41,7 +41,8 @@ export default function MolarityCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Molarity Calculator</h1>
-      <PageAdRailLayout categoryId="other" currentPath="molarity-calculator.html">
+      <PageAdRailLayout categoryId="other" currentPath="molarity-calculator.html"
+        mobileRailAtContentBreak>
         <MolarityCalculator />
 
         <div className="content-grid">
@@ -98,6 +99,7 @@ export default function MolarityCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="other" currentPath="molarity-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="molarity-guide-heading">
           <div className="seo-guide__header">

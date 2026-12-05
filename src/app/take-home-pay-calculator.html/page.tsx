@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { TakeHomePayCalculator } from "@/components/take-home-pay-calculator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Take-Home-Paycheck Calculator" },
@@ -41,7 +41,8 @@ export default function TakeHomePayCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Take-Home-Paycheck Calculator</h1>
-      <PageAdRailLayout categoryId="financial" currentPath="take-home-pay-calculator.html">
+      <PageAdRailLayout categoryId="financial" currentPath="take-home-pay-calculator.html"
+        mobileRailAtContentBreak>
         <TakeHomePayCalculator />
 
         <div className="content-grid">
@@ -115,6 +116,7 @@ export default function TakeHomePayCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="financial" currentPath="take-home-pay-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="paycheck-guide-heading">
           <div className="seo-guide__header">

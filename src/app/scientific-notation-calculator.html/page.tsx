@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ScientificNotationCalculator } from "@/components/scientific-notation-calculator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Scientific Notation Calculator" },
@@ -41,7 +41,8 @@ export default function ScientificNotationCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Scientific Notation Calculator</h1>
-      <PageAdRailLayout categoryId="math" currentPath="scientific-notation-calculator.html">
+      <PageAdRailLayout categoryId="math" currentPath="scientific-notation-calculator.html"
+        mobileRailAtContentBreak>
         <ScientificNotationCalculator />
 
         <div className="content-grid">
@@ -118,6 +119,7 @@ export default function ScientificNotationCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="math" currentPath="scientific-notation-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="sci-guide-heading">
           <div className="seo-guide__header">

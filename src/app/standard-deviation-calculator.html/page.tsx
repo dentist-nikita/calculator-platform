@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { StandardDeviationCalculator } from "@/components/standard-deviation-calculator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Standard Deviation Calculator" },
@@ -41,7 +41,8 @@ export default function StandardDeviationCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Standard Deviation Calculator</h1>
-      <PageAdRailLayout categoryId="math" currentPath="standard-deviation-calculator.html">
+      <PageAdRailLayout categoryId="math" currentPath="standard-deviation-calculator.html"
+        mobileRailAtContentBreak>
         <StandardDeviationCalculator />
 
         <div className="content-grid">
@@ -125,6 +126,7 @@ export default function StandardDeviationCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="math" currentPath="standard-deviation-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="stddev-guide-heading">
           <div className="seo-guide__header">

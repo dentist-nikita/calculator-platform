@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { DewPointCalculator } from "@/components/dew-point-calculator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Dew Point Calculator" },
@@ -41,7 +41,8 @@ export default function DewPointCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Dew Point Calculator</h1>
-      <PageAdRailLayout categoryId="other" currentPath="dew-point-calculator.html">
+      <PageAdRailLayout categoryId="other" currentPath="dew-point-calculator.html"
+        mobileRailAtContentBreak>
         <DewPointCalculator />
 
         <div className="content-grid">
@@ -113,6 +114,7 @@ export default function DewPointCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="other" currentPath="dew-point-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="dew-point-guide-heading">
           <div className="seo-guide__header">

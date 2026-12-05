@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { RmdCalculator } from "@/components/rmd-calculator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "RMD Calculator" },
@@ -41,7 +41,8 @@ export default function RmdCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">RMD Calculator</h1>
-      <PageAdRailLayout categoryId="financial" currentPath="rmd-calculator.html">
+      <PageAdRailLayout categoryId="financial" currentPath="rmd-calculator.html"
+        mobileRailAtContentBreak>
         <RmdCalculator />
 
         <div className="content-grid">
@@ -117,6 +118,7 @@ export default function RmdCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="financial" currentPath="rmd-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="rmd-guide-heading">
           <div className="seo-guide__header">

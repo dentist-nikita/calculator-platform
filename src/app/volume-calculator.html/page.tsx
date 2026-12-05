@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { VolumeCalculator } from "@/components/volume-calculator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Volume Calculator" },
@@ -41,7 +41,8 @@ export default function VolumeCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Volume Calculator</h1>
-      <PageAdRailLayout categoryId="math" currentPath="volume-calculator.html">
+      <PageAdRailLayout categoryId="math" currentPath="volume-calculator.html"
+        mobileRailAtContentBreak>
         <VolumeCalculator />
 
         <div className="content-grid">
@@ -107,6 +108,7 @@ export default function VolumeCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="math" currentPath="volume-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="volume-guide-heading">
           <div className="seo-guide__header">

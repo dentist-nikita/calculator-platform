@@ -31,10 +31,10 @@ Triangle Calculator (`/triangle-calculator.html`); Volume Calculator (`/volume-c
 ## Layout and interaction
 
 - Keep the site header as the single global category/tool navigation. Do not repeat the same category tabs in the page body.
-- On desktop, place the grouped, text-link directory in the main left column. Keep a compact basic arithmetic calculator and a clearly labeled advertising placeholder in a right rail.
-- On narrow screens, stack the quick calculator and ad placeholder before the directory; never force a horizontal page scroll.
+- On desktop, place the grouped, text-link directory in the main left column and a compact basic arithmetic calculator in a right rail. An ad slot is optional and must follow the approved [ads strategy](../09-planning/ads-and-monetization-strategy.md).
+- On narrow screens, put the tool directory before any optional advertising slot; never force horizontal scrolling or push primary navigation below a blank ad reservation.
 - The basic calculator supports bounded decimal entry by keypad, four arithmetic operators, clear, delete, and equals. It does not use dynamic code evaluation, send inputs to a server, or persist values.
-- The ad placeholder is presentation only. No advertising SDK, tracking, auction request, or user data collection is present in this prototype. Add a live ad provider only after privacy, consent, performance, and layout-shift requirements are reviewed.
+- A visual placeholder is not required by AdSense and does not serve an ad. No live ad provider may be added until account/site approval, privacy and consent, performance, layout stability and owner approval gates are complete.
 - Every directory entry is a working internal link. Unimplemented entries show `Coming soon` and open a `noindex,follow` placeholder page with an exact task-name title/H1, breadcrumb back to its category, and no calculator controls. Keep placeholders out of the XML sitemap until the tool is implemented and reviewed.
 
 ## Reuse across other category pages

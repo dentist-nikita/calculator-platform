@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 import { VoltageDropCalculator } from "@/components/voltage-drop-calculator";
 
 export const metadata: Metadata = {
@@ -41,7 +41,8 @@ export default function VoltageDropCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Voltage Drop Calculator</h1>
-      <PageAdRailLayout categoryId="other" currentPath="voltage-drop-calculator.html">
+      <PageAdRailLayout categoryId="other" currentPath="voltage-drop-calculator.html"
+        mobileRailAtContentBreak>
         <VoltageDropCalculator />
 
         <div className="content-grid">
@@ -126,6 +127,7 @@ export default function VoltageDropCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="other" currentPath="voltage-drop-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="vd-guide-heading">
           <div className="seo-guide__header">

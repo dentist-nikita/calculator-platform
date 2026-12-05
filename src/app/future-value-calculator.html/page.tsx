@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { FutureValueCalculator } from "@/components/future-value-calculator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Future Value Calculator" },
@@ -41,7 +41,8 @@ export default function FutureValueCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Future Value Calculator</h1>
-      <PageAdRailLayout categoryId="financial" currentPath="future-value-calculator.html">
+      <PageAdRailLayout categoryId="financial" currentPath="future-value-calculator.html"
+        mobileRailAtContentBreak>
         <FutureValueCalculator />
 
         <div className="content-grid">
@@ -114,6 +115,7 @@ export default function FutureValueCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="financial" currentPath="future-value-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="fv-guide-heading">
           <div className="seo-guide__header">

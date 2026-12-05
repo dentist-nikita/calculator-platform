@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { NumberSequenceCalculator } from "@/components/number-sequence-calculator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Number Sequence Calculator" },
@@ -37,7 +37,8 @@ export default function NumberSequenceCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Number Sequence Calculator</h1>
-      <PageAdRailLayout categoryId="math" currentPath="number-sequence-calculator.html">
+      <PageAdRailLayout categoryId="math" currentPath="number-sequence-calculator.html"
+        mobileRailAtContentBreak>
         <NumberSequenceCalculator />
 
         <div className="content-grid">
@@ -109,6 +110,7 @@ export default function NumberSequenceCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="math" currentPath="number-sequence-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="seq-guide-heading">
           <div className="seo-guide__header">

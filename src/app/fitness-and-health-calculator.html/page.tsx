@@ -9,5 +9,5 @@ export const metadata = {
 };
 
 export default function FitnessHealthCalculatorsPage() {
-  return <CategoryDirectory category={categoryCatalog.health} />;
+  return <CategoryDirectory category={categoryCatalog.health} mobileAdAfterFirstSection />;
 }

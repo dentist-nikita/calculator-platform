@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 import { TimeCalculator } from "@/components/time-calculator";
 
 export const metadata: Metadata = {
@@ -37,7 +37,8 @@ export default function TimeCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Time Calculator</h1>
-      <PageAdRailLayout categoryId="other" currentPath="time-calculator.html">
+      <PageAdRailLayout categoryId="other" currentPath="time-calculator.html"
+        mobileRailAtContentBreak>
         <TimeCalculator />
 
         <div className="content-grid">
@@ -111,6 +112,7 @@ export default function TimeCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="other" currentPath="time-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="time-guide-heading">
           <div className="seo-guide__header">

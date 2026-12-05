@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { CdCalculator } from "@/components/cd-calculator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "CD Calculator" },
@@ -41,7 +41,8 @@ export default function CdCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">CD Calculator</h1>
-      <PageAdRailLayout categoryId="financial" currentPath="cd-calculator.html">
+      <PageAdRailLayout categoryId="financial" currentPath="cd-calculator.html"
+        mobileRailAtContentBreak>
         <CdCalculator />
 
         <div className="content-grid">
@@ -117,6 +118,7 @@ export default function CdCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="financial" currentPath="cd-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="cd-guide-heading">
           <div className="seo-guide__header">

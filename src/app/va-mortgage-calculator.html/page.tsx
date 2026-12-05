@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 import { VaMortgageCalculator } from "@/components/va-mortgage-calculator";
 
 export const metadata: Metadata = {
@@ -41,7 +41,8 @@ export default function VaMortgageCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">VA Mortgage Calculator</h1>
-      <PageAdRailLayout categoryId="financial" currentPath="va-mortgage-calculator.html">
+      <PageAdRailLayout categoryId="financial" currentPath="va-mortgage-calculator.html"
+        mobileRailAtContentBreak>
         <VaMortgageCalculator />
 
         <div className="content-grid">
@@ -119,6 +120,7 @@ export default function VaMortgageCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="financial" currentPath="va-mortgage-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="va-guide-heading">
           <div className="seo-guide__header">

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ConversionCalculator } from "@/components/conversion-calculator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Conversion Calculator" },
@@ -41,7 +41,8 @@ export default function ConversionCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Conversion Calculator</h1>
-      <PageAdRailLayout categoryId="other" currentPath="conversion-calculator.html">
+      <PageAdRailLayout categoryId="other" currentPath="conversion-calculator.html"
+        mobileRailAtContentBreak>
         <ConversionCalculator />
 
         <div className="content-grid">
@@ -99,6 +100,7 @@ export default function ConversionCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="other" currentPath="conversion-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="conv-guide-heading">
           <div className="seo-guide__header">

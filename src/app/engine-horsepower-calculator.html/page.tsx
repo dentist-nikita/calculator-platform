@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { EngineHorsepowerCalculator } from "@/components/engine-horsepower-calculator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Engine Horsepower Calculator" },
@@ -41,7 +41,8 @@ export default function EngineHorsepowerCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Engine Horsepower Calculator</h1>
-      <PageAdRailLayout categoryId="other" currentPath="engine-horsepower-calculator.html">
+      <PageAdRailLayout categoryId="other" currentPath="engine-horsepower-calculator.html"
+        mobileRailAtContentBreak>
         <EngineHorsepowerCalculator />
 
         <div className="content-grid">
@@ -116,6 +117,7 @@ export default function EngineHorsepowerCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="other" currentPath="engine-horsepower-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="engine-hp-guide-heading">
           <div className="seo-guide__header">

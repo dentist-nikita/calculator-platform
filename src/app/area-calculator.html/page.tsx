@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { AreaCalculator } from "@/components/area-calculator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Area Calculator" },
@@ -41,7 +41,8 @@ export default function AreaCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Area Calculator</h1>
-      <PageAdRailLayout categoryId="math" currentPath="area-calculator.html">
+      <PageAdRailLayout categoryId="math" currentPath="area-calculator.html"
+        mobileRailAtContentBreak>
         <AreaCalculator />
 
         <div className="content-grid">
@@ -106,6 +107,7 @@ export default function AreaCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="math" currentPath="area-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="area-guide-heading">
           <div className="seo-guide__header">

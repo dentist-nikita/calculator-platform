@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 import { RetirementCalculator } from "@/components/retirement-calculator";
 
 export const metadata: Metadata = {
@@ -41,7 +41,8 @@ export default function RetirementCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Retirement Calculator</h1>
-      <PageAdRailLayout categoryId="financial" currentPath="retirement-calculator.html">
+      <PageAdRailLayout categoryId="financial" currentPath="retirement-calculator.html"
+        mobileRailAtContentBreak>
         <RetirementCalculator />
 
         <div className="content-grid">
@@ -119,6 +120,7 @@ export default function RetirementCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="financial" currentPath="retirement-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="ret-guide-heading">
           <div className="seo-guide__header">

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { PercentErrorCalculator } from "@/components/percent-error-calculator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Percent Error Calculator" },
@@ -41,7 +41,8 @@ export default function PercentErrorCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Percent Error Calculator</h1>
-      <PageAdRailLayout categoryId="math" currentPath="percent-error-calculator.html">
+      <PageAdRailLayout categoryId="math" currentPath="percent-error-calculator.html"
+        mobileRailAtContentBreak>
         <PercentErrorCalculator />
 
         <div className="content-grid">
@@ -103,6 +104,7 @@ export default function PercentErrorCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="math" currentPath="percent-error-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="pe-guide-heading">
           <div className="seo-guide__header">

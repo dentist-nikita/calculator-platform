@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { MileageCalculator } from "@/components/mileage-calculator";
-import { PageAdRailLayout } from "@/components/page-ad-rail-layout";
+import { PageAdRailLayout, PageAdRailMobileInline } from "@/components/page-ad-rail-layout";
 
 export const metadata: Metadata = {
   title: { absolute: "Mileage Calculator" },
@@ -41,7 +41,8 @@ export default function MileageCalculatorPage() {
       </nav>
 
       <h1 className="calculator-page__title">Mileage Calculator</h1>
-      <PageAdRailLayout categoryId="other" currentPath="mileage-calculator.html">
+      <PageAdRailLayout categoryId="other" currentPath="mileage-calculator.html"
+        mobileRailAtContentBreak>
         <MileageCalculator />
 
         <div className="content-grid">
@@ -114,6 +115,7 @@ export default function MileageCalculatorPage() {
             </section>
           </aside>
         </div>
+        <PageAdRailMobileInline categoryId="other" currentPath="mileage-calculator.html" />
 
         <section className="seo-guide" aria-labelledby="mileage-guide-heading">
           <div className="seo-guide__header">
