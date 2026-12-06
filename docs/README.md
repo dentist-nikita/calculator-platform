@@ -2,7 +2,7 @@
 
 ## Status
 
-Implementation has started. A local Next.js prototype includes a browser-only advanced/scientific-style homepage calculator, the Percentage Calculator, four category directories using the owner-provided inventories, and noindex placeholder pages for planned calculator routes. The homepage displays 40 curated starter links. Unready category hubs and calculator placeholders remain noindex/out of sitemap. Production services and the broader functional calculator catalog are not yet deployed. The all-category vision is confirmed; launch locales, catalog wave, brand, domain, formula choices and providers remain open and are tracked as release gates.
+The Next.js app includes the browser-only advanced/scientific-style homepage calculator, all 191 calculator routes, and four category directories. The public site is live at [www.calculatorverse.net](https://www.calculatorverse.net) on AWS EC2. Search crawling is enabled. Owner reports Google and Bing verification and sitemap submission are complete; Google reports the homepage indexed. See the progress and release-gate documents for current status.
 
 ## Product
 
@@ -34,6 +34,8 @@ Implementation has started. A local Next.js prototype includes a browser-only ad
 
 - [System architecture, scaling, and staffing](02-architecture/system-architecture-and-scaling.md)
 - [Deployment-cycle validation and custom-domain release](13-release/phases-and-gates.md#deployment-cycle-validation-before-production)
+- [Docker deployment and local container workflow](13-release/docker-deployment.md)
+- [Search engine webmaster setup runbook](13-release/search-engine-webmaster-setup.md)
 - [API and MCP contract](06-api/api-and-mcp-plan.md)
 - [Site and calculator UX direction](07-ux/site-and-calculator-ux.md)
 - [Validation and launch measurement](11-quality/validation-strategy.md)

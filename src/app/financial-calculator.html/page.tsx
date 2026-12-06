@@ -5,7 +5,6 @@ export const metadata = {
   title: { absolute: "Financial Calculators" },
   description: categoryCatalog.financial.description,
   alternates: { canonical: "/financial-calculator.html" },
-  robots: { index: false, follow: true },
 };
 
 export default function FinancialCalculatorsPage() {

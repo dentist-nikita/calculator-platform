@@ -2,7 +2,7 @@
 
 **Last updated:** 6 December 2026
 **Repository:** [dentist-nikita/calculator-platform](https://github.com/dentist-nikita/calculator-platform)  
-**State:** The local Next.js project includes all 191 catalog calculators and four category directories. The public production site is live at [www.calculatorverse.net](https://www.calculatorverse.net) on AWS EC2; search indexability is enabled as of 6 December 2026. Google/Bing webmaster verification remains pending; AdSense and public privacy-policy publication are not enabled.
+**State:** The local Next.js project includes all 191 catalog calculators and four category directories. The production site is live at [www.calculatorverse.net](https://www.calculatorverse.net) on AWS EC2. Owner reports Google Search Console ownership and sitemap success and that the homepage is indexed. Owner reports Bing ownership and sitemap success, a URL inspection status of discovered/not crawled, a successful live URL eligibility test, and an indexing request. A category-directory noindex correction is build-verified locally and awaits production rollout. AdSense and public privacy-policy publication are not enabled.
 
 ## Completed milestones
 
@@ -16,7 +16,12 @@
 - Built and deployed `calculator-platform:indexable-20261206` with the canonical `www` URL and explicit `NEXT_PUBLIC_SITE_INDEXABLE=true` build argument.
 - Verified the live homepage and a calculator route return HTTP 200 with `index, follow` and absolute canonical URLs. `robots.txt` allows crawling and the sitemap contains 196 canonical `www` URLs.
 - Nginx serves the tested canary image and redirects HTTPS apex requests to `www`; previous container/config are retained for rollback.
-- Search Console and Bing Webmaster Tools verification and sitemap submission remain account-owner follow-up. AdSense is not enabled and the privacy policy remains unpublished pending confirmation.
+- Owner-reported: Google ownership and sitemap submission succeeded, homepage is indexed; Bing ownership and sitemap submission succeeded, a URL live test is indexable, and an indexing request was submitted. AdSense is not enabled and the privacy policy remains unpublished pending confirmation.
+### Category directory indexability correction (6 December 2026)
+- Google Inspection identified `financial-calculator.html` as `noindex`. Source review found hard-coded `noindex` metadata on Financial, Fitness & Health, and Other category pages; Math already inherited the root setting.
+- Removed those three page-level overrides. A production-configured build emitted `index, follow` for all four category pages. Production deployment and Google live reinspection remain pending.
+- The `[calculator]` fallback route still applies `noindex` to entries awaiting review; audit that separate route policy before changing it.
+
 ### 1. Full 191-Calculator Catalog Complete (`191/191` live routes)
 - **Baseline (`1`):** Percentage Calculator (`/percent-calculator.html`), homepage bounded scientific calculator, Math right-rail basic calculator.
 - **Wave 1 (`15`):** Mortgage, Loan, Auto Loan, Amortization, Compound Interest, Interest, Credit Cards Payoff, Salary, Calorie, BMR, Scientific, Fraction, Age, Date, Tip.
@@ -36,9 +41,9 @@
 ## What to pick next (Release & Deployment gates)
 
 1. **Qualified Reviewer Sign-Off (`D-04` / `D-11`):** Complete specialist/domain sign-offs for `Tier C/D` tools (`Tax`, `Retirement`, `Pregnancy`, `GFR`, `BAC`, `Stair`, `Voltage Drop`).
-2. **Search Console and indexing follow-up:** Verify the production domain in Google Search Console and Bing Webmaster Tools, submit the sitemap, inspect URL indexing/canonical reports, and address crawl or content issues. Ads remain a later, separate release after privacy and AdSense gates.
+2. **Production category metadata rollout and search follow-up:** Deploy the category-page metadata correction, confirm all four live category URLs return `index, follow`, then monitor Google/Bing crawl and indexing reports. Ads remain a later release after privacy and AdSense gates.
 3. **Optional API/MCP Follow-On (`CP-008` / `CP-011`):** Expose versioned REST/MCP endpoints backed by the shared `src/lib/calculators/` TypeScript core after web launch.
 
 ## Release status
 
-The production site is live at [www.calculatorverse.net](https://www.calculatorverse.net) on AWS EC2 and is configured to allow search crawling. Search Console verification/submission and actual indexing remain unverified. Ads, AdSense approval, public privacy-policy publication, marketplace app, and public API are not enabled.
+The production site is live at [www.calculatorverse.net](https://www.calculatorverse.net) on AWS EC2. Google and Bing ownership verification and sitemap submissions are owner-reported complete; Google reports the homepage indexed. The four category-page source metadata correction is build-verified locally and awaits production deployment. Ads, AdSense approval, public privacy-policy publication, marketplace app, and public API are not enabled.

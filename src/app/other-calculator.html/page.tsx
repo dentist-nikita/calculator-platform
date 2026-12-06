@@ -5,7 +5,6 @@ export const metadata = {
   title: { absolute: "Other Calculators" },
   description: categoryCatalog.other.description,
   alternates: { canonical: "/other-calculator.html" },
-  robots: { index: false, follow: true },
 };
 
 export default function OtherCalculatorsPage() {
