@@ -28,9 +28,9 @@ This phase validates deploy mechanics only. It does not prove production securit
 **Outputs:** production CDN/hosting, owner-controlled domain, DNS/TLS, redirects/canonicals, support and incident runbook, alarms, rollback, backups if data exists, load/capacity evidence.  
 **Gate:** owner authorizes external release; domain and billing are approved; target region legal/privacy and topic reviews complete; no open critical security/correctness issues.
 
-**Owner-reported status update (6 December 2026):** the website has launched at `www.calculatorverse.net` on AWS EC2. This repository has not independently verified production DNS/TLS, canonical redirects, deployment source, privacy/legal pages, indexing, monitoring, or rollback. Treat the launch as owner-reported until those checks are evidenced; complete the applicable operational follow-up without reverting the project record to “not launched.”
+**Verified production update (6 December 2026):** the live site runs on AWS EC2 behind Nginx and Cloudflare. The production image was rebuilt with `NEXT_PUBLIC_SITE_URL=https://www.calculatorverse.net` and `NEXT_PUBLIC_SITE_INDEXABLE=true`. Live checks confirmed HTTP 200, `index, follow`, absolute `www` canonicals, crawl-allowed `robots.txt`, and a 196-URL sitemap. Nginx now serves the tested image and redirects the HTTPS apex host to `www`. The prior container remains available for rollback.
 
-For the owner-reported EC2 deployment, record and verify the production project/environment, DNS and canonical redirect, TLS termination, origin protections, Search Console property and sitemap, monitoring/alerts, support, recovery and rollback. Complete applicable privacy, security, formula and accessibility gates and keep evidence with the release record. This follow-up documents and stabilizes the reported launch; it does not authorize new purchases, hosting changes, indexing requests or public AI listings.
+Search Console/Bing ownership verification and sitemap submission are not yet confirmed; search engines decide whether and when to crawl or index the URLs. Continue operational follow-up: verify the AWS security group restricts direct port 3000 access, review logs/retention and monitoring, complete privacy/legal review and publish the privacy policy only after its facts are confirmed. Ads remain a separate later release and are not enabled by this indexing change.
 
 ## Phase 5: Optional API and AI integration
 
@@ -39,7 +39,7 @@ For the owner-reported EC2 deployment, record and verify the production project/
 
 ## Phase 6: Launch and optimization
 
-**Outputs:** verified Search Console sitemap and indexing; real-user performance/quality baseline; review loop for formula corrections and content refresh; MCP client install docs.  
+**Outputs:** Search Console sitemap submission and indexing monitoring; real-user performance/quality baseline; review loop for formula corrections and content refresh; MCP client install docs.
 **Gate:** first 30-day review defines next tools using actual data.
 
 ## Phase 7: Monetization and expansion (optional)

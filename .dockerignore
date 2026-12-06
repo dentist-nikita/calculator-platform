@@ -1,0 +1,15 @@
+.git
+.github
+.next
+node_modules
+coverage
+playwright-report
+test-results
+*.tsbuildinfo
+.env*
+!.env.example
+.vercel
+.agents
+docs
+data
+npm-debug.log*

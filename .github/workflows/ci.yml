@@ -27,3 +27,5 @@ jobs:
         run: npm test
       - name: Build static website
         run: npm run build
+      - name: Build production Docker image
+        run: docker build --tag calculator-platform:ci .

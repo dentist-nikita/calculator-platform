@@ -6,7 +6,7 @@ Build an original, search-friendly directory spanning the major kinds of calcula
 
 ## Project state
 
-Planning baseline created 1 December 2026. The owner reports the CalculatorVerse website launched at [www.calculatorverse.net](https://www.calculatorverse.net) on an AWS EC2 server (6 December 2026); this workspace has not independently verified production DNS, TLS, routes, indexing, or deployment wiring. The local Next.js/TypeScript app includes the homepage calculator, all 191 calculator routes and four category directories, plus Docker packaging. The current repository does not establish whether an AdSense account/site is approved or whether production has live ad code; local ad blocks are visual placeholders only. Research on Calculator.net is in `C:\AI-Projects\research\calculator-net-business-seo-and-build-analysis.md`.
+Planning baseline created 1 December 2026. The CalculatorVerse site is live at [www.calculatorverse.net](https://www.calculatorverse.net) on AWS EC2. On 6 December 2026, read-only checks verified Cloudflare DNS/proxy responses, HTTPS responses for sample routes, and production robots/sitemap indexability. Google/Bing webmaster registration and actual indexing, AWS security-group reachability, monitoring, and rollback operations remain to be verified. The local Next.js/TypeScript app includes the homepage calculator, all 191 calculator routes and four category directories, plus Docker packaging. The current repository does not establish whether an AdSense account/site is approved or whether production has live ad code; local ad blocks are visual placeholders only. Research on Calculator.net is in `C:\AI-Projects\research\calculator-net-business-seo-and-build-analysis.md`.
 
 ## Provisional architecture
 
