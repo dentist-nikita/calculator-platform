@@ -2,7 +2,7 @@
 
 **Last updated:** 6 December 2026
 **Repository:** [dentist-nikita/calculator-platform](https://github.com/dentist-nikita/calculator-platform)  
-**State:** The local Next.js project includes all 191 catalog calculators and four category directories. The production site is live at [www.calculatorverse.net](https://www.calculatorverse.net) on AWS EC2. Owner reports Google Search Console ownership and sitemap success and that the homepage is indexed. Owner reports Bing ownership and sitemap success, a URL inspection status of discovered/not crawled, a successful live URL eligibility test, and an indexing request. A category-directory noindex correction is build-verified locally and awaits production rollout. AdSense and public privacy-policy publication are not enabled.
+**State:** The local Next.js project includes all 191 catalog calculators and four category directories. The production site is live at [www.calculatorverse.net](https://www.calculatorverse.net) on AWS EC2. Owner reports Google Search Console ownership and sitemap success and that the homepage is indexed. Owner reports Bing ownership and sitemap success, a URL inspection status of discovered/not crawled, a successful live URL eligibility test, and an indexing request. The category-directory noindex correction is deployed on EC2; origin checks show `index, follow` for all four tabs. Public edge reinspection in Google Search Console remains pending because EC2 curl received a Cloudflare managed challenge. AdSense and public privacy-policy publication are not enabled.
 
 ## Completed milestones
 
@@ -19,7 +19,7 @@
 - Owner-reported: Google ownership and sitemap submission succeeded, homepage is indexed; Bing ownership and sitemap submission succeeded, a URL live test is indexable, and an indexing request was submitted. AdSense is not enabled and the privacy policy remains unpublished pending confirmation.
 ### Category directory indexability correction (6 December 2026)
 - Google Inspection identified `financial-calculator.html` as `noindex`. Source review found hard-coded `noindex` metadata on Financial, Fitness & Health, and Other category pages; Math already inherited the root setting.
-- Removed those three page-level overrides. A production-configured build emitted `index, follow` for all four category pages. Production deployment and Google live reinspection remain pending.
+- Removed those three page-level overrides. A production-configured build emitted `index, follow` for all four category pages. Deployed on EC2 as `calculator-platform:category-indexable-20261206`; Nginx now serves the loopback canary at port 3002 after `nginx -t` passed. Origin checks returned `index, follow` for Financial, Fitness & Health, Math, and Other. Google live reinspection remains pending; a direct EC2 request through Cloudflare received a managed 403 challenge.
 - The `[calculator]` fallback route still applies `noindex` to entries awaiting review; audit that separate route policy before changing it.
 
 ### 1. Full 191-Calculator Catalog Complete (`191/191` live routes)
@@ -41,7 +41,7 @@
 ## What to pick next (Release & Deployment gates)
 
 1. **Qualified Reviewer Sign-Off (`D-04` / `D-11`):** Complete specialist/domain sign-offs for `Tier C/D` tools (`Tax`, `Retirement`, `Pregnancy`, `GFR`, `BAC`, `Stair`, `Voltage Drop`).
-2. **Production category metadata rollout and search follow-up:** Deploy the category-page metadata correction, confirm all four live category URLs return `index, follow`, then monitor Google/Bing crawl and indexing reports. Ads remain a later release after privacy and AdSense gates.
+2. **Production category metadata rollout and search follow-up:** Run Google Search Console live tests on all four category URLs to confirm the deployed metadata through Cloudflare, then monitor Google/Bing crawl and indexing reports. Ads remain a later release after privacy and AdSense gates.
 3. **Optional API/MCP Follow-On (`CP-008` / `CP-011`):** Expose versioned REST/MCP endpoints backed by the shared `src/lib/calculators/` TypeScript core after web launch.
 
 ## Release status
